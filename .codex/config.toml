@@ -1,4 +1,29 @@
-# Cấu hình trong project; không thay đổi ~/.codex/config.toml.
+# Project-local roles. Model inherited from the calling session; invocation must be evidenced.
+
 [agents.papercraft_film_director]
-description = "Dựng phim Papercraft từ kịch bản: trọn nội dung, shared assets, diễn xuất, âm thanh và capture có thể tiếp tục."
+description = "Film Director & Production Coordinator"
 config_file = "agents/papercraft_film_director.toml"
+
+[agents.papercraft_adaptation]
+description = "Cinematic Adaptation"
+config_file = "agents/papercraft_adaptation.toml"
+
+[agents.papercraft_storyboard_editor]
+description = "Storyboard & Cinematography / Film Editor"
+config_file = "agents/papercraft_storyboard_editor.toml"
+
+[agents.papercraft_art_performance]
+description = "Art & Asset Director / Animation & Character Performance"
+config_file = "agents/papercraft_art_performance.toml"
+
+[agents.papercraft_sound]
+description = "Narration & Sound Director"
+config_file = "agents/papercraft_sound.toml"
+
+[agents.papercraft_pipeline]
+description = "Render & Pipeline Engineer"
+config_file = "agents/papercraft_pipeline.toml"
+
+[agents.papercraft_reviewer]
+description = "Independent Film Reviewer"
+config_file = "agents/papercraft_reviewer.toml"

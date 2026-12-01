@@ -1,0 +1,10 @@
+{
+  "toml_files": 8,
+  "syntax": "pass",
+  "cli_exit": 0,
+  "stdout": "{\"appServerVersion\":\"0.167.0\",\"configRequirements\":{\"supportsIndependentSpeedModes\":true,\"requirements\":null}}",
+  "stderr": "WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)",
+  "invocation": "NOT_RUN",
+  "independent_review": "NOT_VERIFIED",
+  "limitation": "CLI startup parses configuration; no agent inference or model availability proof"
+}
