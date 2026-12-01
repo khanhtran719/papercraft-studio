@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "t-open-s01",
+    "scene_id": "sc-t-open",
+    "beat_ids": [
+      "b-t-open-1"
+    ],
+    "purpose": "Đặt cuộc tranh luận trong việc nghề",
+    "subject_ids": [
+      "quan",
+      "boss"
+    ],
+    "visible_action": "Quân giữ điện thoại mở tin kho, nghiêng người muốn chủ nhận",
+    "visual_information": "Một lô thuận đường vẫn chưa xong",
+    "emotional_purpose": "nôn muốn nhận",
+    "composition": "bàn/lịch giữa hai người, cửa sổ bên phải",
+    "shot_type": "medium two-shot",
+    "camera": {
+      "motivation": "đọc khoảng cách ý định",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u006",
+      "cue-u007",
+      "cue-u008"
+    ],
+    "action_run_ids": [
+      "t-open-s01-act"
+    ],
+    "entry_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone",
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-open-s02",
+    "scene_id": "sc-t-open",
+    "beat_ids": [
+      "b-t-open-1"
+    ],
+    "purpose": "Phân biệt lời hứa với hàng đã sẵn",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân đưa màn hình tin sắp xong ra, ngón tay chỉ hướng về",
+    "visual_information": "Lời hứa của kho có độ mơ hồ",
+    "emotional_purpose": "tin thuận đường",
+    "composition": "phone qua vai, không số giờ bịa",
+    "shot_type": "insert",
+    "camera": {
+      "motivation": "thấy nội dung nhân vật đang dựa",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 13,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u006",
+      "cue-u007",
+      "cue-u008"
+    ],
+    "action_run_ids": [
+      "t-open-s02-act"
+    ],
+    "entry_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-open-s03",
+    "scene_id": "sc-t-open",
+    "beat_ids": [
+      "b-t-open-2"
+    ],
+    "purpose": "Reaction cho xung đột đầu phim",
+    "subject_ids": [
+      "boss",
+      "quan"
+    ],
+    "visible_action": "Chủ nhìn lịch mai rồi nói; Quân giữ tay đưa điện thoại, đáp chỉ mấy kiện",
+    "visual_information": "Hai người định giá thời gian khác nhau",
+    "emotional_purpose": "không phục",
+    "composition": "giữ phía trục bàn, chủ không low-angle uy quyền",
+    "shot_type": "medium",
+    "camera": {
+      "motivation": "nghe mà chưa hiểu",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 15,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u009",
+      "cue-u010"
+    ],
+    "action_run_ids": [
+      "t-open-s03-act"
+    ],
+    "entry_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-open-s04",
+    "scene_id": "sc-t-open",
+    "beat_ids": [
+      "b-t-open-3"
+    ],
+    "purpose": "Cho lựa chọn và giới hạn của chủ rõ",
+    "subject_ids": [
+      "boss",
+      "quan"
+    ],
+    "visible_action": "Chủ nhìn giờ rồi sang kế toán; Quân hạ điện thoại chưa thay ô lịch",
+    "visual_information": "Chủ không cấm công việc, đề nghị chốt xe khác",
+    "emotional_purpose": "bỏ lỡ",
+    "composition": "cửa kế toán bên trái, không đổi screen direction",
+    "shot_type": "wide locked",
+    "camera": {
+      "motivation": "thấy người rời và quyết định còn lại",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 14,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u011"
+    ],
+    "action_run_ids": [
+      "t-open-s04-act"
+    ],
+    "entry_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "events": [
+      {
+        "key": "boss.location",
+        "from": "bên bàn",
+        "to": "phòng kế toán",
+        "reason": "Chủ nhìn giờ rồi sang kế toán; Quân hạ điện thoại chưa thay ô lịch",
+        "source_unit_ids": [
+          "u011"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-open-s05",
+    "scene_id": "sc-t-open",
+    "beat_ids": [
+      "b-t-open-3"
+    ],
+    "purpose": "Khép hồi tưởng nối prologue, không chạy lại cùng footage",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân nhìn ô về trống rồi chiếc xe đi qua cửa sổ",
+    "visual_information": "Khoảng trống trở thành câu hỏi của phim",
+    "emotional_purpose": "day dứt",
+    "composition": "ô lịch foreground và đường ngoài sâu",
+    "shot_type": "over-shoulder to window",
+    "camera": {
+      "motivation": "rack attention lịch→xe, không slow zoom",
+      "movement": "đổi hướng nhìn nhẹ",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 12,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u011"
+    ],
+    "action_run_ids": [
+      "t-open-s05-act"
+    ],
+    "entry_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit_state": {
+      "quan.location": "old-office",
+      "quan.emotion": "day dứt",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "không phục",
+        "to": "day dứt",
+        "reason": "Quân nhìn ô về trống rồi chiếc xe đi qua cửa sổ",
+        "source_unit_ids": [
+          "u011"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "truck",
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s01",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-1"
+    ],
+    "purpose": "Đặt hai ràng buộc vào cùng tình huống",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân nhận cuộc gọi kho báo không dỡ, giữ tay trên lịch mai",
+    "visual_information": "Hàng trên xe khóa năng lực",
+    "emotional_purpose": "căng",
+    "composition": "điện thoại cạnh lịch, phòng tối dần",
+    "shot_type": "medium",
+    "camera": {
+      "motivation": "đọc phản ứng trước thêm số",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u091",
+      "cue-u092",
+      "cue-u093"
+    ],
+    "action_run_ids": [
+      "t-delay-s01-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone",
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s02",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-1"
+    ],
+    "purpose": "Cho hình cụ thể của năng lực bị giữ",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân mở ảnh Bình gửi; cửa thùng đóng trong khu chờ, lịch mai ở cạnh",
+    "visual_information": "Lái về không làm hàng biến mất",
+    "emotional_purpose": "bị kẹt",
+    "composition": "ảnh xe không dựng hàng biến mất, mép lịch còn thấy",
+    "shot_type": "insert",
+    "camera": {
+      "motivation": "thấy chi phí cơ hội",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u091",
+      "cue-u092",
+      "cue-u093"
+    ],
+    "action_run_ids": [
+      "t-delay-s02-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone",
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s03",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-2"
+    ],
+    "purpose": "Thể hiện thay đổi quyết định bằng tay",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân kéo lịch làm Bình tới cạnh lịch lấy hàng; ngón tay dừng trước phương án chạy gấp",
+    "visual_information": "Thời gian chờ cũng không kéo ca vô hạn",
+    "emotional_purpose": "tự dừng",
+    "composition": "hai lịch cùng mặt phẳng, không gán giờ luật mới",
+    "shot_type": "close-up hands",
+    "camera": {
+      "motivation": "gần hành động dừng",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u094",
+      "cue-u095",
+      "cue-u096"
+    ],
+    "action_run_ids": [
+      "t-delay-s03-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "căng",
+        "to": "dừng ép thời gian",
+        "reason": "Quân kéo lịch làm Bình tới cạnh lịch lấy hàng; ngón tay dừng trước phương án chạy gấp",
+        "source_unit_ids": [
+          "u094",
+          "u095",
+          "u096"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s04",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-2"
+    ],
+    "purpose": "Cho một khoảng tĩnh có lý do",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân thở, thôi lần đường nhanh và tìm số Dũng",
+    "visual_information": "Người lái cần nghỉ trước áp lực cước",
+    "emotional_purpose": "chịu trách nhiệm",
+    "composition": "vai thả xuống, tay vẫn cạnh lịch sau cut",
+    "shot_type": "medium locked",
+    "camera": {
+      "motivation": "reaction sau quyết định nội tâm",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 12,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u094",
+      "cue-u095",
+      "cue-u096"
+    ],
+    "action_run_ids": [
+      "t-delay-s04-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s05",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-3"
+    ],
+    "purpose": "Thấy quyết định có chi phí",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân gọi Dũng, ghi chi phí chuyến riêng cạnh ô sáng mai",
+    "visual_information": "Xe thay có giá riêng, không hàng về để xin bớt",
+    "emotional_purpose": "chấp nhận giá",
+    "composition": "phone và ô sáng, không cần chart toàn tháng",
+    "shot_type": "over-shoulder",
+    "camera": {
+      "motivation": "thấy nơi lựa chọn thành cam kết",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 22,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u097",
+      "cue-u098"
+    ],
+    "action_run_ids": [
+      "t-delay-s05-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [
+      {
+        "key": "world.next_trip",
+        "from": "chưa có xe thay",
+        "to": "Dũng xác nhận chuyến riêng",
+        "reason": "Quân gọi Dũng, ghi chi phí chuyến riêng cạnh ô sáng mai",
+        "source_unit_ids": [
+          "u097",
+          "u098"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar",
+      "phone"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-delay-s06",
+    "scene_id": "sc-t-delay",
+    "beat_ids": [
+      "b-t-delay-3"
+    ],
+    "purpose": "Kết bằng nghĩa vụ được tổ chức, chưa xe đã giao",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân gọi báo khách đơn vị thực hiện và giờ, kiểm lại thông tin",
+    "visual_information": "Công ty Quân vẫn chịu dịch vụ khách đặt",
+    "emotional_purpose": "đỡ căng nhưng chưa xong",
+    "composition": "lịch giữ ở foreground, bàn tay chỉ thông tin đã chốt",
+    "shot_type": "medium",
+    "camera": {
+      "motivation": "giữ face+work thay montage xe thắng",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 20,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u097",
+      "cue-u098"
+    ],
+    "action_run_ids": [
+      "t-delay-s06-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "đã bố trí, còn theo dõi",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "quan",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "dừng ép thời gian",
+        "to": "đã bố trí, còn theo dõi",
+        "reason": "Quân gọi báo khách đơn vị thực hiện và giờ, kiểm lại thông tin",
+        "source_unit_ids": [
+          "u097",
+          "u098"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone",
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-end-s01",
+    "scene_id": "sc-t-end",
+    "beat_ids": [
+      "b-t-end-1"
+    ],
+    "purpose": "Nhắc lại đề bài opening trong công ty của Quân",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân nghe Bình gọi đã dỡ, mở lịch sáng Trang và phần dự phòng",
+    "visual_information": "Hàng về gần đó nhưng backup không rảnh",
+    "emotional_purpose": "cân nhắc thật",
+    "composition": "layout bàn gợi phòng cũ nhưng quỹ/lịch thuộc mình",
+    "shot_type": "medium",
+    "camera": {
+      "motivation": "so sánh quyết định chứ không reuse camera index",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u166",
+      "cue-u167",
+      "cue-u168"
+    ],
+    "action_run_ids": [
+      "t-end-s01-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar",
+      "phone"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-end-s02",
+    "scene_id": "sc-t-end",
+    "beat_ids": [
+      "b-t-end-1"
+    ],
+    "purpose": "Lộ sự khác biệt giữa khả năng và cam kết",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân hỏi người gửi lần cuối, giữ bút phía ngoài ô giờ chưa xác nhận",
+    "visual_information": "Chỉ một lúc không là giờ chắc",
+    "emotional_purpose": "chờ câu trả lời",
+    "composition": "ô chiều để trắng; sáng Trang hiện nhãn đã giữ",
+    "shot_type": "insert",
+    "camera": {
+      "motivation": "đọc thông tin đủ ra quyết định",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u166",
+      "cue-u167",
+      "cue-u168"
+    ],
+    "action_run_ids": [
+      "t-end-s02-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-end-s03",
+    "scene_id": "sc-t-end",
+    "beat_ids": [
+      "b-t-end-2"
+    ],
+    "purpose": "Cho climax một động tác nhỏ",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân nói Bình về, hạ bút thay vì lấp ô chiều",
+    "visual_information": "Chấp nhận không thu cước chiều nay",
+    "emotional_purpose": "dứt khoát vừa đủ",
+    "composition": "tay/lịch và mặt cùng đọc được, máy khóa",
+    "shot_type": "close medium",
+    "camera": {
+      "motivation": "gần biểu hiện dừng",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 12,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u169",
+      "cue-u170"
+    ],
+    "action_run_ids": [
+      "t-end-s03-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [
+      {
+        "key": "world.return_load",
+        "from": "chưa xác nhận xong",
+        "to": "từ chối hôm nay",
+        "reason": "Quân nói Bình về, hạ bút thay vì lấp ô chiều",
+        "source_unit_ids": [
+          "u169",
+          "u170"
+        ]
+      },
+      {
+        "key": "quan.emotion",
+        "from": "cân nhắc",
+        "to": "chọn giữ sáng",
+        "reason": "Quân nói Bình về, hạ bút thay vì lấp ô chiều",
+        "source_unit_ids": [
+          "u169",
+          "u170"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-end-s04",
+    "scene_id": "sc-t-end",
+    "beat_ids": [
+      "b-t-end-2"
+    ],
+    "purpose": "Giữ suy nghĩ trong cùng hành động, không giáo huấn chart",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân để ô chiều trống, nhìn lại sáng đã giữ rồi nghe Bình xác nhận",
+    "visual_information": "Không phủ nhận chuyến ghép tốt trước đó",
+    "emotional_purpose": "có giá",
+    "composition": "ô trống có ngữ cảnh sáng mai kế bên",
+    "shot_type": "over-shoulder",
+    "camera": {
+      "motivation": "thấy khoảng trống mang nghĩa mới",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 20,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u169",
+      "cue-u170"
+    ],
+    "action_run_ids": [
+      "t-end-s04-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "calendar",
+      "phone"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-end-s05",
+    "scene_id": "sc-t-end",
+    "beat_ids": [
+      "b-t-end-3"
+    ],
+    "purpose": "Không tô từ chối thành chiến thắng vô hại",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân gọi người gửi báo không nhận, nghe đầu dây không vui rồi đặt máy",
+    "visual_information": "Có thể mất lượt gọi sau",
+    "emotional_purpose": "không hoàn hảo",
+    "composition": "Quân một mình, không gương mặt phản diện bên kia",
+    "shot_type": "medium locked",
+    "camera": {
+      "motivation": "giữ reaction sau quyết định",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 20,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u171"
+    ],
+    "action_run_ids": [
+      "t-end-s05-act"
+    ],
+    "entry_state": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "office",
+      "quan.emotion": "chấp nhận mất cơ hội",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "chọn giữ sáng",
+        "to": "chấp nhận mất cơ hội",
+        "reason": "Quân gọi người gửi báo không nhận, nghe đầu dây không vui rồi đặt máy",
+        "source_unit_ids": [
+          "u171"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "phone"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-coda-s01",
+    "scene_id": "sc-t-coda",
+    "beat_ids": [
+      "b-t-coda"
+    ],
+    "purpose": "Trả motif về không gian thật",
+    "subject_ids": [
+      "binh",
+      "quan"
+    ],
+    "visible_action": "Bình lùi xe vào chỗ, Quân đứng một bên chừa lối",
+    "visual_information": "Thùng rỗng trở lại bãi trước sáng có hẹn",
+    "emotional_purpose": "yên",
+    "composition": "xe giữa frame, người không đứng sau xe đang lùi",
+    "shot_type": "wide",
+    "camera": {
+      "motivation": "đủ thấy quan hệ an toàn và vị trí",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 14,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u181",
+      "cue-u182",
+      "cue-u183"
+    ],
+    "action_run_ids": [
+      "t-coda-s01-act"
+    ],
+    "entry_state": {
+      "quan.location": "depot",
+      "binh.location": "trong cabin",
+      "truck.owner": "quan",
+      "truck.state": "rỗng, đang lùi vào bãi",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "depot",
+      "binh.location": "sau khi đỗ ở cửa thùng",
+      "truck.owner": "quan",
+      "truck.state": "đã đỗ, thùng rỗng",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [
+      {
+        "key": "truck.state",
+        "from": "rỗng, đang lùi vào bãi",
+        "to": "đã đỗ, thùng rỗng",
+        "reason": "Bình lùi xe vào chỗ, Quân đứng một bên chừa lối",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      },
+      {
+        "key": "binh.location",
+        "from": "trong cabin",
+        "to": "sau khi đỗ ở cửa thùng",
+        "reason": "Bình lùi xe vào chỗ, Quân đứng một bên chừa lối",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "truck"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-coda-s02",
+    "scene_id": "sc-t-coda",
+    "beat_ids": [
+      "b-t-coda"
+    ],
+    "purpose": "Cho công việc nhỏ thay cảnh xe thứ hai tưởng tượng",
+    "subject_ids": [
+      "binh",
+      "quan"
+    ],
+    "visible_action": "Bình kiểm chốt, báo việc sáng mai rồi lấy xe máy về",
+    "visual_information": "Ngày của người lái được kết thúc",
+    "emotional_purpose": "đời sống vẫn tiếp",
+    "composition": "chốt/tay và Quân nghe, không ai mở thùng thành đầy",
+    "shot_type": "medium hands",
+    "camera": {
+      "motivation": "read contact và kết ca",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 18,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u181",
+      "cue-u182",
+      "cue-u183"
+    ],
+    "action_run_ids": [
+      "t-coda-s02-act"
+    ],
+    "entry_state": {
+      "quan.location": "depot",
+      "binh.location": "sau khi đỗ ở cửa thùng",
+      "truck.owner": "quan",
+      "truck.state": "đã đỗ, thùng rỗng",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "quan",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [
+      {
+        "key": "truck.state",
+        "from": "đã đỗ, thùng rỗng",
+        "to": "cửa khép, đã kiểm",
+        "reason": "Bình kiểm chốt, báo việc sáng mai rồi lấy xe máy về",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      },
+      {
+        "key": "binh.location",
+        "from": "sau khi đỗ ở cửa thùng",
+        "to": "về nhà",
+        "reason": "Bình kiểm chốt, báo việc sáng mai rồi lấy xe máy về",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      }
+    ],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "truck",
+      "keys"
+    ],
+    "sound_intent": "room tone liên tục, voice foreground"
+  },
+  {
+    "id": "t-coda-s03",
+    "scene_id": "sc-t-coda",
+    "beat_ids": [
+      "b-t-coda"
+    ],
+    "purpose": "Kết trên giới hạn và tham vọng chưa bỏ",
+    "subject_ids": [
+      "quan"
+    ],
+    "visible_action": "Quân đứng cạnh xe một lúc, bãi lặng sau tiếng xe máy; voice nhắc người gửi đang chờ xe khác",
+    "visual_information": "Sáng đáng tin có giá, vẫn có người không được mình phục vụ",
+    "emotional_purpose": "dư âm mở",
+    "composition": "Quân nhỏ trong bãi, giữ ô sáng trong ý nghĩa chứ không overlay lợi nhuận",
+    "shot_type": "wide locked",
+    "camera": {
+      "motivation": "tĩnh để nghe hai mặt của quyết định",
+      "movement": "locked",
+      "axis": "giữ một phía trục chủ thể–đạo cụ",
+      "eyeline": "nhìn vật hoặc người đang đối thoại"
+    },
+    "timing": {
+      "kind": "estimate",
+      "seconds": 22,
+      "basis": "Ước lượng staging/ngắt nghĩa; các cue chạy xuyên shots trong sequence; phải conform measured voice trước production"
+    },
+    "narration_cue_ids": [
+      "cue-u181",
+      "cue-u182",
+      "cue-u183"
+    ],
+    "action_run_ids": [
+      "t-coda-s03-act"
+    ],
+    "entry_state": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "quan",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit_state": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "quan",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "events": [],
+    "transition_events": [],
+    "transition_in": "cut theo thông tin",
+    "transition_out": "giữ action/room tone qua cut",
+    "asset_ids": [
+      "truck"
+    ],
+    "sound_intent": "engine tắt, tiếng xe máy xa dần; không victory music"
+  }
+]

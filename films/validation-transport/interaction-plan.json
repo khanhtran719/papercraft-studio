@@ -1,0 +1,557 @@
+[
+  {
+    "shot_id": "t-open-s01",
+    "events": [],
+    "entry": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    }
+  },
+  {
+    "shot_id": "t-open-s02",
+    "events": [],
+    "entry": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    }
+  },
+  {
+    "shot_id": "t-open-s03",
+    "events": [],
+    "entry": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    }
+  },
+  {
+    "shot_id": "t-open-s04",
+    "events": [
+      {
+        "key": "boss.location",
+        "from": "bên bàn",
+        "to": "phòng kế toán",
+        "reason": "Chủ nhìn giờ rồi sang kế toán; Quân hạ điện thoại chưa thay ô lịch",
+        "source_unit_ids": [
+          "u011"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "bên bàn",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    }
+  },
+  {
+    "shot_id": "t-open-s05",
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "không phục",
+        "to": "day dứt",
+        "reason": "Quân nhìn ô về trống rồi chiếc xe đi qua cửa sổ",
+        "source_unit_ids": [
+          "u011"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "old-office",
+      "quan.emotion": "không phục",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    },
+    "exit": {
+      "quan.location": "old-office",
+      "quan.emotion": "day dứt",
+      "boss.location": "phòng kế toán",
+      "phone.owner": "quan",
+      "calendar.owner": "old-office",
+      "world.next_morning": "xe đã có việc"
+    }
+  },
+  {
+    "shot_id": "t-delay-s01",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-delay-s02",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-delay-s03",
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "căng",
+        "to": "dừng ép thời gian",
+        "reason": "Quân kéo lịch làm Bình tới cạnh lịch lấy hàng; ngón tay dừng trước phương án chạy gấp",
+        "source_unit_ids": [
+          "u094",
+          "u095",
+          "u096"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "căng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-delay-s04",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-delay-s05",
+    "events": [
+      {
+        "key": "world.next_trip",
+        "from": "chưa có xe thay",
+        "to": "Dũng xác nhận chuyến riêng",
+        "reason": "Quân gọi Dũng, ghi chi phí chuyến riêng cạnh ô sáng mai",
+        "source_unit_ids": [
+          "u097",
+          "u098"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "chưa có xe thay",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-delay-s06",
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "dừng ép thời gian",
+        "to": "đã bố trí, còn theo dõi",
+        "reason": "Quân gọi báo khách đơn vị thực hiện và giờ, kiểm lại thông tin",
+        "source_unit_ids": [
+          "u097",
+          "u098"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "dừng ép thời gian",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "đã bố trí, còn theo dõi",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.owner": "warehouse",
+      "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+      "world.next_trip": "Dũng xác nhận chuyến riêng",
+      "world.driver": "Bình cần nghỉ"
+    }
+  },
+  {
+    "shot_id": "t-end-s01",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-end-s02",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-end-s03",
+    "events": [
+      {
+        "key": "world.return_load",
+        "from": "chưa xác nhận xong",
+        "to": "từ chối hôm nay",
+        "reason": "Quân nói Bình về, hạ bút thay vì lấp ô chiều",
+        "source_unit_ids": [
+          "u169",
+          "u170"
+        ]
+      },
+      {
+        "key": "quan.emotion",
+        "from": "cân nhắc",
+        "to": "chọn giữ sáng",
+        "reason": "Quân nói Bình về, hạ bút thay vì lấp ô chiều",
+        "source_unit_ids": [
+          "u169",
+          "u170"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "cân nhắc",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "chưa xác nhận xong",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-end-s04",
+    "events": [],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-end-s05",
+    "events": [
+      {
+        "key": "quan.emotion",
+        "from": "chọn giữ sáng",
+        "to": "chấp nhận mất cơ hội",
+        "reason": "Quân gọi người gửi báo không nhận, nghe đầu dây không vui rồi đặt máy",
+        "source_unit_ids": [
+          "u171"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "office",
+      "quan.emotion": "chọn giữ sáng",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "office",
+      "quan.emotion": "chấp nhận mất cơ hội",
+      "phone.owner": "quan",
+      "calendar.owner": "office",
+      "truck.state": "đã dỡ, rỗng",
+      "world.backup": "Dũng có việc riêng",
+      "world.return_load": "từ chối hôm nay",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-coda-s01",
+    "events": [
+      {
+        "key": "truck.state",
+        "from": "rỗng, đang lùi vào bãi",
+        "to": "đã đỗ, thùng rỗng",
+        "reason": "Bình lùi xe vào chỗ, Quân đứng một bên chừa lối",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      },
+      {
+        "key": "binh.location",
+        "from": "trong cabin",
+        "to": "sau khi đỗ ở cửa thùng",
+        "reason": "Bình lùi xe vào chỗ, Quân đứng một bên chừa lối",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "depot",
+      "binh.location": "trong cabin",
+      "truck.owner": "depot",
+      "truck.state": "rỗng, đang lùi vào bãi",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "depot",
+      "binh.location": "sau khi đỗ ở cửa thùng",
+      "truck.owner": "depot",
+      "truck.state": "đã đỗ, thùng rỗng",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-coda-s02",
+    "events": [
+      {
+        "key": "truck.state",
+        "from": "đã đỗ, thùng rỗng",
+        "to": "cửa khép, đã kiểm",
+        "reason": "Bình kiểm chốt, báo việc sáng mai rồi lấy xe máy về",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      },
+      {
+        "key": "binh.location",
+        "from": "sau khi đỗ ở cửa thùng",
+        "to": "về nhà",
+        "reason": "Bình kiểm chốt, báo việc sáng mai rồi lấy xe máy về",
+        "source_unit_ids": [
+          "u181",
+          "u182",
+          "u183"
+        ]
+      }
+    ],
+    "entry": {
+      "quan.location": "depot",
+      "binh.location": "sau khi đỗ ở cửa thùng",
+      "truck.owner": "depot",
+      "truck.state": "đã đỗ, thùng rỗng",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "depot",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  },
+  {
+    "shot_id": "t-coda-s03",
+    "events": [],
+    "entry": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "depot",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    },
+    "exit": {
+      "quan.location": "depot",
+      "binh.location": "về nhà",
+      "truck.owner": "depot",
+      "truck.state": "cửa khép, đã kiểm",
+      "keys.owner": "binh",
+      "world.next_morning": "đã giữ cho Trang"
+    }
+  }
+]

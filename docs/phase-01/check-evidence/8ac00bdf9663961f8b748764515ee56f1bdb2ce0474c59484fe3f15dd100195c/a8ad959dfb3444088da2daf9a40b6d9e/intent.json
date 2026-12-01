@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "record_id": "8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c",
+  "check_id": "contracts",
+  "attempt_id": "a8ad959dfb3444088da2daf9a40b6d9e",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-01T08:38:34.684059+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py": "43fee1e96d1ddb5fea34b865fb1c98672b9fb047474d5dcaf021396423d98a77",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py": "a66cb6b0721da8023691866fc05bdd70e773beea9d996d037cfb98b546382d19",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py": "5c47ea5a2b6131e735624234c60079432c95a4df93b9ec06121c1d7df93945bc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "07edb5330fdb317f33398f9446b207713fbea5d39cd0e752dc55b24291453358",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/cinematic.md": "e4087138d23e80da864cf4b444a3e37d4f0e9819a1ea91bd13488d0e0a284fdc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/quality.py": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_quality.py": "09d1e56d3ac989b811a3614ae63f9e002b739690ad464685ed3acabacc355d0c"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

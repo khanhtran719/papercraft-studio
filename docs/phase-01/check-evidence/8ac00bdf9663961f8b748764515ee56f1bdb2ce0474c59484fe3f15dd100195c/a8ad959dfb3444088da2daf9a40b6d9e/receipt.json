@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "record_id": "8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c",
+  "check_id": "contracts",
+  "attempt_id": "a8ad959dfb3444088da2daf9a40b6d9e",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-01T08:38:34.684059+00:00",
+  "finished": "2026-12-01T08:38:35.861539+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py": "43fee1e96d1ddb5fea34b865fb1c98672b9fb047474d5dcaf021396423d98a77",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py": "a66cb6b0721da8023691866fc05bdd70e773beea9d996d037cfb98b546382d19",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py": "5c47ea5a2b6131e735624234c60079432c95a4df93b9ec06121c1d7df93945bc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "07edb5330fdb317f33398f9446b207713fbea5d39cd0e752dc55b24291453358",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/cinematic.md": "e4087138d23e80da864cf4b444a3e37d4f0e9819a1ea91bd13488d0e0a284fdc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/quality.py": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_quality.py": "09d1e56d3ac989b811a3614ae63f9e002b739690ad464685ed3acabacc355d0c"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "test_real_case_lost_source_mapping_and_owner_reset_are_detected (test_forward_validation.ForwardTests) ... ok\ntest_samples_are_continuous_source_sequences_and_actions_cross_cuts (test_forward_validation.ForwardTests) ... ok\ntest_two_domains_full_source_and_fresh_dossiers (test_forward_validation.ForwardTests) ... ok\ntest_bad_slugs_leave_no_output (test_new_film.NewFilmTests) ... ok\ntest_existing_film_cannot_be_overwritten (test_new_film.NewFilmTests) ... ok\ntest_full_original_bytes_and_hash_are_preserved (test_new_film.NewFilmTests) ... ok\ntest_invalid_source_leaves_no_output (test_new_film.NewFilmTests) ... ok\ntest_script_content_is_never_executed (test_new_film.NewFilmTests) ... ok\ntest_symlink_film_and_parent_refused (test_new_film.NewFilmTests) ... ok\ntest_two_initializers_do_not_overwrite_each_other (test_new_film.NewFilmTests) ... ok\ntest_escaping_path_is_rejected_before_read (test_provenance.ProvenanceTests) ... ok\ntest_exact_copy_passes_but_changed_or_missing_content_fails (test_provenance.ProvenanceTests) ... ok\ntest_actual_audio_cannot_be_scored_from_plan (test_quality.QualityTests) ... ok\ntest_blocking_major_beats_high_score (test_quality.QualityTests) ... ok\ntest_evidence_locator_required (test_quality.QualityTests) ... ok\ntest_stale_review_scope_rejected (test_quality.QualityTests) ... ok\ntest_unverified_is_not_max_score (test_quality.QualityTests) ... ok\ntest_valid_design_score_reports_scope (test_quality.QualityTests) ... ok\ntest_T01_initialize_preserves_source_and_refuses_overwrite (test_studio.StudioTests) ... ok\ntest_T02_source_changes_after_freeze (test_studio.StudioTests) ... ok\ntest_T03_missing_or_wrong_artifact (test_studio.StudioTests) ... ok\ntest_T04_running_task_stale_input (test_studio.StudioTests) ... ok\ntest_T05_two_writers_collide (test_studio.StudioTests) ... ok\ntest_T06_runtime_unavailable_fallback_is_not_dispatch (test_studio.StudioTests) ... ok\ntest_T07_false_independence_rejected (test_studio.StudioTests) ... ok\ntest_T08_gate_pass_missing_evidence_and_valid_gate (test_studio.StudioTests) ... ok\ntest_T09_beat_without_source (test_studio.StudioTests) ... ok\ntest_T10_unknown_character (test_studio.StudioTests) ... ok\ntest_T11_prop_two_owners (test_studio.StudioTests) ... ok\ntest_T12_reset_between_shots (test_studio.StudioTests) ... ok\ntest_T13_chapter_count_is_not_ten (test_studio.StudioTests) ... ok\ntest_T14_duration_conflict_does_not_cut_source (test_studio.StudioTests) ... ok\ntest_T15_pending_upstream_is_not_film_accepted (test_studio.StudioTests) ... ok\ntest_T16_resume_running_reconciles_without_retry (test_studio.StudioTests) ... ok\ntest_T17_blocking_finding_overrides_pass (test_studio.StudioTests) ... ok\ntest_T18_revision_stales_evidence_selective_impact (test_studio.StudioTests) ... ok\ntest_T19_plan_only_cannot_produce (test_studio.StudioTests) ... ok\ntest_T20_instruction_like_source_never_runs (test_studio.StudioTests) ... ok\ntest_cli_check_and_resume_read_only (test_studio.StudioTests) ... ok\ntest_complete_task_requires_current_acceptance (test_studio.StudioTests) ... ok\ntest_cue_coverage_cannot_drop_last_paragraph (test_studio.StudioTests) ... ok\ntest_g2_cannot_accept_plan_as_pilot (test_studio.StudioTests) ... ok\ntest_paths_duplicates_cycles_and_invalid_transitions (test_studio.StudioTests) ... ok\ntest_revision_cannot_erase_blocking_finding (test_studio.StudioTests) ... ok\ntest_strict_json_duplicate_and_nan_rejected (test_studio.StudioTests) ... ok\ntest_symlink_inside_film_is_rejected (test_studio.StudioTests) ... ok\nRan 46 tests in 1.112s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 3
+}

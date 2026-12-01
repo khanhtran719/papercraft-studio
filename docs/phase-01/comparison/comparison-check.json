@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "method": "CSV structural check and equal contiguous source references; manual prose self-review in comparative-review.md",
+  "v1_shots": 4,
+  "v2_shots": 5,
+  "same_units": [
+    "u004",
+    "u005",
+    "u006",
+    "u007"
+  ],
+  "not_verified": [
+    "render",
+    "audio",
+    "time saved",
+    "viewer preference",
+    "independent assessment"
+  ],
+  "v1_cue_convention": "cue_ids column uses source-unit aliases in this bounded baseline; no playback claim"
+}

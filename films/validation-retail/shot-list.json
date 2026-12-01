@@ -1,0 +1,1315 @@
+{
+  "canonical": "cinematic.json",
+  "detail_scope": [
+    "r-open",
+    "r-count",
+    "r-end"
+  ],
+  "shots": [
+    {
+      "id": "r-open-s01",
+      "scene_id": "sc-r-open",
+      "beat_ids": [
+        "b-r-open-1"
+      ],
+      "purpose": "Đặt cửa hàng mới trong lối đi gần nhà",
+      "subject_ids": [
+        "an",
+        "customer"
+      ],
+      "visible_action": "Khách dừng quầy hỏi túi xanh; An quay từ kệ nhìn dép và áo",
+      "visual_information": "Người quen đã đổi điểm mua",
+      "emotional_purpose": "ấm quen",
+      "composition": "cửa sâu trái, quầy phải, khách foreground",
+      "shot_type": "wide",
+      "camera": {
+        "motivation": "thấy khoảng cách đường và quầy",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 11.89,
+        "basis": "217 đơn vị tách khoảng trắng /220 mỗi phút +4s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u004",
+        "cue-u005"
+      ],
+      "action_run_ids": [
+        "r-open-s01-act"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "tự hào",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "events": [
+        {
+          "key": "an.emotion",
+          "from": "tự hào",
+          "to": "nhận ra người quen",
+          "reason": "Khách dừng quầy hỏi túi xanh; An quay từ kệ nhìn dép và áo",
+          "source_unit_ids": [
+            "u004",
+            "u005"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "shelf"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-open-s02",
+      "scene_id": "sc-r-open",
+      "beat_ids": [
+        "b-r-open-1"
+      ],
+      "purpose": "Cho lựa chọn khách hiện trước phân tích",
+      "subject_ids": [
+        "an",
+        "customer"
+      ],
+      "visible_action": "An nhận ra khách; khách chỉ về phía nhà khi nói khỏi qua đường",
+      "visual_information": "Lý do khách đổi nơi mua",
+      "emotional_purpose": "tự nhiên",
+      "composition": "hai người cùng cao độ, không hero angle",
+      "shot_type": "medium two-shot",
+      "camera": {
+        "motivation": "đọc trao đổi và nét nhận ra",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 8.92,
+        "basis": "217 đơn vị tách khoảng trắng /220 mỗi phút +4s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u004",
+        "cue-u005"
+      ],
+      "action_run_ids": [
+        "r-open-s02-act"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "events": [],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-open-s03",
+      "scene_id": "sc-r-open",
+      "beat_ids": [
+        "b-r-open-2"
+      ],
+      "purpose": "Dùng motif túi thay logo khoe chuỗi",
+      "subject_ids": [
+        "an"
+      ],
+      "visible_action": "An lấy chiếc túi quai chắc cạnh sản phẩm",
+      "visual_information": "Thói quen chăm khách đã quen",
+      "emotional_purpose": "quan tâm",
+      "composition": "bàn tay/túi, vai An ở rìa",
+      "shot_type": "insert",
+      "camera": {
+        "motivation": "thấy contact với quai",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 9.66,
+        "basis": "217 đơn vị tách khoảng trắng /220 mỗi phút +4s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u006"
+      ],
+      "action_run_ids": [
+        "r-bag-handoff"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "an",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "events": [
+        {
+          "key": "bag.owner",
+          "from": "shop4",
+          "to": "an",
+          "reason": "An lấy chiếc túi quai chắc cạnh sản phẩm",
+          "source_unit_ids": [
+            "u006"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "bag",
+        "detergent"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-open-s04",
+      "scene_id": "sc-r-open",
+      "beat_ids": [
+        "b-r-open-2"
+      ],
+      "purpose": "Thấy cùng hành động qua đổi góc",
+      "subject_ids": [
+        "an",
+        "customer",
+        "huyen"
+      ],
+      "visible_action": "An đưa túi, Huyền hướng dẫn xếp ở hậu cảnh; khách cầm sản phẩm",
+      "visual_information": "Cửa hàng có việc và người vận hành riêng",
+      "emotional_purpose": "tự hào",
+      "composition": "túi giữ cùng screen position, Huyền không che tay",
+      "shot_type": "medium",
+      "camera": {
+        "motivation": "mở ra quan hệ quầy và đội ngũ",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 14.87,
+        "basis": "217 đơn vị tách khoảng trắng /220 mỗi phút +4s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u006"
+      ],
+      "action_run_ids": [
+        "r-bag-handoff"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "an",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "customer",
+        "detergent.owner": "customer",
+        "phone.owner": "an"
+      },
+      "events": [
+        {
+          "key": "bag.owner",
+          "from": "an",
+          "to": "customer",
+          "reason": "An đưa túi, Huyền hướng dẫn xếp ở hậu cảnh; khách cầm sản phẩm",
+          "source_unit_ids": [
+            "u006"
+          ]
+        },
+        {
+          "key": "detergent.owner",
+          "from": "shelf",
+          "to": "customer",
+          "reason": "An đưa túi, Huyền hướng dẫn xếp ở hậu cảnh; khách cầm sản phẩm",
+          "source_unit_ids": [
+            "u006"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "bag",
+        "detergent"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-open-s05",
+      "scene_id": "sc-r-open",
+      "beat_ids": [
+        "b-r-open-3"
+      ],
+      "purpose": "Gieo vấn đề khách chuyển và quỹ chung",
+      "subject_ids": [
+        "an",
+        "huyen"
+      ],
+      "visible_action": "Khách ra cửa; An nghe Thu và nhìn ô kệ Huyền định bổ sung",
+      "visual_information": "Điểm cũ còn hàng trong khi điểm mới thiếu",
+      "emotional_purpose": "thoáng phân vân",
+      "composition": "phone trước, ô kệ sau, đường ra vẫn thấy",
+      "shot_type": "medium to over-shoulder",
+      "camera": {
+        "motivation": "dịch nhẹ theo eyeline An tới chỗ trống",
+        "movement": "pan nhỏ theo gaze",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 17.84,
+        "basis": "217 đơn vị tách khoảng trắng /220 mỗi phút +4s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u007"
+      ],
+      "action_run_ids": [
+        "r-open-s05-act"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "nhận ra người quen",
+        "customer.location": "quầy",
+        "bag.owner": "customer",
+        "detergent.owner": "customer",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "băn khoăn",
+        "customer.location": "ra cửa",
+        "bag.owner": "customer",
+        "detergent.owner": "customer",
+        "phone.owner": "an"
+      },
+      "events": [
+        {
+          "key": "customer.location",
+          "from": "quầy",
+          "to": "ra cửa",
+          "reason": "Khách ra cửa; An nghe Thu và nhìn ô kệ Huyền định bổ sung",
+          "source_unit_ids": [
+            "u007"
+          ]
+        },
+        {
+          "key": "an.emotion",
+          "from": "nhận ra người quen",
+          "to": "băn khoăn",
+          "reason": "Khách ra cửa; An nghe Thu và nhìn ô kệ Huyền định bổ sung",
+          "source_unit_ids": [
+            "u007"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "phone",
+        "shelf"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s01",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-1"
+      ],
+      "purpose": "Thấy quầy vẫn phục vụ trong sự cố",
+      "subject_ids": [
+        "huyen",
+        "an"
+      ],
+      "visible_action": "Huyền nhìn ô kệ rồi nghe điện thoại; An tới cửa sau lời gọi",
+      "visual_information": "Số tồn không giống hàng có thể bán",
+      "emotional_purpose": "bức bối",
+      "composition": "quầy foreground, cửa không đối trục",
+      "shot_type": "wide",
+      "camera": {
+        "motivation": "giữ geography người tới và người đang làm",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 11.52,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u044",
+        "cue-u045"
+      ],
+      "action_run_ids": [
+        "r-count-s01-act"
+      ],
+      "entry_state": {
+        "an.location": "ngoài cửa",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [
+        {
+          "key": "an.location",
+          "from": "ngoài cửa",
+          "to": "quầy",
+          "reason": "Huyền nhìn ô kệ rồi nghe điện thoại; An tới cửa sau lời gọi",
+          "source_unit_ids": [
+            "u044",
+            "u045"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "shelf",
+        "phone"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s02",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-1"
+      ],
+      "purpose": "Thấy giới hạn của màn hình và câu hỏi",
+      "subject_ids": [
+        "an",
+        "huyen"
+      ],
+      "visible_action": "An mở nhập hàng và gọi Thu, ngón tay dừng ở lượt chuyển",
+      "visual_information": "Chưa biết đoạn nào sai",
+      "emotional_purpose": "giọng bắt đầu quy trách nhiệm",
+      "composition": "phone không chiếm hết frame, Huyền bên cạnh",
+      "shot_type": "over-shoulder",
+      "camera": {
+        "motivation": "chuyển vào điều An đang bám",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 13.24,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u044",
+        "cue-u045"
+      ],
+      "action_run_ids": [
+        "r-count-s02-act"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "phone"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s03",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-2"
+      ],
+      "purpose": "Lộ bằng chứng cần nhìn",
+      "subject_ids": [
+        "huyen"
+      ],
+      "visible_action": "Huyền đặt phiếu lên quầy, chỉ hai cỡ cạnh nhau",
+      "visual_information": "Danh sách đã được xác nhận nhưng chưa kiểm loại",
+      "emotional_purpose": "chuyển từ trách sang kiểm",
+      "composition": "phiếu dưới tay, hai gói song song",
+      "shot_type": "insert",
+      "camera": {
+        "motivation": "khán giả đọc khác biệt kích cỡ",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 10.36,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u046"
+      ],
+      "action_run_ids": [
+        "r-count-s03-act"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [
+        {
+          "key": "receipt.owner",
+          "from": "huyen",
+          "to": "shop4",
+          "reason": "Huyền đặt phiếu lên quầy, chỉ hai cỡ cạnh nhau",
+          "source_unit_ids": [
+            "u046"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "receipt",
+        "pack-small",
+        "pack-large"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s04",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-2"
+      ],
+      "purpose": "Cho ba nguồn thông tin ở cùng quan hệ",
+      "subject_ids": [
+        "an",
+        "huyen",
+        "vinh"
+      ],
+      "visible_action": "Vinh đưa ảnh giao, An nhìn từ phiếu sang ảnh rồi hai cỡ",
+      "visual_information": "Ảnh không chứng minh từng mã; mỗi người biết một đoạn",
+      "emotional_purpose": "chậm lại",
+      "composition": "ba người quanh quầy, không dựng Vinh như bị cáo",
+      "shot_type": "medium two-shot",
+      "camera": {
+        "motivation": "reaction thay thêm chart",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 14.39,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u046"
+      ],
+      "action_run_ids": [
+        "r-count-s04-act"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "thấy điều chưa biết",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [
+        {
+          "key": "an.emotion",
+          "from": "nóng ruột",
+          "to": "thấy điều chưa biết",
+          "reason": "Vinh đưa ảnh giao, An nhìn từ phiếu sang ảnh rồi hai cỡ",
+          "source_unit_ids": [
+            "u046"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "receipt",
+        "phone"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s05",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-3"
+      ],
+      "purpose": "Thấy sự dễ nhầm bằng vật thật",
+      "subject_ids": [
+        "an"
+      ],
+      "visible_action": "An nhấc hai gói so cạnh; không kết luận bán nhầm hay nhận nhầm",
+      "visual_information": "Chênh cỡ cần đối chiếu",
+      "emotional_purpose": "tập trung",
+      "composition": "hai mã cùng phía camera, nhãn không chữ quá nhỏ",
+      "shot_type": "close-up hands",
+      "camera": {
+        "motivation": "đọc tay và kích cỡ",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 10.36,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u047"
+      ],
+      "action_run_ids": [
+        "r-compare-packs"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "thấy điều chưa biết",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "thấy điều chưa biết",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "an",
+        "pack-large.owner": "an",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [
+        {
+          "key": "pack-small.owner",
+          "from": "shop4",
+          "to": "an",
+          "reason": "An nhấc hai gói so cạnh; không kết luận bán nhầm hay nhận nhầm",
+          "source_unit_ids": [
+            "u047"
+          ]
+        },
+        {
+          "key": "pack-large.owner",
+          "from": "shop4",
+          "to": "an",
+          "reason": "An nhấc hai gói so cạnh; không kết luận bán nhầm hay nhận nhầm",
+          "source_unit_ids": [
+            "u047"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "pack-small",
+        "pack-large"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s06",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-3"
+      ],
+      "purpose": "Giữ động tác liên tục khi nghe đề nghị",
+      "subject_ids": [
+        "an",
+        "huyen"
+      ],
+      "visible_action": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+      "visual_information": "Kiểm có scope, quầy không dừng toàn ca",
+      "emotional_purpose": "chấp nhận",
+      "composition": "cùng tay/vật từ shot trước, đầu Huyền rõ",
+      "shot_type": "medium",
+      "camera": {
+        "motivation": "mở cảm xúc sau contact",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 11.52,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u047"
+      ],
+      "action_run_ids": [
+        "r-compare-packs"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "thấy điều chưa biết",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "an",
+        "pack-large.owner": "an",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "chấp nhận kiểm",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "events": [
+        {
+          "key": "pack-small.owner",
+          "from": "an",
+          "to": "shop4",
+          "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+          "source_unit_ids": [
+            "u047"
+          ]
+        },
+        {
+          "key": "pack-large.owner",
+          "from": "an",
+          "to": "shop4",
+          "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+          "source_unit_ids": [
+            "u047"
+          ]
+        },
+        {
+          "key": "an.emotion",
+          "from": "thấy điều chưa biết",
+          "to": "chấp nhận kiểm",
+          "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+          "source_unit_ids": [
+            "u047"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "pack-small",
+        "pack-large"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-count-s07",
+      "scene_id": "sc-r-count",
+      "beat_ids": [
+        "b-r-count-3"
+      ],
+      "purpose": "Đưa lựa chọn thành hành động nghề",
+      "subject_ids": [
+        "an",
+        "huyen"
+      ],
+      "visible_action": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+      "visual_information": "An trả bằng thời gian của mình; chưa tự sửa12 thành0",
+      "emotional_purpose": "hợp tác",
+      "composition": "An foreground phục vụ, Huyền hậu cảnh nhóm hàng",
+      "shot_type": "wide locked",
+      "camera": {
+        "motivation": "geometry cũ để thấy đổi trách nhiệm",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 11.52,
+        "basis": "282 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u047"
+      ],
+      "action_run_ids": [
+        "r-count-s07-act"
+      ],
+      "entry_state": {
+        "an.location": "quầy",
+        "an.emotion": "chấp nhận kiểm",
+        "huyen.location": "quầy",
+        "receipt.owner": "shop4",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "chấp nhận kiểm",
+        "huyen.location": "nhóm hàng kiểm",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "đang kiểm nhóm phản ánh"
+      },
+      "events": [
+        {
+          "key": "receipt.owner",
+          "from": "shop4",
+          "to": "huyen",
+          "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+          "source_unit_ids": [
+            "u047"
+          ]
+        },
+        {
+          "key": "huyen.location",
+          "from": "quầy",
+          "to": "nhóm hàng kiểm",
+          "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+          "source_unit_ids": [
+            "u047"
+          ]
+        },
+        {
+          "key": "world.inventory",
+          "from": "chưa kiểm chênh lệch",
+          "to": "đang kiểm nhóm phản ánh",
+          "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+          "source_unit_ids": [
+            "u047"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "receipt",
+        "shelf"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s01",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-1"
+      ],
+      "purpose": "Gọi lại opening bằng geography đã biết",
+      "subject_ids": [
+        "an",
+        "customer",
+        "huyen"
+      ],
+      "visible_action": "An đứng sau khách áo chống nắng, để chị thanh toán trước",
+      "visual_information": "Cùng khách quen chọn cỡ khác, đi bộ gần nhà",
+      "emotional_purpose": "nhận ra đã đổi",
+      "composition": "quầy/cửa như đầu, An giờ ở hàng chờ",
+      "shot_type": "wide",
+      "camera": {
+        "motivation": "cùng setup nhưng vị trí vai đổi",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 8.91,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u103"
+      ],
+      "action_run_ids": [
+        "r-end-s01-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "events": [],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "detergent"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s02",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-1"
+      ],
+      "purpose": "Không lặp đúng giao dịch opening",
+      "subject_ids": [
+        "huyen",
+        "customer",
+        "an"
+      ],
+      "visible_action": "Huyền hỏi quai; khách xua nhẹ tay và đi bộ ra cửa",
+      "visual_information": "Túi quai không là nhu cầu cố định",
+      "emotional_purpose": "ấm",
+      "composition": "Huyền và khách chính, An quan sát ở rìa",
+      "shot_type": "medium",
+      "camera": {
+        "motivation": "thấy lựa chọn tự nhiên",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 8.42,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u103"
+      ],
+      "action_run_ids": [
+        "r-end-s02-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "events": [
+        {
+          "key": "customer.location",
+          "from": "quầy",
+          "to": "ra cửa",
+          "reason": "Huyền hỏi quai; khách xua nhẹ tay và đi bộ ra cửa",
+          "source_unit_ids": [
+            "u103"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s03",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-2"
+      ],
+      "purpose": "Đặt quyết định nhỏ vào thân thể",
+      "subject_ids": [
+        "an",
+        "clerk"
+      ],
+      "visible_action": "An nhìn món chưa đặt; hơi nâng tay định trả lời khi khách mới hỏi",
+      "visual_information": "Thói quen can thiệp còn",
+      "emotional_purpose": "tự kìm",
+      "composition": "qua vai An nhìn nhãn và nhân viên",
+      "shot_type": "over-shoulder",
+      "camera": {
+        "motivation": "gần chủ thể lúc định hành động",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 9.9,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u104"
+      ],
+      "action_run_ids": [
+        "r-end-s03-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "events": [],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "shelf"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s04",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-2"
+      ],
+      "purpose": "Reaction là climax, không zoom chiến thắng",
+      "subject_ids": [
+        "an",
+        "clerk"
+      ],
+      "visible_action": "Nhân viên lấy hai lựa chọn; An hạ tay và để khách chọn món còn lại",
+      "visual_information": "Tư vấn được thực hiện không cần An",
+      "emotional_purpose": "nhường quyền",
+      "composition": "An ở một phần ba, lựa chọn hàng ở vùng nét",
+      "shot_type": "medium locked",
+      "camera": {
+        "motivation": "khóa máy để thấy hành vi dừng",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 11.88,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u104"
+      ],
+      "action_run_ids": [
+        "r-end-s04-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "events": [
+        {
+          "key": "an.emotion",
+          "from": "muốn trả lời",
+          "to": "nhường quyền",
+          "reason": "Nhân viên lấy hai lựa chọn; An hạ tay và để khách chọn món còn lại",
+          "source_unit_ids": [
+            "u104"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s05",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-3"
+      ],
+      "purpose": "Kết motif túi với vai trò thay đổi",
+      "subject_ids": [
+        "an",
+        "huyen"
+      ],
+      "visible_action": "An đặt nước giặt lên quầy, Huyền đưa túi quai chắc; An nhận",
+      "visual_information": "An là người mua được phục vụ",
+      "emotional_purpose": "nhẹ lòng",
+      "composition": "đường tay khác người nhận nhưng cùng mặt quầy",
+      "shot_type": "insert to medium",
+      "camera": {
+        "motivation": "thấy trao vật đúng chủ thể",
+        "movement": "locked",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 8.91,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u105"
+      ],
+      "action_run_ids": [
+        "r-end-s05-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "an",
+        "detergent.owner": "shop4",
+        "world.store_count": 5
+      },
+      "events": [
+        {
+          "key": "bag.owner",
+          "from": "shop4",
+          "to": "an",
+          "reason": "An đặt nước giặt lên quầy, Huyền đưa túi quai chắc; An nhận",
+          "source_unit_ids": [
+            "u105"
+          ]
+        },
+        {
+          "key": "detergent.owner",
+          "from": "an",
+          "to": "shop4",
+          "reason": "An đặt nước giặt lên quầy, Huyền đưa túi quai chắc; An nhận",
+          "source_unit_ids": [
+            "u105"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "bag",
+        "detergent"
+      ],
+      "sound_intent": "room tone liên tục, voice foreground"
+    },
+    {
+      "id": "r-end-s06",
+      "scene_id": "sc-r-end",
+      "beat_ids": [
+        "b-r-end-3"
+      ],
+      "purpose": "Giữ mối quan hệ hai cửa hàng không kết bằng thành tích",
+      "subject_ids": [
+        "an"
+      ],
+      "visible_action": "An xách túi đi giữa hai điểm còn sáng; phía sau máy tính tiền báo lượt mới",
+      "visual_information": "Chuỗi tiếp tục, khách vẫn tự chọn",
+      "emotional_purpose": "dư âm mở",
+      "composition": "An nhỏ dần, điểm Thu xa cuối đường, shop4 sau lưng",
+      "shot_type": "wide retreat",
+      "camera": {
+        "motivation": "lùi để quyền lựa chọn trở lại phố",
+        "movement": "dolly back nhẹ",
+        "axis": "giữ một phía trục chủ thể–đạo cụ",
+        "eyeline": "nhìn vật hoặc người đang đối thoại"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 10.89,
+        "basis": "194 đơn vị tách khoảng trắng /220 mỗi phút +6s pause cho toàn sequence, phân bổ staging; ước tính chưa audio đo"
+      },
+      "narration_cue_ids": [
+        "cue-u105"
+      ],
+      "action_run_ids": [
+        "r-end-s06-act"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "an",
+        "detergent.owner": "shop4",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "khoảng giữa hai điểm",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "an",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "events": [
+        {
+          "key": "an.location",
+          "from": "hàng chờ",
+          "to": "khoảng giữa hai điểm",
+          "reason": "An xách túi đi giữa hai điểm còn sáng; phía sau máy tính tiền báo lượt mới",
+          "source_unit_ids": [
+            "u105"
+          ]
+        },
+        {
+          "key": "detergent.owner",
+          "from": "shop4",
+          "to": "an",
+          "reason": "An xách túi đi giữa hai điểm còn sáng; phía sau máy tính tiền báo lượt mới",
+          "source_unit_ids": [
+            "u105"
+          ]
+        }
+      ],
+      "transition_events": [],
+      "transition_in": "cut theo thông tin",
+      "transition_out": "giữ action/room tone qua cut",
+      "asset_ids": [
+        "bag",
+        "detergent"
+      ],
+      "sound_intent": "machine beep trong room tone kéo qua cửa; không fanfare"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "sequence": "r-open",
+    "source_units": [
+      "u004",
+      "u005",
+      "u006",
+      "u007"
+    ],
+    "speech_units": 217,
+    "initial_hold_seconds": 85,
+    "revised_estimate_seconds": 63.18000000000001,
+    "speech_estimate_200_240": [
+      54.25,
+      65.1
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  },
+  {
+    "sequence": "r-count",
+    "source_units": [
+      "u044",
+      "u045",
+      "u046",
+      "u047"
+    ],
+    "speech_units": 282,
+    "initial_hold_seconds": 144,
+    "revised_estimate_seconds": 82.91,
+    "speech_estimate_200_240": [
+      70.5,
+      84.6
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  },
+  {
+    "sequence": "r-end",
+    "source_units": [
+      "u103",
+      "u104",
+      "u105"
+    ],
+    "speech_units": 194,
+    "initial_hold_seconds": 119,
+    "revised_estimate_seconds": 58.91,
+    "speech_estimate_200_240": [
+      48.5,
+      58.2
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  }
+]

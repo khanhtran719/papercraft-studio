@@ -1,0 +1,417 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "1. Chiếc xe đi qua trước cửa"
+    },
+    {
+      "id": "ch2",
+      "title": "2. Những người nói có"
+    },
+    {
+      "id": "ch3",
+      "title": "3. Sáu trăm triệu đứng trong bãi"
+    },
+    {
+      "id": "ch4",
+      "title": "4. Hai chiều vừa khít"
+    },
+    {
+      "id": "ch5",
+      "title": "5. Chưa đến lượt dỡ"
+    },
+    {
+      "id": "ch6",
+      "title": "6. Một góc thùng bị móp"
+    },
+    {
+      "id": "ch7",
+      "title": "7. Khi xe không rời bãi"
+    },
+    {
+      "id": "ch8",
+      "title": "8. Những buổi sáng có người chờ"
+    },
+    {
+      "id": "ch9",
+      "title": "9. Chuyến về"
+    }
+  ],
+  "sequences": [
+    {
+      "id": "t-prologue",
+      "chapter_id": "ch1",
+      "purpose": "Xe rỗng đi qua",
+      "detail": "beat"
+    },
+    {
+      "id": "t-open",
+      "chapter_id": "ch1",
+      "purpose": "Lời hẹn sáng mai",
+      "detail": "shot",
+      "initial_state": {
+        "quan.location": "old-office",
+        "quan.emotion": "không phục",
+        "boss.location": "bên bàn",
+        "phone.owner": "quan",
+        "calendar.owner": "old-office",
+        "world.next_morning": "xe đã có việc"
+      }
+    },
+    {
+      "id": "t-skill",
+      "chapter_id": "ch1",
+      "purpose": "Kỹ năng và giới hạn quyền",
+      "detail": "beat"
+    },
+    {
+      "id": "t-lan-question",
+      "chapter_id": "ch1",
+      "purpose": "Đầu mũi tên có người",
+      "detail": "beat"
+    },
+    {
+      "id": "t-demand",
+      "chapter_id": "ch2",
+      "purpose": "Giờ và thể tích",
+      "detail": "beat"
+    },
+    {
+      "id": "t-trials",
+      "chapter_id": "ch2",
+      "purpose": "Ba chuyến chưa là bằng chứng chắc",
+      "detail": "beat"
+    },
+    {
+      "id": "t-handover",
+      "chapter_id": "ch2",
+      "purpose": "Rời việc đúng phần",
+      "detail": "beat"
+    },
+    {
+      "id": "t-buy",
+      "chapter_id": "ch3",
+      "purpose": "Xe và tiền không cùng quỹ",
+      "detail": "beat"
+    },
+    {
+      "id": "t-setup",
+      "chapter_id": "ch3",
+      "purpose": "Vận hành cần chuẩn bị",
+      "detail": "beat"
+    },
+    {
+      "id": "t-first-work",
+      "chapter_id": "ch3",
+      "purpose": "Giao xong ngoài đường chưa đủ",
+      "detail": "beat"
+    },
+    {
+      "id": "t-fit",
+      "chapter_id": "ch4",
+      "purpose": "Khoảng trống chưa bán được",
+      "detail": "beat"
+    },
+    {
+      "id": "t-contribution",
+      "chapter_id": "ch4",
+      "purpose": "2,9 chưa là tiền đem về",
+      "detail": "beat"
+    },
+    {
+      "id": "t-fuel",
+      "chapter_id": "ch4",
+      "purpose": "Giá có hai chiều",
+      "detail": "beat"
+    },
+    {
+      "id": "t-cash-life",
+      "chapter_id": "ch4",
+      "purpose": "Tiền đến và đời sống",
+      "detail": "beat"
+    },
+    {
+      "id": "t-wait-decision",
+      "chapter_id": "ch5",
+      "purpose": "Dự phòng dùng hết",
+      "detail": "beat"
+    },
+    {
+      "id": "t-delay",
+      "chapter_id": "ch5",
+      "purpose": "Mua xe thay cho lời hẹn",
+      "detail": "shot",
+      "initial_state": {
+        "quan.location": "office",
+        "quan.emotion": "căng",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.owner": "warehouse",
+        "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+        "world.next_trip": "chưa có xe thay",
+        "world.driver": "Bình cần nghỉ"
+      }
+    },
+    {
+      "id": "t-aftermath",
+      "chapter_id": "ch5",
+      "purpose": "Cho người lái thấy lịch mai",
+      "detail": "beat"
+    },
+    {
+      "id": "t-damage",
+      "chapter_id": "ch6",
+      "purpose": "Ảnh không thấy góc móp",
+      "detail": "beat"
+    },
+    {
+      "id": "t-proof",
+      "chapter_id": "ch6",
+      "purpose": "Giữ điều cần kiểm",
+      "detail": "beat"
+    },
+    {
+      "id": "t-repair",
+      "chapter_id": "ch7",
+      "purpose": "Tiền dự phòng không mua ngay chiếc xe thay",
+      "detail": "beat"
+    },
+    {
+      "id": "t-second",
+      "chapter_id": "ch7",
+      "purpose": "Thêm giờ lên bản đồ",
+      "detail": "beat"
+    },
+    {
+      "id": "t-reserve",
+      "chapter_id": "ch8",
+      "purpose": "Danh bạ không là xe được giữ",
+      "detail": "beat"
+    },
+    {
+      "id": "t-work-new",
+      "chapter_id": "ch8",
+      "purpose": "Tổ chức công việc có người làm",
+      "detail": "beat"
+    },
+    {
+      "id": "t-river",
+      "chapter_id": "ch8",
+      "purpose": "Lịch dành cho mình",
+      "detail": "beat"
+    },
+    {
+      "id": "t-end",
+      "chapter_id": "ch9",
+      "purpose": "Quyết định cho xe về",
+      "detail": "shot",
+      "initial_state": {
+        "quan.location": "office",
+        "quan.emotion": "cân nhắc",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.state": "đã dỡ, rỗng",
+        "world.backup": "Dũng có việc riêng",
+        "world.return_load": "chưa xác nhận xong",
+        "world.next_morning": "đã giữ cho Trang"
+      }
+    },
+    {
+      "id": "t-books",
+      "chapter_id": "ch9",
+      "purpose": "Tiền chưa nói hết thành quả",
+      "detail": "beat"
+    },
+    {
+      "id": "t-option",
+      "chapter_id": "ch9",
+      "purpose": "Chưa ký xe thứ hai",
+      "detail": "beat"
+    },
+    {
+      "id": "t-coda",
+      "chapter_id": "ch9",
+      "purpose": "Một buổi sáng đáng tin",
+      "detail": "shot",
+      "initial_state": {
+        "quan.location": "depot",
+        "binh.location": "trong cabin",
+        "truck.owner": "depot",
+        "truck.state": "rỗng, đang lùi vào bãi",
+        "keys.owner": "binh",
+        "world.next_morning": "đã giữ cho Trang"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "sc-t-prologue",
+      "sequence_id": "t-prologue",
+      "location_id": "old-office",
+      "story_time": "chiều thứ sáu trước nghỉ việc"
+    },
+    {
+      "id": "sc-t-open",
+      "sequence_id": "t-open",
+      "location_id": "old-office",
+      "story_time": "hồi tưởng liên tục ngay trước xe rời"
+    },
+    {
+      "id": "sc-t-skill",
+      "sequence_id": "t-skill",
+      "location_id": "old-office",
+      "story_time": "quá trình làm nghề"
+    },
+    {
+      "id": "sc-t-lan-question",
+      "sequence_id": "t-lan-question",
+      "location_id": "home",
+      "story_time": "cuối2021"
+    },
+    {
+      "id": "sc-t-demand",
+      "sequence_id": "t-demand",
+      "location_id": "warehouse",
+      "story_time": "khảo sát trước mua"
+    },
+    {
+      "id": "sc-t-trials",
+      "sequence_id": "t-trials",
+      "location_id": "road",
+      "story_time": "ba chuyến thử"
+    },
+    {
+      "id": "sc-t-handover",
+      "sequence_id": "t-handover",
+      "location_id": "old-office",
+      "story_time": "đầu12/2021"
+    },
+    {
+      "id": "sc-t-buy",
+      "sequence_id": "t-buy",
+      "location_id": "depot",
+      "story_time": "12/2021 tới1/2022"
+    },
+    {
+      "id": "sc-t-setup",
+      "sequence_id": "t-setup",
+      "location_id": "office",
+      "story_time": "1/2022"
+    },
+    {
+      "id": "sc-t-first-work",
+      "sequence_id": "t-first-work",
+      "location_id": "warehouse",
+      "story_time": "những tuần đầu2022"
+    },
+    {
+      "id": "sc-t-fit",
+      "sequence_id": "t-fit",
+      "location_id": "warehouse",
+      "story_time": "4/2022"
+    },
+    {
+      "id": "sc-t-contribution",
+      "sequence_id": "t-contribution",
+      "location_id": "office",
+      "story_time": "chuyến mẫu2022"
+    },
+    {
+      "id": "sc-t-fuel",
+      "sequence_id": "t-fuel",
+      "location_id": "office",
+      "story_time": "đầu hè2022"
+    },
+    {
+      "id": "sc-t-cash-life",
+      "sequence_id": "t-cash-life",
+      "location_id": "home",
+      "story_time": "cuối6/2022"
+    },
+    {
+      "id": "sc-t-wait-decision",
+      "sequence_id": "t-wait-decision",
+      "location_id": "office",
+      "story_time": "8/2022 trước sự cố"
+    },
+    {
+      "id": "sc-t-delay",
+      "sequence_id": "t-delay",
+      "location_id": "office",
+      "story_time": "cuối ngày8/2022 sau nhận hàng"
+    },
+    {
+      "id": "sc-t-aftermath",
+      "sequence_id": "t-aftermath",
+      "location_id": "depot",
+      "story_time": "sáng hôm sau tới tuần sau"
+    },
+    {
+      "id": "sc-t-damage",
+      "sequence_id": "t-damage",
+      "location_id": "warehouse",
+      "story_time": "9/2022"
+    },
+    {
+      "id": "sc-t-proof",
+      "sequence_id": "t-proof",
+      "location_id": "office",
+      "story_time": "cuối2022"
+    },
+    {
+      "id": "sc-t-repair",
+      "sequence_id": "t-repair",
+      "location_id": "garage",
+      "story_time": "sauTết và4/2023"
+    },
+    {
+      "id": "sc-t-second",
+      "sequence_id": "t-second",
+      "location_id": "office",
+      "story_time": "đêm sau sửa tới gặp Trang"
+    },
+    {
+      "id": "sc-t-reserve",
+      "sequence_id": "t-reserve",
+      "location_id": "office",
+      "story_time": "thử lịch2023"
+    },
+    {
+      "id": "sc-t-work-new",
+      "sequence_id": "t-work-new",
+      "location_id": "warehouse",
+      "story_time": "tháng thử tới8/2023"
+    },
+    {
+      "id": "sc-t-river",
+      "sequence_id": "t-river",
+      "location_id": "riverside",
+      "story_time": "sau8/2023"
+    },
+    {
+      "id": "sc-t-end",
+      "sequence_id": "t-end",
+      "location_id": "office",
+      "story_time": "cuối12/2023 sau dỡ"
+    },
+    {
+      "id": "sc-t-books",
+      "sequence_id": "t-books",
+      "location_id": "office",
+      "story_time": "trong khi xe về cuối2023"
+    },
+    {
+      "id": "sc-t-option",
+      "sequence_id": "t-option",
+      "location_id": "office",
+      "story_time": "trước cuối năm"
+    },
+    {
+      "id": "sc-t-coda",
+      "sequence_id": "t-coda",
+      "location_id": "depot",
+      "story_time": "chiều tối kết thúc"
+    }
+  ],
+  "limitation": "Montage/historical sequences remain beat-level; need split time/place scenes before full storyboard freeze."
+}

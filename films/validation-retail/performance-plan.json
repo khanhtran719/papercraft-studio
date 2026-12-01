@@ -1,0 +1,269 @@
+{
+  "actions": [
+    {
+      "id": "r-open-s01-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-open-s01"
+      ]
+    },
+    {
+      "id": "r-open-s02-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-open-s02"
+      ]
+    },
+    {
+      "id": "r-open-s05-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-open-s05"
+      ]
+    },
+    {
+      "id": "r-count-s01-act",
+      "actor_id": "huyen",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s01"
+      ]
+    },
+    {
+      "id": "r-count-s02-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s02"
+      ]
+    },
+    {
+      "id": "r-count-s03-act",
+      "actor_id": "huyen",
+      "prop_id": "receipt",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s03"
+      ]
+    },
+    {
+      "id": "r-count-s04-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s04"
+      ]
+    },
+    {
+      "id": "r-count-s07-act",
+      "actor_id": "an",
+      "prop_id": "receipt",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s07"
+      ]
+    },
+    {
+      "id": "r-end-s01-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s01"
+      ]
+    },
+    {
+      "id": "r-end-s02-act",
+      "actor_id": "huyen",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s02"
+      ]
+    },
+    {
+      "id": "r-end-s03-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s03"
+      ]
+    },
+    {
+      "id": "r-end-s04-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s04"
+      ]
+    },
+    {
+      "id": "r-end-s05-act",
+      "actor_id": "an",
+      "prop_id": "bag",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s05"
+      ]
+    },
+    {
+      "id": "r-end-s06-act",
+      "actor_id": "an",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-end-s06"
+      ]
+    },
+    {
+      "id": "r-bag-handoff",
+      "actor_id": "an",
+      "prop_id": "bag",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn quai",
+        "nắm",
+        "nâng túi xuyên cut",
+        "khách nhận",
+        "buông và settle"
+      ],
+      "shot_ids": [
+        "r-open-s03",
+        "r-open-s04"
+      ]
+    },
+    {
+      "id": "r-compare-packs",
+      "actor_id": "an",
+      "prop_id": "pack-small",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhấc hai gói",
+        "so cạnh",
+        "giữ qua cut khi nghe Huyền",
+        "đặt xuống",
+        "settle"
+      ],
+      "shot_ids": [
+        "r-count-s05",
+        "r-count-s06"
+      ]
+    }
+  ],
+  "key_poses": "intent, anticipation, contact/action, reaction, settle; inspect in real pilot",
+  "verification": "NOT_RUN actual motion",
+  "rules": [
+    "camera cut does not reset run",
+    "single prop custodian, legal ownership in ledger",
+    "secondary motion below meaningful action"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "reuse": [
+    {
+      "origin": "vendor/papercraft v0.7.0",
+      "scope": "paper geometry/materials/light/capture helpers",
+      "status": "candidate; read/test before production"
+    }
+  ],
+  "new": [
+    {
+      "id": "an",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "son",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "huyen",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "thu",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "vinh",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "ngoc",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "phuong",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "customer",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "clerk",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "shop4",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "shop-old",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "street",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "meeting",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "prospect",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "hub",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "shop5",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "home",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "bag",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "detergent",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "receipt",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "pack-small",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "pack-large",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "phone",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "tablet",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "carton",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "shelf",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "schedule",
+      "kind": "props",
+      "status": "planned"
+    }
+  ],
+  "promotion": "none; no validated new meshes in Phase01"
+}

@@ -1,0 +1,38 @@
+{
+  "upstream_head": "bc4943c2c70ec3ccf2a137afb2ed0cebed300de3",
+  "upstream_status": [
+    "?? projects/FLAGSHIP-011/"
+  ],
+  "cases": [
+    {
+      "film": "validation-retail",
+      "source_matches_pinned_commit": true,
+      "source_matches_current_worktree": true,
+      "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+      "context_snapshots_match_pinned_commit": [
+        "context/README.md",
+        "context/brief.md",
+        "context/project-state.json",
+        "context/ledger.json",
+        "context/journey-design.md",
+        "context/research.md",
+        "context/source-register.md"
+      ]
+    },
+    {
+      "film": "validation-transport",
+      "source_matches_pinned_commit": true,
+      "source_matches_current_worktree": true,
+      "source_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "context_snapshots_match_pinned_commit": [
+        "context/README.md",
+        "context/brief.md",
+        "context/project-state.json",
+        "context/ledger.json",
+        "context/journey-design.md",
+        "context/research.md",
+        "context/source-register.md"
+      ]
+    }
+  ]
+}

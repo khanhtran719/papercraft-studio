@@ -1,0 +1,142 @@
+{
+  "reuse": [
+    {
+      "origin": "vendor/papercraft v0.7.0",
+      "scope": "paper geometry/materials/light/capture helpers",
+      "status": "candidate; read/test before production"
+    }
+  ],
+  "new": [
+    {
+      "id": "quan",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "lan",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "binh",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "trang",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "dung",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "thao",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "boss",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "accountant",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "receiver",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "mechanic",
+      "kind": "characters",
+      "status": "planned"
+    },
+    {
+      "id": "old-office",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "office",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "depot",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "warehouse",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "home",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "road",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "garage",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "riverside",
+      "kind": "environments",
+      "status": "planned"
+    },
+    {
+      "id": "truck",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "phone",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "calendar",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "route-map",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "receipt",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "carton",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "cashbook",
+      "kind": "props",
+      "status": "planned"
+    },
+    {
+      "id": "keys",
+      "kind": "props",
+      "status": "planned"
+    }
+  ],
+  "promotion": "none; no validated new meshes in Phase01"
+}

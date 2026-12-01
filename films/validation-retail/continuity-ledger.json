@@ -1,0 +1,629 @@
+{
+  "identity": [
+    {
+      "id": "an",
+      "name": "An",
+      "identity": "38 tuổi mở đầu; giữ 60% vốn; chủ phụ trách hàng/mặt bằng",
+      "design_assumption": "áo nâu gạch, tóc ngắn, dáng nghiêng về công việc; giới/chi tiết ngoại hình không xác định trong nguồn, không suy từ tên"
+    },
+    {
+      "id": "son",
+      "name": "Sơn",
+      "identity": "đồng chủ 40%, theo tiền/nhà cung cấp",
+      "design_assumption": "áo xanh xám, tập lịch chi; không tạo vai phản diện"
+    },
+    {
+      "id": "huyen",
+      "name": "Huyền",
+      "identity": "trưởng điểm4, từ điểm2; thử hàng và đào tạo",
+      "design_assumption": "áo xanh lá, sổ hàng; quyết đoán không phục tùng"
+    },
+    {
+      "id": "thu",
+      "name": "Thu",
+      "identity": "trưởng điểm cũ, giữ quan hệ giao hàng",
+      "design_assumption": "áo tím đất, dáng vững"
+    },
+    {
+      "id": "vinh",
+      "name": "Vinh",
+      "identity": "giao hàng giữa điểm, yêu cầu người nhận thực",
+      "design_assumption": "áo vàng đất; không dán nhãn gây thất thoát"
+    },
+    {
+      "id": "ngoc",
+      "name": "Ngọc",
+      "identity": "học phụ trách ở điểm Huyền rồi trưởng điểm5",
+      "design_assumption": "áo xanh nhạt; giữ silhouette qua đào tạo"
+    },
+    {
+      "id": "phuong",
+      "name": "Phượng",
+      "identity": "nhà cung cấp, lịch tiền rõ",
+      "design_assumption": "áo đỏ đất, order folder"
+    },
+    {
+      "id": "customer",
+      "name": "Khách áo chống nắng",
+      "identity": "khách quen cũ chọn điểm gần nhà",
+      "design_assumption": "áo chống nắng xanh nhạt, dép; cùng silhouette opening/ending"
+    },
+    {
+      "id": "clerk",
+      "name": "Nhân viên quầy",
+      "identity": "nhân viên chưa đặt tên trong nguồn",
+      "design_assumption": "đồng phục trung tính, không nhận diện thành nhân vật có tên"
+    }
+  ],
+  "appearance_policy": "Same IDs/silhouettes; clothing palette design assumptions. Age chỉ từ source; thời gian trôi không tự chốt ngày sinh.",
+  "occupation_progression": "chủ phụ trách hàng/mặt bằng → người thiết kế quyền thử, ca thay và lịch xem tiền; vẫn thương lượng nhà cung cấp",
+  "relationships": "Sơn giữ40% và lịch đời riêng; Huyền không chuyển ngay khi chưa có người thay; Thu không tự nhường khách/nhân sự vô thời hạn; Ngọc được thử khác",
+  "financial_facts": [
+    "An38 tuổi mở đầu;60/40 với Sơn; ba điểm cũ trước điểm4.",
+    "2022 thêm400 triệu vốn, An240; tiền góp không là tiền công.",
+    "Tháng minh họa điểm4:500 bán,400 giá vốn,80 trực tiếp còn20;15ước mất đóng góp+10shared→-5; không full accounting profit.",
+    "12 gói là tồn hiển thị/không tìm được đúng loại; hai cỡ lệch, nguyên nhân nhận/bán còn cần kiểm; không gán trộm.",
+    "Cash cuối2022/2023/2024:800/700/800 triệu; đầu2022 1000. Capex2023 200 không là mở5;2024 700 không trả một ngày.",
+    "Công An864, phân phối180 trong3năm;240góp chưa hoàn. Tồn1500/ phải trả900/cash800 cuối2024 không cộng thành tiền cá nhân.",
+    "Điểm4 tháng cuối có khoảng0–12; hai tháng trước có thể âm; chưa thu hồi vốn. Điểm5 chỉ hoạt động một phần2024."
+  ],
+  "business_state": "see chapter milestones; never infer profit/payback",
+  "prop_ownership_semantics": "owner = scene custodian/attachment anchor, not legal title; company assets stay company-owned",
+  "legal_asset_owner": "công ty, không tài khoản cá nhân của chủ",
+  "unresolved_events": "Chưa art boards/rig/actual voice; phần kiến thức ch3,ch7,ch8 cần storyboard chi tiết để kiểm density và nhãn số. Source pending; toàn phim chưa G1 ready.",
+  "milestones": [
+    {
+      "sequence_id": "r-open",
+      "source_unit_ids": [
+        "u004",
+        "u005",
+        "u006",
+        "u007"
+      ],
+      "location": "shop4",
+      "story_time": "2022, điểm4 mở ba tuần",
+      "emotion": [
+        "tự hào → thoáng băn khoăn",
+        "tự hào → thoáng băn khoăn",
+        "tự hào → thoáng băn khoăn"
+      ],
+      "business_or_knowledge_change": [
+        "Khách chọn gần nhà",
+        "Ba tuần mở, khách cũ và mới",
+        "Điểm cũ còn hàng"
+      ],
+      "entry_state": {
+        "an.location": "shop4",
+        "an.emotion": "tự hào",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      },
+      "exit_state": {
+        "an.location": "shop4",
+        "an.emotion": "băn khoăn",
+        "customer.location": "ra cửa",
+        "bag.owner": "customer",
+        "detergent.owner": "customer",
+        "phone.owner": "an"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-sum",
+      "source_unit_ids": [
+        "u008",
+        "u009",
+        "u010"
+      ],
+      "location": "meeting",
+      "story_time": "tối thứ Hai sau opening",
+      "emotion": [
+        "hào hứng → nghi ngờ"
+      ],
+      "business_or_knowledge_change": [
+        "Tổng vẫn tăng nhưng thấp hơn cảm nhận"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-history",
+      "source_unit_ids": [
+        "u011",
+        "u012",
+        "u013",
+        "u014",
+        "u015"
+      ],
+      "location": "shop4",
+      "story_time": "hồi tưởng sáu năm và hiện tại",
+      "emotion": [
+        "tự tin → chú ý lựa chọn khác"
+      ],
+      "business_or_knowledge_change": [
+        "Khách có thể chọn gói nhỏ dù đơn giá lớn tốt hơn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-survey",
+      "source_unit_ids": [
+        "u017",
+        "u018",
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "location": "street",
+      "story_time": "nửa năm trước opening",
+      "emotion": [
+        "khao khát → chưa chắc"
+      ],
+      "business_or_knowledge_change": [
+        "Ý định ghé chưa là cam kết mua"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-capital",
+      "source_unit_ids": [
+        "u024",
+        "u025"
+      ],
+      "location": "meeting",
+      "story_time": "2022 trước ký thuê",
+      "emotion": [
+        "quyết tâm → cam kết"
+      ],
+      "business_or_knowledge_change": [
+        "Tiền vốn rời tài khoản cá nhân, khác tiền công"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-team",
+      "source_unit_ids": [
+        "u026",
+        "u027",
+        "u028",
+        "u029"
+      ],
+      "location": "shop4",
+      "story_time": "chuẩn bị khai trương",
+      "emotion": [
+        "tin mẫu → nghe nhưng chưa đổi"
+      ],
+      "business_or_knowledge_change": [
+        "Thời gian điểm cũ bị dùng trước khi hiện trên báo cáo"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-choice",
+      "source_unit_ids": [
+        "u031",
+        "u032"
+      ],
+      "location": "shop4",
+      "story_time": "tháng đầu",
+      "emotion": [
+        "hào hứng → học thực"
+      ],
+      "business_or_knowledge_change": [
+        "Ví tiền/diện tích hạn chế lựa chọn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-relationship",
+      "source_unit_ids": [
+        "u033",
+        "u034",
+        "u035"
+      ],
+      "location": "shop-old",
+      "story_time": "tháng đầu",
+      "emotion": [
+        "muốn sắp lại → tôn trọng"
+      ],
+      "business_or_knowledge_change": [
+        "Khách không chỉ thuộc một mã công ty"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-economics",
+      "source_unit_ids": [
+        "u036",
+        "u037",
+        "u038",
+        "u039",
+        "u040",
+        "u041"
+      ],
+      "location": "meeting",
+      "story_time": "cuối tháng",
+      "emotion": [
+        "muốn mừng → thận trọng"
+      ],
+      "business_or_knowledge_change": [
+        "Âm5 không là lợi nhuận kế toán toàn công ty"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-meal",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "location": "street",
+      "story_time": "sau họp tháng đầu",
+      "emotion": [
+        "cạnh tranh số → chia sẻ"
+      ],
+      "business_or_knowledge_change": [
+        "An không hỏi khách mua bên nào"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-count",
+      "source_unit_ids": [
+        "u044",
+        "u045",
+        "u046",
+        "u047"
+      ],
+      "location": "shop4",
+      "story_time": "tối đầu 2023",
+      "emotion": [
+        "nóng ruột → tập trung kiểm",
+        "nóng ruột → tập trung kiểm",
+        "nóng ruột → tập trung kiểm"
+      ],
+      "business_or_knowledge_change": [
+        "Máy báo12, chưa đủ quy trách nhiệm",
+        "Chênh loại, chưa biết nguyên nhân cuối",
+        "An đứng quầy cho Huyền kiểm"
+      ],
+      "entry_state": {
+        "an.location": "ngoài cửa",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      },
+      "exit_state": {
+        "an.location": "quầy",
+        "an.emotion": "chấp nhận kiểm",
+        "huyen.location": "nhóm hàng kiểm",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "đang kiểm nhóm phản ánh"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-cost-time",
+      "source_unit_ids": [
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "location": "shop4",
+      "story_time": "cuối buổi và vài buổi sau",
+      "emotion": [
+        "hiểu việc → nhận phần mình"
+      ],
+      "business_or_knowledge_change": [
+        "Ghi ngày trả người, An tự thay thiếu"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-receiving",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054"
+      ],
+      "location": "hub",
+      "story_time": "những tuần sau",
+      "emotion": [
+        "đỡ rối → chấp nhận mất khách"
+      ],
+      "business_or_knowledge_change": [
+        "Hàng trong kho/cỡ sai/tồn sai là ba vấn đề khác"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-bulk",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059"
+      ],
+      "location": "meeting",
+      "story_time": "đợt mua chung",
+      "emotion": [
+        "tự tin hệ thống → thấy tiền kẹt"
+      ],
+      "business_or_knowledge_change": [
+        "Giảm giá có thật, tiền trả tới trước hàng bán"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-warehouse",
+      "source_unit_ids": [
+        "u060",
+        "u061",
+        "u062",
+        "u063",
+        "u064"
+      ],
+      "location": "hub",
+      "story_time": "những tuần bán chậm",
+      "emotion": [
+        "nôn nóng → chịu hậu quả"
+      ],
+      "business_or_knowledge_change": [
+        "Mua sớm chưa là cầu thêm; nhà cung cấp không trả hộ rủi ro"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-finish-count",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "location": "shop4",
+      "story_time": "tối dọn kho",
+      "emotion": [
+        "tranh đúng sai → cùng làm"
+      ],
+      "business_or_knowledge_change": [
+        "Thùng nhẹ không có nghĩa tiền về cùng tốc độ"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-delay",
+      "source_unit_ids": [
+        "u067",
+        "u068",
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "location": "prospect",
+      "story_time": "2023",
+      "emotion": [
+        "ham mở → chấp nhận lùi"
+      ],
+      "business_or_knowledge_change": [
+        "700 triệu cuối2023 không là ngân sách rảnh; 200 capex không mở điểm5"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-system",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077"
+      ],
+      "location": "hub",
+      "story_time": "2023",
+      "emotion": [
+        "ôm việc → giới hạn"
+      ],
+      "business_or_knowledge_change": [
+        "Không phân phối sở hữu 2023 nhưng công điều hành vẫn trả"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-loss-site",
+      "source_unit_ids": [
+        "u078",
+        "u079"
+      ],
+      "location": "street",
+      "story_time": "2023 sang đầu2024",
+      "emotion": [
+        "tiếc → sẵn hơn"
+      ],
+      "business_or_knowledge_change": [
+        "Có người được đào tạo và lịch chạy trước lần mới"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-fifth",
+      "source_unit_ids": [
+        "u081",
+        "u082",
+        "u083",
+        "u084",
+        "u085"
+      ],
+      "location": "shop5",
+      "story_time": "2024 trước và sau mở",
+      "emotion": [
+        "muốn giống → cho khác"
+      ],
+      "business_or_knowledge_change": [
+        "700 triệu đầu tư/đặt cọc năm2024 không trả một ngày"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-autonomy",
+      "source_unit_ids": [
+        "u086",
+        "u087",
+        "u088"
+      ],
+      "location": "shop-old",
+      "story_time": "điểm5 hoạt động",
+      "emotion": [
+        "lo mất kiểm soát → có khoảng đời riêng"
+      ],
+      "business_or_knowledge_change": [
+        "An còn quyết việc khó, không kiểm từng ô"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-retest",
+      "source_unit_ids": [
+        "u089",
+        "u090",
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "location": "meeting",
+      "story_time": "cuối12/2024",
+      "emotion": [
+        "muốn tin số đẹp → chịu uncertainty"
+      ],
+      "business_or_knowledge_change": [
+        "Chưa thu hồi vốn, nghĩa vụ thuê còn, tiền hàng không bù vô hạn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-rights",
+      "source_unit_ids": [
+        "u095",
+        "u096",
+        "u097"
+      ],
+      "location": "meeting",
+      "story_time": "họp cuối2024",
+      "emotion": [
+        "muốn chỉnh → chấp nhận"
+      ],
+      "business_or_knowledge_change": [
+        "Mua chung/quỹ lớn còn qua An và Sơn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-cash-end",
+      "source_unit_ids": [
+        "u098",
+        "u099",
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "location": "meeting",
+      "story_time": "cuối2024",
+      "emotion": [
+        "nhìn lại → nhận trách nhiệm còn tiếp"
+      ],
+      "business_or_knowledge_change": [
+        "Cash800, tồn1500, phải trả900 triệu; không ROI; điểm5 mới một phần năm"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "r-end",
+      "source_unit_ids": [
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "location": "shop4",
+      "story_time": "đường về sau họp",
+      "emotion": [
+        "buông kiểm soát → dư âm mở",
+        "buông kiểm soát → dư âm mở",
+        "buông kiểm soát → dư âm mở"
+      ],
+      "business_or_knowledge_change": [
+        "Khách đi bộ và chọn cỡ khác",
+        "Nhân viên tư vấn và khách chọn món khác",
+        "Hai điểm vẫn sáng, câu chuyện tiếp tục"
+      ],
+      "entry_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "exit_state": {
+        "an.location": "khoảng giữa hai điểm",
+        "an.emotion": "nhường quyền",
+        "customer.location": "ra cửa",
+        "bag.owner": "an",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    }
+  ]
+}

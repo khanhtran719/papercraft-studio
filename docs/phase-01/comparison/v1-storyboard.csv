@@ -1,0 +1,5 @@
+shot_id,start_frame,end_frame,cue_ids,environment_id,actor_ids,action_run_ids,story_purpose,visible_action,composition,camera_move,entry_state,exit_state,review_status
+v1-01,,,u004|u005,shop4,an|customer,greet,Khách quen chọn điểm gần,"An quay nhận ra khách, chỉ tới kệ",medium two-shot,locked,khách tới quầy,An nhận ra người quen,self-review
+v1-02,,,u006,shop4,an|customer,bag-transfer,Giữ chăm sóc quen thuộc,An lấy túi và đưa cho khách,insert hands,locked,túi trên quầy,túi trong tay khách,self-review
+v1-03,,,u006,shop4,an|huyen,restock,Điểm mới bắt đầu có người vận hành,"Huyền hướng dẫn xếp hàng, An nhìn",wide store,pan theo gaze,Huyền ở kệ,vẫn xếp theo công việc,self-review
+v1-04,,,u007,shop4,an|huyen,phone-call,Điểm cũ còn hàng trong khi điểm mới thiếu,"An nghe Thu, nhìn ô kệ",over shoulder,locked,khách ra cửa,An chấp thuận chuyển hàng,self-review

@@ -1,0 +1,140 @@
+{
+  "stage": "pre-production",
+  "kind": "self-review",
+  "targets": {
+    "source": {
+      "version": 1,
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+    },
+    "cinematic": {
+      "version": 1,
+      "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+    },
+    "visual-bible": {
+      "version": 1,
+      "sha256": "81103b8803914eae57402bc1fd1de2cb45acbd8f1734d0deb1c310d80ae21588"
+    },
+    "narration": {
+      "version": 1,
+      "sha256": "79f886948d1d50fb584bb07f95ea917e18344648f5bf390a86c63abf0ae9205b"
+    },
+    "editing": {
+      "version": 1,
+      "sha256": "620a9e0ec34aadf6fff4f3ec0cf28775ed3d14004f90cb972797a399d38c969a"
+    },
+    "technical": {
+      "version": 1,
+      "sha256": "199db377a6c56f22cee567460e1605f88da716d844e2b853bb294b6ff652b4de"
+    },
+    "continuity": {
+      "version": 1,
+      "sha256": "43d8f8e80c6e533b890d427746e82e558f376198e0ec21be3580c38cc8385ef1"
+    },
+    "intake": {
+      "version": 1,
+      "sha256": "408e81309d84d7b129bb3e67b4dce247380a9d602387416cda32eba31cdb9c1c"
+    }
+  },
+  "categories": {
+    "narrative_fidelity": {
+      "status": "VERIFIED",
+      "score": 4,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "intake",
+          "locator": "full document + source references"
+        }
+      ],
+      "rationale": "Full units/cues retained, financial distinctions explicit; self-review only"
+    },
+    "visual_storytelling": {
+      "status": "VERIFIED",
+      "score": 4,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "cinematic",
+          "locator": "t-open, t-delay, t-end, t-coda"
+        }
+      ],
+      "rationale": "Decisions expressed through occupation and props; surrounding sequences still beat-level"
+    },
+    "scene_continuity": {
+      "status": "VERIFIED",
+      "score": 4,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "continuity",
+          "locator": "full document + source references"
+        }
+      ],
+      "rationale": "Persistent state and shared action runs; no actual contact validation"
+    },
+    "cinematography": {
+      "status": "VERIFIED",
+      "score": 3,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "cinematic",
+          "locator": "t-open, t-delay, t-end, t-coda"
+        }
+      ],
+      "rationale": "Shot motivations and axis declared; no frame inspection"
+    },
+    "character_performance": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Chưa clip/audio/audience response; design intent được đọc trong plans"
+    },
+    "art_direction": {
+      "status": "VERIFIED",
+      "score": 3,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "visual-bible",
+          "locator": "full document + source references"
+        }
+      ],
+      "rationale": "Identity/palette/layout assumptions actionable; no art board"
+    },
+    "narration_quality": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Chưa clip/audio/audience response; design intent được đọc trong plans"
+    },
+    "editing_pacing": {
+      "status": "VERIFIED",
+      "score": 3,
+      "assessment_type": "design",
+      "evidence": [
+        {
+          "artifact_id": "editing",
+          "locator": "full document + source references"
+        }
+      ],
+      "rationale": "Hold estimates corrected from source count; no measured voice or real-speed viewing"
+    },
+    "emotional_impact": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Chưa clip/audio/audience response; design intent được đọc trong plans"
+    }
+  },
+  "findings": [],
+  "verdict": "PASS_WITH_NOTES",
+  "limitations": [
+    "Chưa truck rig, hand/door collision hoặc actual driving clip; số liệu cuối chỉ kế hoạch narration/bố cục. Ba sequence+ coda chi tiết, phần còn lại beat-level. Chưa voice đo; G2/G3/G4 NOT_RUN.",
+    "75% design weight assessed; actual performance/narration/emotion not assessed",
+    "Independent review NOT_VERIFIED"
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "identity": [
+    {
+      "id": "quan",
+      "name": "Quân",
+      "identity": "điều phối có tám năm nghề, chủ công ty từ2022",
+      "design_assumption": "áo xanh chàm, tóc ngắn; tuổi không nêu, không gán tuổi38 của An"
+    },
+    {
+      "id": "lan",
+      "name": "Lan",
+      "identity": "vợ Quân, giữ việc ở trường và lịch riêng",
+      "design_assumption": "áo đất ấm, sổ lịch riêng; không làm phụ việc miễn phí"
+    },
+    {
+      "id": "binh",
+      "name": "Bình",
+      "identity": "lái xe, công ổn định + phần theo việc, cần nghỉ",
+      "design_assumption": "áo xám xanh, dáng vững, tay kiểm chốt quen"
+    },
+    {
+      "id": "trang",
+      "name": "Trang",
+      "identity": "phụ trách đặt xe xưởng bao bì",
+      "design_assumption": "áo cam đất, lịch sản xuất"
+    },
+    {
+      "id": "dung",
+      "name": "Dũng",
+      "identity": "chủ hãng nhỏ, có khách và quyền từ chối",
+      "design_assumption": "áo rêu, điện thoại; không nhân vật cứu trợ luôn sẵn"
+    },
+    {
+      "id": "thao",
+      "name": "Thảo",
+      "identity": "bán thời gian từ8/2023, từng làm kho",
+      "design_assumption": "áo xanh nhạt, thẻ lịch; nhân vật mới không thay Lan"
+    },
+    {
+      "id": "boss",
+      "name": "Chủ cũ",
+      "identity": "ưu tiên xe cho hợp đồng sáng",
+      "design_assumption": "áo nâu, không dựng thành người cản trở vô lý"
+    },
+    {
+      "id": "accountant",
+      "name": "Kế toán",
+      "identity": "theo chứng từ và khép hai năm",
+      "design_assumption": "áo trung tính, không nêu lãi chưa có"
+    },
+    {
+      "id": "receiver",
+      "name": "Người nhận kho",
+      "identity": "quyền giờ nhận và kiểm hàng",
+      "design_assumption": "đồng phục giấy trung tính"
+    },
+    {
+      "id": "mechanic",
+      "name": "Thợ",
+      "identity": "kiểm những gì được kiểm, không hứa xe không hỏng",
+      "design_assumption": "áo chàm sẫm"
+    }
+  ],
+  "appearance_policy": "Same IDs/silhouettes; clothing palette design assumptions. Age chỉ từ source; thời gian trôi không tự chốt ngày sinh.",
+  "occupation_progression": "điều phối thuê → chủ một xe cùng mạng hãng thực hiện → tổ chức lịch/giờ nhận/giao và dự phòng có giá; chưa mua xe thứ hai",
+  "relationships": "Lan vẫn làm trường; Bình công ổn định+công việc; Trang không hứa nhu cầu mọi ngày; Dũng hỗ trợ theo phần đã chốt; Thảo là lao động được trả",
+  "financial_facts": [
+    "Dry-goods B2B Hải Dương–Bắc Ninh–Hải Phòng,2022–2023; khảo sát cuối2021 trước mua.",
+    "640 tiết kiệm cá nhân;480 góp/160 riêng;vay300,mua600,quỹ chạy140 sau chuẩn bị+đặt cọc.",
+    "Một vòng mẫu cước2,8+1,8,trực tiếp1,7,còn2,9 trước fixed/loan; không net profit.",
+    "Ch5 hàng đã trên xe chờ dỡ; Bình cần nghỉ, Dũng chạy chuyến kế riêng; công ty Quân chịu khách.",
+    "Ch6 tám triệu dàn xếp theo hồ sơ; ảnh thiếu góc không chứng minh toàn lỗi tài xế.",
+    "4/2023 sửa25 triệu, còn đủ tiền trả/người nhưng không tự có xe thay; không tiền khủng hoảng giả.",
+    "Cuối2023 cash192,6 (lời kể gần193),phải thu86,nợ gốc60,draw252 chưa tách công/lãi;480vốn chưa hoàn; quỹ sống giảm36.",
+    "Lương cũ18/tháng,2023 rút12/tháng; xe công ty chưa bán/giá bán chưa biết; chưa kế toán/economic profit/payback.",
+    "Thảo bán thời gian từ8/2023 có chi phí; tăng cước có phần thuê hãng không Bình lái không nghỉ."
+  ],
+  "business_state": "see chapter milestones; never infer profit/payback",
+  "prop_ownership_semantics": "owner = scene custodian/attachment anchor, not legal title; company assets stay company-owned",
+  "legal_asset_owner": "công ty, không tài khoản cá nhân của chủ",
+  "unresolved_events": "Chưa truck rig, hand/door collision hoặc actual driving clip; số liệu cuối chỉ kế hoạch narration/bố cục. Ba sequence+ coda chi tiết, phần còn lại beat-level. Chưa voice đo; G2/G3/G4 NOT_RUN.",
+  "milestones": [
+    {
+      "sequence_id": "t-prologue",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "location": "old-office",
+      "story_time": "chiều thứ sáu trước nghỉ việc",
+      "emotion": [
+        "bực vì bỏ lỡ"
+      ],
+      "business_or_knowledge_change": [
+        "Khoảng trống làm Quân chưa hiểu"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-open",
+      "source_unit_ids": [
+        "u006",
+        "u007",
+        "u008",
+        "u009",
+        "u010",
+        "u011"
+      ],
+      "location": "old-office",
+      "story_time": "hồi tưởng liên tục ngay trước xe rời",
+      "emotion": [
+        "tin đường thuận → không phục",
+        "tin đường thuận → không phục",
+        "tin đường thuận → không phục"
+      ],
+      "business_or_knowledge_change": [
+        "Kho chỉ hứa sắp xong",
+        "Mai xe có việc",
+        "Ô về còn trống"
+      ],
+      "entry_state": {
+        "quan.location": "old-office",
+        "quan.emotion": "không phục",
+        "boss.location": "bên bàn",
+        "phone.owner": "quan",
+        "calendar.owner": "old-office",
+        "world.next_morning": "xe đã có việc"
+      },
+      "exit_state": {
+        "quan.location": "old-office",
+        "quan.emotion": "day dứt",
+        "boss.location": "phòng kế toán",
+        "phone.owner": "quan",
+        "calendar.owner": "old-office",
+        "world.next_morning": "xe đã có việc"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-skill",
+      "source_unit_ids": [
+        "u012",
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017",
+        "u018"
+      ],
+      "location": "old-office",
+      "story_time": "quá trình làm nghề",
+      "emotion": [
+        "tự tin → tham vọng có giới hạn"
+      ],
+      "business_or_knowledge_change": [
+        "Tám năm nghề hỗ trợ khảo sát, không sở hữu khách cũ"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-lan-question",
+      "source_unit_ids": [
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "location": "home",
+      "story_time": "cuối2021",
+      "emotion": [
+        "háo hức → đi hỏi"
+      ],
+      "business_or_knowledge_change": [
+        "Quân đi gặp người có hàng trước xe"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-demand",
+      "source_unit_ids": [
+        "u025",
+        "u026",
+        "u027",
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033"
+      ],
+      "location": "warehouse",
+      "story_time": "khảo sát trước mua",
+      "emotion": [
+        "vẽ tuyến → thấy constraints"
+      ],
+      "business_or_knowledge_change": [
+        "Bỏ báo giá chỉ theo cân nặng"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-trials",
+      "source_unit_ids": [
+        "u034",
+        "u035",
+        "u036",
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "location": "road",
+      "story_time": "ba chuyến thử",
+      "emotion": [
+        "vui → tỉnh táo"
+      ],
+      "business_or_knowledge_change": [
+        "Hai đầu mối thử tiếp, một từ chối"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-handover",
+      "source_unit_ids": [
+        "u040",
+        "u041",
+        "u042",
+        "u043",
+        "u044"
+      ],
+      "location": "old-office",
+      "story_time": "đầu12/2021",
+      "emotion": [
+        "quyết tâm → nghe cảnh báo"
+      ],
+      "business_or_knowledge_change": [
+        "Không nhận việc riêng trước bàn giao"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-buy",
+      "source_unit_ids": [
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "location": "depot",
+      "story_time": "12/2021 tới1/2022",
+      "emotion": [
+        "háo hức → trách nhiệm"
+      ],
+      "business_or_knowledge_change": [
+        "Giữ160 cá nhân;600giá mua không là toàn vốn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-setup",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054",
+        "u055"
+      ],
+      "location": "office",
+      "story_time": "1/2022",
+      "emotion": [
+        "tự lập → thỏa thuận"
+      ],
+      "business_or_knowledge_change": [
+        "Không legal checklist hiện hành từ fiction; nghỉ xe vẫn có công"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-first-work",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059",
+        "u060",
+        "u061"
+      ],
+      "location": "warehouse",
+      "story_time": "những tuần đầu2022",
+      "emotion": [
+        "học nghề bằng vốn mình → vui nhỏ"
+      ],
+      "business_or_knowledge_change": [
+        "Hỏi đủ không làm kho quá tải"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-fit",
+      "source_unit_ids": [
+        "u063",
+        "u064",
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "location": "warehouse",
+      "story_time": "4/2022",
+      "emotion": [
+        "tự tin có cơ sở"
+      ],
+      "business_or_knowledge_change": [
+        "Niềm vui là tổ chức chạy được ngoài đường"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-contribution",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "location": "office",
+      "story_time": "chuyến mẫu2022",
+      "emotion": [
+        "mừng → tính đủ"
+      ],
+      "business_or_knowledge_change": [
+        "2,9 trước chi cố định không net profit"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-fuel",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077",
+        "u078"
+      ],
+      "location": "office",
+      "story_time": "đầu hè2022",
+      "emotion": [
+        "chuẩn bị tăng → công bằng"
+      ],
+      "business_or_knowledge_change": [
+        "Không mọi khách nhận cách mới"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-cash-life",
+      "source_unit_ids": [
+        "u079",
+        "u080",
+        "u081",
+        "u082"
+      ],
+      "location": "home",
+      "story_time": "cuối6/2022",
+      "emotion": [
+        "bận → không hứa bừa"
+      ],
+      "business_or_knowledge_change": [
+        "Lịch Lan không chỗ trống tùy dùng"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-wait-decision",
+      "source_unit_ids": [
+        "u084",
+        "u085",
+        "u086",
+        "u087",
+        "u088",
+        "u089",
+        "u090"
+      ],
+      "location": "office",
+      "story_time": "8/2022 trước sự cố",
+      "emotion": [
+        "tạm tự tin → căng"
+      ],
+      "business_or_knowledge_change": [
+        "Quyết định có lý do nhưng có rủi ro"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-delay",
+      "source_unit_ids": [
+        "u091",
+        "u092",
+        "u093",
+        "u094",
+        "u095",
+        "u096",
+        "u097",
+        "u098"
+      ],
+      "location": "office",
+      "story_time": "cuối ngày8/2022 sau nhận hàng",
+      "emotion": [
+        "lo → quyết định có giá",
+        "lo → quyết định có giá",
+        "lo → quyết định có giá"
+      ],
+      "business_or_knowledge_change": [
+        "Không thể dùng xe đó cho sáng",
+        "Bình cần nghỉ, không nới vô hạn giờ làm",
+        "Giá chuyến riêng và trách nhiệm công ty"
+      ],
+      "entry_state": {
+        "quan.location": "office",
+        "quan.emotion": "căng",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.owner": "warehouse",
+        "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+        "world.next_trip": "chưa có xe thay",
+        "world.driver": "Bình cần nghỉ"
+      },
+      "exit_state": {
+        "quan.location": "office",
+        "quan.emotion": "đã bố trí, còn theo dõi",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.owner": "warehouse",
+        "truck.state": "đã nhận hàng, kho đích chưa dỡ",
+        "world.next_trip": "Dũng xác nhận chuyến riêng",
+        "world.driver": "Bình cần nghỉ"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-aftermath",
+      "source_unit_ids": [
+        "u099",
+        "u100",
+        "u101",
+        "u102",
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "location": "depot",
+      "story_time": "sáng hôm sau tới tuần sau",
+      "emotion": [
+        "gánh chi → học cùng"
+      ],
+      "business_or_knowledge_change": [
+        "Đặt giờ cuối và phương án thay, khách có thể rời"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-damage",
+      "source_unit_ids": [
+        "u107",
+        "u108",
+        "u109",
+        "u110",
+        "u111",
+        "u112",
+        "u113",
+        "u114",
+        "u115",
+        "u116"
+      ],
+      "location": "warehouse",
+      "story_time": "9/2022",
+      "emotion": [
+        "bị hỏi → nhận phần mình"
+      ],
+      "business_or_knowledge_change": [
+        "Không kết luận toàn lỗi tài xế; khách rời dù trả chuyến cũ"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-proof",
+      "source_unit_ids": [
+        "u117",
+        "u118",
+        "u119",
+        "u120",
+        "u121",
+        "u122",
+        "u123",
+        "u124",
+        "u125"
+      ],
+      "location": "office",
+      "story_time": "cuối2022",
+      "emotion": [
+        "tốt lên → thấy chi phí đời sống"
+      ],
+      "business_or_knowledge_change": [
+        "Quỹ tăng/nợ giảm chưa là lương cũ; không có phép nhiệm màu"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-repair",
+      "source_unit_ids": [
+        "u127",
+        "u128",
+        "u129",
+        "u130",
+        "u131",
+        "u132",
+        "u133",
+        "u134",
+        "u135",
+        "u136"
+      ],
+      "location": "garage",
+      "story_time": "sauTết và4/2023",
+      "emotion": [
+        "đứng vững tiền → mỏng về khả năng thay"
+      ],
+      "business_or_knowledge_change": [
+        "Không giữ lương Bình, không rút quỹ sống; sửa chưa bảo đảm khỏe"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-second",
+      "source_unit_ids": [
+        "u137",
+        "u138",
+        "u139",
+        "u140",
+        "u141",
+        "u142",
+        "u143"
+      ],
+      "location": "office",
+      "story_time": "đêm sau sửa tới gặp Trang",
+      "emotion": [
+        "hiểu lại → đề xuất khác"
+      ],
+      "business_or_knowledge_change": [
+        "Đề nghị chưa là hợp đồng"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-reserve",
+      "source_unit_ids": [
+        "u145",
+        "u146",
+        "u147",
+        "u148",
+        "u149",
+        "u150",
+        "u151",
+        "u152",
+        "u153",
+        "u154"
+      ],
+      "location": "office",
+      "story_time": "thử lịch2023",
+      "emotion": [
+        "học thương lượng → cam kết giới hạn"
+      ],
+      "business_or_knowledge_change": [
+        "Dũng có quyền từ chối ngoài phần chốt; hãng Quân chịu khách"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-work-new",
+      "source_unit_ids": [
+        "u155",
+        "u156",
+        "u157",
+        "u158",
+        "u159",
+        "u160",
+        "u161",
+        "u162",
+        "u163"
+      ],
+      "location": "warehouse",
+      "story_time": "tháng thử tới8/2023",
+      "emotion": [
+        "ít kiểm soát trực tiếp → tổ chức tốt hơn"
+      ],
+      "business_or_knowledge_change": [
+        "Thu thêm cước kèm trả hãng; Thảo có chi phí thật"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-river",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "location": "riverside",
+      "story_time": "sau8/2023",
+      "emotion": [
+        "giữ một phần đời"
+      ],
+      "business_or_knowledge_change": [
+        "Không montage bỏ điện thoại vĩnh viễn"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-end",
+      "source_unit_ids": [
+        "u166",
+        "u167",
+        "u168",
+        "u169",
+        "u170",
+        "u171"
+      ],
+      "location": "office",
+      "story_time": "cuối12/2023 sau dỡ",
+      "emotion": [
+        "muốn thêm → chọn trách nhiệm",
+        "muốn thêm → chọn trách nhiệm",
+        "muốn thêm → chọn trách nhiệm"
+      ],
+      "business_or_knowledge_change": [
+        "Chưa có thời điểm chắc, backup bận",
+        "Giữ lời hẹn sáng bằng chiều rỗng",
+        "Có thể mất lượt gọi tiếp"
+      ],
+      "entry_state": {
+        "quan.location": "office",
+        "quan.emotion": "cân nhắc",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.state": "đã dỡ, rỗng",
+        "world.backup": "Dũng có việc riêng",
+        "world.return_load": "chưa xác nhận xong",
+        "world.next_morning": "đã giữ cho Trang"
+      },
+      "exit_state": {
+        "quan.location": "office",
+        "quan.emotion": "chấp nhận mất cơ hội",
+        "phone.owner": "quan",
+        "calendar.owner": "office",
+        "truck.state": "đã dỡ, rỗng",
+        "world.backup": "Dũng có việc riêng",
+        "world.return_load": "từ chối hôm nay",
+        "world.next_morning": "đã giữ cho Trang"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-books",
+      "source_unit_ids": [
+        "u172",
+        "u173",
+        "u174",
+        "u175",
+        "u176",
+        "u177",
+        "u178"
+      ],
+      "location": "office",
+      "story_time": "trong khi xe về cuối2023",
+      "emotion": [
+        "tự hào có điều kiện → nhìn chi phí"
+      ],
+      "business_or_knowledge_change": [
+        "Quỹ cá nhân giảm36; lương cũ18,draw2023 12/tháng; xe không lấy giá mua cộng kết quả"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-option",
+      "source_unit_ids": [
+        "u179",
+        "u180"
+      ],
+      "location": "office",
+      "story_time": "trước cuối năm",
+      "emotion": [
+        "có thể tiến → chưa vội"
+      ],
+      "business_or_knowledge_change": [
+        "Không đóng tham vọng cũng không thắng mở rộng"
+      ],
+      "entry_state": null,
+      "exit_state": null,
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    },
+    {
+      "sequence_id": "t-coda",
+      "source_unit_ids": [
+        "u181",
+        "u182",
+        "u183"
+      ],
+      "location": "depot",
+      "story_time": "chiều tối kết thúc",
+      "emotion": [
+        "chấp nhận → dư âm"
+      ],
+      "business_or_knowledge_change": [
+        "Thùng rỗng là giá giữ lời hẹn, không chiến thắng tuyệt đối"
+      ],
+      "entry_state": {
+        "quan.location": "depot",
+        "binh.location": "trong cabin",
+        "truck.owner": "depot",
+        "truck.state": "rỗng, đang lùi vào bãi",
+        "keys.owner": "binh",
+        "world.next_morning": "đã giữ cho Trang"
+      },
+      "exit_state": {
+        "quan.location": "depot",
+        "binh.location": "về nhà",
+        "truck.owner": "depot",
+        "truck.state": "cửa khép, đã kiểm",
+        "keys.owner": "binh",
+        "world.next_morning": "đã giữ cho Trang"
+      },
+      "continuity_scope": "within detailed sequence checked; inter-sequence jump source time declared; beat-level not animation verified"
+    }
+  ]
+}

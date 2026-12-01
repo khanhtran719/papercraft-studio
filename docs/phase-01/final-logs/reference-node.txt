@@ -1,0 +1,25 @@
+✔ The 18–23 minute cut preserves all original text and all ten chapters (9.997959ms)
+✔ Frame coverage, staffing and QC authority remain exact (0.266375ms)
+✔ Different compositions replace repeated pushes; camera cuts do not reset task time (91.8055ms)
+✔ Task-specific arm paths are finite, reachable and visibly move at fixed time (9.999125ms)
+✔ Shoulder pivots overlap the torso in raised-arm close-ups (0.109792ms)
+✔ Shared identity survives pose and scene use; invalid IDs cannot replace assets (2.979625ms)
+✔ Five named principals and ten distinct stations are immutable (14.793833ms)
+✔ Opening has six workers, later stages seven, owner is additional (0.144375ms)
+✔ Pose samples are seekable, repeatable and reset every limb (0.194125ms)
+✔ All six contact poses have reachable hand targets and rigid bone lengths (0.41325ms)
+✔ All ten chapters and every verbatim paragraph and cue are retained once (10.903417ms)
+✔ Frame-exact segments cover 64,119 frames; opening appears exactly once (1.154708ms)
+✔ Staffing, early anonymous coworkers, QC authority and final stopped machine follow the source (0.530583ms)
+✔ Absolute-time seeking is repeatable and cameras move continuously inside every shot (102.466709ms)
+✔ All narration is kept in order and shots cover its entire measured duration (1.340917ms)
+✔ Worker leaves original machine and reaches sleeve station without a position jump (9.422875ms)
+✔ Out-of-order seeking preserves state; only authored cuts can jump the camera (6.142209ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 287.576625

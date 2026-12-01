@@ -1,0 +1,60 @@
+{
+  "unit": "million VND",
+  "classification": "SIMULATION",
+  "periods": [
+    {
+      "year": 2022,
+      "opening_cash": 1000,
+      "collections": 18000,
+      "operating_and_inventory_payments": 17600,
+      "new_capital": 400,
+      "capex_and_deposits": 900,
+      "distributions": 100,
+      "closing_cash": 800
+    },
+    {
+      "year": 2023,
+      "opening_cash": 800,
+      "collections": 21000,
+      "operating_and_inventory_payments": 20900,
+      "new_capital": 0,
+      "capex_and_deposits": 200,
+      "distributions": 0,
+      "closing_cash": 700
+    },
+    {
+      "year": 2024,
+      "opening_cash": 700,
+      "collections": 26000,
+      "operating_and_inventory_payments": 25000,
+      "new_capital": 0,
+      "capex_and_deposits": 700,
+      "distributions": 200,
+      "closing_cash": 800
+    }
+  ],
+  "An": {
+    "ownership_percent": 60,
+    "new_capital_paid": 240,
+    "salary_cash_36months": 864,
+    "distributions_received": 180,
+    "capital_return": 0
+  },
+  "ending": {
+    "inventory_cost": 1500,
+    "trade_payables": 900,
+    "recoverable_lease_deposits_book": 300,
+    "fitout_equipment_book": 850,
+    "resale_value": "unknown",
+    "other_obligations": "ongoing leases, payroll and customer transactions"
+  },
+  "illustration_new_store_month": {
+    "sales_D": 500,
+    "direct_goods_cost": 400,
+    "direct_store_cash_cost": 80,
+    "lost_gross_contribution_A_estimate": 15,
+    "added_shared_cost": 10,
+    "cluster_increment_before_tax_depreciation": -5
+  },
+  "limits": "All amounts simulated, cash model not full accounting profit. Store illustration is a one-month analytical view already inside annual cash totals, not additional cash entries. Lost contribution estimate not causally identified. Collections include sales tax cash where applicable; no rate asserted; payment envelope includes simulated tax/insurance/overhead. Distributions are not return of capital."
+}

@@ -1,0 +1,721 @@
+{
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "canonical": "cinematic.json",
+  "beats": [
+    {
+      "id": "b-r-sum",
+      "scene_id": "sc-r-sum",
+      "source_unit_ids": [
+        "u008",
+        "u009",
+        "u010"
+      ],
+      "story_event": "Sơn yêu cầu cộng ba điểm cũ",
+      "goal": "Bảo vệ quyết định mở mới",
+      "emotion": "hào hứng → nghi ngờ",
+      "conflict": "Cảm giác đông khách khác tổng cụm",
+      "new_information": "Tổng vẫn tăng nhưng thấp hơn cảm nhận",
+      "visual_representation": "Hai người cùng phía màn hình; hóa đơn thuê đi vào cạnh báo cáo",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Bảo vệ quyết định mở mới"
+      },
+      "exit_state": {
+        "knowledge": "Tổng vẫn tăng nhưng thấp hơn cảm nhận"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-history",
+      "scene_id": "sc-r-history",
+      "source_unit_ids": [
+        "u011",
+        "u012",
+        "u013",
+        "u014",
+        "u015"
+      ],
+      "story_event": "An nhận ra cần nhìn cả cụm",
+      "goal": "Giữ mô hình đã từng thành công",
+      "emotion": "tự tin → chú ý lựa chọn khác",
+      "conflict": "Hai điểm cần quyết định đồng thời",
+      "new_information": "Khách có thể chọn gói nhỏ dù đơn giá lớn tốt hơn",
+      "visual_representation": "Điện thoại hai nơi, tay trả gói lớn lên kệ",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ mô hình đã từng thành công"
+      },
+      "exit_state": {
+        "knowledge": "Khách có thể chọn gói nhỏ dù đơn giá lớn tốt hơn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-survey",
+      "scene_id": "sc-r-survey",
+      "source_unit_ids": [
+        "u017",
+        "u018",
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "story_event": "An và Sơn đi bộ từ dãy trọ tới từng điểm",
+      "goal": "Tìm nhu cầu thật",
+      "emotion": "khao khát → chưa chắc",
+      "conflict": "Áp lực chốt thuê làm thuận lợi nổi bật",
+      "new_information": "Ý định ghé chưa là cam kết mua",
+      "visual_representation": "Đi bộ theo lối cong, đứng chờ sang đường; không bản đồ thắng lợi",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Tìm nhu cầu thật"
+      },
+      "exit_state": {
+        "knowledge": "Ý định ghé chưa là cam kết mua"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-capital",
+      "scene_id": "sc-r-capital",
+      "source_unit_ids": [
+        "u024",
+        "u025"
+      ],
+      "story_event": "Góp thêm 400 triệu, An 240 triệu",
+      "goal": "Mở điểm mà giữ ba điểm cũ",
+      "emotion": "quyết tâm → cam kết",
+      "conflict": "Setup không phải toàn tiền cần",
+      "new_information": "Tiền vốn rời tài khoản cá nhân, khác tiền công",
+      "visual_representation": "Hóa đơn/đặt cọc/hàng chia ba lớp giấy; xác nhận trước gọi chủ nhà",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Mở điểm mà giữ ba điểm cũ"
+      },
+      "exit_state": {
+        "knowledge": "Tiền vốn rời tài khoản cá nhân, khác tiền công"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-team",
+      "scene_id": "sc-r-team",
+      "source_unit_ids": [
+        "u026",
+        "u027",
+        "u028",
+        "u029"
+      ],
+      "story_event": "Huyền thử giỏ nhỏ, Thu cho mượn người",
+      "goal": "An muốn nhân bản mẫu",
+      "emotion": "tin mẫu → nghe nhưng chưa đổi",
+      "conflict": "Huyền hiểu khách thuê phòng, Thu thiếu ca",
+      "new_information": "Thời gian điểm cũ bị dùng trước khi hiện trên báo cáo",
+      "visual_representation": "Giỏ nhỏ xuất hiện sát quầy, bảng đặt vẫn giữ danh mục An",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn nhân bản mẫu"
+      },
+      "exit_state": {
+        "knowledge": "Thời gian điểm cũ bị dùng trước khi hiện trên báo cáo"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-choice",
+      "scene_id": "sc-r-choice",
+      "source_unit_ids": [
+        "u031",
+        "u032"
+      ],
+      "story_event": "Huyền học cỡ gói và bỏ món thử không bán",
+      "goal": "Phục vụ người thuê phòng",
+      "emotion": "hào hứng → học thực",
+      "conflict": "Giá theo lượng không là tiêu chí duy nhất",
+      "new_information": "Ví tiền/diện tích hạn chế lựa chọn",
+      "visual_representation": "Khách cầm hai cỡ rồi trả lại cỡ lớn; Huyền dời giỏ",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Phục vụ người thuê phòng"
+      },
+      "exit_state": {
+        "knowledge": "Ví tiền/diện tích hạn chế lựa chọn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-relationship",
+      "scene_id": "sc-r-relationship",
+      "source_unit_ids": [
+        "u033",
+        "u034",
+        "u035"
+      ],
+      "story_event": "Thu hỏi khách trước chuyển người giao",
+      "goal": "Giữ quan hệ phục vụ",
+      "emotion": "muốn sắp lại → tôn trọng",
+      "conflict": "Tối ưu đường có thể làm mất niềm tin",
+      "new_information": "Khách không chỉ thuộc một mã công ty",
+      "visual_representation": "Giữ Thu và khách trong same two-shot, An đứng nghe ngoài trục",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ quan hệ phục vụ"
+      },
+      "exit_state": {
+        "knowledge": "Khách không chỉ thuộc một mã công ty"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-economics",
+      "scene_id": "sc-r-economics",
+      "source_unit_ids": [
+        "u036",
+        "u037",
+        "u038",
+        "u039",
+        "u040",
+        "u041"
+      ],
+      "story_event": "Xem 500 triệu bán, 20 còn tại điểm, cluster -5 ước tính",
+      "goal": "Hiểu tăng thêm của cụm",
+      "emotion": "muốn mừng → thận trọng",
+      "conflict": "Dòng khách chuyển không định lượng chính xác",
+      "new_information": "Âm5 không là lợi nhuận kế toán toàn công ty",
+      "visual_representation": "Bảng nhỏ giữ nhãn ước tính; Thu giữ quyền giải thích",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Hiểu tăng thêm của cụm"
+      },
+      "exit_state": {
+        "knowledge": "Âm5 không là lợi nhuận kế toán toàn công ty"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-meal",
+      "scene_id": "sc-r-meal",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "story_event": "Thu/Huyền kể chuyện khách ở bữa ăn",
+      "goal": "Giữ quan hệ đồng nghiệp",
+      "emotion": "cạnh tranh số → chia sẻ",
+      "conflict": "Ca làm khiến Huyền tới muộn",
+      "new_information": "An không hỏi khách mua bên nào",
+      "visual_representation": "Hai ghế có người ngồi khác thời điểm, điện thoại hạ xuống",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ quan hệ đồng nghiệp"
+      },
+      "exit_state": {
+        "knowledge": "An không hỏi khách mua bên nào"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-cost-time",
+      "scene_id": "sc-r-cost-time",
+      "source_unit_ids": [
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "story_event": "An trải việc chen ngang rồi bố trí ca thay",
+      "goal": "Kiểm đúng mà không bỏ quầy",
+      "emotion": "hiểu việc → nhận phần mình",
+      "conflict": "Thêm ô việc không thêm giờ",
+      "new_information": "Ghi ngày trả người, An tự thay thiếu",
+      "visual_representation": "Khách/chuông/phiếu cùng frame, rồi lịch trả người có dấu",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Kiểm đúng mà không bỏ quầy"
+      },
+      "exit_state": {
+        "knowledge": "Ghi ngày trả người, An tự thay thiếu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-receiving",
+      "scene_id": "sc-r-receiving",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054"
+      ],
+      "story_event": "Vinh sửa giao nhận, các loại thiếu được tách",
+      "goal": "Nói đúng với khách ở quầy",
+      "emotion": "đỡ rối → chấp nhận mất khách",
+      "conflict": "Giờ nhận xung đột và khách đã đi nơi khác",
+      "new_information": "Hàng trong kho/cỡ sai/tồn sai là ba vấn đề khác",
+      "visual_representation": "Chờ người nhận thực, hàng lên kệ, khách mua ít rồi đi",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Nói đúng với khách ở quầy"
+      },
+      "exit_state": {
+        "knowledge": "Hàng trong kho/cỡ sai/tồn sai là ba vấn đề khác"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-bulk",
+      "scene_id": "sc-r-bulk",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059"
+      ],
+      "story_event": "Giữ lượng đủ lô dù Huyền cảnh báo",
+      "goal": "Hạ giá mua",
+      "emotion": "tự tin hệ thống → thấy tiền kẹt",
+      "conflict": "Cả cụm bán đều không có nghĩa từng điểm đều",
+      "new_information": "Giảm giá có thật, tiền trả tới trước hàng bán",
+      "visual_representation": "Hóa đơn giá thấp đặt trước thùng chưa mở; điện thoại Phượng gọi",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Hạ giá mua"
+      },
+      "exit_state": {
+        "knowledge": "Giảm giá có thật, tiền trả tới trước hàng bán"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-warehouse",
+      "scene_id": "sc-r-warehouse",
+      "source_unit_ids": [
+        "u060",
+        "u061",
+        "u062",
+        "u063",
+        "u064"
+      ],
+      "story_event": "Chuyển và giảm giá, mất chỗ món bán nhanh",
+      "goal": "Giải phóng hàng",
+      "emotion": "nôn nóng → chịu hậu quả",
+      "conflict": "Khách không có thêm tiền/phòng vì kho mình đầy",
+      "new_information": "Mua sớm chưa là cầu thêm; nhà cung cấp không trả hộ rủi ro",
+      "visual_representation": "Vinh đi vòng thùng, Thu chừa chỗ, lịch chi nằm ngang",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giải phóng hàng"
+      },
+      "exit_state": {
+        "knowledge": "Mua sớm chưa là cầu thêm; nhà cung cấp không trả hộ rủi ro"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-finish-count",
+      "scene_id": "sc-r-finish-count",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "story_event": "An ngồi phụ Huyền đếm trước ca sau",
+      "goal": "Giảm sai số ngày mai",
+      "emotion": "tranh đúng sai → cùng làm",
+      "conflict": "Mệt nhưng bỏ dở làm đặt theo số cũ",
+      "new_information": "Thùng nhẹ không có nghĩa tiền về cùng tốc độ",
+      "visual_representation": "Hai người ngồi cùng thấp, bỏ thói chỉ đứng chỉ đạo",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giảm sai số ngày mai"
+      },
+      "exit_state": {
+        "knowledge": "Thùng nhẹ không có nghĩa tiền về cùng tốc độ"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-delay",
+      "scene_id": "sc-r-delay",
+      "source_unit_ids": [
+        "u067",
+        "u068",
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "story_event": "An chưa đặt cọc, Huyền muốn đào tạo người thay",
+      "goal": "Mở tiếp có người phụ trách",
+      "emotion": "ham mở → chấp nhận lùi",
+      "conflict": "Tiền và người đều chưa sẵn",
+      "new_information": "700 triệu cuối2023 không là ngân sách rảnh; 200 capex không mở điểm5",
+      "visual_representation": "Mặt bằng trống đẹp nhưng lối nhận hàng/ca thay chưa đủ",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Mở tiếp có người phụ trách"
+      },
+      "exit_state": {
+        "knowledge": "700 triệu cuối2023 không là ngân sách rảnh; 200 capex không mở điểm5"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-system",
+      "scene_id": "sc-r-system",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077"
+      ],
+      "story_event": "Gom phù hợp, trial budget, thuê phần việc đã tính",
+      "goal": "Phân quyền và giữ quỹ",
+      "emotion": "ôm việc → giới hạn",
+      "conflict": "Sơn không đứng thay mãi, quyền nhỏ cần giới hạn",
+      "new_information": "Không phân phối sở hữu 2023 nhưng công điều hành vẫn trả",
+      "visual_representation": "Vạch khu chờ/đã kiểm; lịch Sơn có ngày bàn giao",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Phân quyền và giữ quỹ"
+      },
+      "exit_state": {
+        "knowledge": "Không phân phối sở hữu 2023 nhưng công điều hành vẫn trả"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-loss-site",
+      "scene_id": "sc-r-loss-site",
+      "source_unit_ids": [
+        "u078",
+        "u079"
+      ],
+      "story_event": "Mặt bằng đã cho người khác thuê, tìm vị trí mới",
+      "goal": "Tiếp tục tham vọng có điều kiện",
+      "emotion": "tiếc → sẵn hơn",
+      "conflict": "Không ai giữ mặt bằng đẹp",
+      "new_information": "Có người được đào tạo và lịch chạy trước lần mới",
+      "visual_representation": "An giảm ga rồi đi tiếp; gọi người đứng quầy trước",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Tiếp tục tham vọng có điều kiện"
+      },
+      "exit_state": {
+        "knowledge": "Có người được đào tạo và lịch chạy trước lần mới"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-fifth",
+      "scene_id": "sc-r-fifth",
+      "source_unit_ids": [
+        "u081",
+        "u082",
+        "u083",
+        "u084",
+        "u085"
+      ],
+      "story_event": "Ngọc cùng An thử lối đi, mở nhỏ và bỏ thử yếu",
+      "goal": "Điểm5 phục vụ nơi mình ở",
+      "emotion": "muốn giống → cho khác",
+      "conflict": "Nhân bản layout cản nhận hàng",
+      "new_information": "700 triệu đầu tư/đặt cọc năm2024 không trả một ngày",
+      "visual_representation": "Đi thử với túi, dời kệ rồi giữ lối; Ngọc chịu phần gom hàng thử",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Điểm5 phục vụ nơi mình ở"
+      },
+      "exit_state": {
+        "knowledge": "700 triệu đầu tư/đặt cọc năm2024 không trả một ngày"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-autonomy",
+      "scene_id": "sc-r-autonomy",
+      "source_unit_ids": [
+        "u086",
+        "u087",
+        "u088"
+      ],
+      "story_event": "Thu/Vinh chốt giờ, An mua hàng và gặp bạn",
+      "goal": "Cho đội ngũ vận hành thực",
+      "emotion": "lo mất kiểm soát → có khoảng đời riêng",
+      "conflict": "Nhận mọi yêu cầu sẽ xung đột",
+      "new_information": "An còn quyết việc khó, không kiểm từng ô",
+      "visual_representation": "Điện thoại ít xác nhận, nhân viên phục vụ An như khách",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Cho đội ngũ vận hành thực"
+      },
+      "exit_state": {
+        "knowledge": "An còn quyết việc khó, không kiểm từng ô"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-retest",
+      "scene_id": "sc-r-retest",
+      "source_unit_ids": [
+        "u089",
+        "u090",
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "story_event": "Xem lại điểm4, giữ thử một quý chưa tăng đầu tư",
+      "goal": "Biết giới hạn tiếp tục",
+      "emotion": "muốn tin số đẹp → chịu uncertainty",
+      "conflict": "Tháng cuối0–12, hai tháng trước có khả năng âm",
+      "new_information": "Chưa thu hồi vốn, nghĩa vụ thuê còn, tiền hàng không bù vô hạn",
+      "visual_representation": "Cả hai đầu khoảng trên cùng tờ; An không che đầu bất lợi",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Biết giới hạn tiếp tục"
+      },
+      "exit_state": {
+        "knowledge": "Chưa thu hồi vốn, nghĩa vụ thuê còn, tiền hàng không bù vô hạn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-rights",
+      "scene_id": "sc-r-rights",
+      "source_unit_ids": [
+        "u095",
+        "u096",
+        "u097"
+      ],
+      "story_event": "Huyền/Thu chọn khác, An giữ quyền thử đã bàn",
+      "goal": "Giữ chuỗi chung và khác biệt thật",
+      "emotion": "muốn chỉnh → chấp nhận",
+      "conflict": "An có thể muốn chọn thay",
+      "new_information": "Mua chung/quỹ lớn còn qua An và Sơn",
+      "visual_representation": "Hai đề xuất cạnh nhau không ép thành một",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ chuỗi chung và khác biệt thật"
+      },
+      "exit_state": {
+        "knowledge": "Mua chung/quỹ lớn còn qua An và Sơn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-cash-end",
+      "scene_id": "sc-r-cash-end",
+      "source_unit_ids": [
+        "u098",
+        "u099",
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "story_event": "Công864, phân phối180, chưa hoàn vốn; lịch tiền ngày mai",
+      "goal": "Hiểu thành quả và việc còn phải làm",
+      "emotion": "nhìn lại → nhận trách nhiệm còn tiếp",
+      "conflict": "Tài sản không thành tiền tùy ý",
+      "new_information": "Cash800, tồn1500, phải trả900 triệu; không ROI; điểm5 mới một phần năm",
+      "visual_representation": "Tách tờ cá nhân khỏi quỹ công ty; lịch nhà cung cấp giữ lại",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Hiểu thành quả và việc còn phải làm"
+      },
+      "exit_state": {
+        "knowledge": "Cash800, tồn1500, phải trả900 triệu; không ROI; điểm5 mới một phần năm"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-open-1",
+      "scene_id": "sc-r-open",
+      "source_unit_ids": [
+        "u004",
+        "u005"
+      ],
+      "story_event": "nhận ra khách",
+      "goal": "An muốn xác nhận cửa hàng mới có ích",
+      "emotion": "tự hào → thoáng băn khoăn",
+      "conflict": "Khách mới và khách chuyển chỗ chưa phân biệt",
+      "new_information": "Khách chọn gần nhà",
+      "visual_representation": "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn xác nhận cửa hàng mới có ích"
+      },
+      "exit_state": {
+        "knowledge": "Thu còn hàng trong khi Huyền thiếu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-open-2",
+      "scene_id": "sc-r-open",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "story_event": "chuẩn bị túi",
+      "goal": "An muốn xác nhận cửa hàng mới có ích",
+      "emotion": "tự hào → thoáng băn khoăn",
+      "conflict": "Khách mới và khách chuyển chỗ chưa phân biệt",
+      "new_information": "Ba tuần mở, khách cũ và mới",
+      "visual_representation": "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn xác nhận cửa hàng mới có ích"
+      },
+      "exit_state": {
+        "knowledge": "Thu còn hàng trong khi Huyền thiếu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-open-3",
+      "scene_id": "sc-r-open",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "story_event": "nhận cuộc gọi điều chuyển",
+      "goal": "An muốn xác nhận cửa hàng mới có ích",
+      "emotion": "tự hào → thoáng băn khoăn",
+      "conflict": "Khách mới và khách chuyển chỗ chưa phân biệt",
+      "new_information": "Điểm cũ còn hàng",
+      "visual_representation": "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn xác nhận cửa hàng mới có ích"
+      },
+      "exit_state": {
+        "knowledge": "Thu còn hàng trong khi Huyền thiếu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-count-1",
+      "scene_id": "sc-r-count",
+      "source_unit_ids": [
+        "u044",
+        "u045"
+      ],
+      "story_event": "tìm hàng và hỏi người",
+      "goal": "An muốn biết hàng ở đâu",
+      "emotion": "nóng ruột → tập trung kiểm",
+      "conflict": "Mỗi người chỉ biết một đoạn; quy trách nhiệm quá sớm",
+      "new_information": "Máy báo12, chưa đủ quy trách nhiệm",
+      "visual_representation": "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn biết hàng ở đâu"
+      },
+      "exit_state": {
+        "knowledge": "Một cỡ thừa/một cỡ thiếu; bán nhầm hay nhận nhầm cần kiểm"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-count-2",
+      "scene_id": "sc-r-count",
+      "source_unit_ids": [
+        "u046"
+      ],
+      "story_event": "đối chiếu phiếu và hai cỡ",
+      "goal": "An muốn biết hàng ở đâu",
+      "emotion": "nóng ruột → tập trung kiểm",
+      "conflict": "Mỗi người chỉ biết một đoạn; quy trách nhiệm quá sớm",
+      "new_information": "Chênh loại, chưa biết nguyên nhân cuối",
+      "visual_representation": "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn biết hàng ở đâu"
+      },
+      "exit_state": {
+        "knowledge": "Một cỡ thừa/một cỡ thiếu; bán nhầm hay nhận nhầm cần kiểm"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-count-3",
+      "scene_id": "sc-r-count",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "story_event": "chuyển sang kiểm nhóm phản ánh",
+      "goal": "An muốn biết hàng ở đâu",
+      "emotion": "nóng ruột → tập trung kiểm",
+      "conflict": "Mỗi người chỉ biết một đoạn; quy trách nhiệm quá sớm",
+      "new_information": "An đứng quầy cho Huyền kiểm",
+      "visual_representation": "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "An muốn biết hàng ở đâu"
+      },
+      "exit_state": {
+        "knowledge": "Một cỡ thừa/một cỡ thiếu; bán nhầm hay nhận nhầm cần kiểm"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-end-1",
+      "scene_id": "sc-r-end",
+      "source_unit_ids": [
+        "u103"
+      ],
+      "story_event": "đợi khách quen thanh toán",
+      "goal": "Để lựa chọn thuộc khách và nhân viên",
+      "emotion": "buông kiểm soát → dư âm mở",
+      "conflict": "Thói quen sửa thay còn đó",
+      "new_information": "Khách đi bộ và chọn cỡ khác",
+      "visual_representation": "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Để lựa chọn thuộc khách và nhân viên"
+      },
+      "exit_state": {
+        "knowledge": "Món An chưa đặt, khách chọn lựa chọn khác"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-end-2",
+      "scene_id": "sc-r-end",
+      "source_unit_ids": [
+        "u104"
+      ],
+      "story_event": "dừng ý định trả lời",
+      "goal": "Để lựa chọn thuộc khách và nhân viên",
+      "emotion": "buông kiểm soát → dư âm mở",
+      "conflict": "Thói quen sửa thay còn đó",
+      "new_information": "Nhân viên tư vấn và khách chọn món khác",
+      "visual_representation": "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Để lựa chọn thuộc khách và nhân viên"
+      },
+      "exit_state": {
+        "knowledge": "Món An chưa đặt, khách chọn lựa chọn khác"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-r-end-3",
+      "scene_id": "sc-r-end",
+      "source_unit_ids": [
+        "u105"
+      ],
+      "story_event": "mua rồi ra cửa",
+      "goal": "Để lựa chọn thuộc khách và nhân viên",
+      "emotion": "buông kiểm soát → dư âm mở",
+      "conflict": "Thói quen sửa thay còn đó",
+      "new_information": "Hai điểm vẫn sáng, câu chuyện tiếp tục",
+      "visual_representation": "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Để lựa chọn thuộc khách và nhân viên"
+      },
+      "exit_state": {
+        "knowledge": "Món An chưa đặt, khách chọn lựa chọn khác"
+      },
+      "dependencies": []
+    }
+  ]
+}

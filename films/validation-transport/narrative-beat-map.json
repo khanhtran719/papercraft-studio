@@ -1,0 +1,857 @@
+{
+  "source_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+  "canonical": "cinematic.json",
+  "beats": [
+    {
+      "id": "b-t-prologue",
+      "scene_id": "sc-t-prologue",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "story_event": "Quân đã cho xe về",
+      "goal": "Tìm giá trị chuyến về",
+      "emotion": "bực vì bỏ lỡ",
+      "conflict": "Thùng trống trong khi có cơ hội",
+      "new_information": "Khoảng trống làm Quân chưa hiểu",
+      "visual_representation": "Xe trượt qua cửa sổ, bảng điều xe còn một ô trống",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Tìm giá trị chuyến về"
+      },
+      "exit_state": {
+        "knowledge": "Khoảng trống làm Quân chưa hiểu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-skill",
+      "scene_id": "sc-t-skill",
+      "source_unit_ids": [
+        "u012",
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017",
+        "u018"
+      ],
+      "story_event": "Quân thấy nhu cầu lô nhỏ, tìm ngoài khách công ty",
+      "goal": "Một tuyến có người chịu trách nhiệm",
+      "emotion": "tự tin → tham vọng có giới hạn",
+      "conflict": "Danh bạ không cho quyền mang hợp đồng cũ",
+      "new_information": "Tám năm nghề hỗ trợ khảo sát, không sở hữu khách cũ",
+      "visual_representation": "Đổi thứ tự lịch và phát hiện lối hẹp; danh sách khách cũ giữ lại",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Một tuyến có người chịu trách nhiệm"
+      },
+      "exit_state": {
+        "knowledge": "Tám năm nghề hỗ trợ khảo sát, không sở hữu khách cũ"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-lan-question",
+      "scene_id": "sc-t-lan-question",
+      "source_unit_ids": [
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "story_event": "Lan hỏi ai đã đồng ý",
+      "goal": "Nghỉ làm/mua xe",
+      "emotion": "háo hức → đi hỏi",
+      "conflict": "Bản đồ chưa có người mua thật",
+      "new_information": "Quân đi gặp người có hàng trước xe",
+      "visual_representation": "Giấy3điểm trải ra rồi gấp lại sau câu hỏi",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Nghỉ làm/mua xe"
+      },
+      "exit_state": {
+        "knowledge": "Quân đi gặp người có hàng trước xe"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-demand",
+      "scene_id": "sc-t-demand",
+      "source_unit_ids": [
+        "u025",
+        "u026",
+        "u027",
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033"
+      ],
+      "story_event": "Trang có hàng nhưng kho nhận có lịch riêng",
+      "goal": "Ghép lô nhỏ",
+      "emotion": "vẽ tuyến → thấy constraints",
+      "conflict": "Tấn hàng không biểu thị chỗ chiếm/lối vào",
+      "new_information": "Bỏ báo giá chỉ theo cân nặng",
+      "visual_representation": "Quân đo cạnh kiện, vẽ khoảng trống không xếp vừa",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Ghép lô nhỏ"
+      },
+      "exit_state": {
+        "knowledge": "Bỏ báo giá chỉ theo cân nặng"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-trials",
+      "scene_id": "sc-t-trials",
+      "source_unit_ids": [
+        "u034",
+        "u035",
+        "u036",
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "story_event": "Hai chuyến ghép, một thiếu hàng về, khách chọn đi riêng",
+      "goal": "Thử trước mua",
+      "emotion": "vui → tỉnh táo",
+      "conflict": "Người mua trả thêm để khỏi đợi",
+      "new_information": "Hai đầu mối thử tiếp, một từ chối",
+      "visual_representation": "Ba kết quả giữ riêng, không montage mọi chuyến thắng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Thử trước mua"
+      },
+      "exit_state": {
+        "knowledge": "Hai đầu mối thử tiếp, một từ chối"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-handover",
+      "scene_id": "sc-t-handover",
+      "source_unit_ids": [
+        "u040",
+        "u041",
+        "u042",
+        "u043",
+        "u044"
+      ],
+      "story_event": "Xác nhận lịch rồi bàn giao việc cũ",
+      "goal": "Tự quyết giờ xuất phát",
+      "emotion": "quyết tâm → nghe cảnh báo",
+      "conflict": "Hàng chưa đủ nuôi công ty; xe có ngày nằm",
+      "new_information": "Không nhận việc riêng trước bàn giao",
+      "visual_representation": "Trao hồ sơ cũ, sổ mới mở chưa có xe",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Tự quyết giờ xuất phát"
+      },
+      "exit_state": {
+        "knowledge": "Không nhận việc riêng trước bàn giao"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-buy",
+      "scene_id": "sc-t-buy",
+      "source_unit_ids": [
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "story_event": "Mua xe600, góp480/vay300, còn140 vận hành",
+      "goal": "Có xe riêng",
+      "emotion": "háo hức → trách nhiệm",
+      "conflict": "Xe cũ có rủi ro, không đem hết640 tiết kiệm",
+      "new_information": "Giữ160 cá nhân;600giá mua không là toàn vốn",
+      "visual_representation": "Thợ kiểm cửa/chốt, cash folders cá nhân/công ty tách",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Có xe riêng"
+      },
+      "exit_state": {
+        "knowledge": "Giữ160 cá nhân;600giá mua không là toàn vốn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-setup",
+      "scene_id": "sc-t-setup",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054",
+        "u055"
+      ],
+      "story_event": "Lan giữ việc; hồ sơ xong mới nhận chuyến; Bình có công ổn định",
+      "goal": "Chạy hợp lệ và trả người đều",
+      "emotion": "tự lập → thỏa thuận",
+      "conflict": "Có xe chưa là được chở thu tiền ngay",
+      "new_information": "Không legal checklist hiện hành từ fiction; nghỉ xe vẫn có công",
+      "visual_representation": "Quân tự xếp hồ sơ và lịch việc nhà, Bình hỏi ngày nằm",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Chạy hợp lệ và trả người đều"
+      },
+      "exit_state": {
+        "knowledge": "Không legal checklist hiện hành từ fiction; nghỉ xe vẫn có công"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-first-work",
+      "scene_id": "sc-t-first-work",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059",
+        "u060",
+        "u061"
+      ],
+      "story_event": "Quân tìm đúng chữ ký, kiểm kiện, quét thùng rồi về ăn",
+      "goal": "Khép chuyến thật",
+      "emotion": "học nghề bằng vốn mình → vui nhỏ",
+      "conflict": "Người ký không mặc định là mua hàng",
+      "new_information": "Hỏi đủ không làm kho quá tải",
+      "visual_representation": "Tờ giấy chờ chữ ký, Bình kéo chốt; cơm còn nóng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Khép chuyến thật"
+      },
+      "exit_state": {
+        "knowledge": "Hỏi đủ không làm kho quá tải"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-fit",
+      "scene_id": "sc-t-fit",
+      "source_unit_ids": [
+        "u063",
+        "u064",
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "story_event": "Khớp hai chiều nhưng từ chối xếp sai thứ tự",
+      "goal": "Dùng thùng hợp lý",
+      "emotion": "tự tin có cơ sở",
+      "conflict": "Lô sau bị chắn dù còn tải",
+      "new_information": "Niềm vui là tổ chức chạy được ngoài đường",
+      "visual_representation": "Camera trong thùng thấy đường lấy kiện bị chặn",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Dùng thùng hợp lý"
+      },
+      "exit_state": {
+        "knowledge": "Niềm vui là tổ chức chạy được ngoài đường"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-contribution",
+      "scene_id": "sc-t-contribution",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "story_event": "4,6 cước trừ1,7 trực tiếp rồi còn fixed/loan",
+      "goal": "Định giá vòng xe",
+      "emotion": "mừng → tính đủ",
+      "conflict": "Các dòng chi không nghỉ theo xe",
+      "new_information": "2,9 trước chi cố định không net profit",
+      "visual_representation": "Kéo bảng xuống, các dòng chi còn ở dưới khung",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Định giá vòng xe"
+      },
+      "exit_state": {
+        "knowledge": "2,9 trước chi cố định không net profit"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-fuel",
+      "scene_id": "sc-t-fuel",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077",
+        "u078"
+      ],
+      "story_event": "Thương lượng điều chỉnh tăng lẫn giảm, có khách rời",
+      "goal": "Giữ phục vụ",
+      "emotion": "chuẩn bị tăng → công bằng",
+      "conflict": "Trang cũng phải báo giá ổn",
+      "new_information": "Không mọi khách nhận cách mới",
+      "visual_representation": "Hóa đơn dầu cạnh route detour; câu hỏi Trang làm Quân dừng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ phục vụ"
+      },
+      "exit_state": {
+        "knowledge": "Không mọi khách nhận cách mới"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-cash-life",
+      "scene_id": "sc-t-cash-life",
+      "source_unit_ids": [
+        "u079",
+        "u080",
+        "u081",
+        "u082"
+      ],
+      "story_event": "Giữ quỹ chạy, rút ít hơn lương cũ, chưa hẹn nghỉ",
+      "goal": "Sống và giữ lịch khách",
+      "emotion": "bận → không hứa bừa",
+      "conflict": "Phải thu chưa mua được dầu; chưa người thay",
+      "new_information": "Lịch Lan không chỗ trống tùy dùng",
+      "visual_representation": "Phiếu cước chưa trả đối diện hóa đơn dầu, lịch nhà riêng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Sống và giữ lịch khách"
+      },
+      "exit_state": {
+        "knowledge": "Lịch Lan không chỗ trống tùy dùng"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-wait-decision",
+      "scene_id": "sc-t-wait-decision",
+      "source_unit_ids": [
+        "u084",
+        "u085",
+        "u086",
+        "u087",
+        "u088",
+        "u089",
+        "u090"
+      ],
+      "story_event": "Kho đổi giờ, Quân nhận đợi lô vì lịch sử tốt",
+      "goal": "Giữ cước chiều về",
+      "emotion": "tạm tự tin → căng",
+      "conflict": "Kho đóng lại kiện lâu hơn dự phòng",
+      "new_information": "Quyết định có lý do nhưng có rủi ro",
+      "visual_representation": "Ô buffer co lại khi đồng hồ tiến, không đồng hồ chạy tốc độ cao",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ cước chiều về"
+      },
+      "exit_state": {
+        "knowledge": "Quyết định có lý do nhưng có rủi ro"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-aftermath",
+      "scene_id": "sc-t-aftermath",
+      "source_unit_ids": [
+        "u099",
+        "u100",
+        "u101",
+        "u102",
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "story_event": "Bình nghỉ, xe Dũng giữ chuyến, hai người rà lại lời hứa",
+      "goal": "Sửa cách nhận chuyến",
+      "emotion": "gánh chi → học cùng",
+      "conflict": "Quân chưa chia sẻ ràng buộc sáng sau",
+      "new_information": "Đặt giờ cuối và phương án thay, khách có thể rời",
+      "visual_representation": "Hai người ngồi ngang ở bãi, lịch nằm giữa",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Sửa cách nhận chuyến"
+      },
+      "exit_state": {
+        "knowledge": "Đặt giờ cuối và phương án thay, khách có thể rời"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-damage",
+      "scene_id": "sc-t-damage",
+      "source_unit_ids": [
+        "u107",
+        "u108",
+        "u109",
+        "u110",
+        "u111",
+        "u112",
+        "u113",
+        "u114",
+        "u115",
+        "u116"
+      ],
+      "story_event": "Hàng đối tác tranh cãi, công ty chi8 dàn xếp",
+      "goal": "Nhận trách nhiệm đúng hồ sơ",
+      "emotion": "bị hỏi → nhận phần mình",
+      "conflict": "Ảnh tổng không chứng minh từng kiện",
+      "new_information": "Không kết luận toàn lỗi tài xế; khách rời dù trả chuyến cũ",
+      "visual_representation": "Góc khuất được đưa ra ngoài, ba bên cùng kiểm",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Nhận trách nhiệm đúng hồ sơ"
+      },
+      "exit_state": {
+        "knowledge": "Không kết luận toàn lỗi tài xế; khách rời dù trả chuyến cũ"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-proof",
+      "scene_id": "sc-t-proof",
+      "source_unit_ids": [
+        "u117",
+        "u118",
+        "u119",
+        "u120",
+        "u121",
+        "u122",
+        "u123",
+        "u124",
+        "u125"
+      ],
+      "story_event": "Cùng Dũng bỏ mục trùng, khách giới thiệu, Lan có lịch khác",
+      "goal": "Làm lặp lại đáng tin",
+      "emotion": "tốt lên → thấy chi phí đời sống",
+      "conflict": "Dũng không trực riêng, đời sống không đứng đợi",
+      "new_information": "Quỹ tăng/nợ giảm chưa là lương cũ; không có phép nhiệm màu",
+      "visual_representation": "Bớt checkbox thừa, giữ handoff; hai lịch tìm ngày chung",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Làm lặp lại đáng tin"
+      },
+      "exit_state": {
+        "knowledge": "Quỹ tăng/nợ giảm chưa là lương cũ; không có phép nhiệm màu"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-repair",
+      "scene_id": "sc-t-repair",
+      "source_unit_ids": [
+        "u127",
+        "u128",
+        "u129",
+        "u130",
+        "u131",
+        "u132",
+        "u133",
+        "u134",
+        "u135",
+        "u136"
+      ],
+      "story_event": "Sửa25, Dũng nhận2chuyến rồi hết xe, tìm/nhượng lịch",
+      "goal": "Giữ khách mà không ép nhận tất cả",
+      "emotion": "đứng vững tiền → mỏng về khả năng thay",
+      "conflict": "Có tiền nhưng thiếu xe phù hợp giờ",
+      "new_information": "Không giữ lương Bình, không rút quỹ sống; sửa chưa bảo đảm khỏe",
+      "visual_representation": "Xe nằm, Quân gọi số khác; khách cần gấp chọn hãng khác",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ khách mà không ép nhận tất cả"
+      },
+      "exit_state": {
+        "knowledge": "Không giữ lương Bình, không rút quỹ sống; sửa chưa bảo đảm khỏe"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-second",
+      "scene_id": "sc-t-second",
+      "source_unit_ids": [
+        "u137",
+        "u138",
+        "u139",
+        "u140",
+        "u141",
+        "u142",
+        "u143"
+      ],
+      "story_event": "Xem xe2 rồi hỏi chủ cũ, đề nghị lịch có dự phòng",
+      "goal": "Giữ sáng đúng chỗ",
+      "emotion": "hiểu lại → đề xuất khác",
+      "conflict": "Xe2 vẫn có công/vay và có thể cùng bận",
+      "new_information": "Đề nghị chưa là hợp đồng",
+      "visual_representation": "Bản đồ3điểm được đặt dưới lịch; chưa ký xe2",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ sáng đúng chỗ"
+      },
+      "exit_state": {
+        "knowledge": "Đề nghị chưa là hợp đồng"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-reserve",
+      "scene_id": "sc-t-reserve",
+      "source_unit_ids": [
+        "u145",
+        "u146",
+        "u147",
+        "u148",
+        "u149",
+        "u150",
+        "u151",
+        "u152",
+        "u153",
+        "u154"
+      ],
+      "story_event": "Hai khách từ chối, Trang thử2buổi, Dũng đòi rõ lịch/chi phí",
+      "goal": "Bán sáng có người chờ",
+      "emotion": "học thương lượng → cam kết giới hạn",
+      "conflict": "Giữ xe có chi phí cả khi không dùng",
+      "new_information": "Dũng có quyền từ chối ngoài phần chốt; hãng Quân chịu khách",
+      "visual_representation": "Hai lịch hãng/khách phải khớp, khoản giữ chỗ ghi cạnh",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Bán sáng có người chờ"
+      },
+      "exit_state": {
+        "knowledge": "Dũng có quyền từ chối ngoài phần chốt; hãng Quân chịu khách"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-work-new",
+      "scene_id": "sc-t-work-new",
+      "source_unit_ids": [
+        "u155",
+        "u156",
+        "u157",
+        "u158",
+        "u159",
+        "u160",
+        "u161",
+        "u162",
+        "u163"
+      ],
+      "story_event": "Chấp nhận chiều rỗng, thuê Thảo, đổi thứ tự xếp",
+      "goal": "Giảm thời gian mắc kho",
+      "emotion": "ít kiểm soát trực tiếp → tổ chức tốt hơn",
+      "conflict": "Không tạo cầu thị trường hay làm Bình lái mãi",
+      "new_information": "Thu thêm cước kèm trả hãng; Thảo có chi phí thật",
+      "visual_representation": "Thảo xác nhận người/giờ; lối lấy kiện mở ra",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giảm thời gian mắc kho"
+      },
+      "exit_state": {
+        "knowledge": "Thu thêm cước kèm trả hãng; Thảo có chi phí thật"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-river",
+      "scene_id": "sc-t-river",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "story_event": "Đi bộ với Lan, vẫn nhận vài cuộc gọi",
+      "goal": "Có đời sống trong lịch",
+      "emotion": "giữ một phần đời",
+      "conflict": "Chưa tự do hoàn toàn",
+      "new_information": "Không montage bỏ điện thoại vĩnh viễn",
+      "visual_representation": "Tay đặt máy lại túi sau tin sẽ gọi lại",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Có đời sống trong lịch"
+      },
+      "exit_state": {
+        "knowledge": "Không montage bỏ điện thoại vĩnh viễn"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-books",
+      "scene_id": "sc-t-books",
+      "source_unit_ids": [
+        "u172",
+        "u173",
+        "u174",
+        "u175",
+        "u176",
+        "u177",
+        "u178"
+      ],
+      "story_event": "Khép cash192,6/phải thu86/nợ60;draw252, chưa hoàn480vốn",
+      "goal": "Hiểu hai năm đổi lại gì",
+      "emotion": "tự hào có điều kiện → nhìn chi phí",
+      "conflict": "Công sức/hao mòn chưa đủ để tính lãi",
+      "new_information": "Quỹ cá nhân giảm36; lương cũ18,draw2023 12/tháng; xe không lấy giá mua cộng kết quả",
+      "visual_representation": "Các tờ tiền cá nhân/công ty/tài sản riêng, không một total profit",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Hiểu hai năm đổi lại gì"
+      },
+      "exit_state": {
+        "knowledge": "Quỹ cá nhân giảm36; lương cũ18,draw2023 12/tháng; xe không lấy giá mua cộng kết quả"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-option",
+      "scene_id": "sc-t-option",
+      "source_unit_ids": [
+        "u179",
+        "u180"
+      ],
+      "story_event": "Hỏi xe/khách, giữ phương án chưa ký",
+      "goal": "Muốn mở tuyến",
+      "emotion": "có thể tiến → chưa vội",
+      "conflict": "Chưa đủ việc đặt chắc",
+      "new_information": "Không đóng tham vọng cũng không thắng mở rộng",
+      "visual_representation": "Trang đề nghị giữ trong tập, bút nằm xuống",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Muốn mở tuyến"
+      },
+      "exit_state": {
+        "knowledge": "Không đóng tham vọng cũng không thắng mở rộng"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-coda",
+      "scene_id": "sc-t-coda",
+      "source_unit_ids": [
+        "u181",
+        "u182",
+        "u183"
+      ],
+      "story_event": "Bình về bãi kiểm chốt rồi về nhà; Quân nhìn xe",
+      "goal": "Giữ xe sẵn cho ngày mai",
+      "emotion": "chấp nhận → dư âm",
+      "conflict": "Người gửi chiều nay đang chờ xe khác",
+      "new_information": "Thùng rỗng là giá giữ lời hẹn, không chiến thắng tuyệt đối",
+      "visual_representation": "Cửa thùng đóng, tiếng xe máy rời, kho mai chưa hiện thành hàng thật",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ xe sẵn cho ngày mai"
+      },
+      "exit_state": {
+        "knowledge": "Thùng rỗng là giá giữ lời hẹn, không chiến thắng tuyệt đối"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-open-1",
+      "scene_id": "sc-t-open",
+      "source_unit_ids": [
+        "u006",
+        "u007",
+        "u008"
+      ],
+      "story_event": "giữ đề nghị nhận hàng",
+      "goal": "Lấp chiều về",
+      "emotion": "tin đường thuận → không phục",
+      "conflict": "Mai xe có việc, kho chỉ hứa sắp xong",
+      "new_information": "Kho chỉ hứa sắp xong",
+      "visual_representation": "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Lấp chiều về"
+      },
+      "exit_state": {
+        "knowledge": "Điều phối cần giữ vị trí/thời gian tương lai"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-open-2",
+      "scene_id": "sc-t-open",
+      "source_unit_ids": [
+        "u009",
+        "u010"
+      ],
+      "story_event": "nghe giờ mai, vẫn phản đối",
+      "goal": "Lấp chiều về",
+      "emotion": "tin đường thuận → không phục",
+      "conflict": "Mai xe có việc, kho chỉ hứa sắp xong",
+      "new_information": "Mai xe có việc",
+      "visual_representation": "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Lấp chiều về"
+      },
+      "exit_state": {
+        "knowledge": "Điều phối cần giữ vị trí/thời gian tương lai"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-open-3",
+      "scene_id": "sc-t-open",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "story_event": "chủ rời phòng, xe đi",
+      "goal": "Lấp chiều về",
+      "emotion": "tin đường thuận → không phục",
+      "conflict": "Mai xe có việc, kho chỉ hứa sắp xong",
+      "new_information": "Ô về còn trống",
+      "visual_representation": "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Lấp chiều về"
+      },
+      "exit_state": {
+        "knowledge": "Điều phối cần giữ vị trí/thời gian tương lai"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-delay-1",
+      "scene_id": "sc-t-delay",
+      "source_unit_ids": [
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "story_event": "xe chờ khi hàng đã lên",
+      "goal": "Giữ chuyến sáng mai",
+      "emotion": "lo → quyết định có giá",
+      "conflict": "Xe bị giữ và Bình cần nghỉ",
+      "new_information": "Không thể dùng xe đó cho sáng",
+      "visual_representation": "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ chuyến sáng mai"
+      },
+      "exit_state": {
+        "knowledge": "Thuê hãng ngoài trả giá chuyến riêng, không bỏ trách nhiệm khách"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-delay-2",
+      "scene_id": "sc-t-delay",
+      "source_unit_ids": [
+        "u094",
+        "u095",
+        "u096"
+      ],
+      "story_event": "dừng ý định chạy gấp",
+      "goal": "Giữ chuyến sáng mai",
+      "emotion": "lo → quyết định có giá",
+      "conflict": "Xe bị giữ và Bình cần nghỉ",
+      "new_information": "Bình cần nghỉ, không nới vô hạn giờ làm",
+      "visual_representation": "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ chuyến sáng mai"
+      },
+      "exit_state": {
+        "knowledge": "Thuê hãng ngoài trả giá chuyến riêng, không bỏ trách nhiệm khách"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-delay-3",
+      "scene_id": "sc-t-delay",
+      "source_unit_ids": [
+        "u097",
+        "u098"
+      ],
+      "story_event": "gọi Dũng và báo khách",
+      "goal": "Giữ chuyến sáng mai",
+      "emotion": "lo → quyết định có giá",
+      "conflict": "Xe bị giữ và Bình cần nghỉ",
+      "new_information": "Giá chuyến riêng và trách nhiệm công ty",
+      "visual_representation": "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ chuyến sáng mai"
+      },
+      "exit_state": {
+        "knowledge": "Thuê hãng ngoài trả giá chuyến riêng, không bỏ trách nhiệm khách"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-end-1",
+      "scene_id": "sc-t-end",
+      "source_unit_ids": [
+        "u166",
+        "u167",
+        "u168"
+      ],
+      "story_event": "hỏi lại giờ đóng hàng",
+      "goal": "Giữ lời hẹn đã bán",
+      "emotion": "muốn thêm → chọn trách nhiệm",
+      "conflict": "Nhà xe dự phòng có việc khác, mất cơ hội cước",
+      "new_information": "Chưa có thời điểm chắc, backup bận",
+      "visual_representation": "Ô mai đã kín, ô về để trống có chủ đích, không nút win",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ lời hẹn đã bán"
+      },
+      "exit_state": {
+        "knowledge": "Không phủ nhận giá trị chuyến ghép; người gửi có thể rời"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-end-2",
+      "scene_id": "sc-t-end",
+      "source_unit_ids": [
+        "u169",
+        "u170"
+      ],
+      "story_event": "cho Bình về",
+      "goal": "Giữ lời hẹn đã bán",
+      "emotion": "muốn thêm → chọn trách nhiệm",
+      "conflict": "Nhà xe dự phòng có việc khác, mất cơ hội cước",
+      "new_information": "Giữ lời hẹn sáng bằng chiều rỗng",
+      "visual_representation": "Ô mai đã kín, ô về để trống có chủ đích, không nút win",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ lời hẹn đã bán"
+      },
+      "exit_state": {
+        "knowledge": "Không phủ nhận giá trị chuyến ghép; người gửi có thể rời"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-t-end-3",
+      "scene_id": "sc-t-end",
+      "source_unit_ids": [
+        "u171"
+      ],
+      "story_event": "báo từ chối người gửi",
+      "goal": "Giữ lời hẹn đã bán",
+      "emotion": "muốn thêm → chọn trách nhiệm",
+      "conflict": "Nhà xe dự phòng có việc khác, mất cơ hội cước",
+      "new_information": "Có thể mất lượt gọi tiếp",
+      "visual_representation": "Ô mai đã kín, ô về để trống có chủ đích, không nút win",
+      "required_facts": [],
+      "entry_state": {
+        "intent": "Giữ lời hẹn đã bán"
+      },
+      "exit_state": {
+        "knowledge": "Không phủ nhận giá trị chuyến ghép; người gửi có thể rời"
+      },
+      "dependencies": []
+    }
+  ]
+}

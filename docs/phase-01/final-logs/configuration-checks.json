@@ -1,0 +1,115 @@
+[
+  {
+    "id": "codex-startup",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "codex",
+      "app-server",
+      "--strict-config",
+      "--print-startup-config"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.238228+00:00",
+    "log": "docs/phase-01/final-logs/codex-startup.txt",
+    "sha256": "f14dfe59c289b9dcc56160abfe35f86bda200eafcb43114e9b5fdadf93f83998"
+  },
+  {
+    "id": "skill-cinematic-adaptation",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/cinematic-adaptation"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.695656+00:00",
+    "log": "docs/phase-01/final-logs/skill-cinematic-adaptation.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-cinematic-continuity",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/cinematic-continuity"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.771131+00:00",
+    "log": "docs/phase-01/final-logs/skill-cinematic-continuity.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-film-quality-review",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/film-quality-review"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.857307+00:00",
+    "log": "docs/phase-01/final-logs/skill-film-quality-review.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-narrative-lab-intake",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-lab-intake"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.916472+00:00",
+    "log": "docs/phase-01/final-logs/skill-narrative-lab-intake.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-script-to-papercraft-film",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.987970+00:00",
+    "log": "docs/phase-01/final-logs/skill-script-to-papercraft-film.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-storyboard-shot-design",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/storyboard-shot-design"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:22.069552+00:00",
+    "log": "docs/phase-01/final-logs/skill-storyboard-shot-design.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  },
+  {
+    "id": "skill-visual-storytelling",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+      "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/visual-storytelling"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:22.132397+00:00",
+    "log": "docs/phase-01/final-logs/skill-visual-storytelling.txt",
+    "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+  }
+]

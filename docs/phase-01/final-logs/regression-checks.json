@@ -1,0 +1,19 @@
+[
+  {
+    "id": "reference-node",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "node",
+      "--test",
+      "examples/cho-trong-tren-chuyen/source/tests/assets.test.mjs",
+      "examples/cho-trong-tren-chuyen/source/tests/feature.test.mjs",
+      "examples/cho-trong-tren-chuyen/source/tests/opening.test.mjs",
+      "examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.226602+00:00",
+    "log": "docs/phase-01/final-logs/reference-node.txt",
+    "sha256": "84dd40240c7fa3faaff00e52d1f92d3009c45bca4d95a5bbadb2937a0c767295"
+  }
+]

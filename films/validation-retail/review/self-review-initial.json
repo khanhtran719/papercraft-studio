@@ -1,0 +1,29 @@
+{
+  "reviewer": "coordinator",
+  "independent": false,
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "draft_path": "review/shot-design-initial.json",
+  "draft_sha256": "2747cb61b5d5f447e4ccd9f27dffd0d2b0b35397e083da7dab6c56dd8f088b0c",
+  "findings": [
+    {
+      "id": "PACING-01",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "RESOLVED",
+      "summary": "Initial hold budgets greatly exceeded provisional narration without stated purpose",
+      "locator": "review/shot-design-initial.json; timing-estimates.json",
+      "evidence": "preserved initial proposal, revised estimates",
+      "resolution": "Align estimates to source-unit count and intentional pause; actual pacing remains NOT_VERIFIED"
+    },
+    {
+      "id": "ACTION-02",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "RESOLVED",
+      "summary": "Initial handoff/decision was split into separate action IDs across adjacent cameras",
+      "locator": "review/shot-design-initial.json; performance-plan.json",
+      "resolution": "One sequence-absolute run spans relevant cuts; real animation not yet tested"
+    }
+  ],
+  "original_verdict": "HOLD for estimated pacing"
+}

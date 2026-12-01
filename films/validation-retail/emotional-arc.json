@@ -1,0 +1,381 @@
+{
+  "premise": "Tự hào mở rộng → vướng số tổng → học khách thật → nóng ruột khi số tồn sai → trả bằng giờ người → thấy tiền kẹt → chấp nhận lùi → phân quyền có giới hạn → đứng giữa hai nơi vẫn chưa có bảo đảm hoàn vốn.",
+  "arc": [
+    {
+      "sequence_id": "r-open",
+      "source_unit_ids": [
+        "u004",
+        "u005",
+        "u006",
+        "u007"
+      ],
+      "progression": [
+        "tự hào → thoáng băn khoăn"
+      ],
+      "visible_change": [
+        "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển",
+        "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển",
+        "Theo dép khách và chiếc túi, rồi cuộc gọi điều chuyển"
+      ]
+    },
+    {
+      "sequence_id": "r-sum",
+      "source_unit_ids": [
+        "u008",
+        "u009",
+        "u010"
+      ],
+      "progression": [
+        "hào hứng → nghi ngờ"
+      ],
+      "visible_change": [
+        "Hai người cùng phía màn hình; hóa đơn thuê đi vào cạnh báo cáo"
+      ]
+    },
+    {
+      "sequence_id": "r-history",
+      "source_unit_ids": [
+        "u011",
+        "u012",
+        "u013",
+        "u014",
+        "u015"
+      ],
+      "progression": [
+        "tự tin → chú ý lựa chọn khác"
+      ],
+      "visible_change": [
+        "Điện thoại hai nơi, tay trả gói lớn lên kệ"
+      ]
+    },
+    {
+      "sequence_id": "r-survey",
+      "source_unit_ids": [
+        "u017",
+        "u018",
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "progression": [
+        "khao khát → chưa chắc"
+      ],
+      "visible_change": [
+        "Đi bộ theo lối cong, đứng chờ sang đường; không bản đồ thắng lợi"
+      ]
+    },
+    {
+      "sequence_id": "r-capital",
+      "source_unit_ids": [
+        "u024",
+        "u025"
+      ],
+      "progression": [
+        "quyết tâm → cam kết"
+      ],
+      "visible_change": [
+        "Hóa đơn/đặt cọc/hàng chia ba lớp giấy; xác nhận trước gọi chủ nhà"
+      ]
+    },
+    {
+      "sequence_id": "r-team",
+      "source_unit_ids": [
+        "u026",
+        "u027",
+        "u028",
+        "u029"
+      ],
+      "progression": [
+        "tin mẫu → nghe nhưng chưa đổi"
+      ],
+      "visible_change": [
+        "Giỏ nhỏ xuất hiện sát quầy, bảng đặt vẫn giữ danh mục An"
+      ]
+    },
+    {
+      "sequence_id": "r-choice",
+      "source_unit_ids": [
+        "u031",
+        "u032"
+      ],
+      "progression": [
+        "hào hứng → học thực"
+      ],
+      "visible_change": [
+        "Khách cầm hai cỡ rồi trả lại cỡ lớn; Huyền dời giỏ"
+      ]
+    },
+    {
+      "sequence_id": "r-relationship",
+      "source_unit_ids": [
+        "u033",
+        "u034",
+        "u035"
+      ],
+      "progression": [
+        "muốn sắp lại → tôn trọng"
+      ],
+      "visible_change": [
+        "Giữ Thu và khách trong same two-shot, An đứng nghe ngoài trục"
+      ]
+    },
+    {
+      "sequence_id": "r-economics",
+      "source_unit_ids": [
+        "u036",
+        "u037",
+        "u038",
+        "u039",
+        "u040",
+        "u041"
+      ],
+      "progression": [
+        "muốn mừng → thận trọng"
+      ],
+      "visible_change": [
+        "Bảng nhỏ giữ nhãn ước tính; Thu giữ quyền giải thích"
+      ]
+    },
+    {
+      "sequence_id": "r-meal",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "progression": [
+        "cạnh tranh số → chia sẻ"
+      ],
+      "visible_change": [
+        "Hai ghế có người ngồi khác thời điểm, điện thoại hạ xuống"
+      ]
+    },
+    {
+      "sequence_id": "r-count",
+      "source_unit_ids": [
+        "u044",
+        "u045",
+        "u046",
+        "u047"
+      ],
+      "progression": [
+        "nóng ruột → tập trung kiểm"
+      ],
+      "visible_change": [
+        "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy",
+        "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy",
+        "Phiếu trên quầy, ảnh chưa đủ, hai gói cạnh nhau và An đứng quầy"
+      ]
+    },
+    {
+      "sequence_id": "r-cost-time",
+      "source_unit_ids": [
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "progression": [
+        "hiểu việc → nhận phần mình"
+      ],
+      "visible_change": [
+        "Khách/chuông/phiếu cùng frame, rồi lịch trả người có dấu"
+      ]
+    },
+    {
+      "sequence_id": "r-receiving",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054"
+      ],
+      "progression": [
+        "đỡ rối → chấp nhận mất khách"
+      ],
+      "visible_change": [
+        "Chờ người nhận thực, hàng lên kệ, khách mua ít rồi đi"
+      ]
+    },
+    {
+      "sequence_id": "r-bulk",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059"
+      ],
+      "progression": [
+        "tự tin hệ thống → thấy tiền kẹt"
+      ],
+      "visible_change": [
+        "Hóa đơn giá thấp đặt trước thùng chưa mở; điện thoại Phượng gọi"
+      ]
+    },
+    {
+      "sequence_id": "r-warehouse",
+      "source_unit_ids": [
+        "u060",
+        "u061",
+        "u062",
+        "u063",
+        "u064"
+      ],
+      "progression": [
+        "nôn nóng → chịu hậu quả"
+      ],
+      "visible_change": [
+        "Vinh đi vòng thùng, Thu chừa chỗ, lịch chi nằm ngang"
+      ]
+    },
+    {
+      "sequence_id": "r-finish-count",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "progression": [
+        "tranh đúng sai → cùng làm"
+      ],
+      "visible_change": [
+        "Hai người ngồi cùng thấp, bỏ thói chỉ đứng chỉ đạo"
+      ]
+    },
+    {
+      "sequence_id": "r-delay",
+      "source_unit_ids": [
+        "u067",
+        "u068",
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "progression": [
+        "ham mở → chấp nhận lùi"
+      ],
+      "visible_change": [
+        "Mặt bằng trống đẹp nhưng lối nhận hàng/ca thay chưa đủ"
+      ]
+    },
+    {
+      "sequence_id": "r-system",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077"
+      ],
+      "progression": [
+        "ôm việc → giới hạn"
+      ],
+      "visible_change": [
+        "Vạch khu chờ/đã kiểm; lịch Sơn có ngày bàn giao"
+      ]
+    },
+    {
+      "sequence_id": "r-loss-site",
+      "source_unit_ids": [
+        "u078",
+        "u079"
+      ],
+      "progression": [
+        "tiếc → sẵn hơn"
+      ],
+      "visible_change": [
+        "An giảm ga rồi đi tiếp; gọi người đứng quầy trước"
+      ]
+    },
+    {
+      "sequence_id": "r-fifth",
+      "source_unit_ids": [
+        "u081",
+        "u082",
+        "u083",
+        "u084",
+        "u085"
+      ],
+      "progression": [
+        "muốn giống → cho khác"
+      ],
+      "visible_change": [
+        "Đi thử với túi, dời kệ rồi giữ lối; Ngọc chịu phần gom hàng thử"
+      ]
+    },
+    {
+      "sequence_id": "r-autonomy",
+      "source_unit_ids": [
+        "u086",
+        "u087",
+        "u088"
+      ],
+      "progression": [
+        "lo mất kiểm soát → có khoảng đời riêng"
+      ],
+      "visible_change": [
+        "Điện thoại ít xác nhận, nhân viên phục vụ An như khách"
+      ]
+    },
+    {
+      "sequence_id": "r-retest",
+      "source_unit_ids": [
+        "u089",
+        "u090",
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "progression": [
+        "muốn tin số đẹp → chịu uncertainty"
+      ],
+      "visible_change": [
+        "Cả hai đầu khoảng trên cùng tờ; An không che đầu bất lợi"
+      ]
+    },
+    {
+      "sequence_id": "r-rights",
+      "source_unit_ids": [
+        "u095",
+        "u096",
+        "u097"
+      ],
+      "progression": [
+        "muốn chỉnh → chấp nhận"
+      ],
+      "visible_change": [
+        "Hai đề xuất cạnh nhau không ép thành một"
+      ]
+    },
+    {
+      "sequence_id": "r-cash-end",
+      "source_unit_ids": [
+        "u098",
+        "u099",
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "progression": [
+        "nhìn lại → nhận trách nhiệm còn tiếp"
+      ],
+      "visible_change": [
+        "Tách tờ cá nhân khỏi quỹ công ty; lịch nhà cung cấp giữ lại"
+      ]
+    },
+    {
+      "sequence_id": "r-end",
+      "source_unit_ids": [
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "progression": [
+        "buông kiểm soát → dư âm mở"
+      ],
+      "visible_change": [
+        "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An",
+        "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An",
+        "Tay định đưa lên rồi hạ; máy tính tiền sau lưng An"
+      ]
+    }
+  ]
+}

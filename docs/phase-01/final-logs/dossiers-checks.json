@@ -1,0 +1,62 @@
+[
+  {
+    "id": "validation-retail-check",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "scripts/studio.py",
+      "check",
+      "films/validation-retail"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.395914+00:00",
+    "log": "docs/phase-01/final-logs/validation-retail-check.txt",
+    "sha256": "dd9156e10306751e0cb6304d95de16d5ea8b596af5d9874ef6b94ff4f4335aa9"
+  },
+  {
+    "id": "validation-retail-resume",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "scripts/studio.py",
+      "resume",
+      "films/validation-retail"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.609892+00:00",
+    "log": "docs/phase-01/final-logs/validation-retail-resume.txt",
+    "sha256": "5ddc48eb9fa48a01bf53f1522c2220cd775631226f043f0703c59f864702e02a"
+  },
+  {
+    "id": "validation-transport-check",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "scripts/studio.py",
+      "check",
+      "films/validation-transport"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.758278+00:00",
+    "log": "docs/phase-01/final-logs/validation-transport-check.txt",
+    "sha256": "dd9156e10306751e0cb6304d95de16d5ea8b596af5d9874ef6b94ff4f4335aa9"
+  },
+  {
+    "id": "validation-transport-resume",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "scripts/studio.py",
+      "resume",
+      "films/validation-transport"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "started_utc": "2026-12-01T08:39:21.857262+00:00",
+    "log": "docs/phase-01/final-logs/validation-transport-resume.txt",
+    "sha256": "5ddc48eb9fa48a01bf53f1522c2220cd775631226f043f0703c59f864702e02a"
+  }
+]

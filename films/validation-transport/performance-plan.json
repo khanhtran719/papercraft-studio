@@ -1,0 +1,285 @@
+{
+  "actions": [
+    {
+      "id": "t-open-s01-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-open-s01"
+      ]
+    },
+    {
+      "id": "t-open-s02-act",
+      "actor_id": "quan",
+      "prop_id": "phone",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-open-s02"
+      ]
+    },
+    {
+      "id": "t-open-s03-act",
+      "actor_id": "boss",
+      "prop_id": "phone",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-open-s03"
+      ]
+    },
+    {
+      "id": "t-open-s04-act",
+      "actor_id": "boss",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-open-s04"
+      ]
+    },
+    {
+      "id": "t-open-s05-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-open-s05"
+      ]
+    },
+    {
+      "id": "t-delay-s01-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-delay-s01"
+      ]
+    },
+    {
+      "id": "t-delay-s02-act",
+      "actor_id": "quan",
+      "prop_id": "phone",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-delay-s02"
+      ]
+    },
+    {
+      "id": "t-delay-s05-act",
+      "actor_id": "quan",
+      "prop_id": "calendar",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-delay-s05"
+      ]
+    },
+    {
+      "id": "t-delay-s06-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-delay-s06"
+      ]
+    },
+    {
+      "id": "t-end-s01-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-end-s01"
+      ]
+    },
+    {
+      "id": "t-end-s02-act",
+      "actor_id": "quan",
+      "prop_id": "calendar",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-end-s02"
+      ]
+    },
+    {
+      "id": "t-end-s05-act",
+      "actor_id": "quan",
+      "prop_id": "phone",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-end-s05"
+      ]
+    },
+    {
+      "id": "t-coda-s01-act",
+      "actor_id": "binh",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-coda-s01"
+      ]
+    },
+    {
+      "id": "t-coda-s02-act",
+      "actor_id": "binh",
+      "prop_id": "keys",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-coda-s02"
+      ]
+    },
+    {
+      "id": "t-coda-s03-act",
+      "actor_id": "quan",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn mục tiêu",
+        "chuẩn bị tay/thân",
+        "hành động và tiếp xúc",
+        "nhận thông tin",
+        "settle"
+      ],
+      "shot_ids": [
+        "t-coda-s03"
+      ]
+    },
+    {
+      "id": "t-stop-rush",
+      "actor_id": "quan",
+      "prop_id": "calendar",
+      "clock": "sequence-absolute",
+      "phases": [
+        "đối chiếu giờ",
+        "ngón tay dừng",
+        "giữ pause xuyên cut",
+        "chuyển gaze sang phone",
+        "chọn số Dũng"
+      ],
+      "shot_ids": [
+        "t-delay-s03",
+        "t-delay-s04"
+      ]
+    },
+    {
+      "id": "t-leave-empty",
+      "actor_id": "quan",
+      "prop_id": "calendar",
+      "clock": "sequence-absolute",
+      "phases": [
+        "nhìn ô chiều",
+        "nói về",
+        "hạ bút không điền",
+        "giữ qua cut",
+        "nhìn ô sáng"
+      ],
+      "shot_ids": [
+        "t-end-s03",
+        "t-end-s04"
+      ]
+    }
+  ],
+  "key_poses": "intent, anticipation, contact/action, reaction, settle; inspect in real pilot",
+  "verification": "NOT_RUN actual motion",
+  "rules": [
+    "camera cut does not reset run",
+    "single prop custodian, legal ownership in ledger",
+    "secondary motion below meaningful action"
+  ]
+}

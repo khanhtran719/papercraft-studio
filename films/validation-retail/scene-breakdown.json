@@ -1,0 +1,367 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "1. Người khách đã có từ trước"
+    },
+    {
+      "id": "ch2",
+      "title": "2. Bản đồ có người đi qua"
+    },
+    {
+      "id": "ch3",
+      "title": "3. Hai tiếng máy tính tiền"
+    },
+    {
+      "id": "ch4",
+      "title": "4. Mười hai gói không nằm trên kệ"
+    },
+    {
+      "id": "ch5",
+      "title": "5. Cả thùng rẻ hơn"
+    },
+    {
+      "id": "ch6",
+      "title": "6. Điểm thứ năm chưa mở"
+    },
+    {
+      "id": "ch7",
+      "title": "7. Một cửa hàng không cần giống hệt"
+    },
+    {
+      "id": "ch8",
+      "title": "8. Người được quyền chọn món hàng"
+    }
+  ],
+  "sequences": [
+    {
+      "id": "r-open",
+      "chapter_id": "ch1",
+      "purpose": "Khách quen tới điểm mới",
+      "detail": "shot",
+      "initial_state": {
+        "an.location": "shop4",
+        "an.emotion": "tự hào",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "shelf",
+        "phone.owner": "an"
+      }
+    },
+    {
+      "id": "r-sum",
+      "chapter_id": "ch1",
+      "purpose": "Đặt cả cụm lên bàn",
+      "detail": "beat"
+    },
+    {
+      "id": "r-history",
+      "chapter_id": "ch1",
+      "purpose": "Kinh nghiệm gặp giới hạn",
+      "detail": "beat"
+    },
+    {
+      "id": "r-survey",
+      "chapter_id": "ch2",
+      "purpose": "Khảo sát lối đi thực",
+      "detail": "beat"
+    },
+    {
+      "id": "r-capital",
+      "chapter_id": "ch2",
+      "purpose": "Tách vốn và quỹ vận hành",
+      "detail": "beat"
+    },
+    {
+      "id": "r-team",
+      "chapter_id": "ch2",
+      "purpose": "Quyền nhỏ chưa đủ",
+      "detail": "beat"
+    },
+    {
+      "id": "r-choice",
+      "chapter_id": "ch3",
+      "purpose": "Khách thử thật",
+      "detail": "beat"
+    },
+    {
+      "id": "r-relationship",
+      "chapter_id": "ch3",
+      "purpose": "Khách chọn người quen",
+      "detail": "beat"
+    },
+    {
+      "id": "r-economics",
+      "chapter_id": "ch3",
+      "purpose": "Đóng góp chưa chắc",
+      "detail": "beat"
+    },
+    {
+      "id": "r-meal",
+      "chapter_id": "ch3",
+      "purpose": "Những người quen chung",
+      "detail": "beat"
+    },
+    {
+      "id": "r-count",
+      "chapter_id": "ch4",
+      "purpose": "Tìm nguồn chênh lệch",
+      "detail": "shot",
+      "initial_state": {
+        "an.location": "ngoài cửa",
+        "an.emotion": "nóng ruột",
+        "huyen.location": "quầy",
+        "receipt.owner": "huyen",
+        "pack-small.owner": "shop4",
+        "pack-large.owner": "shop4",
+        "phone.owner": "an",
+        "world.inventory": "chưa kiểm chênh lệch"
+      }
+    },
+    {
+      "id": "r-cost-time",
+      "chapter_id": "ch4",
+      "purpose": "Giờ kiểm phải có người",
+      "detail": "beat"
+    },
+    {
+      "id": "r-receiving",
+      "chapter_id": "ch4",
+      "purpose": "Hàng có thực chưa đủ",
+      "detail": "beat"
+    },
+    {
+      "id": "r-bulk",
+      "chapter_id": "ch5",
+      "purpose": "Giá rẻ tới hạn tiền",
+      "detail": "beat"
+    },
+    {
+      "id": "r-warehouse",
+      "chapter_id": "ch5",
+      "purpose": "Kho đầy làm khó nghề",
+      "detail": "beat"
+    },
+    {
+      "id": "r-finish-count",
+      "chapter_id": "ch5",
+      "purpose": "Cùng khép số",
+      "detail": "beat"
+    },
+    {
+      "id": "r-delay",
+      "chapter_id": "ch6",
+      "purpose": "Chìa khóa chưa có người nhận",
+      "detail": "beat"
+    },
+    {
+      "id": "r-system",
+      "chapter_id": "ch6",
+      "purpose": "Dành chỗ cho thời gian người khác",
+      "detail": "beat"
+    },
+    {
+      "id": "r-loss-site",
+      "chapter_id": "ch6",
+      "purpose": "Trả giá cho chờ đợi",
+      "detail": "beat"
+    },
+    {
+      "id": "r-fifth",
+      "chapter_id": "ch7",
+      "purpose": "Bớt một kệ",
+      "detail": "beat"
+    },
+    {
+      "id": "r-autonomy",
+      "chapter_id": "ch7",
+      "purpose": "Được tự chọn",
+      "detail": "beat"
+    },
+    {
+      "id": "r-retest",
+      "chapter_id": "ch7",
+      "purpose": "Giữ một khoảng ước tính",
+      "detail": "beat"
+    },
+    {
+      "id": "r-rights",
+      "chapter_id": "ch8",
+      "purpose": "Quyền chọn trong phạm vi",
+      "detail": "beat"
+    },
+    {
+      "id": "r-cash-end",
+      "chapter_id": "ch8",
+      "purpose": "Tiền mỗi loại một chỗ",
+      "detail": "beat"
+    },
+    {
+      "id": "r-end",
+      "chapter_id": "ch8",
+      "purpose": "Người khác được trả lời",
+      "detail": "shot",
+      "initial_state": {
+        "an.location": "hàng chờ",
+        "an.emotion": "muốn trả lời",
+        "customer.location": "quầy",
+        "bag.owner": "shop4",
+        "detergent.owner": "an",
+        "world.store_count": 5
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "sc-r-open",
+      "sequence_id": "r-open",
+      "location_id": "shop4",
+      "story_time": "2022, điểm4 mở ba tuần"
+    },
+    {
+      "id": "sc-r-sum",
+      "sequence_id": "r-sum",
+      "location_id": "meeting",
+      "story_time": "tối thứ Hai sau opening"
+    },
+    {
+      "id": "sc-r-history",
+      "sequence_id": "r-history",
+      "location_id": "shop4",
+      "story_time": "hồi tưởng sáu năm và hiện tại"
+    },
+    {
+      "id": "sc-r-survey",
+      "sequence_id": "r-survey",
+      "location_id": "street",
+      "story_time": "nửa năm trước opening"
+    },
+    {
+      "id": "sc-r-capital",
+      "sequence_id": "r-capital",
+      "location_id": "meeting",
+      "story_time": "2022 trước ký thuê"
+    },
+    {
+      "id": "sc-r-team",
+      "sequence_id": "r-team",
+      "location_id": "shop4",
+      "story_time": "chuẩn bị khai trương"
+    },
+    {
+      "id": "sc-r-choice",
+      "sequence_id": "r-choice",
+      "location_id": "shop4",
+      "story_time": "tháng đầu"
+    },
+    {
+      "id": "sc-r-relationship",
+      "sequence_id": "r-relationship",
+      "location_id": "shop-old",
+      "story_time": "tháng đầu"
+    },
+    {
+      "id": "sc-r-economics",
+      "sequence_id": "r-economics",
+      "location_id": "meeting",
+      "story_time": "cuối tháng"
+    },
+    {
+      "id": "sc-r-meal",
+      "sequence_id": "r-meal",
+      "location_id": "street",
+      "story_time": "sau họp tháng đầu"
+    },
+    {
+      "id": "sc-r-count",
+      "sequence_id": "r-count",
+      "location_id": "shop4",
+      "story_time": "tối đầu 2023"
+    },
+    {
+      "id": "sc-r-cost-time",
+      "sequence_id": "r-cost-time",
+      "location_id": "shop4",
+      "story_time": "cuối buổi và vài buổi sau"
+    },
+    {
+      "id": "sc-r-receiving",
+      "sequence_id": "r-receiving",
+      "location_id": "hub",
+      "story_time": "những tuần sau"
+    },
+    {
+      "id": "sc-r-bulk",
+      "sequence_id": "r-bulk",
+      "location_id": "meeting",
+      "story_time": "đợt mua chung"
+    },
+    {
+      "id": "sc-r-warehouse",
+      "sequence_id": "r-warehouse",
+      "location_id": "hub",
+      "story_time": "những tuần bán chậm"
+    },
+    {
+      "id": "sc-r-finish-count",
+      "sequence_id": "r-finish-count",
+      "location_id": "shop4",
+      "story_time": "tối dọn kho"
+    },
+    {
+      "id": "sc-r-delay",
+      "sequence_id": "r-delay",
+      "location_id": "prospect",
+      "story_time": "2023"
+    },
+    {
+      "id": "sc-r-system",
+      "sequence_id": "r-system",
+      "location_id": "hub",
+      "story_time": "2023"
+    },
+    {
+      "id": "sc-r-loss-site",
+      "sequence_id": "r-loss-site",
+      "location_id": "street",
+      "story_time": "2023 sang đầu2024"
+    },
+    {
+      "id": "sc-r-fifth",
+      "sequence_id": "r-fifth",
+      "location_id": "shop5",
+      "story_time": "2024 trước và sau mở"
+    },
+    {
+      "id": "sc-r-autonomy",
+      "sequence_id": "r-autonomy",
+      "location_id": "shop-old",
+      "story_time": "điểm5 hoạt động"
+    },
+    {
+      "id": "sc-r-retest",
+      "sequence_id": "r-retest",
+      "location_id": "meeting",
+      "story_time": "cuối12/2024"
+    },
+    {
+      "id": "sc-r-rights",
+      "sequence_id": "r-rights",
+      "location_id": "meeting",
+      "story_time": "họp cuối2024"
+    },
+    {
+      "id": "sc-r-cash-end",
+      "sequence_id": "r-cash-end",
+      "location_id": "meeting",
+      "story_time": "cuối2024"
+    },
+    {
+      "id": "sc-r-end",
+      "sequence_id": "r-end",
+      "location_id": "shop4",
+      "story_time": "đường về sau họp"
+    }
+  ],
+  "limitation": "Montage/historical sequences remain beat-level; need split time/place scenes before full storyboard freeze."
+}

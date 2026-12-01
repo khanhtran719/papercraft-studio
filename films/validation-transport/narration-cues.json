@@ -1,0 +1,1716 @@
+{
+  "playback": "source order exactly once",
+  "cues": [
+    {
+      "id": "cue-u005",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "text": "Chiều thứ sáu, một chiếc xe tải chạy qua trước cửa phòng điều phối. Thùng xe trống. Bạn biết nó trống vì chính bạn vừa bảo tài xế quay về.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u006",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "text": "Cách đó chưa đầy hai mươi cây số có một lô hàng cần chở theo đúng hướng ấy. Người gửi đã đồng ý giá. Chỉ cần đợi thêm một lúc, chuyến về có thể mang tiền về cho công ty.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u007",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "text": "Ông chủ vẫn nói không.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u008",
+      "source_unit_ids": [
+        "u008"
+      ],
+      "text": "Bạn đưa điện thoại ra, chỉ vào tin nhắn. Kho bảo hàng sắp xong. Đường về cũng tiện. Không cần đi vòng nhiều.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u009",
+      "source_unit_ids": [
+        "u009"
+      ],
+      "text": "“Mai xe này có việc rồi.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u010",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "text": "“Nhưng hàng có mấy kiện.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u011",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "text": "Ông nhìn giờ, bảo bạn chốt xe khác nếu thật sự muốn nhận. Rồi ông sang phòng kế toán. Chiếc xe đi qua, để lại một khoảng trắng trong bảng điều xe mà bạn vừa mất gần cả buổi để lấp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u012",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "text": "Bạn tên Quân. Năm ấy, bạn đã làm điều phối được vài năm. Bạn biết tài xế nào thuộc đường vào khu xưởng, xe nào có cửa thùng phù hợp, kho nào gọi điện thì nói cứ đến nhưng phải hỏi lại người trực tiếp nhận hàng. Một ngày của bạn bắt đầu bằng việc kiểm xem những lời hẹn từ tối qua còn đúng không.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u013",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Bạn không chỉ chuyển số điện thoại từ người này sang người khác. Có lần hai khách cùng cần xe vào một giờ, bạn đổi thứ tự lấy hàng, tìm được chỗ bốc sớm hơn và giữ được cả hai chuyến. Có lần người nhận đổi địa chỉ, bạn phát hiện con đường mới không hợp loại xe đã đặt trước khi xe rời bãi. Những việc ấy ít ai nhìn thấy. Khi mọi chuyện trôi chảy, người ta tưởng việc chở hàng chỉ gồm lên xe rồi đi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u014",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "text": "Làm lâu, bạn nhận ra một khoảng trống khác. Các cơ sở nhỏ thường không có đủ hàng để thuê riêng cả xe. Họ gọi vài nơi, nhắn vài nhóm, đợi một người vừa đi ngang. Hôm nào may thì hàng đi ngay. Hôm nào không, một đơn nhỏ nằm lại dù khách bên kia đã sẵn sàng nhận.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u015",
+      "source_unit_ids": [
+        "u015"
+      ],
+      "text": "Bạn nghĩ mình có thể làm tốt phần ấy.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u016",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "text": "Không phải mở một hãng xe thật lớn. Trước hết, chỉ cần một tuyến đều, có giờ lấy, có người trả lời và có ai đó chịu trách nhiệm đến lúc giao xong. Nếu tìm được hàng cả hai chiều, bạn có thể chia phần tiết kiệm cho người gửi mà vẫn trả công lái xe đàng hoàng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u017",
+      "source_unit_ids": [
+        "u017"
+      ],
+      "text": "Bạn bắt đầu để ý những xưởng nằm ngoài danh sách khách của công ty. Đi qua một cửa hàng bao bì, bạn nhìn những thùng hàng bó sẵn trước cửa. Về quê thăm mẹ, bạn hỏi người quen ở cơ sở cơ khí xem họ gửi linh kiện đi bằng cách nào. Có người chở xe máy. Có người gom đến cuối tuần. Có người đã có nhà xe quen và không muốn đổi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u018",
+      "source_unit_ids": [
+        "u018"
+      ],
+      "text": "Tám năm trong nghề cho bạn một danh bạ những người có thể hỏi đường, hỏi loại xe, hỏi một điều chưa hiểu. Nó không cho bạn quyền mang hợp đồng của công ty cũ sang tên mình.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u019",
+      "source_unit_ids": [
+        "u019"
+      ],
+      "text": "Cuối năm 2021, bạn nói với vợ về việc nghỉ làm.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u020",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "text": "Lan hỏi bạn định mua xe gì. Bạn trải một tờ giấy, vẽ ba điểm: Hải Dương, Bắc Ninh, Hải Phòng. Những mũi tên nối các điểm thành vòng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u021",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "text": "Cô nhìn một lúc rồi hỏi:",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u022",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "text": "“Những người ở đầu mũi tên đã đồng ý chưa?”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u023",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "text": "Bạn gấp tờ giấy lại. Sáng hôm sau, thay vì đến chỗ bán xe, bạn đi gặp người có hàng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u025",
+      "source_unit_ids": [
+        "u025"
+      ],
+      "text": "Người đầu tiên nói có là chị Trang, phụ trách đặt xe cho một cơ sở làm bao bì.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u026",
+      "source_unit_ids": [
+        "u026"
+      ],
+      "text": "“Em có xe thì cứ báo chị. Tuần nào cũng phải gửi.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u027",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "text": "Câu ấy nghe rất gần với một khách hàng. Nhưng khi bạn hỏi ngày, Trang mở lịch sản xuất. Có tuần hàng ra vào thứ ba, có tuần phải chờ khách duyệt. Nếu xưởng làm xong sớm, chị muốn đi ngay. Nếu khách bên kia chưa cần, hàng lại nằm ở đây.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u028",
+      "source_unit_ids": [
+        "u028"
+      ],
+      "text": "Bạn hỏi có thể gom thành hai buổi cố định không.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u029",
+      "source_unit_ids": [
+        "u029"
+      ],
+      "text": "“Chị gom được. Bên nhận có chịu không thì em hỏi giúp chị.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u030",
+      "source_unit_ids": [
+        "u030"
+      ],
+      "text": "Bạn đến kho nhận. Người phụ trách chỉ một dãy hàng đang chờ dỡ, bảo đừng đến lúc xe nguyên liệu cùng vào. Anh không có lý do để ưu tiên một xe ghép nhỏ chỉ vì bạn đã vẽ được đường đi đẹp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u031",
+      "source_unit_ids": [
+        "u031"
+      ],
+      "text": "Trong những tuần tiếp theo, bạn mang về nhiều câu trả lời kiểu đó. Người có hàng muốn giao sớm. Người nhận muốn giao muộn. Có lô nhẹ nhưng những thùng rỗng chiếm gần hết chỗ. Có kiện không được đặt gì lên trên. Có nơi xe vào được nhưng không quay đầu được nếu các xe máy vẫn đỗ dọc lối đi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u032",
+      "source_unit_ids": [
+        "u032"
+      ],
+      "text": "Bạn đứng cạnh cửa thùng một chiếc xe của hãng quen, tự đo thử chiều cao kiện. Người gửi nói hàng chỉ hơn một tấn. Đến lúc xếp, mới thấy phần không gian còn lại bị chia thành những khoảng chẳng vừa thứ gì.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u033",
+      "source_unit_ids": [
+        "u033"
+      ],
+      "text": "Bạn gạch cách báo giá chỉ theo cân nặng khỏi bản nháp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u034",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "text": "Để thử đường, bạn chưa mua xe. Bạn đề nghị ba cơ sở tự ký chuyến thử với một hãng vận tải đang hoạt động, còn mình theo việc ghép lịch và nhận phản hồi. Bạn trả phần chi phí khảo sát của mình. Mọi người biết bạn đang tìm cách tổ chức dịch vụ mới, chưa có xe đứng tên công ty riêng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u035",
+      "source_unit_ids": [
+        "u035"
+      ],
+      "text": "Chuyến đầu thuận lợi. Hàng bao bì đi Bắc Ninh, một lô linh kiện đóng kiện đi về Hải Dương. Hai nơi đều chuẩn bị sẵn. Bạn ngồi ghế phụ, đi hết vòng rồi về nhà khi trời vẫn còn sáng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u036",
+      "source_unit_ids": [
+        "u036"
+      ],
+      "text": "Chuyến thứ hai bị hỏng từ tối hôm trước. Người gửi chiều về báo sản xuất chưa xong. Hãng xe vẫn nhận chở chiều đi theo giá đã thỏa thuận, nhưng không còn phần cước chiều về mà bạn tính sẽ bù vào. Khách không phải chịu trách nhiệm cho một lô hàng chưa tồn tại.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u037",
+      "source_unit_ids": [
+        "u037"
+      ],
+      "text": "Chuyến thứ ba ghép được, nhưng một khách xin lần sau đi xe riêng. Anh trả thêm để khỏi phụ thuộc giờ của người khác. Bạn đã nghĩ giá rẻ sẽ là lý do đủ mạnh. Với anh, điều đáng trả tiền lại là không phải đợi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u038",
+      "source_unit_ids": [
+        "u038"
+      ],
+      "text": "Sau ba chuyến, bạn chưa có bằng chứng rằng tuyến này chắc chắn sống được. Bạn có hai đầu mối sẵn sàng thử tiếp, một người từ chối, và danh sách những điều phải hỏi trước khi nói “em nhận”.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u039",
+      "source_unit_ids": [
+        "u039"
+      ],
+      "text": "Bạn quay lại gặp Trang. Lần này, hai người không chỉ nói tuần nào cũng có hàng. Bạn xin lịch dự kiến, hỏi loại kiện thường gặp, giờ hàng có thể bàn giao và ai gọi được khi cửa kho đóng. Với đầu mối chiều về, bạn đề nghị xác nhận trước hôm xe chạy. Không xác nhận thì tính phương án về trống ngay từ đầu.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u040",
+      "source_unit_ids": [
+        "u040"
+      ],
+      "text": "Bạn biết số hàng ấy chưa đủ nuôi cả một công ty. Bạn cũng biết nếu vẫn chỉ tìm xe hộ, bạn chưa thể tự quyết những giờ xuất phát mình muốn giữ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u041",
+      "source_unit_ids": [
+        "u041"
+      ],
+      "text": "Đầu tháng mười hai, bạn gửi đơn nghỉ việc. Bạn bàn giao hết các chuyến đang xử lý rồi mới bắt đầu nhận việc riêng. Ngày cuối, ông chủ hỏi bạn đã mua xe chưa.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u042",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "text": "“Em đang xem.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u043",
+      "source_unit_ids": [
+        "u043"
+      ],
+      "text": "“Xem cả những ngày nó không chạy.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u044",
+      "source_unit_ids": [
+        "u044"
+      ],
+      "text": "Bạn ghi nhớ lời ấy, nhưng lúc này, điều bạn muốn nhìn nhất vẫn là chiếc xe đầu tiên mang tên công ty mình.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u046",
+      "source_unit_ids": [
+        "u046"
+      ],
+      "text": "Bạn chọn một chiếc xe tải thùng kín đã qua sử dụng, tải hàng cho phép gần năm tấn. Bên hông thùng có một vết xước dài. Người bán nói có thể sơn lại. Bình, người lái xe bạn định mời về làm, bảo để sau.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u047",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "text": "Anh đi cùng một thợ quen, kiểm xe, xem hồ sơ và hỏi lịch sửa chữa. Bạn đứng cạnh, lần đầu thấy những chi tiết lâu nay chỉ xuất hiện trong cuộc gọi của tài xế: một chỗ rò nhỏ, tiếng máy khác khi nóng lên, phần cửa thùng đóng phải đẩy thêm một nhịp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u048",
+      "source_unit_ids": [
+        "u048"
+      ],
+      "text": "Không ai hứa chiếc xe sẽ không hỏng. Người thợ chỉ nói những gì kiểm được hôm ấy và những khoản nên chuẩn bị.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u049",
+      "source_unit_ids": [
+        "u049"
+      ],
+      "text": "Giá mua trong cuộc làm ăn này là sáu trăm triệu.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u050",
+      "source_unit_ids": [
+        "u050"
+      ],
+      "text": "Bạn có sáu trăm bốn mươi triệu tích lũy sau nhiều năm. Bạn không đem hết vào công ty. Một trăm sáu mươi triệu để riêng cho đời sống; bốn trăm tám mươi triệu trở thành vốn góp. Công ty vay thêm ba trăm triệu để mua xe và có tiền vận hành.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u051",
+      "source_unit_ids": [
+        "u051"
+      ],
+      "text": "Sau tiền xe, những khoản chuẩn bị ban đầu và tiền đặt cọc chỗ đỗ, quỹ công ty còn một trăm bốn mươi triệu. Số ấy không nằm chờ làm chiếc xe thứ hai. Nó sẽ mua dầu, trả người, trả các khoản đến hạn trong khi khách chưa thanh toán.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u052",
+      "source_unit_ids": [
+        "u052"
+      ],
+      "text": "Lan không nghỉ việc để phụ bạn. Cô nhận thêm nhiệm vụ ở trường, còn bạn tự thu xếp việc nhà vào những hôm về sớm. Hai người thống nhất khoản sống hằng tháng trước khi bạn ký hợp đồng vay.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u053",
+      "source_unit_ids": [
+        "u053"
+      ],
+      "text": "Tháng giêng năm 2022, bạn đi qua một loạt việc không có trong bức hình chiếc xe đẹp trên tin rao. Thành lập công ty, chuẩn bị giấy phép kinh doanh vận tải, giấy tờ xe, phù hiệu, thiết bị giám sát hành trình và hồ sơ người lái. Bạn có nền tảng chuyên môn vận tải, nhưng vẫn phải rà lại điều kiện áp dụng, nhờ người làm kế toán tổ chức hóa đơn, chứng từ và lịch nghĩa vụ của công ty.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u054",
+      "source_unit_ids": [
+        "u054"
+      ],
+      "text": "Có xe đứng tên mình không có nghĩa sáng hôm sau cứ thế chở hàng có thu tiền. Bạn để công ty bắt đầu nhận chuyến khi phần chuẩn bị cần thiết đã hoàn tất.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u055",
+      "source_unit_ids": [
+        "u055"
+      ],
+      "text": "Bình nhận công việc vì tuyến ngắn, có thể về nhà khá đều. Anh muốn biết cách trả công và những hôm xe nằm thì tính thế nào. Bạn thỏa thuận khoản công ổn định cùng phần theo việc, ghi rõ trong hợp đồng. Bạn không muốn anh phải kiếm đủ chuyến mới có tiền sống. Đổi lại, công ty có chi phí ngay cả ngày bảng điều xe còn trống.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u056",
+      "source_unit_ids": [
+        "u056"
+      ],
+      "text": "Những tuần đầu, bạn theo Bình đi giao.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u057",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "text": "Ở một kho, người gác cổng chỉ vào số điện thoại trên giấy. Người ấy là nhân viên mua hàng, không phải người có quyền xác nhận đã nhận đủ. Bạn gọi lại, chờ người phụ trách xuống kiểm rồi mới rời đi. Một tờ giấy thiếu chữ ký có thể khiến chuyến hàng đã xong ngoài đường vẫn chưa xong ở bàn kế toán.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u058",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "text": "Bạn tập chụp tình trạng kiện trước khi lên xe, ghi chỗ bao bì đã xước và hỏi người nhận có thiết bị dỡ phù hợp không. Bạn cũng học bỏ bớt những câu hỏi không cần thiết. Người giữ kho không thể mỗi ngày trả lời một cuộc phỏng vấn dài chỉ để bạn thấy yên tâm.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u059",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "text": "Có buổi về bãi, bạn tự quét phần giấy vụn trong thùng. Bình đóng cửa, kéo thử lại chốt. Chiếc xe cũ không đẹp hơn hôm mua, nhưng đã có một tuần giao xong việc và thu được những khoản tiền đầu tiên.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u060",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "text": "Bạn chụp nó gửi cho Lan. Cô nhắn đã để cơm trong nồi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u061",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Hôm ấy, bạn về ăn khi cơm còn nóng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u063",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "text": "Đến tháng tư, bạn có những ngày không cần gọi khắp danh bạ để tìm hàng về.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u064",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Trang báo hàng trước một buổi. Khách ở Bắc Ninh xác nhận giờ lấy lô linh kiện. Bình đến đầu này, dỡ xong rồi đi lấy ở đầu kia. Bạn nhìn vị trí xe chuyển trên màn hình, gọi đúng một cuộc để báo giờ dự kiến. Có hôm, cả vòng kết thúc sớm hơn kế hoạch.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u065",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Bạn bắt đầu nhận thêm những lô nhỏ cùng hướng. Chỗ thừa ở cuối thùng đủ cho vài kiện nữa, nếu thứ tự dỡ và cách xếp phù hợp. Bạn không hứa nhận chỉ vì tổng cân nặng còn dưới tải cho phép. Có chuyến bạn từ chối thêm hàng: phải dỡ lô đầu ra mới lấy được lô sau, trong khi nơi đến đầu tiên không có chỗ giữ giúp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u066",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Người gửi bảo xe còn trống mà.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u067",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "text": "Bạn quay lại cùng Bình nhìn vào trong thùng. Đúng là còn trống. Nhưng không phải khoảng trống nào cũng bán được.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u068",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "text": "Những chuyến khớp lịch cho bạn một kiểu vui rất riêng. Không phải vui vì bỗng nhiên có nhiều tiền, mà vì một cách tổ chức trên giấy đã chạy được ngoài đường. Trang đỡ phải tìm xe mỗi lần. Một người nhận bắt đầu chuẩn bị chỗ dỡ trước khi Bình tới. Bình biết quán nào có thể dừng nghỉ thuận tuyến mà không phải chạy vòng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u069",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "text": "Trong một chuyến mẫu bạn đem ra tính, khách chiều đi trả hai triệu tám, chiều về một triệu tám. Các khoản chạy trực tiếp của cả vòng được bạn ước khoảng một triệu bảy. Phần còn lại trông khá dễ chịu.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u070",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "text": "Rồi bạn kéo xuống cuối bảng: tiền người lái, chỗ đỗ, kế toán, bảo dưỡng, khoản vay. Những khoản ấy vẫn phải có người trả. Hai triệu chín còn sau chi phí trực tiếp của vòng xe chưa phải hai triệu chín bạn có thể mang về nhà.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u071",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "text": "Bạn từng biết điều này khi làm thuê. Nhưng nhìn nó bằng tiền mình đã bỏ vào là một việc khác. Một ngày xe nghỉ không chỉ thiếu một dòng thu. Những dòng chi không nghỉ theo.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u072",
+      "source_unit_ids": [
+        "u072"
+      ],
+      "text": "Sang đầu hè, tiền dầu của những vòng gần giống nhau tăng lên. Bạn đối chiếu các lần đổ, kiểm cả quãng đường và những đoạn phải đi vòng. Không thể cứ thấy hóa đơn dầu cao là nghĩ Bình chạy phí.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u073",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "text": "Bạn mang các khoản ấy đến thương lượng lại với Trang.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u074",
+      "source_unit_ids": [
+        "u074"
+      ],
+      "text": "Chị hỏi rất nhanh:",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u075",
+      "source_unit_ids": [
+        "u075"
+      ],
+      "text": "“Nếu dầu xuống thì em có xuống cước không?”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u076",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "text": "Bạn đã chuẩn bị lời giải thích cho việc tăng, chưa chuẩn bị câu trả lời ấy. Trang phải báo giá cho khách của chị. Chị cũng không muốn mỗi tuần nhận một mức cước mới chỉ vì bạn thấy khó.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u077",
+      "source_unit_ids": [
+        "u077"
+      ],
+      "text": "Hai bên chốt một cách điều chỉnh có cả chiều tăng lẫn chiều giảm, dựa trên mốc đã thống nhất, không đổi tùy hứng từng chuyến. Bạn không áp được thỏa thuận ấy với tất cả. Một người gửi hàng lấy bảng giá mới, cảm ơn rồi chuyển sang nhà xe khác.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u078",
+      "source_unit_ids": [
+        "u078"
+      ],
+      "text": "Họ không làm gì sai. Cước của bạn gồm cách phục vụ bạn muốn giữ; họ có một nhu cầu khác và tìm được người phù hợp hơn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u079",
+      "source_unit_ids": [
+        "u079"
+      ],
+      "text": "Cuối tháng sáu, công ty vẫn có tiền trong quỹ, khách đang còn nợ một phần cước chưa đến kỳ trả. Bạn chưa được tiêu những khoản ấy nhưng cũng chưa có lý do gọi chúng là mất. Sáng thứ hai, dầu phải trả bằng tiền đang có. Hóa đơn gửi đi không làm xe tự đầy bình.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u080",
+      "source_unit_ids": [
+        "u080"
+      ],
+      "text": "Bạn duy trì quỹ chạy xe, rút về nhà ít hơn lương cũ. Lan nhìn khoản chuyển rồi tự cân lại tiền sinh hoạt. Cô không hỏi khi nào thành ông chủ lớn. Cô hỏi hè này hai người có đi đâu vài hôm được không.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u081",
+      "source_unit_ids": [
+        "u081"
+      ],
+      "text": "Bạn nhìn lịch. Những ô đều nhất là sáng thứ ba và sáng thứ sáu, những buổi khách đã bắt đầu tin rằng xe của bạn sẽ có mặt.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u082",
+      "source_unit_ids": [
+        "u082"
+      ],
+      "text": "Bạn nói đợi mình sắp xếp. Lần này bạn không hẹn một ngày chưa có ai thay được.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u084",
+      "source_unit_ids": [
+        "u084"
+      ],
+      "text": "Tháng tám, Trang báo một thay đổi ở kho của khách.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u085",
+      "source_unit_ids": [
+        "u085"
+      ],
+      "text": "Họ chuyển cách nhận hàng. Xe nguyên liệu có lịch ưu tiên riêng, những lô nhỏ được gom vào một khung giờ khác. Trang gửi cho bạn thông báo và bảo đang hỏi xem lô thường lệ của chị có giữ được giờ cũ không.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u086",
+      "source_unit_ids": [
+        "u086"
+      ],
+      "text": "Bạn sửa lịch tuần đầu, đẩy giờ xuất phát và bỏ một điểm lấy thêm. Chuyến đi vẫn xong. Chiều về vẫn ghép được. Bạn tạm nghĩ mình đã xử lý phần khó nhất.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u087",
+      "source_unit_ids": [
+        "u087"
+      ],
+      "text": "Đến tuần thứ ba, người gửi chiều về gọi vào gần trưa. Hàng hôm ấy phải đóng lại vài kiện. Kho xuất bảo Bình đến đầu giờ chiều là lấy được. Nếu bỏ, chuyến về sẽ trống, trong khi sáng mai bạn đã có một chuyến đi đều.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u088",
+      "source_unit_ids": [
+        "u088"
+      ],
+      "text": "Bạn hỏi Bình còn ở đâu, tính đường rồi đồng ý đợi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u089",
+      "source_unit_ids": [
+        "u089"
+      ],
+      "text": "Đây không phải một quyết định vô lý. Trước đó, kho này nhiều lần giao đúng hẹn. Khoản cước chiều về đủ đáng để cân nhắc. Bạn đã cho vào lịch một khoảng dự phòng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u090",
+      "source_unit_ids": [
+        "u090"
+      ],
+      "text": "Nhưng khoảng dự phòng ấy hết trước khi những kiện cuối cùng được đưa ra.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u091",
+      "source_unit_ids": [
+        "u091"
+      ],
+      "text": "Khi xe đã nhận hàng, người bên kho đích gọi lại: hôm nay họ không kịp dỡ trong giờ đã hẹn. Xe có thể vào khu chờ, sáng mai xử lý đầu buổi. Bạn gọi người đặt vận chuyển. Anh lại gọi sang người nhận. Không ai ở đầu dây bên này có thể làm ca kho bên kia kéo dài thêm chỉ bằng một lời nhờ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u092",
+      "source_unit_ids": [
+        "u092"
+      ],
+      "text": "Bình gửi bạn ảnh xe đứng trong khu đỗ. Hàng đã ở trên xe. Lái vòng về bãi cũng không làm nó biến mất, còn đem trả nơi gửi cần một cuộc thương lượng khác.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u093",
+      "source_unit_ids": [
+        "u093"
+      ],
+      "text": "Bạn nhìn chuyến sáng mai. Khách ấy đã bố trí người bốc hàng. Lùi chuyến sẽ kéo theo việc của họ, không chỉ của bạn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u094",
+      "source_unit_ids": [
+        "u094"
+      ],
+      "text": "Một ý nghĩ quen thuộc xuất hiện: nếu dỡ thật sớm, Bình có thể quay về thật nhanh.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u095",
+      "source_unit_ids": [
+        "u095"
+      ],
+      "text": "Bạn mở lại lịch làm việc của anh. Ca hôm nay bắt đầu từ sáng. Không thể biến thời gian chờ việc ở kho thành một cách kéo dài công việc vô hạn. Quy định trong thời kỳ này giới hạn thời gian làm việc của lái xe trong ngày và thời gian lái liên tục; chính bạn cũng phải tổ chức lịch theo những giới hạn ấy. Còn trước cả con số trên giấy, Bình đã nói rõ anh cần nghỉ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u096",
+      "source_unit_ids": [
+        "u096"
+      ],
+      "text": "Bạn dừng tính phương án đuổi theo thời gian bằng chân ga.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u097",
+      "source_unit_ids": [
+        "u097"
+      ],
+      "text": "Bạn gọi Dũng, chủ một hãng nhỏ từng cùng làm chuyến thử. Xe phù hợp của anh có thể nhận chuyến sáng mai, nhưng giá là giá một chuyến riêng. Không có hàng chiều về nào trong thỏa thuận ấy để bạn xin bớt.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u098",
+      "source_unit_ids": [
+        "u098"
+      ],
+      "text": "Bạn đồng ý. Bạn báo khách tên đơn vị thực hiện, thông tin xe và giờ có mặt, xác nhận việc thuê hãng khác trong phạm vi hợp đồng. Công ty bạn vẫn là nơi khách đặt dịch vụ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u099",
+      "source_unit_ids": [
+        "u099"
+      ],
+      "text": "Bình nghỉ tại điểm dừng phù hợp sau khi bàn giao việc trông giữ theo thỏa thuận của kho. Sáng hôm sau, anh chờ dỡ, kiểm chứng từ rồi mới trở về. Xe Dũng đi chuyến kế tiếp đúng giờ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u100",
+      "source_unit_ids": [
+        "u100"
+      ],
+      "text": "Người khách ấy chỉ nhắn đã nhận đủ. Còn bạn nhận thêm khoản phải trả cho hãng Dũng. Chuyến sáng được giữ nguyên; công ty bạn trả chi phí xe thay thế.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u101",
+      "source_unit_ids": [
+        "u101"
+      ],
+      "text": "Chiều, bạn ngồi cạnh Bình ở bãi, rà lại từng cuộc gọi. Nơi xuất giao chậm. Nơi nhận đổi giờ. Bạn đã có cơ hội từ chối trước khi nhận hàng, nhưng khi ấy bạn chỉ cộng thêm tiền chiều về vào một vòng xe vốn đã có việc.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u102",
+      "source_unit_ids": [
+        "u102"
+      ],
+      "text": "“Lúc anh bảo đợi,” Bình nói, “em tưởng mình chưa có lịch sáng.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u103",
+      "source_unit_ids": [
+        "u103"
+      ],
+      "text": "Bạn đã cho anh địa chỉ và hàng cần lấy. Bạn chưa cho anh thấy lời hứa đang nằm ở đầu kia của ngày hôm sau.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u104",
+      "source_unit_ids": [
+        "u104"
+      ],
+      "text": "Tuần tiếp theo, bạn không bỏ mối chiều về. Bạn hỏi lại người thực nhận trước khi chốt, đặt giờ cuối còn có thể lấy hàng và tính sẵn ai thực hiện chuyến tiếp nếu xe không kịp quay lại. Một khách không chịu điều kiện ấy, bảo sẽ gọi người khác linh động hơn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u105",
+      "source_unit_ids": [
+        "u105"
+      ],
+      "text": "Bạn nhìn xe họ đến lấy. Bạn không biết chuyến đó rồi sẽ tốt hay xấu. Bạn chỉ biết hôm nay mình không còn đứng ra bảo đảm một lịch mà mình chưa kiểm soát được.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u107",
+      "source_unit_ids": [
+        "u107"
+      ],
+      "text": "Thuê hãng Dũng giúp bạn giữ được chuyến sáng. Khách vẫn đặt với bạn. Khi có hai lô trùng giờ, bạn bắt đầu hỏi Dũng thường xuyên hơn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u108",
+      "source_unit_ids": [
+        "u108"
+      ],
+      "text": "Bạn chưa mua thêm xe mà đã có thể nhận thêm việc. Ý nghĩ ấy hấp dẫn. Nó cũng khiến chiếc xe trong bãi thôi là giới hạn duy nhất của công ty.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u109",
+      "source_unit_ids": [
+        "u109"
+      ],
+      "text": "Tháng chín, một lô hàng do hãng đối tác thực hiện đến nơi với góc thùng bị móp. Bên nhận tách những kiện có dấu vết ra, yêu cầu kiểm. Người gửi nói lúc đi vẫn nguyên. Người lái nói đã có vết từ trước, lúc nhận ai cũng vội.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u110",
+      "source_unit_ids": [
+        "u110"
+      ],
+      "text": "Bạn mở ảnh. Có ảnh tổng cả lô, có ảnh giấy tờ, nhưng góc thùng đang tranh cãi nằm khuất phía trong.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u111",
+      "source_unit_ids": [
+        "u111"
+      ],
+      "text": "Bức ảnh được chụp để chứng minh xe đã đến. Nó không chứng minh được tình trạng từng kiện lúc bàn giao.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u112",
+      "source_unit_ids": [
+        "u112"
+      ],
+      "text": "Người thuê vận chuyển gọi bạn, không gọi Dũng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u113",
+      "source_unit_ids": [
+        "u113"
+      ],
+      "text": "“Bên em nhận làm thì bên em xuống xem giúp.”",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u114",
+      "source_unit_ids": [
+        "u114"
+      ],
+      "text": "Bạn đến kho cùng người của hãng thực hiện và đại diện bên gửi. Họ mở phần hàng cần kiểm, ghi lại mức ảnh hưởng. Bạn không tự nhận rằng mọi thiệt hại đều do xe, cũng không chỉ tay sang đối tác rồi rời đi. Cả ba bên phải chốt phần nào còn dùng được, phần nào cần xử lý, ai chịu khoản nào theo hồ sơ và thỏa thuận của lô ấy.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u115",
+      "source_unit_ids": [
+        "u115"
+      ],
+      "text": "Cuối cùng, công ty bạn chi tám triệu cho phần dàn xếp đã nhận. Đối tác chịu phần họ thống nhất riêng. Không có tấm ảnh nào xuất hiện muộn để làm mọi chuyện rõ ràng hẳn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u116",
+      "source_unit_ids": [
+        "u116"
+      ],
+      "text": "Khoản tám triệu không làm công ty sụp đổ. Nó làm bạn nhìn lại những chuyến trước, nơi mọi người đều nhanh tay ký để xe kịp chạy. Và nó khiến người khách ấy gửi lô tiếp theo cho một đơn vị khác. Bạn vẫn được trả các chuyến đã làm. Chỉ là một cơ hội lặp lại không còn ở đó nữa.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u117",
+      "source_unit_ids": [
+        "u117"
+      ],
+      "text": "Bạn cùng Dũng sửa cách bàn giao, bắt đầu từ những điểm thực sự dễ tranh cãi. Thông tin người nhận, tình trạng bên ngoài, số kiện, phần không kiểm được bên trong, ai phải báo khi có khác biệt. Nếu mất thêm thời gian kiểm, thời gian ấy phải có chỗ trong lịch và trong giá.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u118",
+      "source_unit_ids": [
+        "u118"
+      ],
+      "text": "Dũng không thích việc gì cũng quay lại đòi anh xác nhận. Anh có xe khác, khách khác, không thể trực điện thoại riêng cho bạn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u119",
+      "source_unit_ids": [
+        "u119"
+      ],
+      "text": "Hai người bỏ những mục trùng, giữ những mục mà thiếu nó sẽ không biết phải làm gì khi xảy ra chuyện. Có hôm, một lô đã được tách sẵn theo thứ tự dỡ, chỉ cần kiểm đúng phần ấy là xe đi được.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u120",
+      "source_unit_ids": [
+        "u120"
+      ],
+      "text": "Cuối năm, những mối còn lại hiểu bạn hơn. Họ biết loại lô nào bạn ghép được, lúc nào phải thuê chuyến riêng và vì sao không nên đợi đến khi hàng lên xe mới báo đổi nơi giao.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u121",
+      "source_unit_ids": [
+        "u121"
+      ],
+      "text": "Bạn có thêm khách qua giới thiệu của một người nhận hàng, không phải người đã thuê bạn. Anh bảo một cơ sở gần đó rằng xe này báo giờ khá rõ, nếu hàng không hợp thì họ nói trước.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u122",
+      "source_unit_ids": [
+        "u122"
+      ],
+      "text": "Đó là lời giới thiệu bạn muốn có từ ngày đầu.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u123",
+      "source_unit_ids": [
+        "u123"
+      ],
+      "text": "Những tháng cuối năm đủ bận để bạn thôi mở bảng giá xe cũ mỗi tối. Quỹ công ty tăng so với lúc khai trương. Nợ mua xe giảm dần theo những lần trả gốc. Bạn vẫn chưa rút được bằng lương cũ, nhưng nhìn công việc chạy qua nhiều tháng, bạn có lý do để tiếp tục.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u124",
+      "source_unit_ids": [
+        "u124"
+      ],
+      "text": "Một tối, Lan hỏi chuyến đi nghỉ đã nói từ mùa hè còn tính không. Bạn đưa cô xem hai ngày trống đầu năm sau. Cô mở lịch của mình. Một trong hai ngày cô có việc.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u125",
+      "source_unit_ids": [
+        "u125"
+      ],
+      "text": "Hai người ngồi tìm một khoảng khác. Lịch của cô đã tiếp tục chạy trong lúc bạn chỉ nhìn lịch xe.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u127",
+      "source_unit_ids": [
+        "u127"
+      ],
+      "text": "Sau Tết năm 2023, những cuộc gọi thưa đi rồi dày trở lại. Có cơ sở chờ đơn mới. Có khách đã chuyển lịch giao sang ngày khác. Bạn không biết tình hình của cả ngành qua mấy cái tên trong điện thoại; bạn chỉ biết tuần này tuyến mình thiếu một đầu hàng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u128",
+      "source_unit_ids": [
+        "u128"
+      ],
+      "text": "Bạn chạy bớt những vòng ghép không đủ điều kiện, nhận thêm chuyến riêng của vài khách đã quen. Công việc không tăng đều theo một đường thẳng. Có tuần nhìn xe rỗng nhiều hơn cuối năm trước, nhưng bạn không còn tự động coi mọi chuyến rỗng là một thất bại.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u129",
+      "source_unit_ids": [
+        "u129"
+      ],
+      "text": "Tháng tư, trong lúc kiểm xe trước chuyến, Bình báo một dấu hiệu khác thường. Bạn cho xe vào xưởng. Người thợ kiểm tra, báo hạng mục cần xử lý và thời gian dự kiến. Tổng tiền sửa, bảo dưỡng trong tháng ấy lên hai mươi lăm triệu.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u130",
+      "source_unit_ids": [
+        "u130"
+      ],
+      "text": "Bạn đã biết xe cũ cần sửa. Điều khó hơn là thời gian nằm xưởng không nằm đúng những ô trống trong lịch của khách.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u131",
+      "source_unit_ids": [
+        "u131"
+      ],
+      "text": "Dũng nhận giúp hai chuyến. Đến chuyến thứ ba, anh nói không còn xe phù hợp. Một khách của anh vừa đặt liền mấy buổi. Anh giới thiệu bạn sang người khác, nhưng người ấy yêu cầu bạn xác nhận lại loại hàng và cách thanh toán trước khi giữ lịch.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u132",
+      "source_unit_ids": [
+        "u132"
+      ],
+      "text": "Bạn gọi từ số này sang số khác, bỗng trở lại với công việc từng làm rất giỏi. Khác ở chỗ lần này, mọi cuộc gọi đều bắt đầu bằng tên công ty mình. Nếu không tìm được xe, không có một phòng điều phối lớn hơn ở phía sau để bạn chuyển việc lên.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u133",
+      "source_unit_ids": [
+        "u133"
+      ],
+      "text": "Bạn vẫn có tiền sửa. Quỹ dự phòng ban đầu đã làm đúng việc của nó: cho bạn trả khoản ấy mà không lấy tiền sống của hai vợ chồng, không giữ lương Bình lại chờ khách trả.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u134",
+      "source_unit_ids": [
+        "u134"
+      ],
+      "text": "Nhưng tiền trong tài khoản không khiến một chiếc xe đúng loại đang ở nơi khác lập tức xuất hiện trước kho lúc bảy giờ sáng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u135",
+      "source_unit_ids": [
+        "u135"
+      ],
+      "text": "Bạn thương lượng với một khách nhận muộn trong ngày, thuê được hãng khác thực hiện chuyến còn lại và báo rõ thay đổi trước khi hàng chuẩn bị bốc. Khách chấp nhận vì lô ấy chưa cần gấp. Với lô đi vào dây chuyền của họ hôm sau, họ chọn nhà xe khác. Bạn không cố nhận tất cả để bảng doanh thu khỏi có một ô trống.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u136",
+      "source_unit_ids": [
+        "u136"
+      ],
+      "text": "Bình đến xưởng cùng bạn khi xe sửa xong. Anh xem các hạng mục, hỏi điều cần theo dõi và kiểm lại trước khi nhận. Bạn giữ hồ sơ, xếp lịch những việc tiếp theo. Một khoản sửa đã trả không mua cho bạn lời bảo đảm rằng chiếc xe sẽ khỏe suốt năm.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u137",
+      "source_unit_ids": [
+        "u137"
+      ],
+      "text": "Đêm ấy, bạn mở bảng so sánh mua xe thứ hai.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u138",
+      "source_unit_ids": [
+        "u138"
+      ],
+      "text": "Hai xe thì một chiếc nằm vẫn còn một chiếc chạy. Nhưng nếu cả hai đang có việc, bạn vẫn cần phương án khác. Nếu mua chỉ để đợi, tiền vay và tiền người lái không đợi cùng bạn. Bạn thử điền thêm công, chỗ đỗ và tiền vận hành vào bảng. Số cần chuẩn bị khác hẳn giá chiếc xe trên tin rao.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u139",
+      "source_unit_ids": [
+        "u139"
+      ],
+      "text": "Bạn gọi lại người chủ cũ. Không phải xin việc. Bạn muốn hỏi ngày trước, khi ông từ chối chờ một lô hàng chiều về, ông đã có lịch gì hôm sau.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u140",
+      "source_unit_ids": [
+        "u140"
+      ],
+      "text": "Ông nhớ không rõ chuyến ấy. Ông chỉ nói có những hợp đồng mất thì không tìm lại ngay được. Xe rỗng lúc về có thể là cái giá để giữ xe ở đúng chỗ vào buổi sáng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u141",
+      "source_unit_ids": [
+        "u141"
+      ],
+      "text": "Bạn nhìn tờ giấy vẽ ba điểm vẫn kẹp trong tập hồ sơ đầu tiên. Các con đường không sai. Trên đó chỉ chưa có giờ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u142",
+      "source_unit_ids": [
+        "u142"
+      ],
+      "text": "Sáng hôm sau, bạn đi gặp Trang. Bạn không mang theo bảng giá rẻ hơn. Bạn mang một đề nghị khác: nếu chị muốn giữ đều những buổi lấy hàng quan trọng, hai bên cùng chốt sớm phần lịch ấy; những lô phát sinh sẽ được báo riêng, không mặc định chen vào bằng mọi cách.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u143",
+      "source_unit_ids": [
+        "u143"
+      ],
+      "text": "Trang nói chị phải hỏi người mua của mình. Bạn gật đầu. Lần này, bạn không ghi câu ấy thành một hợp đồng sắp có.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u145",
+      "source_unit_ids": [
+        "u145"
+      ],
+      "text": "Đề nghị đầu tiên không được mua.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u146",
+      "source_unit_ids": [
+        "u146"
+      ],
+      "text": "Một cơ sở nghe xong bảo không cần giữ lịch. Tháng nào họ cũng có hàng, nhưng ngày nào có thì đến ngày ấy mới chắc. Họ sẽ tiếp tục gọi vài hãng rồi chọn chuyến phù hợp. Bạn hiểu cách làm của họ và để lại số điện thoại, không thêm họ vào phần thu chắc chắn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u147",
+      "source_unit_ids": [
+        "u147"
+      ],
+      "text": "Người thứ hai muốn giữ giờ nhưng không muốn trả thêm bất cứ khoản nào nếu hủy sát buổi chạy. Bạn tính thử vài lần hủy trong một tháng. Xe đã bỏ cơ hội nhận việc khác, còn tiền không đến. Bạn không ký.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u148",
+      "source_unit_ids": [
+        "u148"
+      ],
+      "text": "Đến Trang, cuộc nói chuyện kéo dài hơn. Những lô bao bì của chị không đắt bằng một số hàng khác, nhưng nếu thiếu đúng lúc, khách của chị phải đổi cách đóng gói hoặc chờ. Chị cần giữ một số buổi, không phải mua mọi ngày trong tuần.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u149",
+      "source_unit_ids": [
+        "u149"
+      ],
+      "text": "Bạn đề nghị thử một tháng, chỉ với hai buổi đã chọn. Hai bên xác nhận trước hạn, thống nhất thời gian chờ, cách xử lý khi đổi lịch và khoản phải trả nếu hủy sau mốc đã chốt. Những điều ấy là thỏa thuận cụ thể giữa hai công ty, không phải chiếc dấu giúp bạn bắt bất cứ ai trả bất cứ khoản gì.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u150",
+      "source_unit_ids": [
+        "u150"
+      ],
+      "text": "Bạn cũng gặp Dũng trước khi hứa với Trang.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u151",
+      "source_unit_ids": [
+        "u151"
+      ],
+      "text": "Bạn muốn khi có trục trặc, anh giúp một xe. Dũng hỏi bạn định giữ xe nào, ngày nào. Nếu khách của anh gọi trước thì sao? Nếu bạn không dùng, ai trả phần thời gian đã bỏ ra?",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u152",
+      "source_unit_ids": [
+        "u152"
+      ],
+      "text": "Bạn từng nghĩ mình chỉ cần một danh bạ nhiều số. Bây giờ, người ở trong danh bạ muốn biết mình đang mua gì từ họ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u153",
+      "source_unit_ids": [
+        "u153"
+      ],
+      "text": "Hai bên thống nhất một số khung có thể hỗ trợ, mức chi phí khi giữ lịch và cách xác nhận lại. Ngoài phần đã chốt, Dũng vẫn có quyền từ chối. Bạn tiếp tục tìm thêm một hãng phù hợp, cho chạy thử những chuyến ít ràng buộc trước, kiểm giao nhận rồi mới đưa vào phương án dự phòng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u154",
+      "source_unit_ids": [
+        "u154"
+      ],
+      "text": "Công ty bạn không biến thành người lấy chênh lệch rồi hết trách nhiệm. Khách vẫn đặt dịch vụ với bạn. Bạn vẫn phải biết ai đang chở hàng, đã nhận những gì và có vướng mắc ở đâu. Phần cước thu từ khách phải trả cả hãng thực hiện lẫn công việc tổ chức ở phía mình.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u155",
+      "source_unit_ids": [
+        "u155"
+      ],
+      "text": "Trong tháng thử, có một buổi không ghép được hàng về. Bạn để Bình quay lại. Buổi lấy hàng kế tiếp bắt đầu đúng lịch. Trang không nhắn cảm ơn dài, chỉ gửi kế hoạch tuần sau sớm hơn mọi lần.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u156",
+      "source_unit_ids": [
+        "u156"
+      ],
+      "text": "Một buổi khác, khách đổi đơn ngay trước hạn xác nhận. Xe chưa bị khóa lịch, bạn nhận một chuyến khác thay vào. Cách thỏa thuận giúp cả hai bên tránh một cuộc tranh cãi, nhưng không tạo thêm nhu cầu vào những ngày thị trường không có hàng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u157",
+      "source_unit_ids": [
+        "u157"
+      ],
+      "text": "Không phải ai cũng giữ được cách làm này. Có người quay lại hỏi giá rồi thôi. Một khách thử vài chuyến, thấy đi riêng thuận hơn và dừng ghép. Bạn vẫn có những buổi chiều phải tìm hàng, vẫn có chuyến về trống. Chỉ là bạn biết rõ hơn mình đang giữ điều gì khi chấp nhận chúng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u158",
+      "source_unit_ids": [
+        "u158"
+      ],
+      "text": "Từ tháng tám, bạn thuê Thảo làm bán thời gian để xác nhận lịch và theo chứng từ. Cô từng làm kho, nghe một địa chỉ là hỏi tiếp xe có vào được không, người nhận làm đến mấy giờ. Cô không thay bạn quyết mọi việc. Cô giúp những câu đã được thống nhất không biến mất giữa nhiều cuộc gọi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u159",
+      "source_unit_ids": [
+        "u159"
+      ],
+      "text": "Phần tiền người tăng lên. Bạn để nó vào chi phí, không gọi đây là vài việc lặt vặt rồi nhờ vợ làm giúp buổi tối.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u160",
+      "source_unit_ids": [
+        "u160"
+      ],
+      "text": "Có thêm thời gian, bạn đi theo một chuyến dỡ ở kho mới. Bạn đứng cạnh nhân viên nhận hàng, nhìn họ phải chuyển cả một dãy kiện mới tiếp cận được lô của mình. Trước đây bạn sẽ sốt ruột hỏi bao giờ xe ra. Hôm ấy bạn đề nghị lần sau thay thứ tự xếp từ nơi gửi, rồi thử lại ở chuyến kế.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u161",
+      "source_unit_ids": [
+        "u161"
+      ],
+      "text": "Xe không chạy nhanh hơn. Thời gian bị mắc trong kho giảm xuống ở những lô bố trí lại được. Những lô không đổi được vẫn phải dành đủ thời gian.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u162",
+      "source_unit_ids": [
+        "u162"
+      ],
+      "text": "Bạn bắt đầu bán một việc người đứng ngoài khó nhìn thấy: làm cho công việc của nhiều bên vừa nhau hơn một chút. Việc ấy không xuất hiện đầy đủ trong bức ảnh xe đã chất hàng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u163",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Vài khách giới thiệu thêm người. Công ty thu nhiều tiền cước hơn, đồng thời trả nhiều tiền hơn cho các hãng thực hiện. Chiếc xe của bạn vẫn chỉ có từng ấy ngày chạy; phần việc tăng không phải do Bình lái mãi không nghỉ.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u164",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "text": "Bạn giữ lại một buổi chiều để cùng Lan đi bộ bên bờ sông. Điện thoại vẫn nằm trong túi, âm báo vẫn bật. Có cuộc gọi phải nghe, có cuộc bạn nhắn sẽ gọi lại sau. Bạn chưa có sự tự do từng tưởng tượng khi nghỉ việc. Bạn đang học cách đặt một phần đời sống vào lịch mà không coi nó là chỗ trống cuối cùng còn lại.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u166",
+      "source_unit_ids": [
+        "u166"
+      ],
+      "text": "Cuối tháng mười hai năm 2023, Bình gọi từ Bắc Ninh. Anh vừa dỡ xong. Một người gửi gần đó có hàng về Hải Dương, nhưng chưa xác nhận được lúc nào đóng xong.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u167",
+      "source_unit_ids": [
+        "u167"
+      ],
+      "text": "Bạn mở lịch. Sáng mai là buổi lấy hàng đã giữ cho Trang. Hãng dự phòng hôm ấy có việc riêng. Bạn có thể nhận thêm, rồi hy vọng mọi thứ khớp như nhiều lần đã từng khớp.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u168",
+      "source_unit_ids": [
+        "u168"
+      ],
+      "text": "Bạn hỏi người gửi lần cuối. Anh nói chắc chỉ một lúc nữa thôi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u169",
+      "source_unit_ids": [
+        "u169"
+      ],
+      "text": "Bạn bảo Bình về.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u170",
+      "source_unit_ids": [
+        "u170"
+      ],
+      "text": "Không phải vì chiều về không còn đáng kiếm. Những chuyến ghép tốt đã giúp công ty đi được đến đây. Nhưng hôm nay, để chờ một khoản chưa chắc, bạn sẽ đặt một lời hẹn đã bán vào chỗ không có phương án thay.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u171",
+      "source_unit_ids": [
+        "u171"
+      ],
+      "text": "Bình xác nhận rồi cúp máy. Bạn gọi người gửi, nói rõ hôm nay không nhận được. Anh không vui. Có thể lần sau anh gọi người khác trước. Đó cũng là một phần giá của quyết định này.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u172",
+      "source_unit_ids": [
+        "u172"
+      ],
+      "text": "Trong lúc xe quay lại, bạn ngồi cùng người làm kế toán để khép các khoản của hai năm.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u173",
+      "source_unit_ids": [
+        "u173"
+      ],
+      "text": "Hồ sơ chưa ghi lần nào hoàn trả phần vốn góp bốn trăm tám mươi triệu cho bạn. Suốt hai năm, bạn đã chuyển tổng cộng hai trăm năm mươi hai triệu từ công ty sang chi tiêu cá nhân. Đây là số tiền bạn đã nhận; còn bao nhiêu tương ứng với công sức bỏ ra, bao nhiêu có thể xem là phần sinh lời của vốn, bảng tiền này chưa tách được. Bạn chưa thể coi cả khoản ấy là tiền lãi hay vốn đã thu hồi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u174",
+      "source_unit_ids": [
+        "u174"
+      ],
+      "text": "Quỹ cá nhân ban đầu giảm ba mươi sáu triệu để bù phần thiếu của mức sống đã chọn. Bạn vẫn còn quỹ ấy, nhưng nó đã nhỏ đi.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u175",
+      "source_unit_ids": [
+        "u175"
+      ],
+      "text": "Công ty còn gần một trăm chín mươi ba triệu tiền mặt và tám mươi sáu triệu cước đang phải thu. Khoản nợ gốc mua xe còn sáu mươi triệu. Những con số không nằm chung trong túi của bạn. Phải thu chưa phải tiền đã có; tiền đang có còn phải nuôi các chuyến sắp chạy.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u176",
+      "source_unit_ids": [
+        "u176"
+      ],
+      "text": "Chiếc xe vẫn thuộc công ty, đã cũ thêm hai năm. Nó có giá trị, nhưng bạn chưa bán, chưa có giá bán chắc chắn và chưa thể đem nguyên số tiền từng mua nó cộng vào thành quả hôm nay. Nếu dừng, còn phải thu nợ, trả nghĩa vụ và xử lý tài sản. Nếu đi tiếp, xe còn cần người, dầu và bảo dưỡng.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u177",
+      "source_unit_ids": [
+        "u177"
+      ],
+      "text": "Bạn có thể thấy tiền tăng giảm và nợ xe giảm. Chưa thể từ đó nói mình đã kiếm được bao nhiêu lợi nhuận sau khi tính đầy đủ hao mòn và công sức của chính mình.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u178",
+      "source_unit_ids": [
+        "u178"
+      ],
+      "text": "Lương cuối ở chỗ cũ là mười tám triệu một tháng. Năm vừa rồi, công ty mới để bạn rút mười hai triệu mỗi tháng cho đời sống. Đổi lại, bạn có một việc kinh doanh đang chạy, có khách quay lại, có khả năng tự chọn nhận và từ chối. Những thứ ấy có giá trị với bạn. Chúng không làm những buổi tối đã bỏ vào công việc trở thành miễn phí.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u179",
+      "source_unit_ids": [
+        "u179"
+      ],
+      "text": "Hôm trước, một người quen gửi bạn thông tin một chiếc xe đang bán. Nếu có xe thứ hai, bạn có thể giữ thêm tuyến. Bạn đã hỏi về xe, hỏi lại hai khách đang quan tâm và nhờ kế toán tính phần tiền cần giữ. Chưa ai đặt đủ việc để những ô trống trong bảng trở thành chắc chắn.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u180",
+      "source_unit_ids": [
+        "u180"
+      ],
+      "text": "Bạn không xóa phương án ấy. Bạn cũng chưa ký.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u181",
+      "source_unit_ids": [
+        "u181"
+      ],
+      "text": "Ngoài bãi, Bình lùi xe vào chỗ. Thùng trống, cửa khép lại. Anh kiểm xe, báo việc cần chuẩn bị cho sáng mai rồi lấy xe máy về nhà.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u182",
+      "source_unit_ids": [
+        "u182"
+      ],
+      "text": "Bạn đứng cạnh chiếc xe một lúc. Hồi mới bắt đầu, bạn muốn mỗi chiều đường đều có hàng. Bây giờ bạn vẫn muốn xây được tuyến cho những cơ sở nhỏ, vẫn muốn có ngày thêm xe. Chỉ là trong cái công ty mình đang gây dựng, một buổi sáng đáng tin cũng cần được tính thành thứ có giá.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    },
+    {
+      "id": "cue-u183",
+      "source_unit_ids": [
+        "u183"
+      ],
+      "text": "Ngày mai, có người sẽ mở cửa kho chờ Bình. Còn người đã gọi nhờ chở chiều nay, có lẽ đang chờ một chiếc xe khác.",
+      "delivery": "ngôi hai, trò chuyện, cụm nghĩa; chưa đo voice",
+      "pause_intent": "ngắt cuối ý; thử bằng sample thật",
+      "audio": null
+    }
+  ],
+  "audio": "NOT_RUN"
+}

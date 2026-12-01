@@ -16,3 +16,7 @@ Local validator quyết định readiness nhưng không thực thi rendering/net
 | Additional | path/cycle/transition/JSON malformed | temp files and strict parse denial | test_studio |
 
 Scope boundary: no OS writer locking/process scheduler, actual audio/render, visual evaluation or independent actor authentication claimed. Contract red run fails module import because implementation absent; behavioral regression tests run after API exists, supplemented with mutation counterexamples. No claim that red import alone validates all oracles.
+
+## Forward-validation extension — 01.7
+
+S4 exercises two authored dossiers (8 and 9 chapters), exact source hashes, pending approval, contiguous detailed sequences and estimated timing. S5 removes the ending source mapping and resets bag ownership across a cut; both mutations must be rejected. See tests/test_forward_validation.py and the current executable engineering-evidence.json receipt. These are contract/integration checks, not a rendered film or an independent review. Real task lifecycle remains fixture-tested; no retrospective dispatch history was created.

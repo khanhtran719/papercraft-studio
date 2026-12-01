@@ -1,0 +1,490 @@
+{
+  "premise": "Giỏi điều phối nhưng chưa hiểu từ chối → khảo sát/trial → vui xe đầu → khớp hai chiều → mắc kho và mua xe thay → chịu trách nhiệm góc móp → có tiền vẫn thiếu xe → định giá lịch và người dự phòng → tự cho xe về → giữ tham vọng xe thứ hai chưa ký.",
+  "arc": [
+    {
+      "sequence_id": "t-prologue",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "progression": [
+        "bực vì bỏ lỡ"
+      ],
+      "visible_change": [
+        "Xe trượt qua cửa sổ, bảng điều xe còn một ô trống"
+      ]
+    },
+    {
+      "sequence_id": "t-open",
+      "source_unit_ids": [
+        "u006",
+        "u007",
+        "u008",
+        "u009",
+        "u010",
+        "u011"
+      ],
+      "progression": [
+        "tin đường thuận → không phục"
+      ],
+      "visible_change": [
+        "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng",
+        "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng",
+        "Phone lời hứa nằm cạnh ô lịch mai; chủ cũ rời phòng"
+      ]
+    },
+    {
+      "sequence_id": "t-skill",
+      "source_unit_ids": [
+        "u012",
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017",
+        "u018"
+      ],
+      "progression": [
+        "tự tin → tham vọng có giới hạn"
+      ],
+      "visible_change": [
+        "Đổi thứ tự lịch và phát hiện lối hẹp; danh sách khách cũ giữ lại"
+      ]
+    },
+    {
+      "sequence_id": "t-lan-question",
+      "source_unit_ids": [
+        "u019",
+        "u020",
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "progression": [
+        "háo hức → đi hỏi"
+      ],
+      "visible_change": [
+        "Giấy3điểm trải ra rồi gấp lại sau câu hỏi"
+      ]
+    },
+    {
+      "sequence_id": "t-demand",
+      "source_unit_ids": [
+        "u025",
+        "u026",
+        "u027",
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033"
+      ],
+      "progression": [
+        "vẽ tuyến → thấy constraints"
+      ],
+      "visible_change": [
+        "Quân đo cạnh kiện, vẽ khoảng trống không xếp vừa"
+      ]
+    },
+    {
+      "sequence_id": "t-trials",
+      "source_unit_ids": [
+        "u034",
+        "u035",
+        "u036",
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "progression": [
+        "vui → tỉnh táo"
+      ],
+      "visible_change": [
+        "Ba kết quả giữ riêng, không montage mọi chuyến thắng"
+      ]
+    },
+    {
+      "sequence_id": "t-handover",
+      "source_unit_ids": [
+        "u040",
+        "u041",
+        "u042",
+        "u043",
+        "u044"
+      ],
+      "progression": [
+        "quyết tâm → nghe cảnh báo"
+      ],
+      "visible_change": [
+        "Trao hồ sơ cũ, sổ mới mở chưa có xe"
+      ]
+    },
+    {
+      "sequence_id": "t-buy",
+      "source_unit_ids": [
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "progression": [
+        "háo hức → trách nhiệm"
+      ],
+      "visible_change": [
+        "Thợ kiểm cửa/chốt, cash folders cá nhân/công ty tách"
+      ]
+    },
+    {
+      "sequence_id": "t-setup",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054",
+        "u055"
+      ],
+      "progression": [
+        "tự lập → thỏa thuận"
+      ],
+      "visible_change": [
+        "Quân tự xếp hồ sơ và lịch việc nhà, Bình hỏi ngày nằm"
+      ]
+    },
+    {
+      "sequence_id": "t-first-work",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059",
+        "u060",
+        "u061"
+      ],
+      "progression": [
+        "học nghề bằng vốn mình → vui nhỏ"
+      ],
+      "visible_change": [
+        "Tờ giấy chờ chữ ký, Bình kéo chốt; cơm còn nóng"
+      ]
+    },
+    {
+      "sequence_id": "t-fit",
+      "source_unit_ids": [
+        "u063",
+        "u064",
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "progression": [
+        "tự tin có cơ sở"
+      ],
+      "visible_change": [
+        "Camera trong thùng thấy đường lấy kiện bị chặn"
+      ]
+    },
+    {
+      "sequence_id": "t-contribution",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "progression": [
+        "mừng → tính đủ"
+      ],
+      "visible_change": [
+        "Kéo bảng xuống, các dòng chi còn ở dưới khung"
+      ]
+    },
+    {
+      "sequence_id": "t-fuel",
+      "source_unit_ids": [
+        "u072",
+        "u073",
+        "u074",
+        "u075",
+        "u076",
+        "u077",
+        "u078"
+      ],
+      "progression": [
+        "chuẩn bị tăng → công bằng"
+      ],
+      "visible_change": [
+        "Hóa đơn dầu cạnh route detour; câu hỏi Trang làm Quân dừng"
+      ]
+    },
+    {
+      "sequence_id": "t-cash-life",
+      "source_unit_ids": [
+        "u079",
+        "u080",
+        "u081",
+        "u082"
+      ],
+      "progression": [
+        "bận → không hứa bừa"
+      ],
+      "visible_change": [
+        "Phiếu cước chưa trả đối diện hóa đơn dầu, lịch nhà riêng"
+      ]
+    },
+    {
+      "sequence_id": "t-wait-decision",
+      "source_unit_ids": [
+        "u084",
+        "u085",
+        "u086",
+        "u087",
+        "u088",
+        "u089",
+        "u090"
+      ],
+      "progression": [
+        "tạm tự tin → căng"
+      ],
+      "visible_change": [
+        "Ô buffer co lại khi đồng hồ tiến, không đồng hồ chạy tốc độ cao"
+      ]
+    },
+    {
+      "sequence_id": "t-delay",
+      "source_unit_ids": [
+        "u091",
+        "u092",
+        "u093",
+        "u094",
+        "u095",
+        "u096",
+        "u097",
+        "u098"
+      ],
+      "progression": [
+        "lo → quyết định có giá"
+      ],
+      "visible_change": [
+        "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng",
+        "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng",
+        "Ảnh xe chờ, lịch giờ làm và lịch sáng; ngón tay dừng ở cuộc gọi Dũng"
+      ]
+    },
+    {
+      "sequence_id": "t-aftermath",
+      "source_unit_ids": [
+        "u099",
+        "u100",
+        "u101",
+        "u102",
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "progression": [
+        "gánh chi → học cùng"
+      ],
+      "visible_change": [
+        "Hai người ngồi ngang ở bãi, lịch nằm giữa"
+      ]
+    },
+    {
+      "sequence_id": "t-damage",
+      "source_unit_ids": [
+        "u107",
+        "u108",
+        "u109",
+        "u110",
+        "u111",
+        "u112",
+        "u113",
+        "u114",
+        "u115",
+        "u116"
+      ],
+      "progression": [
+        "bị hỏi → nhận phần mình"
+      ],
+      "visible_change": [
+        "Góc khuất được đưa ra ngoài, ba bên cùng kiểm"
+      ]
+    },
+    {
+      "sequence_id": "t-proof",
+      "source_unit_ids": [
+        "u117",
+        "u118",
+        "u119",
+        "u120",
+        "u121",
+        "u122",
+        "u123",
+        "u124",
+        "u125"
+      ],
+      "progression": [
+        "tốt lên → thấy chi phí đời sống"
+      ],
+      "visible_change": [
+        "Bớt checkbox thừa, giữ handoff; hai lịch tìm ngày chung"
+      ]
+    },
+    {
+      "sequence_id": "t-repair",
+      "source_unit_ids": [
+        "u127",
+        "u128",
+        "u129",
+        "u130",
+        "u131",
+        "u132",
+        "u133",
+        "u134",
+        "u135",
+        "u136"
+      ],
+      "progression": [
+        "đứng vững tiền → mỏng về khả năng thay"
+      ],
+      "visible_change": [
+        "Xe nằm, Quân gọi số khác; khách cần gấp chọn hãng khác"
+      ]
+    },
+    {
+      "sequence_id": "t-second",
+      "source_unit_ids": [
+        "u137",
+        "u138",
+        "u139",
+        "u140",
+        "u141",
+        "u142",
+        "u143"
+      ],
+      "progression": [
+        "hiểu lại → đề xuất khác"
+      ],
+      "visible_change": [
+        "Bản đồ3điểm được đặt dưới lịch; chưa ký xe2"
+      ]
+    },
+    {
+      "sequence_id": "t-reserve",
+      "source_unit_ids": [
+        "u145",
+        "u146",
+        "u147",
+        "u148",
+        "u149",
+        "u150",
+        "u151",
+        "u152",
+        "u153",
+        "u154"
+      ],
+      "progression": [
+        "học thương lượng → cam kết giới hạn"
+      ],
+      "visible_change": [
+        "Hai lịch hãng/khách phải khớp, khoản giữ chỗ ghi cạnh"
+      ]
+    },
+    {
+      "sequence_id": "t-work-new",
+      "source_unit_ids": [
+        "u155",
+        "u156",
+        "u157",
+        "u158",
+        "u159",
+        "u160",
+        "u161",
+        "u162",
+        "u163"
+      ],
+      "progression": [
+        "ít kiểm soát trực tiếp → tổ chức tốt hơn"
+      ],
+      "visible_change": [
+        "Thảo xác nhận người/giờ; lối lấy kiện mở ra"
+      ]
+    },
+    {
+      "sequence_id": "t-river",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "progression": [
+        "giữ một phần đời"
+      ],
+      "visible_change": [
+        "Tay đặt máy lại túi sau tin sẽ gọi lại"
+      ]
+    },
+    {
+      "sequence_id": "t-end",
+      "source_unit_ids": [
+        "u166",
+        "u167",
+        "u168",
+        "u169",
+        "u170",
+        "u171"
+      ],
+      "progression": [
+        "muốn thêm → chọn trách nhiệm"
+      ],
+      "visible_change": [
+        "Ô mai đã kín, ô về để trống có chủ đích, không nút win",
+        "Ô mai đã kín, ô về để trống có chủ đích, không nút win",
+        "Ô mai đã kín, ô về để trống có chủ đích, không nút win"
+      ]
+    },
+    {
+      "sequence_id": "t-books",
+      "source_unit_ids": [
+        "u172",
+        "u173",
+        "u174",
+        "u175",
+        "u176",
+        "u177",
+        "u178"
+      ],
+      "progression": [
+        "tự hào có điều kiện → nhìn chi phí"
+      ],
+      "visible_change": [
+        "Các tờ tiền cá nhân/công ty/tài sản riêng, không một total profit"
+      ]
+    },
+    {
+      "sequence_id": "t-option",
+      "source_unit_ids": [
+        "u179",
+        "u180"
+      ],
+      "progression": [
+        "có thể tiến → chưa vội"
+      ],
+      "visible_change": [
+        "Trang đề nghị giữ trong tập, bút nằm xuống"
+      ]
+    },
+    {
+      "sequence_id": "t-coda",
+      "source_unit_ids": [
+        "u181",
+        "u182",
+        "u183"
+      ],
+      "progression": [
+        "chấp nhận → dư âm"
+      ],
+      "visible_change": [
+        "Cửa thùng đóng, tiếng xe máy rời, kho mai chưa hiện thành hàng thật"
+      ]
+    }
+  ]
+}

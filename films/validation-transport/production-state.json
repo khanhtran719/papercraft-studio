@@ -1,0 +1,1047 @@
+{
+  "schema_version": 2,
+  "film_id": "validation-transport",
+  "revision": 1,
+  "mode": "pre-production",
+  "stage": "A",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "source_approval": "PENDING",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "cinematic",
+      "path": "cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "visual-bible",
+      "path": "visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "81103b8803914eae57402bc1fd1de2cb45acbd8f1734d0deb1c310d80ae21588",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "path": "narration-direction.md",
+      "kind": "narration",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "79f886948d1d50fb584bb07f95ea917e18344648f5bf390a86c63abf0ae9205b",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "path": "editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "620a9e0ec34aadf6fff4f3ec0cf28775ed3d14004f90cb972797a399d38c969a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "path": "technical-production-plan.md",
+      "kind": "technical",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "199db377a6c56f22cee567460e1605f88da716d844e2b853bb294b6ff652b4de",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "continuity",
+      "path": "continuity-ledger.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "43d8f8e80c6e533b890d427746e82e558f376198e0ec21be3580c38cc8385ef1",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "intake",
+      "path": "script-provenance.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "408e81309d84d7b129bb3e67b4dce247380a9d602387416cda32eba31cdb9c1c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-action-beats.json",
+      "path": "action-beats.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "24457fbc91d85896cc18f82e60cceab2d6f38dcb76a35d044b779e66d88db0a7",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-asset-plan.json",
+      "path": "asset-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "51f080b46680d2e4c5d7f43e0c0b83a02fbaf873eaa971c1306b5aacb828b581",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-audio-plan.json",
+      "path": "audio-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "0a3b5b21dd02191fad1401adb7ac853b5ee0bf76523c4f5643046e8e0e5d97eb",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-authoring-context.json",
+      "path": "authoring-context.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "c79a0c4caf6ce97e9521c46b7b0da21c56fe3c2084f9900853d01b50d38b263e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-camera-plan.json",
+      "path": "camera-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "3bb9e4cbc7c1d6a0b8ac80c613751d358371bded9d2f7b787f95b7e11cddc4ab",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-character-design.json",
+      "path": "character-design.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "2ad52bc0ab3e1dcc83aa24c59d0dd50e06c167c22c229e042b5856fe011f8d60",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-context-README.md",
+      "path": "context/README.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "6d03b8ad3b5a10e0d08ce942190266637c35fecae7d0c7c2ebbc278b65acbcb3",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-brief.md",
+      "path": "context/brief.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-journey-design.md",
+      "path": "context/journey-design.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "a24ea84d7971cb9dda1fd0e5f763c9acfcb5d730666412e159bf7ede5fe817bd",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-ledger.json",
+      "path": "context/ledger.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-project-state.json",
+      "path": "context/project-state.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "c0ba9f8e342e0dc177dcc05281d6a0a79b61b98c1a94061b580c7e7fa822dfdf",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-research.md",
+      "path": "context/research.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-source-register.md",
+      "path": "context/source-register.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "ed7b16091f601d04f8e42588cba2afd5617a49d606a96c296cd76ce533d3740e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-context-manifest.json",
+      "path": "context-manifest.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "dcd64d48995fa1c71d9bd420c0c08ff3a0fc935687a24ed6f614884cd8d1d8bf",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-creative-review.md",
+      "path": "creative-review.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "d2b8bb1df9eaa8db32de25c77dc3b23e70805424d6f79c76997ed0938dc2cb43",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-directorial-treatment.md",
+      "path": "directorial-treatment.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "70488168a93e0de91e789cb59a30f24fbda5b4020b1d4bc9311280525f28deb2",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-edit-decisions.json",
+      "path": "edit-decisions.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "d9725148bed5e66922845eb7f2f5400d694817a19a90c2b989fb21247db31ff6",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-emotional-arc.json",
+      "path": "emotional-arc.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "5d19109c47e20e233be91e6ca65a270a2a1e8d09fb93ab2249f4895a5c5d1928",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-environment-design.json",
+      "path": "environment-design.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "68202b01fe8bed70eafdee1aa87d5dbfd282d0eb8e0a2bd6ecace2ced56d4a15",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-film.json",
+      "path": "film.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e34e2309f7d7f2041fd2188b3b40279491468b2548aa606a4ecb46343161863f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-interaction-plan.json",
+      "path": "interaction-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "4b767edf1c767ddb64cf4079b70593018188f099b2fb9d7e2a3a2fac5a15ae88",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-lighting-plan.json",
+      "path": "lighting-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "84ca304aa75e3329aa582ce90f02ea958993f19a8a102a3dd881b92d3288249a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-motion-requirements.md",
+      "path": "motion-requirements.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "ba712c061aff93c83f3cbbfd5cbb7b8d583f675d41657e8bb1d7e7b286585641",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-narration-cues.json",
+      "path": "narration-cues.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "b24056ca3dd0b18be9e7f8b4cafba31ce22d04a74ab6be47e5a615c87c4e60b3",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-narrative-beat-map.json",
+      "path": "narrative-beat-map.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "ed64c275a2dddae8321e09a86fcc877d678833219852821783c5582735b64bb6",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-pacing-map.json",
+      "path": "pacing-map.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "04e7c58d905ebb567bb804979d60f77506a59a6381548919b2d17bbce42864d0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-performance-plan.json",
+      "path": "performance-plan.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "bf6a506eca892dddf74d7e9c585984c73f4ee201d938afbb6e89447e61eb9225",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-pronunciation-guide.md",
+      "path": "pronunciation-guide.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "87b2cb07a33b7efea6aa1748c248b5bf21e452938318ff147fbc31b519c5d3e3",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-prop-requirements.json",
+      "path": "prop-requirements.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "8201f71fcfbf30e3bb48ce2d1855eeaf9bb31be65980bd223844e42cebf53aad",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-render-spec.json",
+      "path": "render-spec.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "7ed371c630d07bae3453d1416004aa06a3755c3143f1f8122007d69166178d83",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-review-self-review-initial.json",
+      "path": "review/self-review-initial.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "d6d6e5f6240c89af7d35265cd9f1fe5219246b00fcea21ae9da33e8ce9d3c0ab",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-review-shot-design-initial.json",
+      "path": "review/shot-design-initial.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "2662fd472414185cf596cd2ed023a260d4ae54b758652f3411f950bfe26f20cb",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-review-findings.json",
+      "path": "review-findings.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e9103f4b48dec85f058b050ce30d6b0c90fbb57c1107df7180b73916f22d4f1a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-revision-log.md",
+      "path": "revision-log.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "87e6a9fbdfa4bacbaead9c1bb6a1041e74a09d006800051744cf45d68b884ab4",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-scene-breakdown.json",
+      "path": "scene-breakdown.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "f9c8b82e8938a22baa89146b668f09f1d93e46788b67164c19a994449815068c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-script-analysis.md",
+      "path": "script-analysis.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "d672cc17dc1754804aa4f7a3acc26d102943d4cb361498672c7aa6eb29f3b193",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        }
+      ]
+    },
+    {
+      "id": "file-shot-list.json",
+      "path": "shot-list.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "a4c030f9f896427188509c3b793ad97b238487d16017f4e42fa19c93b5c4817f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-sound-design.md",
+      "path": "sound-design.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "8433ba8cd9e0f6aec5fd36cc9b557e161fa586e946abbbdc4e4ba0ef7e6dd00e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-source-coverage.json",
+      "path": "source-coverage.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "2619acc52e7f647afce0441d4fe396d63995fd3b4e786eaf8f60975bae16a0cf",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-source-units.json",
+      "path": "source-units.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "4c564740f603fd98aa0d8b7ea4d6dd4e6e55ac04c3e82e7de79202df74b19983",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-storyboard.json",
+      "path": "storyboard.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e4d56f7240bb6e34b5e75ce225a864592b0c56014d5a406e52503bc1f23da6b8",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-technical-risk-report.md",
+      "path": "technical-risk-report.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "1187b9c0f3da40928f69d2ca6c930cac609a7ad79760da7ec6d9349860d09972",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-timing-estimates.json",
+      "path": "timing-estimates.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "04e7c58d905ebb567bb804979d60f77506a59a6381548919b2d17bbce42864d0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-transition-map.json",
+      "path": "transition-map.json",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "b2ebf91d319a92bc27558455cf1fb7829f3c1e8f92620f07dd3235b3311f165c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "file-visual-storytelling-plan.md",
+      "path": "visual-storytelling-plan.md",
+      "kind": "document",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "fdec4cf51aa5ff833b1c91c357fbc13b4d4378c511fdccedea591060e64516a8",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
+    },
+    {
+      "id": "creative-review",
+      "path": "review-verdict.json",
+      "kind": "creative_review",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "6a6e215704da091c65c3407b7cedbdde52b097cc9c9729780b1d4bea06c4039f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        },
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        {
+          "id": "visual-bible",
+          "version": 1,
+          "sha256": "81103b8803914eae57402bc1fd1de2cb45acbd8f1734d0deb1c310d80ae21588"
+        },
+        {
+          "id": "narration",
+          "version": 1,
+          "sha256": "79f886948d1d50fb584bb07f95ea917e18344648f5bf390a86c63abf0ae9205b"
+        },
+        {
+          "id": "editing",
+          "version": 1,
+          "sha256": "620a9e0ec34aadf6fff4f3ec0cf28775ed3d14004f90cb972797a399d38c969a"
+        },
+        {
+          "id": "technical",
+          "version": 1,
+          "sha256": "199db377a6c56f22cee567460e1605f88da716d844e2b853bb294b6ff652b4de"
+        },
+        {
+          "id": "continuity",
+          "version": 1,
+          "sha256": "43d8f8e80c6e533b890d427746e82e558f376198e0ec21be3580c38cc8385ef1"
+        },
+        {
+          "id": "intake",
+          "version": 1,
+          "sha256": "408e81309d84d7b129bb3e67b4dce247380a9d602387416cda32eba31cdb9c1c"
+        }
+      ]
+    }
+  ],
+  "tasks": [],
+  "evidence": [
+    {
+      "id": "design-recheck",
+      "path": "creative-review.md",
+      "sha256": "d2b8bb1df9eaa8db32de25c77dc3b23e70805424d6f79c76997ed0938dc2cb43",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "phase01-main",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        },
+        "visual-bible": {
+          "version": 1,
+          "sha256": "81103b8803914eae57402bc1fd1de2cb45acbd8f1734d0deb1c310d80ae21588"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "79f886948d1d50fb584bb07f95ea917e18344648f5bf390a86c63abf0ae9205b"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "620a9e0ec34aadf6fff4f3ec0cf28775ed3d14004f90cb972797a399d38c969a"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "199db377a6c56f22cee567460e1605f88da716d844e2b853bb294b6ff652b4de"
+        },
+        "continuity": {
+          "version": 1,
+          "sha256": "43d8f8e80c6e533b890d427746e82e558f376198e0ec21be3580c38cc8385ef1"
+        },
+        "intake": {
+          "version": 1,
+          "sha256": "408e81309d84d7b129bb3e67b4dce247380a9d602387416cda32eba31cdb9c1c"
+        }
+      },
+      "result": "PASS_WITH_NOTES",
+      "checks": [
+        "constraints",
+        "continuity",
+        "coverage",
+        "design_review",
+        "source_fidelity",
+        "storyboard",
+        "visual_bible",
+        "visual_treatment"
+      ],
+      "limitations": [
+        "Representative sequence design only; no independent/audio/render review"
+      ]
+    }
+  ],
+  "findings": [],
+  "checkpoints": [
+    {
+      "id": "preproduction-samples-complete",
+      "revision": 1,
+      "stage": "A",
+      "source_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "next_action": "Handover Phase01; independent review and detailed remaining storyboard before whole-film production"
+    }
+  ],
+  "outstanding_decisions": [
+    {
+      "id": "full-storyboard",
+      "blocking": true,
+      "summary": "Remaining sequences require shot-level design before whole-film G1",
+      "scope": [
+        "cinematic"
+      ]
+    },
+    {
+      "id": "source-approval",
+      "blocking": false,
+      "summary": "Upstream G5 PENDING; validation only",
+      "scope": [
+        "source"
+      ]
+    }
+  ],
+  "gates": {
+    "G1": {
+      "status": "HOLD",
+      "scope": "full-film",
+      "evidence_ids": [
+        "design-recheck"
+      ]
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  }
+}

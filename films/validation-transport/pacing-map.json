@@ -1,0 +1,81 @@
+[
+  {
+    "sequence": "t-open",
+    "source_units": [
+      "u006",
+      "u007",
+      "u008",
+      "u009",
+      "u010",
+      "u011"
+    ],
+    "speech_units": 120,
+    "initial_hold_seconds": 72,
+    "revised_estimate_seconds": 36.72,
+    "speech_estimate_200_240": [
+      30.0,
+      36.0
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  },
+  {
+    "sequence": "t-delay",
+    "source_units": [
+      "u091",
+      "u092",
+      "u093",
+      "u094",
+      "u095",
+      "u096",
+      "u097",
+      "u098"
+    ],
+    "speech_units": 322,
+    "initial_hold_seconds": 108,
+    "revised_estimate_seconds": 91.80000000000001,
+    "speech_estimate_200_240": [
+      80.5,
+      96.6
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  },
+  {
+    "sequence": "t-end",
+    "source_units": [
+      "u166",
+      "u167",
+      "u168",
+      "u169",
+      "u170",
+      "u171"
+    ],
+    "speech_units": 174,
+    "initial_hold_seconds": 88,
+    "revised_estimate_seconds": 51.44,
+    "speech_estimate_200_240": [
+      43.5,
+      52.2
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  },
+  {
+    "sequence": "t-coda",
+    "source_units": [
+      "u181",
+      "u182",
+      "u183"
+    ],
+    "speech_units": 116,
+    "initial_hold_seconds": 54,
+    "revised_estimate_seconds": 37.64,
+    "speech_estimate_200_240": [
+      29.0,
+      34.8
+    ],
+    "measured": false,
+    "reason": "Bỏ hold chưa có động cơ; giữ khoảng thở ở decision, không cắt nguồn"
+  }
+]

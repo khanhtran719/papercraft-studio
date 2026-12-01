@@ -1,0 +1,47 @@
+{
+  "scope": "representative sequences",
+  "findings": [
+    {
+      "id": "PACING-01",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "RESOLVED",
+      "summary": "Initial hold budgets greatly exceeded provisional narration without stated purpose",
+      "locator": "review/shot-design-initial.json; timing-estimates.json",
+      "evidence": "preserved initial proposal, revised estimates",
+      "resolution": "Align estimates to source-unit count and intentional pause; actual pacing remains NOT_VERIFIED"
+    },
+    {
+      "id": "ACTION-02",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "RESOLVED",
+      "summary": "Initial handoff/decision was split into separate action IDs across adjacent cameras",
+      "locator": "review/shot-design-initial.json; performance-plan.json",
+      "resolution": "One sequence-absolute run spans relevant cuts; real animation not yet tested"
+    },
+    {
+      "id": "OWNER-03",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "RESOLVED",
+      "summary": "truck.owner=quan could be confused with legal personal ownership",
+      "locator": "initial shot states t-delay/t-coda",
+      "resolution": "Use warehouse/depot custodian; ledger explicitly legal company-owned"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "FULL-DETAIL",
+      "severity": "MAJOR",
+      "blocking_for": "whole-film G1",
+      "status": "OPEN",
+      "summary": "Remaining sequences beat-level; outside required Phase01 sample detail"
+    },
+    {
+      "id": "INDEPENDENT",
+      "status": "NOT_VERIFIED",
+      "summary": "No independent runtime tool available"
+    }
+  ]
+}

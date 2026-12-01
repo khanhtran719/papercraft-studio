@@ -1,0 +1,613 @@
+[
+  {
+    "shot_id": "r-open-s01",
+    "events": [
+      {
+        "key": "an.emotion",
+        "from": "tự hào",
+        "to": "nhận ra người quen",
+        "reason": "Khách dừng quầy hỏi túi xanh; An quay từ kệ nhìn dép và áo",
+        "source_unit_ids": [
+          "u004",
+          "u005"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "shop4",
+      "an.emotion": "tự hào",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    },
+    "exit": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    }
+  },
+  {
+    "shot_id": "r-open-s02",
+    "events": [],
+    "entry": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    },
+    "exit": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    }
+  },
+  {
+    "shot_id": "r-open-s03",
+    "events": [
+      {
+        "key": "bag.owner",
+        "from": "shop4",
+        "to": "an",
+        "reason": "An lấy chiếc túi quai chắc cạnh sản phẩm",
+        "source_unit_ids": [
+          "u006"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    },
+    "exit": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "an",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    }
+  },
+  {
+    "shot_id": "r-open-s04",
+    "events": [
+      {
+        "key": "bag.owner",
+        "from": "an",
+        "to": "customer",
+        "reason": "An đưa túi, Huyền hướng dẫn xếp ở hậu cảnh; khách cầm sản phẩm",
+        "source_unit_ids": [
+          "u006"
+        ]
+      },
+      {
+        "key": "detergent.owner",
+        "from": "shelf",
+        "to": "customer",
+        "reason": "An đưa túi, Huyền hướng dẫn xếp ở hậu cảnh; khách cầm sản phẩm",
+        "source_unit_ids": [
+          "u006"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "an",
+      "detergent.owner": "shelf",
+      "phone.owner": "an"
+    },
+    "exit": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "customer",
+      "detergent.owner": "customer",
+      "phone.owner": "an"
+    }
+  },
+  {
+    "shot_id": "r-open-s05",
+    "events": [
+      {
+        "key": "customer.location",
+        "from": "quầy",
+        "to": "ra cửa",
+        "reason": "Khách ra cửa; An nghe Thu và nhìn ô kệ Huyền định bổ sung",
+        "source_unit_ids": [
+          "u007"
+        ]
+      },
+      {
+        "key": "an.emotion",
+        "from": "nhận ra người quen",
+        "to": "băn khoăn",
+        "reason": "Khách ra cửa; An nghe Thu và nhìn ô kệ Huyền định bổ sung",
+        "source_unit_ids": [
+          "u007"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "shop4",
+      "an.emotion": "nhận ra người quen",
+      "customer.location": "quầy",
+      "bag.owner": "customer",
+      "detergent.owner": "customer",
+      "phone.owner": "an"
+    },
+    "exit": {
+      "an.location": "shop4",
+      "an.emotion": "băn khoăn",
+      "customer.location": "ra cửa",
+      "bag.owner": "customer",
+      "detergent.owner": "customer",
+      "phone.owner": "an"
+    }
+  },
+  {
+    "shot_id": "r-count-s01",
+    "events": [
+      {
+        "key": "an.location",
+        "from": "ngoài cửa",
+        "to": "quầy",
+        "reason": "Huyền nhìn ô kệ rồi nghe điện thoại; An tới cửa sau lời gọi",
+        "source_unit_ids": [
+          "u044",
+          "u045"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "ngoài cửa",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s02",
+    "events": [],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s03",
+    "events": [
+      {
+        "key": "receipt.owner",
+        "from": "huyen",
+        "to": "shop4",
+        "reason": "Huyền đặt phiếu lên quầy, chỉ hai cỡ cạnh nhau",
+        "source_unit_ids": [
+          "u046"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s04",
+    "events": [
+      {
+        "key": "an.emotion",
+        "from": "nóng ruột",
+        "to": "thấy điều chưa biết",
+        "reason": "Vinh đưa ảnh giao, An nhìn từ phiếu sang ảnh rồi hai cỡ",
+        "source_unit_ids": [
+          "u046"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "nóng ruột",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "thấy điều chưa biết",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s05",
+    "events": [
+      {
+        "key": "pack-small.owner",
+        "from": "shop4",
+        "to": "an",
+        "reason": "An nhấc hai gói so cạnh; không kết luận bán nhầm hay nhận nhầm",
+        "source_unit_ids": [
+          "u047"
+        ]
+      },
+      {
+        "key": "pack-large.owner",
+        "from": "shop4",
+        "to": "an",
+        "reason": "An nhấc hai gói so cạnh; không kết luận bán nhầm hay nhận nhầm",
+        "source_unit_ids": [
+          "u047"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "thấy điều chưa biết",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "thấy điều chưa biết",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "an",
+      "pack-large.owner": "an",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s06",
+    "events": [
+      {
+        "key": "pack-small.owner",
+        "from": "an",
+        "to": "shop4",
+        "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+        "source_unit_ids": [
+          "u047"
+        ]
+      },
+      {
+        "key": "pack-large.owner",
+        "from": "an",
+        "to": "shop4",
+        "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+        "source_unit_ids": [
+          "u047"
+        ]
+      },
+      {
+        "key": "an.emotion",
+        "from": "thấy điều chưa biết",
+        "to": "chấp nhận kiểm",
+        "reason": "An vẫn giữ hai gói rồi đặt xuống; Huyền đề nghị kiểm nhóm phản ánh",
+        "source_unit_ids": [
+          "u047"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "thấy điều chưa biết",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "an",
+      "pack-large.owner": "an",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "chấp nhận kiểm",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    }
+  },
+  {
+    "shot_id": "r-count-s07",
+    "events": [
+      {
+        "key": "receipt.owner",
+        "from": "shop4",
+        "to": "huyen",
+        "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+        "source_unit_ids": [
+          "u047"
+        ]
+      },
+      {
+        "key": "huyen.location",
+        "from": "quầy",
+        "to": "nhóm hàng kiểm",
+        "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+        "source_unit_ids": [
+          "u047"
+        ]
+      },
+      {
+        "key": "world.inventory",
+        "from": "chưa kiểm chênh lệch",
+        "to": "đang kiểm nhóm phản ánh",
+        "reason": "An nhận vị trí đứng quầy; Huyền mang phiếu đi đối chiếu",
+        "source_unit_ids": [
+          "u047"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "quầy",
+      "an.emotion": "chấp nhận kiểm",
+      "huyen.location": "quầy",
+      "receipt.owner": "shop4",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "chưa kiểm chênh lệch"
+    },
+    "exit": {
+      "an.location": "quầy",
+      "an.emotion": "chấp nhận kiểm",
+      "huyen.location": "nhóm hàng kiểm",
+      "receipt.owner": "huyen",
+      "pack-small.owner": "shop4",
+      "pack-large.owner": "shop4",
+      "phone.owner": "an",
+      "world.inventory": "đang kiểm nhóm phản ánh"
+    }
+  },
+  {
+    "shot_id": "r-end-s01",
+    "events": [],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    }
+  },
+  {
+    "shot_id": "r-end-s02",
+    "events": [
+      {
+        "key": "customer.location",
+        "from": "quầy",
+        "to": "ra cửa",
+        "reason": "Huyền hỏi quai; khách xua nhẹ tay và đi bộ ra cửa",
+        "source_unit_ids": [
+          "u103"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "quầy",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    }
+  },
+  {
+    "shot_id": "r-end-s03",
+    "events": [],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    }
+  },
+  {
+    "shot_id": "r-end-s04",
+    "events": [
+      {
+        "key": "an.emotion",
+        "from": "muốn trả lời",
+        "to": "nhường quyền",
+        "reason": "Nhân viên lấy hai lựa chọn; An hạ tay và để khách chọn món còn lại",
+        "source_unit_ids": [
+          "u104"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "muốn trả lời",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "hàng chờ",
+      "an.emotion": "nhường quyền",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    }
+  },
+  {
+    "shot_id": "r-end-s05",
+    "events": [
+      {
+        "key": "bag.owner",
+        "from": "shop4",
+        "to": "an",
+        "reason": "An đặt nước giặt lên quầy, Huyền đưa túi quai chắc; An nhận",
+        "source_unit_ids": [
+          "u105"
+        ]
+      },
+      {
+        "key": "detergent.owner",
+        "from": "an",
+        "to": "shop4",
+        "reason": "An đặt nước giặt lên quầy, Huyền đưa túi quai chắc; An nhận",
+        "source_unit_ids": [
+          "u105"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "nhường quyền",
+      "customer.location": "ra cửa",
+      "bag.owner": "shop4",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "hàng chờ",
+      "an.emotion": "nhường quyền",
+      "customer.location": "ra cửa",
+      "bag.owner": "an",
+      "detergent.owner": "shop4",
+      "world.store_count": 5
+    }
+  },
+  {
+    "shot_id": "r-end-s06",
+    "events": [
+      {
+        "key": "an.location",
+        "from": "hàng chờ",
+        "to": "khoảng giữa hai điểm",
+        "reason": "An xách túi đi giữa hai điểm còn sáng; phía sau máy tính tiền báo lượt mới",
+        "source_unit_ids": [
+          "u105"
+        ]
+      },
+      {
+        "key": "detergent.owner",
+        "from": "shop4",
+        "to": "an",
+        "reason": "An xách túi đi giữa hai điểm còn sáng; phía sau máy tính tiền báo lượt mới",
+        "source_unit_ids": [
+          "u105"
+        ]
+      }
+    ],
+    "entry": {
+      "an.location": "hàng chờ",
+      "an.emotion": "nhường quyền",
+      "customer.location": "ra cửa",
+      "bag.owner": "an",
+      "detergent.owner": "shop4",
+      "world.store_count": 5
+    },
+    "exit": {
+      "an.location": "khoảng giữa hai điểm",
+      "an.emotion": "nhường quyền",
+      "customer.location": "ra cửa",
+      "bag.owner": "an",
+      "detergent.owner": "an",
+      "world.store_count": 5
+    }
+  }
+]
