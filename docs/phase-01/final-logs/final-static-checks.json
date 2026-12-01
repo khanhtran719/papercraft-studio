@@ -1,0 +1,40 @@
+[
+  {
+    "id": "package",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "scripts/check_package.py"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "log": "docs/phase-01/final-logs/package.txt",
+    "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903"
+  },
+  {
+    "id": "engineering-evidence",
+    "status": "pass",
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py",
+      "check",
+      "docs/phase-01/engineering-evidence.json"
+    ],
+    "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+    "log": "docs/phase-01/final-logs/engineering-evidence.txt",
+    "sha256": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8"
+  },
+  {
+    "id": "local-links",
+    "status": "pass",
+    "artifact": "docs/phase-01/final-logs/link-check.json",
+    "sha256": "495d36f2f2f81225cf97cf78a8b2ebc1ebe6c8756da4e6d6c01ac566fa3e3db3"
+  },
+  {
+    "id": "json-syntax",
+    "status": "pass",
+    "artifact": "docs/phase-01/final-logs/json-syntax.json",
+    "sha256": "a6d0d3deaa029b1f7d67594e835b3d954ab5c2177bf9a79402e823afe50b41d5"
+  }
+]

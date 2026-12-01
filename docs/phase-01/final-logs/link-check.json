@@ -1,0 +1,546 @@
+{
+  "status": "pass",
+  "scope": "Local Markdown file targets, not external URLs or anchors",
+  "links_checked": 123,
+  "excluded_snapshots": [
+    {
+      "path": "docs/phase-01/comparison/flow-v1.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-retail/context/README.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-retail/context/brief.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-retail/context/journey-design.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-retail/context/research.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-retail/context/source-register.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-transport/context/README.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-transport/context/brief.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-transport/context/journey-design.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-transport/context/research.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    },
+    {
+      "path": "films/validation-transport/context/source-register.md",
+      "reason": "Unmodified archived upstream/baseline snapshot; links refer to original location."
+    }
+  ],
+  "errors": [],
+  "links": [
+    {
+      "document": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-continuity/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-continuity/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-continuity/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/cinematic-continuity/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/film-quality-review/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/film-quality-review/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/film-quality-review/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/film-quality-review/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/narrative-lab-intake/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/narrative-lab-intake/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/narrative-lab-intake/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/narrative-lab-intake/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../vendor/papercraft/skills/papercraft/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "references/assets-and-timeline.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "references/narration-and-audio.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "references/capture-and-qa.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../examples/cho-trong-tren-chuyen/README.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "assets/film-template/"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../studio/skill-registry.md"
+    },
+    {
+      "document": ".agents/skills/script-to-papercraft-film/SKILL.md",
+      "target": "../../../studio/role-matrix.md"
+    },
+    {
+      "document": ".agents/skills/storyboard-shot-design/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/storyboard-shot-design/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/storyboard-shot-design/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/storyboard-shot-design/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": ".agents/skills/visual-storytelling/SKILL.md",
+      "target": "../../../FLOW.md"
+    },
+    {
+      "document": ".agents/skills/visual-storytelling/SKILL.md",
+      "target": "../../../studio/workflows/creative-practice.md"
+    },
+    {
+      "document": ".agents/skills/visual-storytelling/SKILL.md",
+      "target": "../../../studio/workflows/knowledge-sources.md"
+    },
+    {
+      "document": ".agents/skills/visual-storytelling/SKILL.md",
+      "target": "../script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": "FLOW.md",
+      "target": "studio/workflows/modes-and-resume.md"
+    },
+    {
+      "document": "FLOW.md",
+      "target": "studio/skill-registry.md"
+    },
+    {
+      "document": "FLOW.md",
+      "target": "studio/contracts/cinematic.md"
+    },
+    {
+      "document": "FLOW.md",
+      "target": ".agents/skills/script-to-papercraft-film/references/capture-and-qa.md"
+    },
+    {
+      "document": "FLOW.md",
+      "target": "studio/quality-gates/README.md"
+    },
+    {
+      "document": "README.md",
+      "target": "FLOW.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".agents/skills/script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".codex/config.toml"
+    },
+    {
+      "document": "README.md",
+      "target": "FLOW.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".agents/skills/script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".codex/agents/papercraft_film_director.toml"
+    },
+    {
+      "document": "README.md",
+      "target": "vendor/papercraft/skills/papercraft/SKILL.md"
+    },
+    {
+      "document": "README.md",
+      "target": "examples/cho-trong-tren-chuyen/README.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".agents/skills/script-to-papercraft-film/references/assets-and-timeline.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/verification.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".agents/skills/script-to-papercraft-film/references/capture-and-qa.md"
+    },
+    {
+      "document": "README.md",
+      "target": "THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "document": "README.md",
+      "target": "studio/organization.md"
+    },
+    {
+      "document": "README.md",
+      "target": "studio/role-matrix.md"
+    },
+    {
+      "document": "README.md",
+      "target": "studio/skill-registry.md"
+    },
+    {
+      "document": "README.md",
+      "target": "studio/workflows/modes-and-resume.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/phase-01/executive-summary.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/phase-01/acceptance-report.md"
+    },
+    {
+      "document": "README.md",
+      "target": "studio/contracts/production-state.md"
+    },
+    {
+      "document": "THIRD_PARTY_NOTICES.md",
+      "target": "vendor/papercraft/LICENSE"
+    },
+    {
+      "document": "THIRD_PARTY_NOTICES.md",
+      "target": "provenance.json"
+    },
+    {
+      "document": "THIRD_PARTY_NOTICES.md",
+      "target": "examples/cho-trong-tren-chuyen/source/vendor/three/LICENSE"
+    },
+    {
+      "document": "THIRD_PARTY_NOTICES.md",
+      "target": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/LICENSE"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "architecture-review.md"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "findings-register.json"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "phase-02-backlog.md"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "test-results.json"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "evidence-manifest.json"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "commit-log.md"
+    },
+    {
+      "document": "docs/phase-01/acceptance-report.md",
+      "target": "reviewer-guide.md"
+    },
+    {
+      "document": "docs/phase-01/architecture-review.md",
+      "target": "findings-register.json"
+    },
+    {
+      "document": "docs/phase-01/architecture-review.md",
+      "target": "phase-02-backlog.md"
+    },
+    {
+      "document": "docs/phase-01/baseline-audit.md",
+      "target": "baseline-test-results.json"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "architecture-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "../../studio/role-matrix.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "comparison/flow-v1.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "../../FLOW.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "test-scenario-matrix.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "agent-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "skill-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "validation-report.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "comparison/comparative-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "test-scenario-matrix.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "cinematic-quality-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "../../studio/rubrics/creative-quality.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "orchestration-review.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "../../studio/contracts/production-state.md"
+    },
+    {
+      "document": "docs/phase-01/before-after-scorecard.md",
+      "target": "../../integrations/narrative-lab/README.md"
+    },
+    {
+      "document": "docs/phase-01/cinematic-quality-review.md",
+      "target": "comparison/comparative-review.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "../../films/validation-retail/README.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "../../films/validation-transport/README.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "comparison/comparative-review.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "test-results.json"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "evidence-manifest.json"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "phase-02-backlog.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "acceptance-report.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "before-after-scorecard.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "commit-log.md"
+    },
+    {
+      "document": "docs/phase-01/executive-summary.md",
+      "target": "reviewer-guide.md"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "../../films/validation-retail/README.md"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "../../films/validation-transport/README.md"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "final-logs/upstream-fidelity.json"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "comparison/comparative-review.md"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "comparison/comparison-check.json"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "engineering-evidence.json"
+    },
+    {
+      "document": "docs/phase-01/validation-report.md",
+      "target": "test-scenario-matrix.md"
+    },
+    {
+      "document": "films/validation-retail/README.md",
+      "target": "directorial-treatment.md"
+    },
+    {
+      "document": "films/validation-retail/README.md",
+      "target": "visual-bible.md"
+    },
+    {
+      "document": "films/validation-retail/README.md",
+      "target": "shot-list.json"
+    },
+    {
+      "document": "films/validation-retail/README.md",
+      "target": "continuity-ledger.json"
+    },
+    {
+      "document": "films/validation-retail/README.md",
+      "target": "creative-review.md"
+    },
+    {
+      "document": "films/validation-transport/README.md",
+      "target": "directorial-treatment.md"
+    },
+    {
+      "document": "films/validation-transport/README.md",
+      "target": "visual-bible.md"
+    },
+    {
+      "document": "films/validation-transport/README.md",
+      "target": "shot-list.json"
+    },
+    {
+      "document": "films/validation-transport/README.md",
+      "target": "continuity-ledger.json"
+    },
+    {
+      "document": "films/validation-transport/README.md",
+      "target": "creative-review.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/script-to-papercraft-film/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/cinematic-adaptation/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/visual-storytelling/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/storyboard-shot-design/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/cinematic-continuity/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/film-quality-review/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "../.agents/skills/narrative-lab-intake/SKILL.md"
+    },
+    {
+      "document": "studio/skill-registry.md",
+      "target": "workflows/creative-practice.md"
+    }
+  ]
+}

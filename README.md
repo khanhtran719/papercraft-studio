@@ -44,7 +44,7 @@ python3 scripts/check_package.py
 node --test examples/cho-trong-tren-chuyen/source/tests/*.test.mjs examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs
 ```
 
-Hai lệnh Python kiểm tra bộ khởi tạo và tính toàn vẹn gói. Lệnh Node kiểm tra logic của source tham chiếu; không render lại hay nghiệm thu phim mới. Hướng dẫn phụ thuộc capture nằm trong [capture và QA](.agents/skills/script-to-papercraft-film/references/capture-and-qa.md). Không tự cài renderer hoặc TTS khi chỉ khởi tạo hồ sơ.
+Hai lệnh Python kiểm tra bộ khởi tạo, contracts/state, quality evidence, hai hồ sơ tiền kỳ và tính toàn vẹn gói. Lệnh Node kiểm tra logic của source tham chiếu; không render lại hay nghiệm thu phim mới. Hướng dẫn phụ thuộc capture nằm trong [capture và QA](.agents/skills/script-to-papercraft-film/references/capture-and-qa.md). Không tự cài renderer hoặc TTS khi chỉ khởi tạo hồ sơ.
 
 Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bản đóng gói từ một phim đã được người dùng chấp nhận tạm thời, chưa phải dịch vụ render một lệnh cho mọi kịch bản.
 
@@ -52,7 +52,7 @@ Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bả
 
 [Tổ chức](studio/organization.md), [role matrix](studio/role-matrix.md), [skill registry](studio/skill-registry.md) và [modes/resume](studio/workflows/modes-and-resume.md) hỗ trợ adaptation/storyboard/continuity trước production. Có bảy cấu hình cho chín logical roles; invocation chưa được kiểm chứng trong phiên hiện tại. Source Narrative Lab được tiếp nhận read-only.
 
-`studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` sẽ kiểm dữ liệu cục bộ. Các module runtime khác chưa triển khai. `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Xem [kế hoạch Phase 01](docs/phase-01/implementation-plan.md).
+`studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` kiểm dữ liệu cục bộ. Các module runtime khác chưa triển khai. `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Phase 01 được bàn giao ở mức COMPLETE_WITH_LIMITATIONS; đọc [tổng kết và bằng chứng](docs/phase-01/executive-summary.md) và [nghiệm thu](docs/phase-01/acceptance-report.md). Chưa có independent review hoặc phim mới được render trong phase này.
 
 Validator V2 cục bộ (sau `new_film.py`):
 

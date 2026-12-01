@@ -1,0 +1,316 @@
+{
+  "date_local": "2026-12-01",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "execution": "coordinator-direct; self-review",
+  "baseline_commit": "fb8b22d3fa00851e032e2999199b14ce7f302837",
+  "implementation_commit": "bb4ffceda6d66106bd780e3e5587155501cd35bc",
+  "scope_note": "Runtime checks ran before the 01.7 commit against the receipt-hashed files, which are unchanged in bb4ffce. Handover changes only reports, README and comparison CSV line endings. Node baseline remains pinned.",
+  "summary": {
+    "python_tests": 46,
+    "historical_node_tests": 17,
+    "pinned_files": 167,
+    "skills": 7,
+    "toml_files": 8,
+    "dossiers": 2
+  },
+  "checks": [
+    {
+      "id": "python-contracts",
+      "status": "pass",
+      "tests": 46,
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "receipt": "docs/phase-01/check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/3c3ea5f1b5c241b1954c7898be804214/receipt.json",
+      "sha256": "c548b798c5027de71c49041939da0c3f09e5897cc637ca22efdfc2ff68235459",
+      "scope_files": 124
+    },
+    {
+      "id": "reference-node",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "node",
+        "--test",
+        "examples/cho-trong-tren-chuyen/source/tests/assets.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/feature.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/opening.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.226602+00:00",
+      "log": "docs/phase-01/final-logs/reference-node.txt",
+      "sha256": "84dd40240c7fa3faaff00e52d1f92d3009c45bca4d95a5bbadb2937a0c767295"
+    },
+    {
+      "id": "codex-startup",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "codex",
+        "app-server",
+        "--strict-config",
+        "--print-startup-config"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.238228+00:00",
+      "log": "docs/phase-01/final-logs/codex-startup.txt",
+      "sha256": "f14dfe59c289b9dcc56160abfe35f86bda200eafcb43114e9b5fdadf93f83998"
+    },
+    {
+      "id": "skill-cinematic-adaptation",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/cinematic-adaptation"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.695656+00:00",
+      "log": "docs/phase-01/final-logs/skill-cinematic-adaptation.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-cinematic-continuity",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/cinematic-continuity"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.771131+00:00",
+      "log": "docs/phase-01/final-logs/skill-cinematic-continuity.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-film-quality-review",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/film-quality-review"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.857307+00:00",
+      "log": "docs/phase-01/final-logs/skill-film-quality-review.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-narrative-lab-intake",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-lab-intake"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.916472+00:00",
+      "log": "docs/phase-01/final-logs/skill-narrative-lab-intake.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-script-to-papercraft-film",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.987970+00:00",
+      "log": "docs/phase-01/final-logs/skill-script-to-papercraft-film.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-storyboard-shot-design",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/storyboard-shot-design"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:22.069552+00:00",
+      "log": "docs/phase-01/final-logs/skill-storyboard-shot-design.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "skill-visual-storytelling",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/visual-storytelling"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:22.132397+00:00",
+      "log": "docs/phase-01/final-logs/skill-visual-storytelling.txt",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0"
+    },
+    {
+      "id": "validation-retail-check",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "scripts/studio.py",
+        "check",
+        "films/validation-retail"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.395914+00:00",
+      "log": "docs/phase-01/final-logs/validation-retail-check.txt",
+      "sha256": "dd9156e10306751e0cb6304d95de16d5ea8b596af5d9874ef6b94ff4f4335aa9"
+    },
+    {
+      "id": "validation-retail-resume",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "scripts/studio.py",
+        "resume",
+        "films/validation-retail"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.609892+00:00",
+      "log": "docs/phase-01/final-logs/validation-retail-resume.txt",
+      "sha256": "5ddc48eb9fa48a01bf53f1522c2220cd775631226f043f0703c59f864702e02a"
+    },
+    {
+      "id": "validation-transport-check",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "scripts/studio.py",
+        "check",
+        "films/validation-transport"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.758278+00:00",
+      "log": "docs/phase-01/final-logs/validation-transport-check.txt",
+      "sha256": "dd9156e10306751e0cb6304d95de16d5ea8b596af5d9874ef6b94ff4f4335aa9"
+    },
+    {
+      "id": "validation-transport-resume",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "scripts/studio.py",
+        "resume",
+        "films/validation-transport"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "started_utc": "2026-12-01T08:39:21.857262+00:00",
+      "log": "docs/phase-01/final-logs/validation-transport-resume.txt",
+      "sha256": "5ddc48eb9fa48a01bf53f1522c2220cd775631226f043f0703c59f864702e02a"
+    },
+    {
+      "id": "toml-syntax",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/toml-syntax.json",
+      "sha256": "876eb6e25cff82eb47551f184d489150dacc40387e2d1006134fa86084767cef",
+      "limit": "Structural/design/source verification, not actual media or independent reviewer execution"
+    },
+    {
+      "id": "upstream-fidelity",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/upstream-fidelity.json",
+      "sha256": "34ea5149075c4ce6680d1ea0c81a5f7c7de8070d47d42ed3f19833e26d678176",
+      "limit": "Structural/design/source verification, not actual media or independent reviewer execution"
+    },
+    {
+      "id": "validation-retail-quality",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/validation-retail-quality.json",
+      "sha256": "4057ae856bd9612d80649935a094775750414bb9f15af0a1bdb5eb51d99fecf1",
+      "limit": "Structural/design/source verification, not actual media or independent reviewer execution"
+    },
+    {
+      "id": "validation-transport-quality",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/validation-transport-quality.json",
+      "sha256": "4057ae856bd9612d80649935a094775750414bb9f15af0a1bdb5eb51d99fecf1",
+      "limit": "Structural/design/source verification, not actual media or independent reviewer execution"
+    },
+    {
+      "id": "package",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "log": "docs/phase-01/final-logs/package.txt",
+      "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903"
+    },
+    {
+      "id": "engineering-evidence",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py",
+        "check",
+        "docs/phase-01/engineering-evidence.json"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "log": "docs/phase-01/final-logs/engineering-evidence.txt",
+      "sha256": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8"
+    },
+    {
+      "id": "local-links",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/link-check.json",
+      "sha256": "495d36f2f2f81225cf97cf78a8b2ebc1ebe6c8756da4e6d6c01ac566fa3e3db3"
+    },
+    {
+      "id": "json-syntax",
+      "status": "pass",
+      "artifact": "docs/phase-01/final-logs/json-syntax.json",
+      "sha256": "a6d0d3deaa029b1f7d67594e835b3d954ab5c2177bf9a79402e823afe50b41d5"
+    }
+  ],
+  "not_run": [
+    {
+      "check": "independent-review",
+      "status": "not-run",
+      "reason": "No supported subagent dispatch tool; independent validation NOT_VERIFIED."
+    },
+    {
+      "check": "agent-inference",
+      "status": "not-run",
+      "reason": "Only syntax and strict startup config parsing tested."
+    },
+    {
+      "check": "new-film-voice-animation-render",
+      "status": "not-run",
+      "reason": "Phase 01 pre-production scope; G2/G3/G4 NOT_RUN."
+    },
+    {
+      "check": "real-multiwriter-task-history",
+      "status": "not-run",
+      "reason": "Task lifecycle and recovery tested with fixtures/CLI; no retrospective execution claimed."
+    }
+  ],
+  "historical_failures": "Preserved in baseline/contract/quality logs and commit history. Syntax/import errors and behavioral cue/finding bugs were fixed before final runtime checks. CSV CRLF normalized in handover; no data changed."
+}
