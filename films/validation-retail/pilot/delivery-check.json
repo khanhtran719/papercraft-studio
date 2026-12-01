@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "encoded delivery and sampled rendered contacts",
+  "delivery_sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+  "capture_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+  "frames": 2356,
+  "subtitle_cues_verified": 17,
+  "rendered_contacts": [
+    {
+      "frame": 849,
+      "owner": "an",
+      "error_units": 5.551115123125783e-17
+    },
+    {
+      "frame": 900,
+      "owner": "an",
+      "error_units": 5.551115123125783e-17
+    },
+    {
+      "frame": 901,
+      "owner": "an",
+      "error_units": 5.551115123125783e-17
+    },
+    {
+      "frame": 1070,
+      "owner": "an",
+      "error_units": 2.482534153247273e-16
+    },
+    {
+      "frame": 1071,
+      "owner": "customer",
+      "error_units": 0.0
+    },
+    {
+      "frame": 1081,
+      "owner": "customer",
+      "error_units": 5.551115123125783e-17
+    },
+    {
+      "frame": 1122,
+      "owner": "customer",
+      "error_units": 0.0
+    },
+    {
+      "frame": 1517,
+      "owner": "customer",
+      "error_units": 0.0
+    },
+    {
+      "frame": 1518,
+      "owner": "customer",
+      "error_units": 0.0
+    },
+    {
+      "frame": 2050,
+      "owner": "customer",
+      "error_units": 0.0
+    },
+    {
+      "frame": 2355,
+      "owner": "customer",
+      "error_units": 0.0
+    }
+  ],
+  "max_contact_error_units": 2.482534153247273e-16,
+  "elapsed_seconds": 17.247968500000002,
+  "limitations": [
+    "Self-check, not independent review",
+    "No full-speed audiovisual viewing",
+    "Contacts sampled; not a full collision test",
+    "System font not frozen portably"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "scope": "Phase 01.8 validation-retail/r-open only",
+  "collected_at": "2026-12-01T09:47:24.442779+00:00",
+  "preproduction_active_seconds": null,
+  "asset_preparation_active_seconds": null,
+  "animation_active_seconds": null,
+  "authoring_time_status": "NOT_MEASURED: instrumentation incomplete, context pauses not active time",
+  "measured_jobs_seconds": {
+    "voice_generation": 16.254553667,
+    "sound_synthesis": 2.6667001249999998,
+    "render": 105.561240584,
+    "edit_mix_encode_qa_extract": 113.533999291,
+    "delivery_verifier": 17.247968500000002
+  },
+  "resource_usage": {
+    "elapsed_seconds": 105.561240584,
+    "self_cpu_seconds": 1.0599509999999999,
+    "children_cpu_seconds": 334.073332,
+    "maxrss_self_bytes": 253149184,
+    "maxrss_children_bytes": 815251456,
+    "platform": "macOS",
+    "note": "ru_maxrss is high-water mark, not aggregate concurrent process RAM",
+    "segments": 5
+  },
+  "artifacts_used": {
+    "film_local_production_code_files": 8,
+    "source_files": [
+      "films/validation-retail/pilot/index.html",
+      "films/validation-retail/pilot/scene.js",
+      "films/validation-retail/pilot/motion.mjs",
+      "films/validation-retail/pilot/render.py",
+      "films/validation-retail/pilot/prepare.py",
+      "films/validation-retail/pilot/sound.mjs",
+      "films/validation-retail/pilot/finish.py",
+      "films/validation-retail/pilot/assets.js"
+    ],
+    "data_inputs": [
+      "films/validation-retail/source.txt",
+      "films/validation-retail/cinematic.json",
+      "films/validation-retail/pilot/timeline.json",
+      "films/validation-retail/pilot/subtitle.srt"
+    ],
+    "cue_wavs": 17,
+    "continuous_stems": 4,
+    "video_segments": 5,
+    "final_mp4": 1,
+    "encoded_keyframes": 24,
+    "review_sheets": 3,
+    "art_boards": 3,
+    "capture_hashed_dependencies": 17
+  },
+  "new_code_physical_lines": {
+    "films/validation-retail/pilot/assets.js": 150,
+    "films/validation-retail/pilot/finish.py": 66,
+    "films/validation-retail/pilot/index.html": 2,
+    "films/validation-retail/pilot/motion.mjs": 52,
+    "films/validation-retail/pilot/motion.test.mjs": 30,
+    "films/validation-retail/pilot/prepare.py": 56,
+    "films/validation-retail/pilot/render.py": 48,
+    "films/validation-retail/pilot/scene.js": 43,
+    "films/validation-retail/pilot/sound.mjs": 20,
+    "films/validation-retail/pilot/upstream-demo.html": 1,
+    "films/validation-retail/pilot/verify_delivery.py": 113
+  },
+  "creative_revision_rounds": 2,
+  "capture_retry_after_known_failure": 1,
+  "continuity_numeric_violations_observed": 0,
+  "continuity_scope": "2,356 evaluator frames + four cut samples; 11 rendered owning-hand contact samples; no full video/collision review",
+  "review_open_findings": 5,
+  "review_open_blocking_findings": 3,
+  "reused_upstream_families": [
+    "Papercraft 0.7.0 unchanged harness",
+    "PaperKit paperTextures/makeCard/paperMaterial/PaperPost",
+    "Three.js pinned r187",
+    "upstream capture_webcodecs/encode_mp4"
+  ],
+  "reused_historical_character_or_environment_assets": 0,
+  "new_character_instances": 4,
+  "shared_character_rig_definitions": 1,
+  "new_environment_instances": 1,
+  "new_named_hero_props": 3,
+  "agent_dispatch_count": 0,
+  "agent_execution_seconds": null,
+  "orchestration_overhead_seconds": null,
+  "orchestration_status": "NOT_AVAILABLE: no supported dispatch runtime",
+  "final_bytes": 147662863,
+  "media_directory_bytes": 894384186,
+  "limits": [
+    "No overall active production duration or speed-up claim",
+    "ru_maxrss is high-water mark, not aggregate RAM",
+    "Physical code lines are inventory, not complexity or productivity metric",
+    "Known numeric continuity violations=0 does not mean all artistic continuity passed"
+  ]
+}

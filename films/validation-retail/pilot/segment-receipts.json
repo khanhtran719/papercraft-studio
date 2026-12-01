@@ -1,0 +1,127 @@
+[
+  {
+    "shot": "r-open-s01",
+    "start_frame": 0,
+    "end_frame": 554,
+    "frames": 554,
+    "input_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+    "sha256": "7b93b8e7614ecdc144cbcaf15c84889a0c3225a2e8b109babaf92cef4c345013",
+    "bytes": 34543887,
+    "elapsed_seconds": 23.554259082999998,
+    "capture": {
+      "ok": true,
+      "frames": 554,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 14.936615332999999,
+      "mode": "quantizer"
+    },
+    "colour": [
+      "tv",
+      "bt709",
+      0.2916666666666667,
+      "bt709"
+    ],
+    "status": "PASS"
+  },
+  {
+    "shot": "r-open-s02",
+    "start_frame": 554,
+    "end_frame": 792,
+    "frames": 238,
+    "input_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+    "sha256": "c80d1e84e12c181c6c6f0d1fc3bcf6e6b81fe8a991e40bdac8b46eda5a482e42",
+    "bytes": 9312486,
+    "elapsed_seconds": 7.046978541000001,
+    "capture": {
+      "ok": true,
+      "frames": 238,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.6833801249999993,
+      "mode": "quantizer"
+    },
+    "colour": [
+      "tv",
+      "bt709",
+      0.2916666666666667,
+      "bt709"
+    ],
+    "status": "PASS"
+  },
+  {
+    "shot": "r-open-s03",
+    "start_frame": 792,
+    "end_frame": 901,
+    "frames": 109,
+    "input_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+    "sha256": "cf71e259c61cddd454aa8c40d127b21efe536482e20f2492209ab6caffe9d044",
+    "bytes": 8176265,
+    "elapsed_seconds": 5.6276769999999985,
+    "capture": {
+      "ok": true,
+      "frames": 109,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.078198958999998,
+      "mode": "quantizer"
+    },
+    "colour": [
+      "tv",
+      "bt709",
+      0.2916666666666667,
+      "bt709"
+    ],
+    "status": "PASS"
+  },
+  {
+    "shot": "r-open-s04",
+    "start_frame": 901,
+    "end_frame": 1518,
+    "frames": 617,
+    "input_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+    "sha256": "1fc9314aefc9b717806a97fe6a7076a1bdeede0acd03fcbd19ac797eae14c9da",
+    "bytes": 38439542,
+    "elapsed_seconds": 22.720536291000002,
+    "capture": {
+      "ok": true,
+      "frames": 617,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 11.355302374999994,
+      "mode": "quantizer"
+    },
+    "colour": [
+      "tv",
+      "bt709",
+      0.2916666666666667,
+      "bt709"
+    ],
+    "status": "PASS"
+  },
+  {
+    "shot": "r-open-s05",
+    "start_frame": 1518,
+    "end_frame": 2356,
+    "frames": 838,
+    "input_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+    "sha256": "9507ed4ce835410068c9c2928f46c1452be5dd703073cd57d98d70853e8476b2",
+    "bytes": 55245129,
+    "elapsed_seconds": 32.699407707999995,
+    "capture": {
+      "ok": true,
+      "frames": 838,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 15.613556708000004,
+      "mode": "quantizer"
+    },
+    "colour": [
+      "tv",
+      "bt709",
+      0.2916666666666667,
+      "bt709"
+    ],
+    "status": "PASS"
+  }
+]

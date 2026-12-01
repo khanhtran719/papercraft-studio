@@ -1,2 +1,4 @@
 media/
 *.aiff
+# Lossless capture working files stay local; final review JPEGs are versioned.
+previews/*.png

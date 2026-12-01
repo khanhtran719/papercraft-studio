@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scope": "mechanical technical QA only",
+  "media": "films/validation-retail/pilot/media/pilot.mp4",
+  "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+  "bytes": 147662863,
+  "fps": 30,
+  "frames": 2356,
+  "duration_seconds": 78.53333333333333,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "audio_channels": 2,
+  "full_decode": "PASS",
+  "pts_max_error_seconds": 3.333333467026023e-07,
+  "audio_pcm_correlation": 0.9999594187629999,
+  "decoded_audio_samples": 3769600,
+  "master_audio_samples": 3769600,
+  "aac_tail_extra_samples": 0,
+  "loudness": {
+    "input_i": "-18.01",
+    "input_tp": "-5.10",
+    "input_lra": "1.90",
+    "input_thresh": "-28.67",
+    "output_i": "-18.05",
+    "output_tp": "-5.10",
+    "output_lra": "1.70",
+    "output_thresh": "-28.62",
+    "normalization_type": "dynamic",
+    "target_offset": "0.05"
+  },
+  "mix_gain_db": -0.17999999999999972,
+  "subtitles": 17,
+  "elapsed_seconds": 113.533999291,
+  "limitations": [
+    "Not a real-time viewing/listening review",
+    "One synthetic narrator voice",
+    "System font dependency is macOS-specific",
+    "Independent reviewer unavailable"
+  ]
+}

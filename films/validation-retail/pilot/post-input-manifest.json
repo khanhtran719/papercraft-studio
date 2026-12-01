@@ -1,0 +1,71 @@
+{
+  "snapshot_at": "2026-12-01T09:43:47.029134+00:00",
+  "stage": "after successful mix and QA",
+  "pre_mix_freeze": "NOT_RECORDED",
+  "files": [
+    {
+      "path": "films/validation-retail/pilot/prepare.py",
+      "sha256": "e8f10ae7216f444e7ca516630f42a9df14dc5687a67abe3beef7b7aa691dd351",
+      "bytes": 4215
+    },
+    {
+      "path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "2f0852703c786dcb75fbc6a97e107ff48e50749be708244ff9c9c93a1bca8a4b",
+      "bytes": 2745
+    },
+    {
+      "path": "films/validation-retail/pilot/finish.py",
+      "sha256": "e92ab54bb5229ff541dcbf726ed5822de0fdf0a98b611cfc521056cccb110723",
+      "bytes": 6800
+    },
+    {
+      "path": "films/validation-retail/pilot/timeline.json",
+      "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+      "bytes": 8024
+    },
+    {
+      "path": "films/validation-retail/pilot/subtitle.srt",
+      "sha256": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+      "bytes": 1896
+    },
+    {
+      "path": "films/validation-retail/pilot/narration-script.json",
+      "sha256": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
+      "bytes": 3508
+    },
+    {
+      "path": "films/validation-retail/pilot/sound-cues.json",
+      "sha256": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
+      "bytes": 6484
+    },
+    {
+      "path": "films/validation-retail/pilot/media/voice.wav",
+      "sha256": "07a22f733d36242ad8ebca6205220d07426437453c5f8fba133370e90ed828cb",
+      "bytes": 7539244
+    },
+    {
+      "path": "films/validation-retail/pilot/media/music.wav",
+      "sha256": "00cb90a0c7caeaf4f10ece09ede329a0db6162e8a461999cc1a9185f5173bcf1",
+      "bytes": 15078444
+    },
+    {
+      "path": "films/validation-retail/pilot/media/sfx.wav",
+      "sha256": "a788742f04c6748caa12a80c4d1fd414e01db6ec380d428ace9feeb9548cbe35",
+      "bytes": 15078444
+    },
+    {
+      "path": "films/validation-retail/pilot/media/ambience.wav",
+      "sha256": "ece9285e7037a00f61b881bb9fbaec3ea2b5fe4243f84a0242f377f810e41c14",
+      "bytes": 15078444
+    },
+    {
+      "path": "films/validation-retail/pilot/media/master.wav",
+      "sha256": "fe078cee611ac06d5982305d3b91ca7fb0a9a47c80acc5d4c8281cb5f2f81098",
+      "bytes": 15078478
+    }
+  ],
+  "limits": [
+    "Capture manifest was frozen before rendering; this audio/post snapshot is retrospective",
+    "System font/GPU dependencies not fully portable"
+  ]
+}

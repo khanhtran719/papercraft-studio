@@ -1,0 +1,377 @@
+{
+  "source": "Original score and ambience; Papercraft 0.7.0 MIT synth primitives",
+  "seed": 1807,
+  "sample_rate": 48000,
+  "events": [
+    {
+      "kind": "felt-piano",
+      "time": 0,
+      "midi": 55,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 0.8,
+      "midi": 62,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 1.6,
+      "midi": 67,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 10,
+      "midi": 52,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 10.8,
+      "midi": 59,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 11.6,
+      "midi": 64,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 22,
+      "midi": 53,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 22.8,
+      "midi": 60,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 23.6,
+      "midi": 65,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 35,
+      "midi": 55,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 35.8,
+      "midi": 62,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 36.6,
+      "midi": 69,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 44,
+      "midi": 55,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 44.8,
+      "midi": 62,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 45.6,
+      "midi": 67,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 57,
+      "midi": 52,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 57.8,
+      "midi": 59,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 58.6,
+      "midi": 65,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 69,
+      "midi": 50,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 69.8,
+      "midi": 57,
+      "gain": 0.045
+    },
+    {
+      "kind": "felt-piano",
+      "time": 70.6,
+      "midi": 64,
+      "gain": 0.045
+    },
+    {
+      "kind": "paper-contact",
+      "time": 28.3,
+      "gain": 0.026
+    },
+    {
+      "kind": "paper-contact",
+      "time": 29.7,
+      "gain": 0.02
+    },
+    {
+      "kind": "paper-contact",
+      "time": 35.7,
+      "gain": 0.024
+    },
+    {
+      "kind": "paper-contact",
+      "time": 36.05,
+      "gain": 0.014
+    },
+    {
+      "kind": "paper-contact",
+      "time": 45.5,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 26.4,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 26.95,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 27.5,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 28.05,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 28.6,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 29.150000000000002,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 30.2,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 30.75,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 31.3,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 31.85,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 32.4,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 32.949999999999996,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 33.49999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 39,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 39.55,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 40.099999999999994,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 40.64999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 41.19999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 41.749999999999986,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 42.29999999999998,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 42.84999999999998,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 43.39999999999998,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 43.949999999999974,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 44.49999999999997,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 45.04999999999997,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 45.599999999999966,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 46.14999999999996,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 46.69999999999996,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 51.4,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 51.949999999999996,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 52.49999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 53.04999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 53.59999999999999,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 54.149999999999984,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 54.69999999999998,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 55.24999999999998,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 55.799999999999976,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 56.34999999999997,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 56.89999999999997,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 57.44999999999997,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 57.999999999999964,
+      "gain": 0.012
+    },
+    {
+      "kind": "footstep",
+      "time": 58.54999999999996,
+      "gain": 0.012
+    },
+    {
+      "kind": "phone",
+      "time": 50.8
+    },
+    {
+      "kind": "phone",
+      "time": 51.1
+    }
+  ],
+  "elapsed_seconds": 2.6667001249999998
+}

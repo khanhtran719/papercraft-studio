@@ -1,0 +1,353 @@
+{
+  "observed_at": "2026-12-01T09:47:55.524056+00:00",
+  "mode": "coordinator-direct",
+  "project_local_configs": 7,
+  "dispatch_tools_observed": [],
+  "dispatch_count": 0,
+  "independent_review": "NOT_VERIFIED",
+  "evidence_type": "retrospective closeout artifact snapshots, NOT agent invocation receipts",
+  "tool_receipts": [
+    "production-events.jsonl",
+    "engineering-evidence.json",
+    "../../films/validation-retail/pilot/segment-receipts.json",
+    "../../films/validation-retail/pilot/technical-qa.json"
+  ],
+  "roles": [
+    {
+      "configured_role": "papercraft_film_director",
+      "config": {
+        "path": ".codex/agents/papercraft_film_director.toml",
+        "sha256": "dd522f862967cf6ce8488532209900fc69d44c8873871dab290bd98d65fbd219",
+        "bytes": 914
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/authorization.json",
+          "sha256": "f7aa561a4e53a1ebb109960f435cd595ff67333aa244105b1bd44f23ec6b187a",
+          "bytes": 526
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/README.md",
+          "sha256": "0afbd978526ece3fe0b9e8ce79ce994756395c35b7c70066aa4d4a78b0c063e2",
+          "bytes": 5030
+        },
+        {
+          "path": "films/validation-retail/pilot/authorization.json",
+          "sha256": "f7aa561a4e53a1ebb109960f435cd595ff67333aa244105b1bd44f23ec6b187a",
+          "bytes": 526
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_adaptation",
+      "config": {
+        "path": ".codex/agents/papercraft_adaptation.toml",
+        "sha256": "a73d5ee6211b3a3d99aea01f06c30cb45f2036d5ef6575a0f26ee4697430b756",
+        "bytes": 1003
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/source-excerpt.txt",
+          "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+          "bytes": 1331
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/storyboard.md",
+          "sha256": "05d54dce537298374106c96e1cb7e29cc4a4f6402cde2d87d5e5bd62130a121e",
+          "bytes": 2947
+        },
+        {
+          "path": "films/validation-retail/pilot/source-excerpt.txt",
+          "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+          "bytes": 1331
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_storyboard_editor",
+      "config": {
+        "path": ".codex/agents/papercraft_storyboard_editor.toml",
+        "sha256": "ebb46a45bc3f642f1a50bfcffe9755dbded1365d229971071eaf7b23ee42ad0a",
+        "bytes": 1203
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/source-excerpt.txt",
+          "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+          "bytes": 1331
+        },
+        {
+          "path": "films/validation-retail/pilot/timeline.json",
+          "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+          "bytes": 8024
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/storyboard.md",
+          "sha256": "05d54dce537298374106c96e1cb7e29cc4a4f6402cde2d87d5e5bd62130a121e",
+          "bytes": 2947
+        },
+        {
+          "path": "films/validation-retail/pilot/camera-timeline.json",
+          "sha256": "a24491688779e5ffd5ccc5fd78947fddfd1049b4a924d3188c9ac1112b7c4f37",
+          "bytes": 2609
+        },
+        {
+          "path": "films/validation-retail/pilot/cut-boundaries.json",
+          "sha256": "03605d70485593538e98e779996c0dfded4a2caddaaf9f1f20076eea184c9c10",
+          "bytes": 17293
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_art_performance",
+      "config": {
+        "path": ".codex/agents/papercraft_art_performance.toml",
+        "sha256": "70b5c5638c3ea657aaffd0b24152563a9e88e720150195c49682bb6ed5db88e8",
+        "bytes": 1323
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/storyboard.md",
+          "sha256": "05d54dce537298374106c96e1cb7e29cc4a4f6402cde2d87d5e5bd62130a121e",
+          "bytes": 2947
+        },
+        {
+          "path": "films/validation-retail/pilot/timeline.json",
+          "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+          "bytes": 8024
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/assets.js",
+          "sha256": "7ae47551a1e9afc4253fa93061ef78fe440b28d87339fa3bacf08d8cc18a94a1",
+          "bytes": 11023
+        },
+        {
+          "path": "films/validation-retail/pilot/assets/registry.json",
+          "sha256": "4d89a70385a546b2313f33580f3fb2eb90db886649accc295258034d1a59aa6a",
+          "bytes": 1138
+        },
+        {
+          "path": "films/validation-retail/pilot/motion.mjs",
+          "sha256": "26052bba4c563c9682ca192e15225b90693e8d80e1fb17627b9f663a2da307ba",
+          "bytes": 4752
+        },
+        {
+          "path": "films/validation-retail/pilot/pose-sequence.json",
+          "sha256": "c3d76547c2590c4589147d8c8bfc6e982afb5780c8a43f88df0eb049611113c7",
+          "bytes": 23123
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_sound",
+      "config": {
+        "path": ".codex/agents/papercraft_sound.toml",
+        "sha256": "7a1817fc8db8077d7f421b6c945def7e446334ed64cb627edd4fc9afcc694f69",
+        "bytes": 975
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/source-excerpt.txt",
+          "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+          "bytes": 1331
+        },
+        {
+          "path": "films/validation-retail/pilot/narration-script.json",
+          "sha256": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
+          "bytes": 3508
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/prepare.py",
+          "sha256": "e8f10ae7216f444e7ca516630f42a9df14dc5687a67abe3beef7b7aa691dd351",
+          "bytes": 4215
+        },
+        {
+          "path": "films/validation-retail/pilot/sound.mjs",
+          "sha256": "2f0852703c786dcb75fbc6a97e107ff48e50749be708244ff9c9c93a1bca8a4b",
+          "bytes": 2745
+        },
+        {
+          "path": "films/validation-retail/pilot/timeline.json",
+          "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+          "bytes": 8024
+        },
+        {
+          "path": "films/validation-retail/pilot/sound-cues.json",
+          "sha256": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
+          "bytes": 6484
+        },
+        {
+          "path": "films/validation-retail/pilot/subtitle.srt",
+          "sha256": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+          "bytes": 1896
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_pipeline",
+      "config": {
+        "path": ".codex/agents/papercraft_pipeline.toml",
+        "sha256": "803919bc176025c8a6049c984d974e18843b14cc5f1993897757af17d6e4e1ec",
+        "bytes": 935
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/input-manifest.json",
+          "sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+          "bytes": 2464
+        },
+        {
+          "path": "films/validation-retail/pilot/timeline.json",
+          "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+          "bytes": 8024
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/render.py",
+          "sha256": "592e4e5b5436d64155e44da372e19a4dbab7228baa6c191f6a30033eedc72fe5",
+          "bytes": 5028
+        },
+        {
+          "path": "films/validation-retail/pilot/scene.js",
+          "sha256": "3fb812bc07b7e80ad4956c0f173929435a462952cf30c9efa7edcb0de9e410f9",
+          "bytes": 3841
+        },
+        {
+          "path": "films/validation-retail/pilot/finish.py",
+          "sha256": "e92ab54bb5229ff541dcbf726ed5822de0fdf0a98b611cfc521056cccb110723",
+          "bytes": 6800
+        },
+        {
+          "path": "films/validation-retail/pilot/segment-receipts.json",
+          "sha256": "88fe41745de30b9a8d891b7a23cda27c94a663c1cac5631d87fe10a195b029aa",
+          "bytes": 3100
+        },
+        {
+          "path": "films/validation-retail/pilot/technical-qa.json",
+          "sha256": "90a2ddbbf16ea2b63be706f935097b39481977cda47624f877c66bc6231b5e7e",
+          "bytes": 1259
+        },
+        {
+          "path": "films/validation-retail/pilot/delivery-check.json",
+          "sha256": "aa839079735c2cc3ce3cd4dd8593c7c88538af8dd130b4a9b0c68da5b7e3afb5",
+          "bytes": 1647
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "coordinator-direct output exists",
+      "next_owner": "coordinator / next production step"
+    },
+    {
+      "configured_role": "papercraft_reviewer",
+      "config": {
+        "path": ".codex/agents/papercraft_reviewer.toml",
+        "sha256": "391496a8795448aa4a8eb529eac386dded51b0c5372a0e0d8ee4167a57e98293",
+        "bytes": 926
+      },
+      "custom_agent_invoked": false,
+      "execution_identity": "primary coordinator /root, same producer context",
+      "actual_model": "not exposed by execution receipt; no override",
+      "task_scope": "validation-retail/r-open only",
+      "inputs_at_closeout": [
+        {
+          "path": "films/validation-retail/pilot/technical-qa.json",
+          "sha256": "90a2ddbbf16ea2b63be706f935097b39481977cda47624f877c66bc6231b5e7e",
+          "bytes": 1259
+        },
+        {
+          "path": "films/validation-retail/pilot/contact-sheet.jpg",
+          "sha256": "7a6dd5812097e9da28d6607c3d7750dd555781a50ddf7d594c47ee5939c747d9",
+          "bytes": 1203285
+        },
+        {
+          "path": "films/validation-retail/pilot/media/pilot.mp4",
+          "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+          "bytes": 147662863
+        }
+      ],
+      "outputs_at_closeout": [
+        {
+          "path": "docs/phase-01.8/creative-review.md",
+          "sha256": "bb50a44a41bf0d13a0c6734935d597b7d966e1174b5c1c364407dc104c09722d",
+          "bytes": 5391
+        },
+        {
+          "path": "docs/phase-01.8/review-verdict.json",
+          "sha256": "655d2e31c2f414ee8b3a60c325616c2c66d4500d6202affd1c7ee4822491fa06",
+          "bytes": 4438
+        },
+        {
+          "path": "docs/phase-01.8/creative-check.json",
+          "sha256": "727387417714acf84f0aaeb7028fda91a62e65b1a83f5f02af7b40bcafac414d",
+          "bytes": 193
+        }
+      ],
+      "started_at": null,
+      "elapsed_seconds": null,
+      "status": "self-review only",
+      "next_owner": "independent reviewer unavailable"
+    }
+  ],
+  "limits": [
+    "No spawn/followup tool callable in this runtime",
+    "No separate review identity or context",
+    "No agent time or orchestration overhead telemetry",
+    "Role config inherits caller model; no claim model selection occurred"
+  ]
+}
