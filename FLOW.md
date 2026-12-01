@@ -28,7 +28,7 @@ flowchart LR
 
 **G1 Production Design Ready:** source/constraints rõ, full content coverage, key beats có visual treatment, bible dùng được, storyboard có purpose/continuity, findings blocking đã giải quyết, evidence đúng revision. Phân đoạn chi tiết chỉ được PASS cho scope phân đoạn; chưa đủ storyboard toàn phim thì whole-film G1 HOLD. Review độc lập có thể diễn ra sớm, không chỉ cuối.
 
-**Commit:** source/intake, treatment/art, storyboard/narration plan theo khối reviewable. [Skill registry](studio/skill-registry.md), cinematic contracts (được bổ sung ở Phase 01.4).
+**Commit:** source/intake, treatment/art, storyboard/narration plan theo khối reviewable. [Skill registry](studio/skill-registry.md), [cinematic contracts](studio/contracts/cinematic.md).
 
 ## Stage B — Production
 

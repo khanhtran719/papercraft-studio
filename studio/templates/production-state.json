@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "film_id": null,
+  "revision": 1,
+  "mode": "pre-production",
+  "stage": "A",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "artifacts": [],
+  "tasks": [],
+  "evidence": [],
+  "findings": [],
+  "checkpoints": [],
+  "outstanding_decisions": [],
+  "gates": {
+    "G1": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  }
+}

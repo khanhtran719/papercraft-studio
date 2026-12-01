@@ -1,0 +1,17 @@
+# Production state v2 — local contract
+
+Một coordinator ghi `production-state.json`; validator đọc state/artifacts, không scheduler hoặc auth boundary. `scripts/studio.py` cung cấp init/check/resume/impact; chỉ init ghi state mới không overwrite. Revision khác cần lưu state snapshot trước và dùng check --previous để kiểm transitions; không sửa hash chỉ để hợp thức hóa bytes sai.
+
+Root: schema_version=2, film_id, revision integer, mode, stage (`A|B|C|D`), source_id, designated_human, execution_mode, artifacts/tasks/evidence/findings/checkpoints (arrays), gates G1–G4, outstanding_decisions. Mode theo Flow. Source artifact là FROZEN nguyên byte.
+
+Artifact: id/path/kind/owner/version/sha256/status/dependencies. Path relative trong film root; cấm absolute, traversal, symlink, .git, .codex, .agents và duplicate path. Status DRAFT/READY/FROZEN/STALE; READY/FROZEN đòi dependencies fresh đúng snapshot. Dependencies array `{id,version,sha256}`; graph phải DAG. Same bytes/version không được reset state tùy tiện. Hash/path đổi cần version tăng và snapshot lịch sử trong previous. Source revision mới phải giữ nguyên bản cũ ngoài current file; không sửa upstream.
+
+Task: id, role, actor, context, status PENDING/RUNNING/COMPLETE/PARTIAL/BLOCKED/FAILED/CANCELLED; inputs `{id:{version,sha256}}`, outputs IDs, write_scope paths, acceptance_criteria, limits `{seconds,max_retries}`, retry_conditions, stop_conditions, evidence_ids. RUNNING/COMPLETE inputs fresh; COMPLETE outputs fresh và acceptance evidence bind inputs+outputs hiện hành. RUNNING chỉ ghi output sở hữu, paths không overlap với task RUNNING khác. Đây là preflight contract, không lock OS. Unavailable runtime → coordinator-direct hoặc BLOCKED, không independent giả.
+
+Evidence: id/path/sha256/kind/actor/context/targets/result/checks/limitations. Kinds assessment/task_acceptance/independent_review/human_acceptance. Targets exact artifact snapshots. Independent review cần execution `{path,sha256}` chứa actor/context/targets và producer context khác; output owner không cùng reviewer. Human cần designated_human, external_provenance và delivery target. Validator kiểm binding/shape, coordinator kiểm authenticity; không chứng minh danh tính qua chuỗi ký tự.
+
+Finding: id/severity/blocking/status/summary/locator/affected. CRITICAL/MAJOR open block gate liên quan. Resolved cần resolution_evidence_ids current targets đủ affected scope. Disclosed/deferred không resolve. Gate: status/scope/evidence_ids; cached PASS phải suy lại từ evidence/finding/dependency. G1 representative không mở full-film B. G4 không được pass chỉ bằng đồng thuận AI.
+
+Checkpoint: id/revision/stage/source_sha256/next_action; append-only khi so previous. Resume báo repair file/hash trước reconcile RUNNING, rồi stale/review/dependencies, task chưa xong và gate đầu chưa đạt. Không dispatch/retry. Impact nhận artifact IDs, lan downstream theo graph; unrelated branch giữ nguyên. Whole source đổi affects tất cả dependents; selective chapter chỉ khi có chapter dependency/hash tách thật.
+
+Transitions: artifact DRAFT→READY→FROZEN, READY/FROZEN→STALE, STALE→DRAFT/READY khi revalidate; FROZEN revision mới bắt đầu DRAFT/READY. Tasks PENDING→RUNNING/BLOCKED/CANCELLED, RUNNING→COMPLETE/PARTIAL/BLOCKED/FAILED, PARTIAL/BLOCKED/FAILED→RUNNING/CANCELLED. COMPLETE/CANCELLED terminal; revision cần task ID mới. Stage tiến một bước và predecessor gate PASS đúng scope; rewind có revision_reason. Không coi lịch sử COMPLETE là evidence current sau revision.
