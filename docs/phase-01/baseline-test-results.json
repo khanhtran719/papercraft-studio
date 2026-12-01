@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "revision": "fb8b22d3fa00851e032e2999199b14ce7f302837",
+  "checks": [
+    {
+      "id": "python",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "log": "baseline-logs/python.txt",
+      "log_sha256": "514ab0f3e903a3c23fa52d652743e522890c80400e50c026a29ec04eb4553c28"
+    },
+    {
+      "id": "package",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "log": "baseline-logs/package.txt",
+      "log_sha256": "c56ceae3573dd6e5e3c0a27f4c7ee541080ae80aa7e7f04b065703d61b8c40b8"
+    },
+    {
+      "id": "reference",
+      "command": [
+        "node",
+        "--test",
+        "examples/cho-trong-tren-chuyen/source/tests/assets.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/feature.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/opening.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "log": "baseline-logs/reference.txt",
+      "log_sha256": "9c2ca56ecdde5239080aaf4fe151bad2ad0b8c733f8671454ad059c835408d1c"
+    }
+  ],
+  "unverified": [
+    "New-film rendering",
+    "Independent review",
+    "Agent invocation"
+  ]
+}

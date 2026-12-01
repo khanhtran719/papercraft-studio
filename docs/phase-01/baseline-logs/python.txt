@@ -1,0 +1,14 @@
+test_bad_slugs_leave_no_output (test_new_film.NewFilmTests) ... ok
+test_existing_film_cannot_be_overwritten (test_new_film.NewFilmTests) ... ok
+test_full_original_bytes_and_hash_are_preserved (test_new_film.NewFilmTests) ... ok
+test_invalid_source_leaves_no_output (test_new_film.NewFilmTests) ... ok
+test_script_content_is_never_executed (test_new_film.NewFilmTests) ... ok
+test_symlink_film_and_parent_refused (test_new_film.NewFilmTests) ... ok
+test_two_initializers_do_not_overwrite_each_other (test_new_film.NewFilmTests) ... ok
+test_escaping_path_is_rejected_before_read (test_provenance.ProvenanceTests) ... ok
+test_exact_copy_passes_but_changed_or_missing_content_fails (test_provenance.ProvenanceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.857s
+
+OK
