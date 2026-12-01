@@ -4,4 +4,4 @@ Gates thuộc phim, khác G1–G5 Narrative Lab. G1 design, G2 pilot, G3 technic
 
 Status: NOT_RUN, PENDING, PASS, PASS_WITH_NOTES, HOLD, BLOCKED, NOT_VERIFIED. Dependencies đổi thì derived readiness là HOLD dù cached PASS còn trong lịch sử. Findings CRITICAL/MAJOR blocking chưa resolve/recheck chặn PASS. G4 cần evidence người dùng trên current delivery hash; helper chỉ kiểm cấu trúc/binding, không xác thực người dùng.
 
-Phase 01.6 bổ sung rubric và mechanical gate policy. Flow hiện mô tả điều kiện; chưa có production evidence mới.
+Xem policy.md và studio/rubrics/creative-quality.md. Mechanical gate checks đã triển khai; chưa có production evidence mới.

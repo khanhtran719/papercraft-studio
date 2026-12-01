@@ -12,7 +12,9 @@
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py",
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py",
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md",
-    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/cinematic.md"
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/cinematic.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/quality.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_quality.py"
   ],
   "categories": {
     "changed-behavior": {
@@ -101,9 +103,9 @@
       "timeout_seconds": 60,
       "outcome": "COMPLETED",
       "record_id": "8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c",
-      "attempt_id": "d2344e44fc574390a06b5e39208b99c6",
-      "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/d2344e44fc574390a06b5e39208b99c6/receipt.json",
-      "artifact_sha256": "21aec56b6d287c486feb7504df8fa2028c3cc71c2062ab11e88c8be449c55b0d",
+      "attempt_id": "67c77a6867c74d6aaa58627d71fae8c8",
+      "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/67c77a6867c74d6aaa58627d71fae8c8/receipt.json",
+      "artifact_sha256": "52bd149f48e1cb781b079cbf28bdcfa0fd96bb5cfe778cb98b6ba1db5d58e864",
       "attempts": [
         {
           "attempt_id": "d2344e44fc574390a06b5e39208b99c6",
@@ -111,6 +113,15 @@
           "intent_sha256": "c638c1f5d264732dee06ebbe89c57650362908499031ecac8971febbb98bdaf1",
           "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/d2344e44fc574390a06b5e39208b99c6/receipt.json",
           "artifact_sha256": "21aec56b6d287c486feb7504df8fa2028c3cc71c2062ab11e88c8be449c55b0d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "67c77a6867c74d6aaa58627d71fae8c8",
+          "intent": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/67c77a6867c74d6aaa58627d71fae8c8/intent.json",
+          "intent_sha256": "98491861a4b7014d52142e5f5668d1a7cf67e847b69207a8d0f87299609bebe2",
+          "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/67c77a6867c74d6aaa58627d71fae8c8/receipt.json",
+          "artifact_sha256": "52bd149f48e1cb781b079cbf28bdcfa0fd96bb5cfe778cb98b6ba1db5d58e864",
           "status": "pass",
           "outcome": "COMPLETED"
         }

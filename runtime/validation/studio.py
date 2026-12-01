@@ -266,6 +266,13 @@ def validate(state, root, previous=None):
         fields(c,['revision','stage','source_sha256','next_action'],'checkpoint')
         need(integer(c['revision']) and c['revision']<=state['revision'] and c['stage'] in ['A','B','C','D'] and text(c['next_action']),'checkpoint invalid')
     if previous is not None: validate_transitions(previous,state)
+    for a in artifacts.values():
+        if a['kind']=='creative_review' and a['status'] in {'READY','FROZEN'}:
+            from runtime.validation.quality import evaluate_review
+            review=load_json(path_at(root,a['path']))
+            evaluate_review(review,root,state['artifacts'])
+            if review['kind']=='independent-review':
+                need(any(e['kind']=='independent_review' and e['targets']==review['targets'] and current(e['targets'],artifacts) for e in evidence.values()),'creative review missing independent execution evidence')
     return {'status':'PASS','claim':'mechanical-contract-only','artifacts':len(artifacts),'stale_tasks':stale_tasks,'limitations':['No artistic quality, execution authenticity, OS writer lock or render validation']}
 
 

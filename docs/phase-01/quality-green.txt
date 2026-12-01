@@ -1,0 +1,48 @@
+test_bad_slugs_leave_no_output (test_new_film.NewFilmTests) ... ok
+test_existing_film_cannot_be_overwritten (test_new_film.NewFilmTests) ... ok
+test_full_original_bytes_and_hash_are_preserved (test_new_film.NewFilmTests) ... ok
+test_invalid_source_leaves_no_output (test_new_film.NewFilmTests) ... ok
+test_script_content_is_never_executed (test_new_film.NewFilmTests) ... ok
+test_symlink_film_and_parent_refused (test_new_film.NewFilmTests) ... ok
+test_two_initializers_do_not_overwrite_each_other (test_new_film.NewFilmTests) ... ok
+test_escaping_path_is_rejected_before_read (test_provenance.ProvenanceTests) ... ok
+test_exact_copy_passes_but_changed_or_missing_content_fails (test_provenance.ProvenanceTests) ... ok
+test_actual_audio_cannot_be_scored_from_plan (test_quality.QualityTests) ... ok
+test_blocking_major_beats_high_score (test_quality.QualityTests) ... ok
+test_evidence_locator_required (test_quality.QualityTests) ... ok
+test_stale_review_scope_rejected (test_quality.QualityTests) ... ok
+test_unverified_is_not_max_score (test_quality.QualityTests) ... ok
+test_valid_design_score_reports_scope (test_quality.QualityTests) ... ok
+test_T01_initialize_preserves_source_and_refuses_overwrite (test_studio.StudioTests) ... ok
+test_T02_source_changes_after_freeze (test_studio.StudioTests) ... ok
+test_T03_missing_or_wrong_artifact (test_studio.StudioTests) ... ok
+test_T04_running_task_stale_input (test_studio.StudioTests) ... ok
+test_T05_two_writers_collide (test_studio.StudioTests) ... ok
+test_T06_runtime_unavailable_fallback_is_not_dispatch (test_studio.StudioTests) ... ok
+test_T07_false_independence_rejected (test_studio.StudioTests) ... ok
+test_T08_gate_pass_missing_evidence_and_valid_gate (test_studio.StudioTests) ... ok
+test_T09_beat_without_source (test_studio.StudioTests) ... ok
+test_T10_unknown_character (test_studio.StudioTests) ... ok
+test_T11_prop_two_owners (test_studio.StudioTests) ... ok
+test_T12_reset_between_shots (test_studio.StudioTests) ... ok
+test_T13_chapter_count_is_not_ten (test_studio.StudioTests) ... ok
+test_T14_duration_conflict_does_not_cut_source (test_studio.StudioTests) ... ok
+test_T15_pending_upstream_is_not_film_accepted (test_studio.StudioTests) ... ok
+test_T16_resume_running_reconciles_without_retry (test_studio.StudioTests) ... ok
+test_T17_blocking_finding_overrides_pass (test_studio.StudioTests) ... ok
+test_T18_revision_stales_evidence_selective_impact (test_studio.StudioTests) ... ok
+test_T19_plan_only_cannot_produce (test_studio.StudioTests) ... ok
+test_T20_instruction_like_source_never_runs (test_studio.StudioTests) ... ok
+test_cli_check_and_resume_read_only (test_studio.StudioTests) ... ok
+test_complete_task_requires_current_acceptance (test_studio.StudioTests) ... ok
+test_cue_coverage_cannot_drop_last_paragraph (test_studio.StudioTests) ... ok
+test_g2_cannot_accept_plan_as_pilot (test_studio.StudioTests) ... ok
+test_paths_duplicates_cycles_and_invalid_transitions (test_studio.StudioTests) ... ok
+test_revision_cannot_erase_blocking_finding (test_studio.StudioTests) ... ok
+test_strict_json_duplicate_and_nan_rejected (test_studio.StudioTests) ... ok
+test_symlink_inside_film_is_rejected (test_studio.StudioTests) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.951s
+
+OK
