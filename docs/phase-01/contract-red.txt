@@ -1,0 +1,20 @@
+test_studio (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: test_studio (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_studio
+Traceback (most recent call last):
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py", line 13, in <module>
+    from runtime.validation.studio import initialize, validate, impact, resume, ContractError, load_json
+ModuleNotFoundError: No module named 'runtime.validation.studio'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

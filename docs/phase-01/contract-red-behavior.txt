@@ -1,0 +1,49 @@
+test_T01_initialize_preserves_source_and_refuses_overwrite (test_studio.StudioTests) ... ok
+test_T02_source_changes_after_freeze (test_studio.StudioTests) ... ok
+test_T03_missing_or_wrong_artifact (test_studio.StudioTests) ... ok
+test_T04_running_task_stale_input (test_studio.StudioTests) ... ok
+test_T05_two_writers_collide (test_studio.StudioTests) ... ok
+test_T06_runtime_unavailable_fallback_is_not_dispatch (test_studio.StudioTests) ... ok
+test_T07_false_independence_rejected (test_studio.StudioTests) ... ok
+test_T08_gate_pass_missing_evidence_and_valid_gate (test_studio.StudioTests) ... ok
+test_T09_beat_without_source (test_studio.StudioTests) ... ok
+test_T10_unknown_character (test_studio.StudioTests) ... ok
+test_T11_prop_two_owners (test_studio.StudioTests) ... ok
+test_T12_reset_between_shots (test_studio.StudioTests) ... ok
+test_T13_chapter_count_is_not_ten (test_studio.StudioTests) ... ok
+test_T14_duration_conflict_does_not_cut_source (test_studio.StudioTests) ... ok
+test_T15_pending_upstream_is_not_film_accepted (test_studio.StudioTests) ... ok
+test_T16_resume_running_reconciles_without_retry (test_studio.StudioTests) ... ok
+test_T17_blocking_finding_overrides_pass (test_studio.StudioTests) ... ok
+test_T18_revision_stales_evidence_selective_impact (test_studio.StudioTests) ... ok
+test_T19_plan_only_cannot_produce (test_studio.StudioTests) ... ok
+test_T20_instruction_like_source_never_runs (test_studio.StudioTests) ... ok
+test_cli_check_and_resume_read_only (test_studio.StudioTests) ... ok
+test_complete_task_requires_current_acceptance (test_studio.StudioTests) ... ok
+test_cue_coverage_cannot_drop_last_paragraph (test_studio.StudioTests) ... FAIL
+test_g2_cannot_accept_plan_as_pilot (test_studio.StudioTests) ... ok
+test_paths_duplicates_cycles_and_invalid_transitions (test_studio.StudioTests) ... ok
+test_revision_cannot_erase_blocking_finding (test_studio.StudioTests) ... FAIL
+test_strict_json_duplicate_and_nan_rejected (test_studio.StudioTests) ... ok
+test_symlink_inside_film_is_rejected (test_studio.StudioTests) ... ok
+
+======================================================================
+FAIL: test_cue_coverage_cannot_drop_last_paragraph (test_studio.StudioTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py", line 203, in test_cue_coverage_cannot_drop_last_paragraph
+    with self.assertRaisesRegex(ContractError,'cue coverage'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_revision_cannot_erase_blocking_finding (test_studio.StudioTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py", line 198, in test_revision_cannot_erase_blocking_finding
+    with self.assertRaisesRegex(ContractError,'finding'): validate(self.state,self.root,old)
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.134s
+
+FAILED (failures=2)

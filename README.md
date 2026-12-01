@@ -53,3 +53,14 @@ Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bả
 [Tổ chức](studio/organization.md), [role matrix](studio/role-matrix.md), [skill registry](studio/skill-registry.md) và [modes/resume](studio/workflows/modes-and-resume.md) hỗ trợ adaptation/storyboard/continuity trước production. Có bảy cấu hình cho chín logical roles; invocation chưa được kiểm chứng trong phiên hiện tại. Source Narrative Lab được tiếp nhận read-only.
 
 `studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` sẽ kiểm dữ liệu cục bộ. Các module runtime khác chưa triển khai. `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Xem [kế hoạch Phase 01](docs/phase-01/implementation-plan.md).
+
+Validator V2 cục bộ (sau `new_film.py`):
+
+```sh
+python3 scripts/studio.py init films/phim-moi --mode pre-production
+python3 scripts/studio.py check films/phim-moi
+python3 scripts/studio.py resume films/phim-moi
+python3 scripts/studio.py impact films/phim-moi --changed source
+```
+
+`init` không overwrite state. Các lệnh còn lại chỉ đọc, không dispatch. Khai artifact dependencies và evidence theo [production-state contract](studio/contracts/production-state.md); `check --previous <snapshot.json>` kiểm transitions. Hash/field check không chứng nhận nghệ thuật hoặc danh tính reviewer.

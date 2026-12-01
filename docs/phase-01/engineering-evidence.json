@@ -1,0 +1,126 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local state/continuity validators gate production readiness; no services, rendering or paid calls.",
+  "invariants": {
+    "S": "Preserve source bytes and inert content",
+    "I": "Valid references, hashes and single writer",
+    "G": "Evidence-bound gates and honest scope",
+    "C": "Continuity and timing contracts"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/cinematic.md"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "invariants": [
+        "S",
+        "G"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "T01,T06,T13,T15,T16,T19,T20 and original bytes/read-only CLI snapshots",
+      "technique": "integration",
+      "oracle": "T01,T06,T13,T15,T16,T19,T20 and original bytes/read-only CLI snapshots",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "S2",
+      "invariants": [
+        "I",
+        "C"
+      ],
+      "category": "boundary",
+      "failure_mode": "Registry IDs, source line digests, shop-to-girl-to-table transfer and known state transitions",
+      "technique": "integration",
+      "oracle": "Registry IDs, source line digests, shop-to-girl-to-table transfer and known state transitions",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "S3",
+      "invariants": [
+        "I",
+        "G",
+        "C"
+      ],
+      "category": "failure",
+      "failure_mode": "T02-T12,T14,T17,T18 mutations reject stale/contradictory records; valid control passes",
+      "technique": "integration",
+      "oracle": "T02-T12,T14,T17,T18 mutations reject stale/contradictory records; valid control passes",
+      "check_ids": [
+        "contracts"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "contracts",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "test_[A-Za-z0-9_]+ .*",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c",
+      "attempt_id": "d2344e44fc574390a06b5e39208b99c6",
+      "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/d2344e44fc574390a06b5e39208b99c6/receipt.json",
+      "artifact_sha256": "21aec56b6d287c486feb7504df8fa2028c3cc71c2062ab11e88c8be449c55b0d",
+      "attempts": [
+        {
+          "attempt_id": "d2344e44fc574390a06b5e39208b99c6",
+          "intent": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/d2344e44fc574390a06b5e39208b99c6/intent.json",
+          "intent_sha256": "c638c1f5d264732dee06ebbe89c57650362908499031ecac8971febbb98bdaf1",
+          "artifact": "check-evidence/8ac00bdf9663961f8b748764515ee56f1bdb2ce0474c59484fe3f15dd100195c/d2344e44fc574390a06b5e39208b99c6/receipt.json",
+          "artifact_sha256": "21aec56b6d287c486feb7504df8fa2028c3cc71c2062ab11e88c8be449c55b0d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Actual subagent invocation and independent review unavailable",
+    "No actual media generation/voice/render/visual quality validation",
+    "No OS lock or actor authentication; trusted coordinator contract"
+  ]
+}
