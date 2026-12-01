@@ -81,6 +81,7 @@ class StudioTests(unittest.TestCase):
         for kind in ['visual_bible','narration','editing','technical']:
             targets.append(self.artifact(kind,kind,kind, deps=[self.dep(c)]))
         e=self.evidence(targets,checks=['source_fidelity','coverage','visual_treatment','visual_bible','storyboard','continuity','constraints','design_review'])
+        e['binding']=dict(film_id=self.state['film_id'],revision=self.state['revision'],production_scope=self.state.get('production_scope','full-film'),scope='full-film',source=self.snap(self.state['artifacts'][0]))
         self.state['gates']['G1']={'status':'PASS','scope':'full-film','evidence_ids':[e['id']]}
         return targets,e
 

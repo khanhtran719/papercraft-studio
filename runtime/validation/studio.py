@@ -158,6 +158,7 @@ def validate(state, root, previous=None):
     need(text(state['film_id']) and text(state['designated_human']),'film/human identity')
     need(state['mode'] in MODES and state['stage'] in 'ABCD' and len(state['stage'])==1,'mode/stage invalid')
     need(state['execution_mode'] in {'coordinator-direct','delegated'},'execution mode invalid')
+    need(state.get('source_approval') in {'UNKNOWN','PENDING','APPROVED','REJECTED'},'source approval enum required')
     need(state['mode'] not in {'plan-only','pre-production'} or state['stage']=='A','mode forbids production')
     need(state['mode']!='pilot-only' or state['stage'] in {'A','B'},'mode forbids full delivery')
     artifacts=index(state['artifacts'],'artifacts'); paths=set(); edges={}; cinematic={}
@@ -177,6 +178,11 @@ def validate(state, root, previous=None):
     need(state['source_id'] in artifacts and artifacts[state['source_id']]['kind']=='source','source reference missing')
     source=artifacts[state['source_id']]
     need(source['status']=='FROZEN','source must be frozen')
+    if state['source_approval']=='APPROVED':
+        approval=state.get('source_approval_provenance',{})
+        need(isinstance(approval,dict) and text(approval.get('actor')) and text(approval.get('external_provenance'))
+             and approval.get('source')==snapshot(source) and approval.get('scope')=='full-film',
+             'source approval provenance missing or stale')
     for key,a in artifacts.items():
         if a['kind']=='cinematic' and a['status'] in {'READY','FROZEN'}:
             c=load_json(path_at(root,a['path']));validate_cinematic(c,path_at(root,source['path']),artifacts);cinematic[key]=c
@@ -247,6 +253,9 @@ def validate(state, root, previous=None):
         checks=set().union(*(set(e['checks']) for e in es));targets=set().union(*(set(e['targets']) for e in es))
         need(GATE_CHECKS[g]<=checks,'gate evidence checks missing')
         need(GATE_KINDS[g]<={artifacts[k]['kind'] for k in targets},'gate artifact evidence missing')
+        binding=dict(film_id=state['film_id'],revision=state['revision'],
+                     production_scope=state.get('production_scope','full-film'),scope=gate['scope'],source=snapshot(source))
+        need(all(e.get('binding')==binding for e in es),'gate evidence binding mismatch')
         need(not any(f['blocking'] and f['severity'] in {'CRITICAL','MAJOR'} and f['status']!='RESOLVED' and set(f['affected'])&targets for f in findings.values()),'blocking finding')
         need(not any(d['blocking'] and (not d['scope'] or set(d['scope'])&targets) for d in state['outstanding_decisions']),'blocking decision')
         if g=='G1' and gate['scope']=='full-film':
@@ -257,8 +266,20 @@ def validate(state, root, previous=None):
         if g=='G4':
             need(state['mode'] not in {'plan-only','pre-production','pilot-only'},'mode forbids final acceptance')
             need({'human_acceptance','independent_review'}<={e['kind'] for e in es},'human/independent acceptance evidence missing')
+            delivery={k for eid in state['gates']['G3']['evidence_ids'] for k in evidence[eid]['targets'] if artifacts[k]['kind']=='delivery'}
+            need(len(delivery)==1,'G4 needs one G3 delivery snapshot')
+            for e in es:
+                if e['kind'] in {'human_acceptance','independent_review'}:
+                    need({k for k in e['targets'] if artifacts[k]['kind']=='delivery'}==delivery,
+                         'G4 acceptance/review delivery mismatch')
     if state['stage']!='A':
-        need(state.get('source_approval')!='PENDING','pending source is pre-production only')
+        auth=state.get('pilot_authorization',{})
+        pilot=(state['mode']=='pilot-only' and isinstance(auth,dict)
+               and auth.get('actor')==state['designated_human'] and text(auth.get('external_provenance'))
+               and auth.get('film_id')==state['film_id'] and auth.get('source')==snapshot(source)
+               and text(state.get('production_scope')) and state['production_scope']!='full-film'
+               and auth.get('scope')==state['production_scope'])
+        need(state['source_approval']=='APPROVED' or pilot,'source approval required; pilot authority must match exact scope/source')
         for g in GATES[:'ABCD'.index(state['stage'])]:
             need(state['gates'][g]['status'] in PASS,'stage missing gate '+g)
         need(state['mode']=='pilot-only' or state['gates']['G1']['scope']=='full-film','representative G1 cannot authorize full film')
@@ -361,6 +382,7 @@ def validate_cinematic(c, source_path, artifacts):
         need(cue['text']==expected,'cue source fidelity')
         cue_units.extend(cue['source_unit_ids'])
     need(len(cue_units)==len(set(cue_units)) and {k for k,u in units.items() if u['kind']=='narration'}<=set(cue_units),'cue coverage missing/duplicate source')
+    need(cue_units==sorted(cue_units,key=lambda u: units[u]['line_start']),'cue source order mismatch')
     for a in tables['actions'].values():
         fields(a,['actor_id','prop_id','clock','phases','shot_ids'],'action')
         need(a['actor_id'] in tables['characters'] and (a['prop_id'] is None or a['prop_id'] in tables['props']),'action actor/prop')
