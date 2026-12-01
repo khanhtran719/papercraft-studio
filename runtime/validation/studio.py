@@ -263,8 +263,10 @@ def validate(state, root, previous=None):
         if g!='G1':
             prev=GATES[GATES.index(g)-1]
             need(state['gates'][prev]['status'] in PASS,'prior gate not passed')
+        need('ABCD'.index(state['stage'])>=GATES.index(g),'stage cannot precede passed gate '+g)
         if g=='G4':
             need(state['mode'] not in {'plan-only','pre-production','pilot-only'},'mode forbids final acceptance')
+            need(gate['scope']==state['gates']['G3']['scope'],'G4 scope must match G3 technical verification')
             need({'human_acceptance','independent_review'}<={e['kind'] for e in es},'human/independent acceptance evidence missing')
             delivery={k for eid in state['gates']['G3']['evidence_ids'] for k in evidence[eid]['targets'] if artifacts[k]['kind']=='delivery'}
             need(len(delivery)==1,'G4 needs one G3 delivery snapshot')

@@ -24,7 +24,8 @@ class PilotContracts(unittest.TestCase):
         return e
 
     def final(self):
-        self.design(); self.state['mode']='full-production'
+        self.design(); self.state.update(mode='full-production', stage='D', source_approval='APPROVED')
+        self.state['source_approval_provenance']=dict(actor='user',external_provenance='synthetic source approval fixture',source=self.snap(self.state['artifacts'][0]),scope='full-film')
         delivery=self.artifact('delivery-a','film A','delivery')
         for g,kinds in [('G2',['pilot','audio','input_manifest']),('G3',['timeline'])]:
             targets=[self.artifact(k,k,k) for k in kinds]
@@ -44,6 +45,22 @@ class PilotContracts(unittest.TestCase):
 
     def test_F01_valid_control(self):
         self.final();self.assertEqual(validate(self.state,self.root)['status'],'PASS')
+
+    def test_F03_R1_stage_cannot_hide_production_gates(self):
+        self.final();self.state['stage']='A'
+        for approval in ['UNKNOWN','PENDING','REJECTED','APPROVED']:
+            with self.subTest(approval=approval):
+                self.state['source_approval']=approval
+                with self.assertRaisesRegex(ContractError,'stage|approval'):
+                    validate(self.state,self.root)
+
+    def test_F01_R1_acceptance_cannot_expand_technical_scope(self):
+        self.final()
+        self.state['gates']['G3']['scope']='sequence:pilot'
+        for eid in self.state['gates']['G3']['evidence_ids']:
+            next(e for e in self.state['evidence'] if e['id']==eid)['binding']=self.binding('sequence:pilot')
+        with self.assertRaisesRegex(ContractError,'scope'):
+            validate(self.state,self.root)
 
     def test_F01_wrong_binding(self):
         e=self.design()
