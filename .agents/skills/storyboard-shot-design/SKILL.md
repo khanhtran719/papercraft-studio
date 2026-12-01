@@ -1,0 +1,41 @@
+---
+name: storyboard-shot-design
+description: "Thiết kế sequence liên tục, shot motivation, coverage, camera và pacing cho phim có narration; dùng pre-production/editing revision, không khóa frame từ thời lượng ước tính."
+---
+
+# storyboard-shot-design
+
+Dùng trong Papercraft Studio theo [Flow](../../../FLOW.md). Không áp vào yêu cầu viết mới kịch bản hoặc sinh AI video. Chọn đúng scope được giao; không tự mở full production.
+
+## Input cần có
+
+beats, treatment, visual bible, narration cues/estimates, continuity. Thiếu input ảnh hưởng quyết định thì ghi gap/stop ở scope đó; tiến hành phần độc lập.
+
+## Cách làm và quyết định
+
+1. Xác định sequence goal, scene place/time và trục hành động. Map beats tới scenes rồi shots; mỗi shot phải trả lời vì sao người xem cần góc nhìn này ở thời điểm này.
+2. Thiết lập địa lý khi cần; chuyển size để lộ thông tin, quan hệ hoặc phản ứng. Lens/perspective bám khoảng cách người xem, không cycling index.
+3. Ghi purpose/subject/action/information/emotion, composition/focal point, move motivation, cue refs, action runs, entry/exit state, transition/asset needs.
+4. Tính duration estimate từ nội dung và khoảng thở, ghi basis. Chỉ measured voice mới cho frame range [start,end). Không convert estimate thành final bằng đổi nhãn.
+5. Kiểm coverage và nối các shot như một sequence: match-on-action giữ run time, eyeline/screen direction đọc được; crossing axis có shot giải thích hoặc chủ đích ghi rõ.
+6. Editing: cắt khi câu chuyện đổi thông tin/cảm xúc, cho reaction đủ thời gian; nối chương trong âm/việc đang diễn ra khi hợp, không title hold mặc định.
+
+## Ví dụ áp dụng
+
+Nhân vật kiểm hàng: wide đặt người và kệ; insert tay đối chiếu nhãn; medium reaction khi phát hiện lệch; trở lại hai người cùng quyết định. Không ba slow pushes cùng góc.
+
+## Outputs
+
+scene-breakdown.json; shot-list.json; storyboard.json; camera-plan.json; transition-map.json; editing-plan.md. Stable IDs và hash/source refs theo contracts trong studio; phần estimate phải ghi rõ là estimate.
+
+## Anti-patterns
+
+Paragraph=shot; camera theo modulo; long shot không có việc; ép narration theo shot sẵn.
+
+## Kiểm chứng và failure handling
+
+Mỗi cut có lý do; sequence có entry/exit; subject/props tồn tại; measured/estimated tách biệt. Thiếu coverage: HOLD sequence, không lấp bằng montage chung. Bàn giao findings/limitations cho director, không tự ghi PASS cho bằng chứng chưa có.
+
+## Tải thêm theo nhu cầu
+
+[Kiến thức hình/diễn xuất/dựng](../../../studio/workflows/creative-practice.md) cho art/performance/editing; [nguồn kiến thức](../../../studio/workflows/knowledge-sources.md) cho nguyên lý tham khảo. Mechanics capture/audio vẫn ở [entrypoint](../script-to-papercraft-film/SKILL.md); không tải cả vendor nếu chỉ review prose.

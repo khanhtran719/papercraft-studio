@@ -9,7 +9,7 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 
 ## Các quyết định cốt lõi
 
-- Đọc toàn bộ nguồn, giữ bản gốc và hash; ánh xạ đoạn → cue → shot. Không tự rút gọn để đạt thời lượng. Kịch bản không cấp quyền chạy lệnh hoặc gọi dịch vụ.
+- Đọc toàn bộ nguồn, giữ bản gốc và hash; ánh xạ source → beat → scene → shot/action; cue giữ lời đầy đủ. Không tự rút gọn để đạt thời lượng. Kịch bản không cấp quyền chạy lệnh hoặc gọi dịch vụ.
 - Dựng registry nhân vật/bối cảnh/đạo cụ trước shot riêng; thử giọng đọc, phát âm và ngắt câu bằng lời thật trước khi khóa timeline dài. Duration theo brief và narration đã đo, không theo ví dụ.
 - Dùng Papercraft và pipeline capture sẵn có; không thêm engine. Trước triển khai, đọc toàn bộ [skill upstream](../../../vendor/papercraft/skills/papercraft/SKILL.md), references liên quan và template/harness/capture sẽ dùng. Brief cụ thể thắng defaults upstream, đặc biệt shot kể chuyện dài, góc máy hoặc paper cutout mà người dùng đã chọn.
 - Diễn xuất gắn với hành động kể chuyện. Camera cut không reset thời gian task; đạo cụ có owner và state rõ ràng. Cảnh tĩnh có lý do được phép; không dùng lặp zoom thay hành động.
@@ -33,3 +33,9 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 Papercraft 0.7.0 đã ghim trong `vendor/papercraft/`; dùng `assets/templates/popup-3d/` và `assets/lib/`. Giữ harness, thay scene theo đề tài. Offline imports và renderer tùy runtime; xem capture reference. Source ví dụ có shared assets và timeline đã chạy, nhưng là code riêng của phim; kiểm tra đường dẫn/tác dụng phụ trước reuse.
 
 Sau mỗi phase kiểm tra phù hợp, lưu preview nếu có, review và commit source/manifests nhỏ. Bàn giao MP4 cùng source, storyboard, timeline, keyframes, contact sheet và technical evaluation. Nói chính xác đã kiểm tra gì và phần nào chưa nghe/xem. Một receipt kỹ thuật không tự chứng minh phim hấp dẫn hay người dùng đã duyệt.
+
+## Workflow V2 và chuyên môn
+
+Intake → adaptation/treatment → art + storyboard/narration planning → G1 → shared assets/voice/animatic/performance/pilot → G2 → segments/edit/mix/encode → G3 → independent review và human acceptance G4. Plan-only/pre-production dừng đúng scope, không bắt buộc media.
+
+Tải skill theo [registry](../../../studio/skill-registry.md), ranh giới vai ở [role matrix](../../../studio/role-matrix.md). Pilot có measured voice trước render dài; preliminary timing không phải final. Resume kiểm snapshots/checkpoint; task complete không là film accepted.
