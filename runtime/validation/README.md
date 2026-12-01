@@ -3,3 +3,18 @@
 Python stdlib kiểm state, snapshots, source/shot/continuity và evidence-bound review; không chứng nhận nghệ thuật.
 
 `python3 scripts/studio.py init films/<slug>` sau new_film; `check`, `resume`, `impact --changed artifact-id` đọc state/files. `check --previous <saved-state.json>` kiểm transitions. Không mutation/retry/dispatch ngầm. Hash/refs không chứng minh chất lượng hay danh tính thực.
+
+Phase 01.8 hardening: PASS gate evidence requires a `binding` object with
+`film_id`, state `revision`, `production_scope` (defaults to `full-film`), gate
+`scope`, and current `source` snapshot `{version, sha256}`. G4 human acceptance
+and independent review must each target the single delivery verified at G3.
+Historical HOLD/NOT_RUN dossiers remain readable; older PASS records require
+reassessment/binding and must not be silently relabelled current.
+
+`source_approval` is UNKNOWN/PENDING/APPROVED/REJECTED. APPROVED requires
+`source_approval_provenance` with actor, external_provenance, current source
+snapshot and full-film scope. Outside stage A, fail closed unless APPROVED or
+an explicit `pilot_authorization` names the designated human, external
+provenance, film_id, exact source snapshot and a non-full-film production_scope
+matching a pilot-only run. This local contract records authority; it does not
+authenticate an actor or replace real user approval.

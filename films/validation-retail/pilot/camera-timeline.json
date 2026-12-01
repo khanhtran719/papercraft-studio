@@ -1,0 +1,163 @@
+{
+  "fps": 30,
+  "shots": [
+    {
+      "id": "r-open-s01",
+      "start_frame": 0,
+      "end_frame": 554,
+      "from": [
+        7,
+        9,
+        22
+      ],
+      "to": [
+        5.8,
+        8.4,
+        21
+      ],
+      "targetFrom": [
+        -1.5,
+        2,
+        0
+      ],
+      "targetTo": [
+        -1.2,
+        2,
+        0
+      ],
+      "fov": 32,
+      "purpose": "Establish door, shop, familiar customer; one slow lateral move"
+    },
+    {
+      "id": "r-open-s02",
+      "start_frame": 554,
+      "end_frame": 792,
+      "from": [
+        3.8,
+        5.2,
+        13
+      ],
+      "to": [
+        3.8,
+        5.2,
+        13
+      ],
+      "targetFrom": [
+        0.3,
+        2.05,
+        0.5
+      ],
+      "targetTo": [
+        0.3,
+        2.05,
+        0.5
+      ],
+      "fov": 32,
+      "purpose": "Locked two-shot, recognition and the customer pointing home"
+    },
+    {
+      "id": "r-open-s03",
+      "start_frame": 792,
+      "end_frame": 901,
+      "from": [
+        3.3,
+        4.6,
+        7.3
+      ],
+      "to": [
+        3.1,
+        4.6,
+        7.3
+      ],
+      "targetFrom": [
+        1,
+        2.2,
+        0.3
+      ],
+      "targetTo": [
+        1,
+        2.2,
+        0.3
+      ],
+      "fov": 27,
+      "purpose": "Contact insert; bag pickup and lift"
+    },
+    {
+      "id": "r-open-s04",
+      "start_frame": 901,
+      "end_frame": 1518,
+      "from": [
+        3.8,
+        5.3,
+        13
+      ],
+      "to": [
+        0.6,
+        8,
+        23
+      ],
+      "targetFrom": [
+        0.4,
+        2.1,
+        0.4
+      ],
+      "targetTo": [
+        -1.4,
+        2,
+        -0.4
+      ],
+      "fov": 32,
+      "purpose": "Match on lift, transfer; pull back for shop staff and An at doorway"
+    },
+    {
+      "id": "r-open-s05",
+      "start_frame": 1518,
+      "end_frame": 2356,
+      "from": [
+        -2.3,
+        6.3,
+        18.5
+      ],
+      "to": [
+        -0.4,
+        6.1,
+        18
+      ],
+      "targetFrom": [
+        -2.7,
+        2.1,
+        0.3
+      ],
+      "targetTo": [
+        -1.4,
+        2.45,
+        -0.8
+      ],
+      "fov": 32,
+      "purpose": "Phone foreground, empty shelf background; lateral reframe on gaze"
+    }
+  ],
+  "axis": {
+    "from": [
+      1.65,
+      0,
+      -0.4
+    ],
+    "to": [
+      -0.4,
+      0,
+      1.4
+    ],
+    "camera_side": "negative signed cross in xz plane"
+  },
+  "actions": {
+    "pickup": 28.3,
+    "lift": 29,
+    "cut": 30.033333333333335,
+    "offer": 34.2,
+    "transfer": 35.7,
+    "release": 36.05,
+    "settle": 37.4,
+    "productPickup": 29.7
+  }
+}

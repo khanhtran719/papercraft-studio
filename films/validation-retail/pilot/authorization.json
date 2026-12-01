@@ -1,0 +1,16 @@
+{
+  "mode": "experimental-production-pilot",
+  "scope": "sequence:r-open",
+  "shots": [
+    "r-open-s01",
+    "r-open-s02",
+    "r-open-s03",
+    "r-open-s04",
+    "r-open-s05"
+  ],
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "source_approval": "PENDING",
+  "external_provenance": "User Phase 01.8 mission explicitly requests experimental pilot; latest user requests all files inside repo and continue.",
+  "human_film_acceptance": "PENDING",
+  "whole_film_authorization": false
+}

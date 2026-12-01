@@ -1,0 +1,258 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 2356,
+  "duration_seconds": 78.53333333333333,
+  "cues": [
+    {
+      "id": "v01",
+      "source_unit_id": "u004",
+      "text": "Người phụ nữ đứng trước quầy hỏi có loại nước giặt túi xanh như ở cửa hàng bên kia không.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 275723,
+      "audio_sha256": "0a4b3b59283d1c376cfaf155cf281a019de85b5a43883214a874363dfd3c5243",
+      "audio": "media/v01.wav",
+      "start_frame": 30,
+      "end_frame": 203,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v02",
+      "source_unit_id": "u004",
+      "text": "Bạn nhận ra chiếc áo chống nắng của chị trước khi nhớ tên.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 183748,
+      "audio_sha256": "dbf41163f0a295151df1ac4ccf91542e58f4e5979bf6ad568abc514d586c7527",
+      "audio": "media/v02.wav",
+      "start_frame": 218,
+      "end_frame": 333,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v03",
+      "source_unit_id": "u004",
+      "text": "Suốt mấy năm, mỗi lần mua túi lớn, chị đều nhờ nhân viên buộc thêm một quai để treo lên xe.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 305026,
+      "audio_sha256": "a67facc90e234a51dbddd0c4e0889ee24e515b1fa1627dc41e22947be259dcf9",
+      "audio": "media/v03.wav",
+      "start_frame": 348,
+      "end_frame": 539,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v04",
+      "source_unit_id": "u004",
+      "text": "Hôm nay chị tới đây bằng đôi dép đi trong nhà.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 155830,
+      "audio_sha256": "975dc74f3cee916e3101196a3230dd8def7256e7af08f6ef42edf4e5e79ad22e",
+      "audio": "media/v04.wav",
+      "start_frame": 554,
+      "end_frame": 652,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v05",
+      "source_unit_id": "u005",
+      "text": "“Gần thế này thì khỏe.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 81124,
+      "audio_sha256": "bffc9856276e00c346940c8fa6ecf897b521fd6064d63dc9c00653a6798ceb2d",
+      "audio": "media/v05.wav",
+      "start_frame": 667,
+      "end_frame": 718,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v06",
+      "source_unit_id": "u005",
+      "text": "Khỏi qua đường.”",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 55746,
+      "audio_sha256": "ed4132f78a36df4336b57839d6d2baea9e3eed935345f4691e99f0209859df2a",
+      "audio": "media/v06.wav",
+      "start_frame": 733,
+      "end_frame": 768,
+      "pause_after_frames": 24
+    },
+    {
+      "id": "v07",
+      "source_unit_id": "u006",
+      "text": "Bạn chỉ chị đến đúng kệ, lấy thêm một chiếc túi có quai chắc.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 202149,
+      "audio_sha256": "d373833035765278c7ab635db8b0e28464fd7a3f346a0302fc58a4590d55bf9b",
+      "audio": "media/v07.wav",
+      "start_frame": 792,
+      "end_frame": 919,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v08",
+      "source_unit_id": "u006",
+      "text": "Cửa hàng thứ tư mở được ba tuần.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 114090,
+      "audio_sha256": "72879500d7fd21449f90dc19b1498dc7a245de82de259685eecf2f77d394fe8c",
+      "audio": "media/v08.wav",
+      "start_frame": 934,
+      "end_frame": 1006,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v09",
+      "source_unit_id": "u006",
+      "text": "Người quen tìm tới, người chưa từng mua cũng ghé vào.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 170397,
+      "audio_sha256": "8c63da93e919f37bde093fee55af699d3fce4e0c691acfb7f51f9e3a2de56a20",
+      "audio": "media/v09.wav",
+      "start_frame": 1021,
+      "end_frame": 1128,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v10",
+      "source_unit_id": "u006",
+      "text": "Buổi tối, cửa kính sáng giữa dãy nhà vừa có thêm người ở.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 199267,
+      "audio_sha256": "90239ccee3548f38bb20e5ebd7488415c5d135975aa22940a495413d53a34523",
+      "audio": "media/v10.wav",
+      "start_frame": 1143,
+      "end_frame": 1268,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v11",
+      "source_unit_id": "u006",
+      "text": "Bạn đứng ngoài nhìn Huyền hướng dẫn nhân viên xếp hàng, thấy biển tên mình chọn sáu năm trước đã đi xa thêm một đoạn.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 350932,
+      "audio_sha256": "14ed0a19f2619872290baaa47751145d086e16d9743907b5e2d28dc620ee3129",
+      "audio": "media/v11.wav",
+      "start_frame": 1283,
+      "end_frame": 1503,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v12",
+      "source_unit_id": "u007",
+      "text": "Khi chị khách bước ra, Thu gọi từ điểm cũ.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 154909,
+      "audio_sha256": "94bd75bc0eeed548071f57dc4b42ee63a015ef0eade4e955ab2306168c87a11a",
+      "audio": "media/v12.wav",
+      "start_frame": 1518,
+      "end_frame": 1615,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v13",
+      "source_unit_id": "u007",
+      "text": "Chị hỏi có thể chuyển bớt túi xanh sang đây không.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 159983,
+      "audio_sha256": "8505dde163f15f025e6bd8fe69354f86c852889e630b5aa0191cb17cef0c7a30",
+      "audio": "media/v13.wav",
+      "start_frame": 1630,
+      "end_frame": 1730,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v14",
+      "source_unit_id": "u007",
+      "text": "Bên chị bán chậm hơn dự kiến, còn hàng nằm trên kệ.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 179198,
+      "audio_sha256": "35384891783625df090a4c59063c0e7121a6bdf6f4ddb8c5b81027be1a571163",
+      "audio": "media/v14.wav",
+      "start_frame": 1745,
+      "end_frame": 1857,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v15",
+      "source_unit_id": "u007",
+      "text": "Bạn bảo cứ chuyển, đỡ đặt thêm.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 118557,
+      "audio_sha256": "fdb412948c906878db9981c243fb02b83abdad845fdab2f357fc722e179b4ee9",
+      "audio": "media/v15.wav",
+      "start_frame": 1872,
+      "end_frame": 1947,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v16",
+      "source_unit_id": "u007",
+      "text": "Vừa nói, bạn vừa nhìn khoảng trống Huyền đang định bổ sung.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 185892,
+      "audio_sha256": "9a49950d1b6606f536be2e04c131dcc8a186ae67d059bf246bd408ed75a1a98b",
+      "audio": "media/v16.wav",
+      "start_frame": 1962,
+      "end_frame": 2079,
+      "pause_after_frames": 15
+    },
+    {
+      "id": "v17",
+      "source_unit_id": "u007",
+      "text": "Một nơi hết hàng, một nơi còn hàng: có vẻ đây chính là lợi thế của việc có nhiều cửa hàng.",
+      "voice": "Linh",
+      "rate": 185,
+      "samples": 322419,
+      "audio_sha256": "939b1a57299d2055ddcd52d3ac0d658414797996bb9b92c6973fb3aff93b0de7",
+      "audio": "media/v17.wav",
+      "start_frame": 2094,
+      "end_frame": 2296,
+      "pause_after_frames": 15
+    }
+  ],
+  "shots": [
+    {
+      "id": "r-open-s01",
+      "start_frame": 0,
+      "end_frame": 554
+    },
+    {
+      "id": "r-open-s02",
+      "start_frame": 554,
+      "end_frame": 792
+    },
+    {
+      "id": "r-open-s03",
+      "start_frame": 792,
+      "end_frame": 901
+    },
+    {
+      "id": "r-open-s04",
+      "start_frame": 901,
+      "end_frame": 1518
+    },
+    {
+      "id": "r-open-s05",
+      "start_frame": 1518,
+      "end_frame": 2356
+    }
+  ],
+  "rounding": "Each audio cue rounds up to next frame; 1600 samples/frame at 48kHz; explicit pauses, no time stretching."
+}
