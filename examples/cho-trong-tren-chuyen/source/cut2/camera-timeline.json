@@ -1,0 +1,9901 @@
+{
+  "fps": 30,
+  "frames": 39667,
+  "frameRange": "inclusive start, exclusive end",
+  "shots": [
+    {
+      "id": "title-1",
+      "chapter": 1,
+      "startFrame": 0,
+      "endFrame": 48,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-01-0",
+      "chapter": 1,
+      "startFrame": 48,
+      "endFrame": 183,
+      "view": "two",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 1.6,
+      "cameraStart": {
+        "position": [
+          13.375,
+          6,
+          15.100000000000001
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.624795254788395,
+          6,
+          15.100000000000001
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-01-02-0",
+      "chapter": 1,
+      "startFrame": 183,
+      "endFrame": 335,
+      "view": "lead",
+      "move": "arc",
+      "performance": "sew",
+      "actionRunStart": 6.10425,
+      "cameraStart": {
+        "position": [
+          -8.124878618222093,
+          5.449999999999999,
+          11.96903196570501
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.46727426598469,
+          5.449999999999999,
+          11.777275325588207
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-02-1",
+      "chapter": 1,
+      "startFrame": 335,
+      "endFrame": 486,
+      "view": "two",
+      "move": "hold",
+      "performance": "sew",
+      "actionRunStart": 6.10425,
+      "cameraStart": {
+        "position": [
+          -5.8,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -5.8,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-03-0",
+      "chapter": 1,
+      "startFrame": 486,
+      "endFrame": 724,
+      "view": "two",
+      "move": "pull",
+      "performance": "teach",
+      "actionRunStart": 16.1834375,
+      "cameraStart": {
+        "position": [
+          -1.8299999999999998,
+          5.98,
+          14.946
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7600036969805222,
+          6.259985212077911,
+          15.771956375629838
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-04-0",
+      "chapter": 1,
+      "startFrame": 724,
+      "endFrame": 858,
+      "view": "wide",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 24.137395833333333,
+      "cameraStart": {
+        "position": [
+          -5.425,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.1752078048164165,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-05-0",
+      "chapter": 1,
+      "startFrame": 858,
+      "endFrame": 1012,
+      "view": "hands",
+      "move": "arc",
+      "performance": "sew",
+      "actionRunStart": 24.137395833333333,
+      "cameraStart": {
+        "position": [
+          -7.0977613309035625,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.296332533784051,
+          6.199999999999999,
+          10.904119728120245
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-05-1",
+      "chapter": 1,
+      "startFrame": 1012,
+      "endFrame": 1166,
+      "view": "lead",
+      "move": "hold",
+      "performance": "sew",
+      "actionRunStart": 24.137395833333333,
+      "cameraStart": {
+        "position": [
+          -8.799999999999999,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.799999999999999,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-06-0",
+      "chapter": 1,
+      "startFrame": 1166,
+      "endFrame": 1321,
+      "view": "lead",
+      "move": "pull",
+      "performance": "sew",
+      "actionRunStart": 24.137395833333333,
+      "cameraStart": {
+        "position": [
+          -8.764,
+          5.366,
+          11.648
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.847989556040414,
+          5.561975630760967,
+          12.235926892282905
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-06-1",
+      "chapter": 1,
+      "startFrame": 1321,
+      "endFrame": 1475,
+      "view": "two",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 24.137395833333333,
+      "cameraStart": {
+        "position": [
+          -6.425,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -5.175157436592754,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-07-0",
+      "chapter": 1,
+      "startFrame": 1475,
+      "endFrame": 1704,
+      "view": "two",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 49.17039583333333,
+      "cameraStart": {
+        "position": [
+          -0.8602049048611424,
+          6.1,
+          15.182345440401738
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.746083604964869,
+          6.1,
+          15.342174336765458
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-01-08-0",
+      "chapter": 1,
+      "startFrame": 1704,
+      "endFrame": 1859,
+      "view": "wide",
+      "move": "hold",
+      "performance": "measure",
+      "actionRunStart": 56.7854375,
+      "cameraStart": {
+        "position": [
+          13.4,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          13.4,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-08-1",
+      "chapter": 1,
+      "startFrame": 1859,
+      "endFrame": 2014,
+      "view": "two",
+      "move": "pull",
+      "performance": "measure",
+      "actionRunStart": 56.7854375,
+      "cameraStart": {
+        "position": [
+          12.370000000000001,
+          5.88,
+          4.446
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.439991296700345,
+          6.159965186801383,
+          5.271897301064081
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-09-0",
+      "chapter": 1,
+      "startFrame": 2014,
+      "endFrame": 2092,
+      "view": "two",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 67.14183333333334,
+      "cameraStart": {
+        "position": [
+          11.775,
+          6,
+          4.800000000000001
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          13.024388897317891,
+          6,
+          4.800000000000001
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-10-0",
+      "chapter": 1,
+      "startFrame": 2092,
+      "endFrame": 2271,
+      "view": "lead",
+      "move": "arc",
+      "performance": "measure",
+      "actionRunStart": 67.14183333333334,
+      "cameraStart": {
+        "position": [
+          10.075121381777906,
+          5.449999999999999,
+          1.4690319657050104
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          8.732678061155966,
+          5.449999999999999,
+          1.2772645709021386
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-10-1",
+      "chapter": 1,
+      "startFrame": 2271,
+      "endFrame": 2450,
+      "view": "reverse",
+      "move": "hold",
+      "performance": "measure",
+      "actionRunStart": 67.14183333333334,
+      "cameraStart": {
+        "position": [
+          14.45,
+          5.55,
+          1.8000000000000007
+        ],
+        "target": [
+          12.15,
+          2.55,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.45,
+          5.55,
+          1.8000000000000007
+        ],
+        "target": [
+          12.15,
+          2.55,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-11-0",
+      "chapter": 1,
+      "startFrame": 2450,
+      "endFrame": 2536,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 81.67097916666667,
+      "cameraStart": {
+        "position": [
+          -7.019,
+          5.46,
+          1.8359999999999994
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -6.858064799325845,
+          5.669915479140202,
+          2.4517520721445925
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-01-12-0",
+      "chapter": 1,
+      "startFrame": 2536,
+      "endFrame": 2745,
+      "view": "two",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 84.526875,
+      "cameraStart": {
+        "position": [
+          -0.625,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.6249144241597602,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-12-1",
+      "chapter": 1,
+      "startFrame": 2745,
+      "endFrame": 2953,
+      "view": "lead",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 84.526875,
+      "cameraStart": {
+        "position": [
+          -2.3248786182220926,
+          5.449999999999999,
+          9.46903196570501
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.6673539378799163,
+          5.449999999999999,
+          9.277257351966554
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-13-0",
+      "chapter": 1,
+      "startFrame": 2953,
+      "endFrame": 2994,
+      "view": "two",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 98.44220833333334,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-14-0",
+      "chapter": 1,
+      "startFrame": 2994,
+      "endFrame": 3042,
+      "view": "lead",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 98.44220833333334,
+      "cameraStart": {
+        "position": [
+          -1.964,
+          5.366,
+          7.148
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.047892144097222,
+          5.5617483362268505,
+          7.735245008680554
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-15-0",
+      "chapter": 1,
+      "startFrame": 3042,
+      "endFrame": 3095,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 98.44220833333334,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.27631820227436066,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-16-0",
+      "chapter": 1,
+      "startFrame": 3095,
+      "endFrame": 3152,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 98.44220833333334,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.340702214916318,
+          5.55,
+          7.955426648879456
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-17-0",
+      "chapter": 1,
+      "startFrame": 3152,
+      "endFrame": 3223,
+      "view": "wide",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 98.44220833333334,
+      "cameraStart": {
+        "position": [
+          2,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-18-0",
+      "chapter": 1,
+      "startFrame": 3223,
+      "endFrame": 3360,
+      "view": "hands",
+      "move": "pull",
+      "performance": "reflect",
+      "actionRunStart": 107.4295625,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9359899792055001,
+          6.371952122870722,
+          6.799916493379167
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-18-1",
+      "chapter": 1,
+      "startFrame": 3360,
+      "endFrame": 3497,
+      "view": "lead",
+      "move": "truck",
+      "performance": "reflect",
+      "actionRunStart": 107.4295625,
+      "cameraStart": {
+        "position": [
+          -2.625,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.3751988252876988,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-19-0",
+      "chapter": 1,
+      "startFrame": 3497,
+      "endFrame": 3535,
+      "view": "lead",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 107.4295625,
+      "cameraStart": {
+        "position": [
+          -1.3248786182220926,
+          5.449999999999999,
+          7.46903196570501
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.664742212152791,
+          5.449999999999999,
+          7.277846125787525
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-20-0",
+      "chapter": 1,
+      "startFrame": 3535,
+      "endFrame": 3619,
+      "view": "detail",
+      "move": "hold",
+      "performance": "reflect",
+      "actionRunStart": 107.4295625,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-01-21-0",
+      "chapter": 1,
+      "startFrame": 3619,
+      "endFrame": 3723,
+      "view": "two",
+      "move": "pull",
+      "performance": "phone",
+      "actionRunStart": 120.64508333333333,
+      "cameraStart": {
+        "position": [
+          -8.03,
+          6.279999999999999,
+          5.946
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.960019291220983,
+          6.559922835116067,
+          6.771772363592397
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "title-2",
+      "chapter": 2,
+      "startFrame": 3723,
+      "endFrame": 3747,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-01-0",
+      "chapter": 2,
+      "startFrame": 3747,
+      "endFrame": 3873,
+      "view": "wide",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          1.375,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.6247650441716956,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-01-1",
+      "chapter": 2,
+      "startFrame": 3873,
+      "endFrame": 3999,
+      "view": "two",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          1.9397950951388574,
+          6,
+          10.682345440401738
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.05416446310544565,
+          6,
+          10.8421732047347
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-02-0",
+      "chapter": 2,
+      "startFrame": 3999,
+      "endFrame": 4066,
+      "view": "two",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-03-0",
+      "chapter": 2,
+      "startFrame": 4066,
+      "endFrame": 4114,
+      "view": "lead",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          -1.964,
+          5.366,
+          7.148
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.047892144097222,
+          5.561748336226852,
+          7.735245008680556
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-04-0",
+      "chapter": 2,
+      "startFrame": 4114,
+      "endFrame": 4282,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.27513233840163054,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-05-0",
+      "chapter": 2,
+      "startFrame": 4282,
+      "endFrame": 4341,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 124.89999999999999,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.3406155574507572,
+          5.55,
+          7.955442040926602
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-06-0",
+      "chapter": 2,
+      "startFrame": 4341,
+      "endFrame": 4469,
+      "view": "wide",
+      "move": "hold",
+      "performance": "measure",
+      "actionRunStart": 144.68347916666667,
+      "cameraStart": {
+        "position": [
+          2,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-07-0",
+      "chapter": 2,
+      "startFrame": 4469,
+      "endFrame": 4624,
+      "view": "hands",
+      "move": "pull",
+      "performance": "measure",
+      "actionRunStart": 144.68347916666667,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9359921670303112,
+          6.3719625758114855,
+          6.799934725252593
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-07-1",
+      "chapter": 2,
+      "startFrame": 4624,
+      "endFrame": 4779,
+      "view": "lead",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 144.68347916666667,
+      "cameraStart": {
+        "position": [
+          -2.625,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.3751554160652546,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-08-0",
+      "chapter": 2,
+      "startFrame": 4779,
+      "endFrame": 4937,
+      "view": "lead",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 159.28510416666666,
+      "cameraStart": {
+        "position": [
+          -1.3248786182220926,
+          5.449999999999999,
+          7.46903196570501
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.6672869959661556,
+          5.449999999999999,
+          7.2772724538156695
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-08-1",
+      "chapter": 2,
+      "startFrame": 4937,
+      "endFrame": 5094,
+      "view": "two",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 159.28510416666666,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-09-0",
+      "chapter": 2,
+      "startFrame": 5094,
+      "endFrame": 5298,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "measure",
+      "actionRunStart": 169.80614583333332,
+      "cameraStart": {
+        "position": [
+          2.981,
+          5.46,
+          7.536
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          3.1419884318154403,
+          5.669984911063618,
+          8.151955739119947
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-10-0",
+      "chapter": 2,
+      "startFrame": 5298,
+      "endFrame": 5471,
+      "view": "wide",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 176.61564583333333,
+      "cameraStart": {
+        "position": [
+          1.375,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.6248751863031528,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-11-0",
+      "chapter": 2,
+      "startFrame": 5471,
+      "endFrame": 5539,
+      "view": "hands",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 176.61564583333333,
+      "cameraStart": {
+        "position": [
+          -0.29776133090356227,
+          6.199999999999999,
+          6.547936021841902
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.4957206771259752,
+          6.199999999999999,
+          6.404243354726924
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-12-0",
+      "chapter": 2,
+      "startFrame": 5539,
+      "endFrame": 5630,
+      "view": "two",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 176.61564583333333,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-13-0",
+      "chapter": 2,
+      "startFrame": 5630,
+      "endFrame": 5695,
+      "view": "lead",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 187.67235416666665,
+      "cameraStart": {
+        "position": [
+          -1.964,
+          5.366,
+          7.148
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.047940966772872,
+          5.5618622558033675,
+          7.735586767410105
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-14-0",
+      "chapter": 2,
+      "startFrame": 5695,
+      "endFrame": 5893,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 189.84204166666666,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.27509533143907183,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-14-1",
+      "chapter": 2,
+      "startFrame": 5893,
+      "endFrame": 6090,
+      "view": "wide",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 189.84204166666666,
+      "cameraStart": {
+        "position": [
+          3.272238516112002,
+          8.5,
+          14.788997912903566
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.7151668709464123,
+          8.5,
+          15.10864787456417
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-15-0",
+      "chapter": 2,
+      "startFrame": 6090,
+      "endFrame": 6250,
+      "view": "wide",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 203.00322916666664,
+      "cameraStart": {
+        "position": [
+          -8,
+          16,
+          21.3
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8,
+          16,
+          21.3
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-02-15-1",
+      "chapter": 2,
+      "startFrame": 6250,
+      "endFrame": 6410,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 203.00322916666664,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.960008168945313,
+          6.15996732421875,
+          5.571903606445312
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-02-16-0",
+      "chapter": 2,
+      "startFrame": 6410,
+      "endFrame": 6462,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 213.66372916666666,
+      "cameraStart": {
+        "position": [
+          -9.625,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.376369054392352,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-02-17-0",
+      "chapter": 2,
+      "startFrame": 6462,
+      "endFrame": 6597,
+      "view": "lead",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 213.66372916666666,
+      "cameraStart": {
+        "position": [
+          -11.324878618222094,
+          5.449999999999999,
+          1.7690319657050102
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.667228551516715,
+          5.449999999999999,
+          1.577285638202949
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-02-17-1",
+      "chapter": 2,
+      "startFrame": 6597,
+      "endFrame": 6732,
+      "view": "reverse",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 213.66372916666666,
+      "cameraStart": {
+        "position": [
+          -6.95,
+          5.55,
+          2.1000000000000005
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -6.95,
+          5.55,
+          2.1000000000000005
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-02-18-0",
+      "chapter": 2,
+      "startFrame": 6732,
+      "endFrame": 6924,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "handoff",
+      "actionRunStart": 224.411875,
+      "cameraStart": {
+        "position": [
+          -11.219,
+          5.46,
+          12.936
+        ],
+        "target": [
+          -13.45,
+          2.55,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.058013056719744,
+          5.669982969495985,
+          13.551950043854891
+        ],
+        "target": [
+          -13.45,
+          2.55,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-02-18-1",
+      "chapter": 2,
+      "startFrame": 6924,
+      "endFrame": 7115,
+      "view": "hands",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 224.411875,
+      "cameraStart": {
+        "position": [
+          -15.725,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -14.475102434445184,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-02-19-0",
+      "chapter": 2,
+      "startFrame": 7115,
+      "endFrame": 7326,
+      "view": "hands",
+      "move": "arc",
+      "performance": "handoff",
+      "actionRunStart": 224.411875,
+      "cameraStart": {
+        "position": [
+          -14.497761330903561,
+          6.199999999999999,
+          11.947936021841901
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.696402165905727,
+          6.199999999999999,
+          11.804105655504427
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-02-20-0",
+      "chapter": 2,
+      "startFrame": 7326,
+      "endFrame": 7489,
+      "view": "two",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 244.18962499999998,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-21-0",
+      "chapter": 2,
+      "startFrame": 7489,
+      "endFrame": 7524,
+      "view": "lead",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 244.18962499999998,
+      "cameraStart": {
+        "position": [
+          -1.964,
+          5.366,
+          7.148
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.0477982040816327,
+          5.561529142857143,
+          7.73458742857143
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-02-22-0",
+      "chapter": 2,
+      "startFrame": 7524,
+      "endFrame": 7626,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 244.18962499999998,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.2753580824871279,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "title-3",
+      "chapter": 3,
+      "startFrame": 7626,
+      "endFrame": 7650,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-01-0",
+      "chapter": 3,
+      "startFrame": 7650,
+      "endFrame": 7802,
+      "view": "note",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 255,
+      "cameraStart": {
+        "position": [
+          -8.934737914114372,
+          7.2,
+          3.8213475641236423
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.46890111035772,
+          7.2,
+          3.9172486925793857
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-02-0",
+      "chapter": 3,
+      "startFrame": 7802,
+      "endFrame": 7952,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 255,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-02-1",
+      "chapter": 3,
+      "startFrame": 7952,
+      "endFrame": 8101,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 255,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.96000941671108,
+          6.15996233315568,
+          5.571888882809257
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-03-0",
+      "chapter": 3,
+      "startFrame": 8101,
+      "endFrame": 8232,
+      "view": "wide",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 270.04791666666665,
+      "cameraStart": {
+        "position": [
+          0.375,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.6247825933202886,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-03-1",
+      "chapter": 3,
+      "startFrame": 8232,
+      "endFrame": 8362,
+      "view": "two",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 270.04791666666665,
+      "cameraStart": {
+        "position": [
+          0.9397950951388574,
+          6,
+          12.682345440401738
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9458570616114281,
+          6,
+          12.842173303166216
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-04-0",
+      "chapter": 3,
+      "startFrame": 8362,
+      "endFrame": 8517,
+      "view": "lead",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 270.04791666666665,
+      "cameraStart": {
+        "position": [
+          -3,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-04-1",
+      "chapter": 3,
+      "startFrame": 8517,
+      "endFrame": 8671,
+      "view": "wide",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 270.04791666666665,
+      "cameraStart": {
+        "position": [
+          0.94,
+          15.58,
+          28.16
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.0799823671016116,
+          16.55987656971128,
+          30.119753139422563
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-05-0",
+      "chapter": 3,
+      "startFrame": 8671,
+      "endFrame": 8854,
+      "view": "note",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 289.0322083333333,
+      "cameraStart": {
+        "position": [
+          -10.325000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.07511156913607,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-06-0",
+      "chapter": 3,
+      "startFrame": 8854,
+      "endFrame": 9048,
+      "view": "lead",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 295.1206875,
+      "cameraStart": {
+        "position": [
+          -2.3248786182220926,
+          5.449999999999999,
+          9.46903196570501
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.6673402737444825,
+          5.449999999999999,
+          9.27726043459138
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-07-0",
+      "chapter": 3,
+      "startFrame": 9048,
+      "endFrame": 9217,
+      "view": "wide",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 295.1206875,
+      "cameraStart": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-07-1",
+      "chapter": 3,
+      "startFrame": 9217,
+      "endFrame": 9385,
+      "view": "two",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 295.1206875,
+      "cameraStart": {
+        "position": [
+          -0.030000000000000027,
+          5.88,
+          12.446
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.03999258904950875,
+          6.159970356198035,
+          13.271912550784204
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-03-08-0",
+      "chapter": 3,
+      "startFrame": 9385,
+      "endFrame": 9570,
+      "view": "detail",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 312.82197916666667,
+      "cameraStart": {
+        "position": [
+          -15.725,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -14.47510917418514,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-03-09-0",
+      "chapter": 3,
+      "startFrame": 9570,
+      "endFrame": 9619,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "handoff",
+      "actionRunStart": 312.82197916666667,
+      "cameraStart": {
+        "position": [
+          -10.454106768575254,
+          5.55,
+          12.988051219333954
+        ],
+        "target": [
+          -13.45,
+          2.55,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.858839386568981,
+          5.55,
+          13.355345214019717
+        ],
+        "target": [
+          -13.45,
+          2.55,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-03-10-0",
+      "chapter": 3,
+      "startFrame": 9619,
+      "endFrame": 9822,
+      "view": "wide",
+      "move": "hold",
+      "performance": "handoff",
+      "actionRunStart": 312.82197916666667,
+      "cameraStart": {
+        "position": [
+          -12.2,
+          16,
+          32.4
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.2,
+          16,
+          32.4
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-03-11-0",
+      "chapter": 3,
+      "startFrame": 9822,
+      "endFrame": 9952,
+      "view": "hands",
+      "move": "pull",
+      "performance": "handoff",
+      "actionRunStart": 312.82197916666667,
+      "cameraStart": {
+        "position": [
+          -15.072999999999999,
+          6.071,
+          11.675
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.13598887391898,
+          6.3719468420573495,
+          12.19990728265817
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-03-11-1",
+      "chapter": 3,
+      "startFrame": 9952,
+      "endFrame": 10082,
+      "view": "lead",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 312.82197916666667,
+      "cameraStart": {
+        "position": [
+          -16.825,
+          5.449999999999999,
+          12.8
+        ],
+        "target": [
+          -15,
+          2.65,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.575220755575785,
+          5.449999999999999,
+          12.8
+        ],
+        "target": [
+          -15,
+          2.65,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-03-12-0",
+      "chapter": 3,
+      "startFrame": 10082,
+      "endFrame": 10234,
+      "view": "lead",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 336.0531875,
+      "cameraStart": {
+        "position": [
+          11.675121381777906,
+          5.449999999999999,
+          11.769031965705011
+        ],
+        "target": [
+          12.2,
+          2.65,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.332725734015309,
+          5.449999999999999,
+          11.577275325588207
+        ],
+        "target": [
+          12.2,
+          2.65,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-03-12-1",
+      "chapter": 3,
+      "startFrame": 10234,
+      "endFrame": 10386,
+      "view": "reverse",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 336.0531875,
+      "cameraStart": {
+        "position": [
+          16.05,
+          5.55,
+          12.100000000000001
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          16.05,
+          5.55,
+          12.100000000000001
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-03-13-0",
+      "chapter": 3,
+      "startFrame": 10386,
+      "endFrame": 10498,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 336.0531875,
+      "cameraStart": {
+        "position": [
+          15.981,
+          5.46,
+          11.835999999999999
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          16.141961724728954,
+          5.669950075733418,
+          12.451853555484693
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-03-14-0",
+      "chapter": 3,
+      "startFrame": 10498,
+      "endFrame": 10714,
+      "view": "note",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 349.917875,
+      "cameraStart": {
+        "position": [
+          -10.325000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.07508012744183,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-15-0",
+      "chapter": 3,
+      "startFrame": 10714,
+      "endFrame": 10862,
+      "view": "note",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 349.917875,
+      "cameraStart": {
+        "position": [
+          -8.934737914114372,
+          7.2,
+          3.8213475641236423
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.468890237165994,
+          7.2,
+          3.9172488835316086
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-15-1",
+      "chapter": 3,
+      "startFrame": 10862,
+      "endFrame": 11010,
+      "view": "two",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 349.917875,
+      "cameraStart": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-16-0",
+      "chapter": 3,
+      "startFrame": 11010,
+      "endFrame": 11246,
+      "view": "lead",
+      "move": "pull",
+      "performance": "phone",
+      "actionRunStart": 366.9905625,
+      "cameraStart": {
+        "position": [
+          -10.964,
+          5.366,
+          2.6479999999999997
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.04799548821934,
+          5.5619894725117955,
+          3.2359684175353856
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-03-17-0",
+      "chapter": 3,
+      "startFrame": 11246,
+      "endFrame": 11351,
+      "view": "detail",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 374.879125,
+      "cameraStart": {
+        "position": [
+          9.875,
+          6.199999999999999,
+          0.5
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11.124662023539575,
+          6.199999999999999,
+          0.5
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-03-18-0",
+      "chapter": 3,
+      "startFrame": 11351,
+      "endFrame": 11411,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 378.3693125,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.3405754239470054,
+          5.55,
+          7.95544916912244
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "title-4",
+      "chapter": 4,
+      "startFrame": 11411,
+      "endFrame": 11435,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-01-0",
+      "chapter": 4,
+      "startFrame": 11435,
+      "endFrame": 11516,
+      "view": "two",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 381.1666666666667,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-02-0",
+      "chapter": 4,
+      "startFrame": 11516,
+      "endFrame": 11650,
+      "view": "hands",
+      "move": "pull",
+      "performance": "sew",
+      "actionRunStart": 383.85445833333335,
+      "cameraStart": {
+        "position": [
+          -7.673,
+          6.071,
+          10.774999999999999
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.735989526637252,
+          6.371949960600206,
+          11.299912721977105
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-02-1",
+      "chapter": 4,
+      "startFrame": 11650,
+      "endFrame": 11784,
+      "view": "lead",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 383.85445833333335,
+      "cameraStart": {
+        "position": [
+          -9.424999999999999,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.175207804816417,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-03-0",
+      "chapter": 4,
+      "startFrame": 11784,
+      "endFrame": 12016,
+      "view": "lead",
+      "move": "arc",
+      "performance": "sew",
+      "actionRunStart": 383.85445833333335,
+      "cameraStart": {
+        "position": [
+          -8.124878618222093,
+          5.449999999999999,
+          11.96903196570501
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.46737187292248,
+          5.449999999999999,
+          11.777253305790394
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-04-0",
+      "chapter": 4,
+      "startFrame": 12016,
+      "endFrame": 12165,
+      "view": "detail",
+      "move": "hold",
+      "performance": "handoff",
+      "actionRunStart": 400.54787500000003,
+      "cameraStart": {
+        "position": [
+          -15.1,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.1,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-04-04-1",
+      "chapter": 4,
+      "startFrame": 12165,
+      "endFrame": 12313,
+      "view": "wide",
+      "move": "pull",
+      "performance": "handoff",
+      "actionRunStart": 400.54787500000003,
+      "cameraStart": {
+        "position": [
+          -12.26,
+          15.58,
+          31.560000000000002
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.120019088208004,
+          16.559866382543976,
+          33.51973276508795
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-04-05-0",
+      "chapter": 4,
+      "startFrame": 12313,
+      "endFrame": 12391,
+      "view": "two",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 410.4489375,
+      "cameraStart": {
+        "position": [
+          -0.625,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.6243888973178904,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-06-0",
+      "chapter": 4,
+      "startFrame": 12391,
+      "endFrame": 12615,
+      "view": "note",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 413.03039583333333,
+      "cameraStart": {
+        "position": [
+          -0.43473791411437035,
+          7.2,
+          14.921347564123643
+        ],
+        "target": [
+          -1.8,
+          1.8,
+          5.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.9690083104215241,
+          7.2,
+          15.017246809300905
+        ],
+        "target": [
+          -1.8,
+          1.8,
+          5.4
+        ]
+      }
+    },
+    {
+      "id": "v2-04-06-1",
+      "chapter": 4,
+      "startFrame": 12615,
+      "endFrame": 12839,
+      "view": "two",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 413.03039583333333,
+      "cameraStart": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-07-0",
+      "chapter": 4,
+      "startFrame": 12839,
+      "endFrame": 12991,
+      "view": "lead",
+      "move": "pull",
+      "performance": "sew",
+      "actionRunStart": 427.9792708333333,
+      "cameraStart": {
+        "position": [
+          -8.764,
+          5.366,
+          11.648
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.84798914063639,
+          5.561974661484911,
+          12.23592398445473
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-07-1",
+      "chapter": 4,
+      "startFrame": 12991,
+      "endFrame": 13142,
+      "view": "two",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 427.9792708333333,
+      "cameraStart": {
+        "position": [
+          -6.425,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -5.175163740349484,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-08-0",
+      "chapter": 4,
+      "startFrame": 13142,
+      "endFrame": 13297,
+      "view": "note",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 438.0760833333334,
+      "cameraStart": {
+        "position": [
+          -8.934737914114372,
+          7.2,
+          3.8213475641236423
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.468908719964931,
+          7.2,
+          3.917248558934088
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-08-1",
+      "chapter": 4,
+      "startFrame": 13297,
+      "endFrame": 13452,
+      "view": "two",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 438.0760833333334,
+      "cameraStart": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-09-0",
+      "chapter": 4,
+      "startFrame": 13452,
+      "endFrame": 13595,
+      "view": "lead",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 448.398375,
+      "cameraStart": {
+        "position": [
+          -2.964,
+          5.366,
+          9.148
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.047987734110478,
+          5.561971379591116,
+          9.73591413877335
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-09-1",
+      "chapter": 4,
+      "startFrame": 13595,
+      "endFrame": 13738,
+      "view": "wide",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 448.398375,
+      "cameraStart": {
+        "position": [
+          0.375,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.6248174718821202,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-10-0",
+      "chapter": 4,
+      "startFrame": 13738,
+      "endFrame": 13853,
+      "view": "lead",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 457.93933333333337,
+      "cameraStart": {
+        "position": [
+          -10.324878618222094,
+          5.449999999999999,
+          2.9690319657050104
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.667146795816615,
+          5.449999999999999,
+          2.7773040806093228
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-04-11-0",
+      "chapter": 4,
+      "startFrame": 13853,
+      "endFrame": 13974,
+      "view": "detail",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 461.75683333333336,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-11-1",
+      "chapter": 4,
+      "startFrame": 13974,
+      "endFrame": 14094,
+      "view": "wide",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 461.75683333333336,
+      "cameraStart": {
+        "position": [
+          1.94,
+          8.305,
+          14.52
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.0799709953703704,
+          8.759905734953705,
+          15.639767962962964
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-12-0",
+      "chapter": 4,
+      "startFrame": 14094,
+      "endFrame": 14227,
+      "view": "wide",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 469.7891666666667,
+      "cameraStart": {
+        "position": [
+          12.775,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.024789066481569,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-12-1",
+      "chapter": 4,
+      "startFrame": 14227,
+      "endFrame": 14360,
+      "view": "two",
+      "move": "arc",
+      "performance": "measure",
+      "actionRunStart": 469.7891666666667,
+      "cameraStart": {
+        "position": [
+          13.339795095138857,
+          6,
+          4.682345440401738
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11.45412805013184,
+          6,
+          4.842173371226625
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-13-0",
+      "chapter": 4,
+      "startFrame": 14360,
+      "endFrame": 14570,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 478.6616875,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-14-0",
+      "chapter": 4,
+      "startFrame": 14570,
+      "endFrame": 14638,
+      "view": "lead",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 478.6616875,
+      "cameraStart": {
+        "position": [
+          -11.964,
+          5.366,
+          1.4479999999999995
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.047946036026868,
+          5.561874084062691,
+          2.0356222521880722
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-15-0",
+      "chapter": 4,
+      "startFrame": 14638,
+      "endFrame": 14708,
+      "view": "detail",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 478.6616875,
+      "cameraStart": {
+        "position": [
+          -11.525,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.27575801749271,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-16-0",
+      "chapter": 4,
+      "startFrame": 14708,
+      "endFrame": 14856,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 478.6616875,
+      "cameraStart": {
+        "position": [
+          -6.254106768575255,
+          5.55,
+          1.8880512193339536
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.660410014264388,
+          5.55,
+          2.255624136666806
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-04-17-0",
+      "chapter": 4,
+      "startFrame": 14856,
+      "endFrame": 15033,
+      "view": "two",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 495.2065625,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-04-18-0",
+      "chapter": 4,
+      "startFrame": 15033,
+      "endFrame": 15125,
+      "view": "hands",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 501.1081875,
+      "cameraStart": {
+        "position": [
+          -10.873,
+          6.071,
+          0.5749999999999993
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.93597783194296,
+          6.3718940859497,
+          1.099815266191336
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "title-5",
+      "chapter": 5,
+      "startFrame": 15125,
+      "endFrame": 15149,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-05-01-0",
+      "chapter": 5,
+      "startFrame": 15149,
+      "endFrame": 15199,
+      "view": "two",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 504.9666666666667,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.576479999999997,
+          6,
+          16.200000000000003
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-05-02-0",
+      "chapter": 5,
+      "startFrame": 15199,
+      "endFrame": 15432,
+      "view": "lead",
+      "move": "arc",
+      "performance": "measure",
+      "actionRunStart": 506.647375,
+      "cameraStart": {
+        "position": [
+          10.075121381777906,
+          5.449999999999999,
+          1.4690319657050104
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          8.732627497541408,
+          5.449999999999999,
+          1.2772531637652325
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-05-03-0",
+      "chapter": 5,
+      "startFrame": 15432,
+      "endFrame": 15592,
+      "view": "detail",
+      "move": "hold",
+      "performance": "sew",
+      "actionRunStart": 514.4066875,
+      "cameraStart": {
+        "position": [
+          -7.7,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.7,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-04-0",
+      "chapter": 5,
+      "startFrame": 15592,
+      "endFrame": 15771,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 519.7298958333333,
+      "cameraStart": {
+        "position": [
+          15.981,
+          5.46,
+          11.835999999999999
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          16.14198498170727,
+          5.669980410922528,
+          12.451942538706081
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-05-05-0",
+      "chapter": 5,
+      "startFrame": 15771,
+      "endFrame": 15913,
+      "view": "wide",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 519.7298958333333,
+      "cameraStart": {
+        "position": [
+          14.375,
+          16,
+          31.3
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          15.62481489811713,
+          16,
+          31.3
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-05-06-0",
+      "chapter": 5,
+      "startFrame": 15913,
+      "endFrame": 16055,
+      "view": "hands",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 530.4371041666667,
+      "cameraStart": {
+        "position": [
+          -3.097761330903562,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.296306314623268,
+          6.199999999999999,
+          10.904125026822449
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-07-0",
+      "chapter": 5,
+      "startFrame": 16055,
+      "endFrame": 16281,
+      "view": "two",
+      "move": "hold",
+      "performance": "sew",
+      "actionRunStart": 535.1788750000001,
+      "cameraStart": {
+        "position": [
+          -5.8,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -5.8,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-08-0",
+      "chapter": 5,
+      "startFrame": 16281,
+      "endFrame": 16402,
+      "view": "lead",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 542.7152083333333,
+      "cameraStart": {
+        "position": [
+          11.036,
+          5.366,
+          6.148
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.952017117107454,
+          5.561960060082605,
+          6.7358801802478165
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-09-0",
+      "chapter": 5,
+      "startFrame": 16402,
+      "endFrame": 16636,
+      "view": "detail",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 546.723125,
+      "cameraStart": {
+        "position": [
+          11.475,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.72493170947039,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-10-0",
+      "chapter": 5,
+      "startFrame": 16636,
+      "endFrame": 16847,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 546.723125,
+      "cameraStart": {
+        "position": [
+          16.745893231424745,
+          5.55,
+          6.588051219333954
+        ],
+        "target": [
+          13.75,
+          2.55,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          15.339490867204578,
+          5.55,
+          6.955641729271736
+        ],
+        "target": [
+          13.75,
+          2.55,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-10-1",
+      "chapter": 5,
+      "startFrame": 16847,
+      "endFrame": 17058,
+      "view": "detail",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 546.723125,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-11-0",
+      "chapter": 5,
+      "startFrame": 17058,
+      "endFrame": 17137,
+      "view": "detail",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 546.723125,
+      "cameraStart": {
+        "position": [
+          12.127,
+          6.071,
+          5.2749999999999995
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.064030028050519,
+          6.371856532647518,
+          5.7997497662456725
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-12-0",
+      "chapter": 5,
+      "startFrame": 17137,
+      "endFrame": 17202,
+      "view": "two",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 571.2424791666667,
+      "cameraStart": {
+        "position": [
+          13.375,
+          6,
+          9.8
+        ],
+        "target": [
+          13,
+          2,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.624121529358217,
+          6,
+          9.8
+        ],
+        "target": [
+          13,
+          2,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-13-0",
+      "chapter": 5,
+      "startFrame": 17202,
+      "endFrame": 17273,
+      "view": "lead",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 573.406875,
+      "cameraStart": {
+        "position": [
+          11.675121381777906,
+          5.449999999999999,
+          6.46903196570501
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.333335282792895,
+          5.449999999999999,
+          6.277412810385508
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-14-0",
+      "chapter": 5,
+      "startFrame": 17273,
+      "endFrame": 17390,
+      "view": "detail",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 575.7507708333334,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          5.5
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-15-0",
+      "chapter": 5,
+      "startFrame": 17390,
+      "endFrame": 17607,
+      "view": "note",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 575.7507708333334,
+      "cameraStart": {
+        "position": [
+          13.582,
+          7.038,
+          9.612
+        ],
+        "target": [
+          13,
+          1.8,
+          0.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          13.623997332436382,
+          7.415975991927435,
+          10.283957318982106
+        ],
+        "target": [
+          13,
+          1.8,
+          0.3
+        ]
+      }
+    },
+    {
+      "id": "v2-05-16-0",
+      "chapter": 5,
+      "startFrame": 17607,
+      "endFrame": 17735,
+      "view": "wide",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 586.9076041666667,
+      "cameraStart": {
+        "position": [
+          -7.625,
+          16.4,
+          22.5
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -6.375227689743042,
+          16.4,
+          22.5
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-16-1",
+      "chapter": 5,
+      "startFrame": 17735,
+      "endFrame": 17863,
+      "view": "two",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 586.9076041666667,
+      "cameraStart": {
+        "position": [
+          -7.060204904861143,
+          6.4,
+          6.182345440401738
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.945846550813323,
+          6.4,
+          6.34217325510572
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-17-0",
+      "chapter": 5,
+      "startFrame": 17863,
+      "endFrame": 17905,
+      "view": "two",
+      "move": "hold",
+      "performance": "phone",
+      "actionRunStart": 586.9076041666667,
+      "cameraStart": {
+        "position": [
+          -8,
+          6.4,
+          6.300000000000001
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8,
+          6.4,
+          6.300000000000001
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-05-18-0",
+      "chapter": 5,
+      "startFrame": 17905,
+      "endFrame": 18133,
+      "view": "lead",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 596.8359791666667,
+      "cameraStart": {
+        "position": [
+          -11.964,
+          5.366,
+          1.4479999999999995
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.047995166528974,
+          5.561988721900935,
+          2.035966165702807
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-05-19-0",
+      "chapter": 5,
+      "startFrame": 18133,
+      "endFrame": 18334,
+      "view": "note",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 596.8359791666667,
+      "cameraStart": {
+        "position": [
+          -10.325000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.07509251162568,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-05-20-0",
+      "chapter": 5,
+      "startFrame": 18334,
+      "endFrame": 18482,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 611.1290208333334,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.3395899857356137,
+          5.55,
+          7.955624136666806
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-05-20-1",
+      "chapter": 5,
+      "startFrame": 18482,
+      "endFrame": 18629,
+      "view": "hands",
+      "move": "hold",
+      "performance": "reflect",
+      "actionRunStart": 611.1290208333334,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-05-21-0",
+      "chapter": 5,
+      "startFrame": 18629,
+      "endFrame": 18791,
+      "view": "detail",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 620.9698333333333,
+      "cameraStart": {
+        "position": [
+          12.127,
+          6.071,
+          5.2749999999999995
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.064007172009687,
+          6.371965733731496,
+          5.7999402332526095
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-22-0",
+      "chapter": 5,
+      "startFrame": 18791,
+      "endFrame": 18994,
+      "view": "two",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 620.9698333333333,
+      "cameraStart": {
+        "position": [
+          13.375,
+          6,
+          9.8
+        ],
+        "target": [
+          13,
+          2,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.624909299310126,
+          6,
+          9.8
+        ],
+        "target": [
+          13,
+          2,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-05-23-0",
+      "chapter": 5,
+      "startFrame": 18994,
+      "endFrame": 19136,
+      "view": "note",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 633.1294166666667,
+      "cameraStart": {
+        "position": [
+          -8.934737914114372,
+          7.2,
+          3.8213475641236423
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.468872176490217,
+          7.2,
+          3.9172492006814226
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-05-23-1",
+      "chapter": 5,
+      "startFrame": 19136,
+      "endFrame": 19277,
+      "view": "two",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 633.1294166666667,
+      "cameraStart": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-05-24-0",
+      "chapter": 5,
+      "startFrame": 19277,
+      "endFrame": 19428,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "reflect",
+      "actionRunStart": 642.5802916666667,
+      "cameraStart": {
+        "position": [
+          2.981,
+          5.46,
+          7.536
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          3.1419789102429863,
+          5.669972491621286,
+          8.151919308755774
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-05-24-1",
+      "chapter": 5,
+      "startFrame": 19428,
+      "endFrame": 19578,
+      "view": "hands",
+      "move": "truck",
+      "performance": "reflect",
+      "actionRunStart": 642.5802916666667,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.2751659259259256,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-05-25-0",
+      "chapter": 5,
+      "startFrame": 19578,
+      "endFrame": 19713,
+      "view": "hands",
+      "move": "arc",
+      "performance": "handoff",
+      "actionRunStart": 652.6064166666667,
+      "cameraStart": {
+        "position": [
+          -14.497761330903561,
+          6.199999999999999,
+          11.947936021841901
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.696287698085817,
+          6.199999999999999,
+          11.804128789030958
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-05-26-0",
+      "chapter": 5,
+      "startFrame": 19713,
+      "endFrame": 19779,
+      "view": "wide",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 657.0969166666666,
+      "cameraStart": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "title-6",
+      "chapter": 6,
+      "startFrame": 19779,
+      "endFrame": 19803,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-01-0",
+      "chapter": 6,
+      "startFrame": 19803,
+      "endFrame": 19860,
+      "view": "lead",
+      "move": "pull",
+      "performance": "phone",
+      "actionRunStart": 660.0999999999999,
+      "cameraStart": {
+        "position": [
+          -10.964,
+          5.366,
+          2.6479999999999997
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.04792334483485,
+          5.5618211379479785,
+          3.235463413843936
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-06-02-0",
+      "chapter": 6,
+      "startFrame": 19860,
+      "endFrame": 20062,
+      "view": "detail",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 660.0999999999999,
+      "cameraStart": {
+        "position": [
+          -10.525,
+          6.199999999999999,
+          2
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.27509159944521,
+          6.199999999999999,
+          2
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-06-03-0",
+      "chapter": 6,
+      "startFrame": 20062,
+      "endFrame": 20138,
+      "view": "two",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 660.0999999999999,
+      "cameraStart": {
+        "position": [
+          -7.060204904861143,
+          6.4,
+          6.182345440401738
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.94521620104677,
+          6.4,
+          6.342170355782434
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-06-04-0",
+      "chapter": 6,
+      "startFrame": 20138,
+      "endFrame": 20188,
+      "view": "two",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 671.2619166666666,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-05-0",
+      "chapter": 6,
+      "startFrame": 20188,
+      "endFrame": 20359,
+      "view": "hands",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 672.919,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9359935616716976,
+          6.37196923909811,
+          6.799946347264147
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-05-1",
+      "chapter": 6,
+      "startFrame": 20359,
+      "endFrame": 20529,
+      "view": "lead",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 672.919,
+      "cameraStart": {
+        "position": [
+          -2.625,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.3751292489314064,
+          5.449999999999999,
+          7.4
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-06-0",
+      "chapter": 6,
+      "startFrame": 20529,
+      "endFrame": 20739,
+      "view": "lead",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 684.2863749999999,
+      "cameraStart": {
+        "position": [
+          -10.324878618222094,
+          5.449999999999999,
+          2.9690319657050104
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.667355670429565,
+          5.449999999999999,
+          2.777256961102184
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-06-07-0",
+      "chapter": 6,
+      "startFrame": 20739,
+      "endFrame": 20864,
+      "view": "lead",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 691.3068125,
+      "cameraStart": {
+        "position": [
+          -3,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-08-0",
+      "chapter": 6,
+      "startFrame": 20864,
+      "endFrame": 21004,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 695.4736041666666,
+      "cameraStart": {
+        "position": [
+          -7.019,
+          5.46,
+          1.8359999999999994
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -6.858024525510205,
+          5.669968010204082,
+          2.451906163265307
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-08-1",
+      "chapter": 6,
+      "startFrame": 21004,
+      "endFrame": 21143,
+      "view": "hands",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 695.4736041666666,
+      "cameraStart": {
+        "position": [
+          -11.525,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.27519315844876,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-09-0",
+      "chapter": 6,
+      "startFrame": 21143,
+      "endFrame": 21270,
+      "view": "hands",
+      "move": "arc",
+      "performance": "sew",
+      "actionRunStart": 704.7695416666667,
+      "cameraStart": {
+        "position": [
+          -7.0977613309035625,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.296262550311745,
+          6.199999999999999,
+          10.904133871057073
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-06-10-0",
+      "chapter": 6,
+      "startFrame": 21270,
+      "endFrame": 21403,
+      "view": "two",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 708.989375,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-10-1",
+      "chapter": 6,
+      "startFrame": 21403,
+      "endFrame": 21535,
+      "view": "detail",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 708.989375,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9359892076759329,
+          6.3719484366739,
+          6.799910063966107
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-11-0",
+      "chapter": 6,
+      "startFrame": 21535,
+      "endFrame": 21695,
+      "view": "detail",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 717.8499791666666,
+      "cameraStart": {
+        "position": [
+          9.875,
+          6.199999999999999,
+          0.5
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11.124854125976563,
+          6.199999999999999,
+          0.5
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-11-1",
+      "chapter": 6,
+      "startFrame": 21695,
+      "endFrame": 21855,
+      "view": "wide",
+      "move": "arc",
+      "performance": "measure",
+      "actionRunStart": 717.8499791666666,
+      "cameraStart": {
+        "position": [
+          15.631214843742075,
+          16,
+          20.750618388535
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11.156516106217337,
+          16,
+          21.070281715605713
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-12-0",
+      "chapter": 6,
+      "startFrame": 21855,
+      "endFrame": 21999,
+      "view": "wide",
+      "move": "hold",
+      "performance": "measure",
+      "actionRunStart": 717.8499791666666,
+      "cameraStart": {
+        "position": [
+          13.4,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          13.4,
+          16,
+          21
+        ],
+        "target": [
+          11.4,
+          2,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-13-0",
+      "chapter": 6,
+      "startFrame": 21999,
+      "endFrame": 22060,
+      "view": "hands",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 733.2905,
+      "cameraStart": {
+        "position": [
+          12.127,
+          6.071,
+          10.575
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.064050237685093,
+          6.371759975504556,
+          11.099581352624226
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-06-14-0",
+      "chapter": 6,
+      "startFrame": 22060,
+      "endFrame": 22117,
+      "view": "two",
+      "move": "truck",
+      "performance": "inspect",
+      "actionRunStart": 733.2905,
+      "cameraStart": {
+        "position": [
+          13.375,
+          6,
+          15.100000000000001
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.62385929813762,
+          6,
+          15.100000000000001
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-06-15-0",
+      "chapter": 6,
+      "startFrame": 22117,
+      "endFrame": 22248,
+      "view": "lead",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 737.247,
+      "cameraStart": {
+        "position": [
+          -11.324878618222094,
+          5.449999999999999,
+          1.7690319657050102
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.667215136782982,
+          5.449999999999999,
+          1.577288664349486
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-16-0",
+      "chapter": 6,
+      "startFrame": 22248,
+      "endFrame": 22385,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 737.247,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-16-1",
+      "chapter": 6,
+      "startFrame": 22385,
+      "endFrame": 22521,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 737.247,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.960011298150315,
+          6.159954807398738,
+          5.571866681826278
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-17-0",
+      "chapter": 6,
+      "startFrame": 22521,
+      "endFrame": 22747,
+      "view": "wide",
+      "move": "truck",
+      "performance": "reflect",
+      "actionRunStart": 750.7053125,
+      "cameraStart": {
+        "position": [
+          1.375,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.6249267965766094,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-18-0",
+      "chapter": 6,
+      "startFrame": 22747,
+      "endFrame": 22952,
+      "view": "hands",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 758.2177708333332,
+      "cameraStart": {
+        "position": [
+          -0.29776133090356227,
+          6.199999999999999,
+          6.547936021841902
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.4963974475329513,
+          6.199999999999999,
+          6.404106609106656
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-06-19-0",
+      "chapter": 6,
+      "startFrame": 22952,
+      "endFrame": 23117,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 765.0686041666667,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-19-1",
+      "chapter": 6,
+      "startFrame": 23117,
+      "endFrame": 23282,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 765.0686041666667,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.960007682332972,
+          6.159969270668113,
+          5.5719093484709346
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-20-0",
+      "chapter": 6,
+      "startFrame": 23282,
+      "endFrame": 23447,
+      "view": "detail",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 765.0686041666667,
+      "cameraStart": {
+        "position": [
+          -11.525,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.27513718451735,
+          6.199999999999999,
+          0.7999999999999998
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-06-21-0",
+      "chapter": 6,
+      "startFrame": 23447,
+      "endFrame": 23525,
+      "view": "wide",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 781.5652083333333,
+      "cameraStart": {
+        "position": [
+          3.231214843742074,
+          16,
+          28.750618388535
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.2418123286145266,
+          16,
+          29.070296165123196
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "title-7",
+      "chapter": 7,
+      "startFrame": 23525,
+      "endFrame": 23549,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-01-0",
+      "chapter": 7,
+      "startFrame": 23549,
+      "endFrame": 23628,
+      "view": "two",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 784.9666666666666,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-02-0",
+      "chapter": 7,
+      "startFrame": 23628,
+      "endFrame": 23804,
+      "view": "hands",
+      "move": "pull",
+      "performance": "handoff",
+      "actionRunStart": 787.6044999999999,
+      "cameraStart": {
+        "position": [
+          -15.072999999999999,
+          6.071,
+          11.675
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.1359939216138,
+          6.371970958821493,
+          12.199949346781672
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-07-02-1",
+      "chapter": 7,
+      "startFrame": 23804,
+      "endFrame": 23979,
+      "view": "lead",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 787.6044999999999,
+      "cameraStart": {
+        "position": [
+          -16.825,
+          5.449999999999999,
+          12.8
+        ],
+        "target": [
+          -15,
+          2.65,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -15.575121982507289,
+          5.449999999999999,
+          12.8
+        ],
+        "target": [
+          -15,
+          2.65,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-07-03-0",
+      "chapter": 7,
+      "startFrame": 23979,
+      "endFrame": 24119,
+      "view": "lead",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 799.3151041666666,
+      "cameraStart": {
+        "position": [
+          -8.124878618222093,
+          5.449999999999999,
+          11.96903196570501
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.467243733787395,
+          5.449999999999999,
+          11.777282213301158
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-04-0",
+      "chapter": 7,
+      "startFrame": 24119,
+      "endFrame": 24300,
+      "view": "detail",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 803.9541458333333,
+      "cameraStart": {
+        "position": [
+          -3.6999999999999997,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.6999999999999997,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-05-0",
+      "chapter": 7,
+      "startFrame": 24300,
+      "endFrame": 24354,
+      "view": "two",
+      "move": "pull",
+      "performance": "teach",
+      "actionRunStart": 803.9541458333333,
+      "cameraStart": {
+        "position": [
+          -1.8299999999999998,
+          5.98,
+          14.946
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.760071127368795,
+          6.259715490524819,
+          15.771160697048218
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-06-0",
+      "chapter": 7,
+      "startFrame": 24354,
+      "endFrame": 24484,
+      "view": "wide",
+      "move": "truck",
+      "performance": "teach",
+      "actionRunStart": 803.9541458333333,
+      "cameraStart": {
+        "position": [
+          -1.4249999999999998,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.17522075557578454,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-07-0",
+      "chapter": 7,
+      "startFrame": 24484,
+      "endFrame": 24640,
+      "view": "hands",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 803.9541458333333,
+      "cameraStart": {
+        "position": [
+          -3.097761330903562,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.296336326973773,
+          6.199999999999999,
+          10.904118961536115
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-08-0",
+      "chapter": 7,
+      "startFrame": 24640,
+      "endFrame": 24684,
+      "view": "two",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 803.9541458333333,
+      "cameraStart": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-09-0",
+      "chapter": 7,
+      "startFrame": 24684,
+      "endFrame": 24863,
+      "view": "lead",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 822.8117916666666,
+      "cameraStart": {
+        "position": [
+          -11.964,
+          5.366,
+          1.4479999999999995
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.047992164369012,
+          5.561981716861026,
+          2.0359451505830792
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-07-10-0",
+      "chapter": 7,
+      "startFrame": 24863,
+      "endFrame": 25080,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 828.7548958333333,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.27507939177435636,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-10-1",
+      "chapter": 7,
+      "startFrame": 25080,
+      "endFrame": 25296,
+      "view": "wide",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 828.7548958333333,
+      "cameraStart": {
+        "position": [
+          3.272238516112002,
+          8.5,
+          14.788997912903566
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.7151335244786943,
+          8.5,
+          15.108649354994562
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-11-0",
+      "chapter": 7,
+      "startFrame": 25296,
+      "endFrame": 25354,
+      "view": "wide",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 843.1927708333333,
+      "cameraStart": {
+        "position": [
+          -4.8,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.8,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -6.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-12-0",
+      "chapter": 7,
+      "startFrame": 25354,
+      "endFrame": 25478,
+      "view": "hands",
+      "move": "pull",
+      "performance": "sew",
+      "actionRunStart": 845.1347291666666,
+      "cameraStart": {
+        "position": [
+          -7.673,
+          6.071,
+          10.774999999999999
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.73598777420194,
+          6.371941587853714,
+          11.2998981183495
+        ],
+        "target": [
+          -6.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-12-1",
+      "chapter": 7,
+      "startFrame": 25478,
+      "endFrame": 25602,
+      "view": "lead",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 845.1347291666666,
+      "cameraStart": {
+        "position": [
+          -9.424999999999999,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.175242575358329,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -7.6,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-13-0",
+      "chapter": 7,
+      "startFrame": 25602,
+      "endFrame": 25692,
+      "view": "lead",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 853.3966458333333,
+      "cameraStart": {
+        "position": [
+          11.675121381777906,
+          5.449999999999999,
+          6.46903196570501
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.33304139588668,
+          5.449999999999999,
+          6.27734652956654
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-07-14-0",
+      "chapter": 7,
+      "startFrame": 25692,
+      "endFrame": 25795,
+      "view": "detail",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 856.3920416666666,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-07-15-0",
+      "chapter": 7,
+      "startFrame": 25795,
+      "endFrame": 25926,
+      "view": "two",
+      "move": "pull",
+      "performance": "sew",
+      "actionRunStart": 859.8178958333333,
+      "cameraStart": {
+        "position": [
+          -1.8299999999999998,
+          5.98,
+          14.946
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7600121747740638,
+          6.259951300903744,
+          15.771856337666046
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-15-1",
+      "chapter": 7,
+      "startFrame": 25926,
+      "endFrame": 26057,
+      "view": "hands",
+      "move": "truck",
+      "performance": "sew",
+      "actionRunStart": 859.8178958333333,
+      "cameraStart": {
+        "position": [
+          -4.324999999999999,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.0752174066797124,
+          6.199999999999999,
+          11
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-16-0",
+      "chapter": 7,
+      "startFrame": 26057,
+      "endFrame": 26188,
+      "view": "detail",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 868.5765624999999,
+      "cameraStart": {
+        "position": [
+          12.702238669096438,
+          6.199999999999999,
+          5.547936021841902
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11.503724301550136,
+          6.199999999999999,
+          5.4041312140067035
+        ],
+        "target": [
+          13,
+          1.9,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-07-16-1",
+      "chapter": 7,
+      "startFrame": 26188,
+      "endFrame": 26319,
+      "view": "lead",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 868.5765624999999,
+      "cameraStart": {
+        "position": [
+          11,
+          5.449999999999999,
+          6.4
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          11,
+          5.449999999999999,
+          6.4
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-07-17-0",
+      "chapter": 7,
+      "startFrame": 26319,
+      "endFrame": 26372,
+      "view": "lead",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 868.5765624999999,
+      "cameraStart": {
+        "position": [
+          11.036,
+          5.366,
+          6.148
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.952088583192836,
+          5.561793305883379,
+          6.735379917650137
+        ],
+        "target": [
+          12.2,
+          2.65,
+          -2
+        ]
+      }
+    },
+    {
+      "id": "v2-07-18-0",
+      "chapter": 7,
+      "startFrame": 26372,
+      "endFrame": 26475,
+      "view": "detail",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 879.0612708333333,
+      "cameraStart": {
+        "position": [
+          -10.525,
+          6.199999999999999,
+          2
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.275351185611775,
+          6.199999999999999,
+          2
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-19-0",
+      "chapter": 7,
+      "startFrame": 26475,
+      "endFrame": 26611,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 882.4963124999999,
+      "cameraStart": {
+        "position": [
+          16.745893231424745,
+          5.55,
+          11.888051219333953
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          15.339625891047417,
+          5.55,
+          12.255617763533216
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-07-19-1",
+      "chapter": 7,
+      "startFrame": 26611,
+      "endFrame": 26746,
+      "view": "hands",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 882.4963124999999,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-07-20-0",
+      "chapter": 7,
+      "startFrame": 26746,
+      "endFrame": 26882,
+      "view": "lead",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 891.5342083333333,
+      "cameraStart": {
+        "position": [
+          -2.964,
+          5.366,
+          9.148
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.0479864422196217,
+          5.5619683651791165,
+          9.73590509553735
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-20-1",
+      "chapter": 7,
+      "startFrame": 26882,
+      "endFrame": 27017,
+      "view": "wide",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 891.5342083333333,
+      "cameraStart": {
+        "position": [
+          0.375,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.624795254788395,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-21-0",
+      "chapter": 7,
+      "startFrame": 27017,
+      "endFrame": 27239,
+      "view": "note",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 900.5759166666667,
+      "cameraStart": {
+        "position": [
+          -8.934737914114372,
+          7.2,
+          3.8213475641236423
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.469006652733015,
+          7.2,
+          3.917246838432086
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-07-21-1",
+      "chapter": 7,
+      "startFrame": 27239,
+      "endFrame": 27461,
+      "view": "two",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 900.5759166666667,
+      "cameraStart": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-07-22-0",
+      "chapter": 7,
+      "startFrame": 27461,
+      "endFrame": 27618,
+      "view": "note",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 900.5759166666667,
+      "cameraStart": {
+        "position": [
+          -9.718,
+          7.038,
+          3.611999999999999
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.676005090063214,
+          7.415954189431077,
+          4.283918558988581
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-07-22-1",
+      "chapter": 7,
+      "startFrame": 27618,
+      "endFrame": 27775,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 900.5759166666667,
+      "cameraStart": {
+        "position": [
+          -9.625,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.375151489976597,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-07-23-0",
+      "chapter": 7,
+      "startFrame": 27775,
+      "endFrame": 27976,
+      "view": "hands",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 925.8218125,
+      "cameraStart": {
+        "position": [
+          -9.297761330903562,
+          6.199999999999999,
+          2.0479360218419016
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.496394064897766,
+          6.199999999999999,
+          1.9041072927489875
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-23-1",
+      "chapter": 7,
+      "startFrame": 27976,
+      "endFrame": 28177,
+      "view": "lead",
+      "move": "hold",
+      "performance": "phone",
+      "actionRunStart": 925.8218125,
+      "cameraStart": {
+        "position": [
+          -11,
+          5.449999999999999,
+          2.9000000000000004
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11,
+          5.449999999999999,
+          2.9000000000000004
+        ],
+        "target": [
+          -9.8,
+          2.65,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-07-24-0",
+      "chapter": 7,
+      "startFrame": 28177,
+      "endFrame": 28313,
+      "view": "two",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 939.230375,
+      "cameraStart": {
+        "position": [
+          -0.030000000000000027,
+          5.88,
+          12.446
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.039988701849684505,
+          6.159954807398738,
+          13.271866681826278
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-07-24-1",
+      "chapter": 7,
+      "startFrame": 28313,
+      "endFrame": 28449,
+      "view": "lead",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 939.230375,
+      "cameraStart": {
+        "position": [
+          -3.625,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.375201752684205,
+          5.449999999999999,
+          9.4
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "title-8",
+      "chapter": 8,
+      "startFrame": 28449,
+      "endFrame": 28473,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-01-0",
+      "chapter": 8,
+      "startFrame": 28473,
+      "endFrame": 28618,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 949.0999999999999,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.3395981344941985,
+          5.55,
+          7.955622690288632
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-01-1",
+      "chapter": 8,
+      "startFrame": 28618,
+      "endFrame": 28763,
+      "view": "hands",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 949.0999999999999,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-02-0",
+      "chapter": 8,
+      "startFrame": 28763,
+      "endFrame": 28907,
+      "view": "hands",
+      "move": "pull",
+      "performance": "measure",
+      "actionRunStart": 958.7561666666667,
+      "cameraStart": {
+        "position": [
+          10.527000000000001,
+          6.071,
+          0.27499999999999947
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.464009072386188,
+          6.371956654154879,
+          0.7999243967817646
+        ],
+        "target": [
+          11.4,
+          1.9,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-02-1",
+      "chapter": 8,
+      "startFrame": 28907,
+      "endFrame": 29051,
+      "view": "lead",
+      "move": "truck",
+      "performance": "measure",
+      "actionRunStart": 958.7561666666667,
+      "cameraStart": {
+        "position": [
+          8.775,
+          5.449999999999999,
+          1.4000000000000004
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.024819992337534,
+          5.449999999999999,
+          1.4000000000000004
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-03-0",
+      "chapter": 8,
+      "startFrame": 29051,
+      "endFrame": 29181,
+      "view": "lead",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 968.3567291666666,
+      "cameraStart": {
+        "position": [
+          -4.124878618222092,
+          5.449999999999999,
+          11.96903196570501
+        ],
+        "target": [
+          -3.5999999999999996,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -5.467211588651032,
+          5.449999999999999,
+          11.777289464746735
+        ],
+        "target": [
+          -3.5999999999999996,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-08-03-1",
+      "chapter": 8,
+      "startFrame": 29181,
+      "endFrame": 29311,
+      "view": "two",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 968.3567291666666,
+      "cameraStart": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-08-04-0",
+      "chapter": 8,
+      "startFrame": 29311,
+      "endFrame": 29419,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 977.0450208333333,
+      "cameraStart": {
+        "position": [
+          2.981,
+          5.46,
+          7.536
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          3.141958846148961,
+          5.669946321063862,
+          8.15184254178733
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-05-0",
+      "chapter": 8,
+      "startFrame": 29419,
+      "endFrame": 29467,
+      "view": "wide",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 977.0450208333333,
+      "cameraStart": {
+        "position": [
+          1.375,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.623395001446762,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-06-0",
+      "chapter": 8,
+      "startFrame": 29467,
+      "endFrame": 29681,
+      "view": "hands",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 977.0450208333333,
+      "cameraStart": {
+        "position": [
+          -0.29776133090356227,
+          6.199999999999999,
+          6.547936021841902
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.4964043778942053,
+          6.199999999999999,
+          6.404105208451528
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-07-0",
+      "chapter": 8,
+      "startFrame": 29681,
+      "endFrame": 29727,
+      "view": "wide",
+      "move": "hold",
+      "performance": "check-flow",
+      "actionRunStart": 989.3523333333333,
+      "cameraStart": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-08-0",
+      "chapter": 8,
+      "startFrame": 29727,
+      "endFrame": 29863,
+      "view": "lead",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 990.8840208333332,
+      "cameraStart": {
+        "position": [
+          -1.964,
+          5.366,
+          7.148
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.0479864422196217,
+          5.5619683651791165,
+          7.735905095537349
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-08-1",
+      "chapter": 8,
+      "startFrame": 29863,
+      "endFrame": 29998,
+      "view": "reverse",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 990.8840208333332,
+      "cameraStart": {
+        "position": [
+          2.425,
+          5.55,
+          7.800000000000001
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          3.674795254788396,
+          5.55,
+          7.800000000000001
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-09-0",
+      "chapter": 8,
+      "startFrame": 29998,
+      "endFrame": 30147,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 999.9339375,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.339587378002686,
+          5.55,
+          7.955624599529314
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-09-1",
+      "chapter": 8,
+      "startFrame": 30147,
+      "endFrame": 30295,
+      "view": "hands",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 999.9339375,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-10-0",
+      "chapter": 8,
+      "startFrame": 30295,
+      "endFrame": 30443,
+      "view": "lead",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 1009.8405833333333,
+      "cameraStart": {
+        "position": [
+          -2.964,
+          5.366,
+          9.148
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.0479885470751977,
+          5.561973276508795,
+          9.735919829526386
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-10-1",
+      "chapter": 8,
+      "startFrame": 30443,
+      "endFrame": 30591,
+      "view": "wide",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 1009.8405833333333,
+      "cameraStart": {
+        "position": [
+          0.375,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.6248295695713968,
+          16,
+          29
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-11-0",
+      "chapter": 8,
+      "startFrame": 30591,
+      "endFrame": 30742,
+      "view": "lead",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 1019.6907916666667,
+      "cameraStart": {
+        "position": [
+          -11.324878618222094,
+          5.449999999999999,
+          1.7690319657050102
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -12.667271995837403,
+          5.449999999999999,
+          1.5772758377114267
+        ],
+        "target": [
+          -10.8,
+          2.65,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-11-1",
+      "chapter": 8,
+      "startFrame": 30742,
+      "endFrame": 30892,
+      "view": "reverse",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1019.6907916666667,
+      "cameraStart": {
+        "position": [
+          -6.95,
+          5.55,
+          2.1000000000000005
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -6.95,
+          5.55,
+          2.1000000000000005
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-12-0",
+      "chapter": 8,
+      "startFrame": 30892,
+      "endFrame": 31086,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 1029.7201875,
+      "cameraStart": {
+        "position": [
+          2.981,
+          5.46,
+          7.536
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          3.1419872106438995,
+          5.669983318231173,
+          8.151951066811444
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-08-13-0",
+      "chapter": 8,
+      "startFrame": 31086,
+      "endFrame": 31162,
+      "view": "wide",
+      "move": "truck",
+      "performance": "teach",
+      "actionRunStart": 1036.1955,
+      "cameraStart": {
+        "position": [
+          -1.4249999999999998,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.17564354315497743,
+          16.1,
+          31.5
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-08-14-0",
+      "chapter": 8,
+      "startFrame": 31162,
+      "endFrame": 31280,
+      "view": "hands",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 1036.1955,
+      "cameraStart": {
+        "position": [
+          -3.097761330903562,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.29622794150774,
+          6.199999999999999,
+          10.904140864884427
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-08-15-0",
+      "chapter": 8,
+      "startFrame": 31280,
+      "endFrame": 31443,
+      "view": "two",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1042.6599999999999,
+      "cameraStart": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-15-1",
+      "chapter": 8,
+      "startFrame": 31443,
+      "endFrame": 31606,
+      "view": "detail",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1042.6599999999999,
+      "cameraStart": {
+        "position": [
+          -10.873,
+          6.071,
+          0.5749999999999993
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.935992915540899,
+          6.3719661520287385,
+          1.0999409628408223
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-16-0",
+      "chapter": 8,
+      "startFrame": 31606,
+      "endFrame": 31774,
+      "view": "detail",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 1053.5179791666667,
+      "cameraStart": {
+        "position": [
+          -15.725,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -14.47513233840163,
+          6.199999999999999,
+          11.9
+        ],
+        "target": [
+          -14.2,
+          1.9,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-08-16-1",
+      "chapter": 8,
+      "startFrame": 31774,
+      "endFrame": 31941,
+      "view": "wide",
+      "move": "arc",
+      "performance": "handoff",
+      "actionRunStart": 1053.5179791666667,
+      "cameraStart": {
+        "position": [
+          -9.968785156257926,
+          16,
+          32.150618388535
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -14.443526827141417,
+          16,
+          32.47028134316545
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "v2-08-17-0",
+      "chapter": 8,
+      "startFrame": 31941,
+      "endFrame": 32062,
+      "view": "wide",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 1064.705125,
+      "cameraStart": {
+        "position": [
+          15,
+          16,
+          31.3
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          15,
+          16,
+          31.3
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-08-17-1",
+      "chapter": 8,
+      "startFrame": 32062,
+      "endFrame": 32183,
+      "view": "two",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 1064.705125,
+      "cameraStart": {
+        "position": [
+          13.97,
+          5.88,
+          14.745999999999999
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          14.039985735743787,
+          6.15994294297515,
+          15.571831681776693
+        ],
+        "target": [
+          13,
+          2,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-08-18-0",
+      "chapter": 8,
+      "startFrame": 32183,
+      "endFrame": 32320,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 1072.7775,
+      "cameraStart": {
+        "position": [
+          -9.625,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.375198825287699,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-18-1",
+      "chapter": 8,
+      "startFrame": 32320,
+      "endFrame": 32456,
+      "view": "detail",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 1072.7775,
+      "cameraStart": {
+        "position": [
+          -10.297761330903562,
+          6.199999999999999,
+          0.8479360218419014
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.496290534189166,
+          6.199999999999999,
+          0.7041282158871276
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-19-0",
+      "chapter": 8,
+      "startFrame": 32456,
+      "endFrame": 32644,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1072.7775,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-19-1",
+      "chapter": 8,
+      "startFrame": 32644,
+      "endFrame": 32831,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1072.7775,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.96000598390966,
+          6.15997606436136,
+          5.571929389866013
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-08-20-0",
+      "chapter": 8,
+      "startFrame": 32831,
+      "endFrame": 32943,
+      "view": "wide",
+      "move": "truck",
+      "performance": "handoff",
+      "actionRunStart": 1094.3683125,
+      "cameraStart": {
+        "position": [
+          -12.825,
+          16,
+          32.4
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.57529716825346,
+          16,
+          32.4
+        ],
+        "target": [
+          -14.2,
+          2,
+          4.4
+        ]
+      }
+    },
+    {
+      "id": "title-9",
+      "chapter": 9,
+      "startFrame": 32943,
+      "endFrame": 32967,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-01-0",
+      "chapter": 9,
+      "startFrame": 32967,
+      "endFrame": 33028,
+      "view": "hands",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 1098.8999999999999,
+      "cameraStart": {
+        "position": [
+          -0.29776133090356227,
+          6.199999999999999,
+          6.547936021841902
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.4955370569735948,
+          6.199999999999999,
+          6.404280445203217
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-02-0",
+      "chapter": 9,
+      "startFrame": 33028,
+      "endFrame": 33115,
+      "view": "two",
+      "move": "hold",
+      "performance": "reflect",
+      "actionRunStart": 1098.8999999999999,
+      "cameraStart": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-03-0",
+      "chapter": 9,
+      "startFrame": 33115,
+      "endFrame": 33241,
+      "view": "note",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1103.8459375,
+      "cameraStart": {
+        "position": [
+          -9.718,
+          7.038,
+          3.611999999999999
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.676007894515832,
+          7.415928949357521,
+          4.283873687746703
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-09-03-1",
+      "chapter": 9,
+      "startFrame": 33241,
+      "endFrame": 33366,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 1103.8459375,
+      "cameraStart": {
+        "position": [
+          -9.625,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.375238719999999,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-09-04-0",
+      "chapter": 9,
+      "startFrame": 33366,
+      "endFrame": 33497,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "inspect",
+      "actionRunStart": 1112.1930208333333,
+      "cameraStart": {
+        "position": [
+          16.745893231424745,
+          5.55,
+          11.888051219333953
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          15.339643835517856,
+          5.55,
+          12.25561457836368
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-09-04-1",
+      "chapter": 9,
+      "startFrame": 33497,
+      "endFrame": 33628,
+      "view": "hands",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 1112.1930208333333,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-09-05-0",
+      "chapter": 9,
+      "startFrame": 33628,
+      "endFrame": 33846,
+      "view": "hands",
+      "move": "pull",
+      "performance": "phone",
+      "actionRunStart": 1120.9334374999999,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9359960352239216,
+          6.3719810571809585,
+          6.799966960199346
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-06-0",
+      "chapter": 9,
+      "startFrame": 33846,
+      "endFrame": 34049,
+      "view": "two",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 1120.9334374999999,
+      "cameraStart": {
+        "position": [
+          0.375,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.624909299310125,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-07-0",
+      "chapter": 9,
+      "startFrame": 34049,
+      "endFrame": 34145,
+      "view": "lead",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 1120.9334374999999,
+      "cameraStart": {
+        "position": [
+          -1.3248786182220926,
+          5.449999999999999,
+          7.46903196570501
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.6670173621206326,
+          5.449999999999999,
+          7.277333276456865
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-08-0",
+      "chapter": 9,
+      "startFrame": 34145,
+      "endFrame": 34317,
+      "view": "detail",
+      "move": "hold",
+      "performance": "listen",
+      "actionRunStart": 1138.18025,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-09-0",
+      "chapter": 9,
+      "startFrame": 34317,
+      "endFrame": 34522,
+      "view": "reverse",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 1143.8841666666665,
+      "cameraStart": {
+        "position": [
+          15.981,
+          5.46,
+          11.835999999999999
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          16.14198854421729,
+          5.669985057674729,
+          12.451956169179205
+        ],
+        "target": [
+          13.75,
+          2.55,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-09-10-0",
+      "chapter": 9,
+      "startFrame": 34522,
+      "endFrame": 34659,
+      "view": "two",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 1150.7338333333332,
+      "cameraStart": {
+        "position": [
+          -0.625,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.6248011747123017,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-10-1",
+      "chapter": 9,
+      "startFrame": 34659,
+      "endFrame": 34795,
+      "view": "lead",
+      "move": "arc",
+      "performance": "check-flow",
+      "actionRunStart": 1150.7338333333332,
+      "cameraStart": {
+        "position": [
+          -2.3248786182220926,
+          5.449999999999999,
+          9.46903196570501
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -3.6672317220770974,
+          5.449999999999999,
+          9.27728492297257
+        ],
+        "target": [
+          -1.8,
+          2.65,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-09-11-0",
+      "chapter": 9,
+      "startFrame": 34795,
+      "endFrame": 35000,
+      "view": "two",
+      "move": "hold",
+      "performance": "phone",
+      "actionRunStart": 1159.8220208333332,
+      "cameraStart": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -1.7999999999999998,
+          6.1,
+          15.3
+        ],
+        "target": [
+          -2.8,
+          2.1,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-09-12-0",
+      "chapter": 9,
+      "startFrame": 35000,
+      "endFrame": 35071,
+      "view": "lead",
+      "move": "pull",
+      "performance": "inspect",
+      "actionRunStart": 1166.6777083333332,
+      "cameraStart": {
+        "position": [
+          11.036,
+          5.366,
+          11.448
+        ],
+        "target": [
+          12.2,
+          2.65,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          10.952049520690897,
+          5.561884451721237,
+          12.035653355163713
+        ],
+        "target": [
+          12.2,
+          2.65,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "title-10",
+      "chapter": 10,
+      "startFrame": 35071,
+      "endFrame": 35095,
+      "view": "title",
+      "move": "none",
+      "performance": null,
+      "actionRunStart": null,
+      "cameraStart": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-01-0",
+      "chapter": 10,
+      "startFrame": 35095,
+      "endFrame": 35184,
+      "view": "detail",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 1169.8333333333333,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.2754698788173656,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-02-0",
+      "chapter": 10,
+      "startFrame": 35184,
+      "endFrame": 35331,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 1172.7961874999999,
+      "cameraStart": {
+        "position": [
+          3.7458932314247444,
+          5.55,
+          7.588051219333954
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.3395926467459316,
+          5.55,
+          7.955623664346961
+        ],
+        "target": [
+          0.75,
+          2.55,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-02-1",
+      "chapter": 10,
+      "startFrame": 35331,
+      "endFrame": 35477,
+      "view": "hands",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1172.7961874999999,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-03-0",
+      "chapter": 10,
+      "startFrame": 35477,
+      "endFrame": 35533,
+      "view": "hands",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 1182.5557916666667,
+      "cameraStart": {
+        "position": [
+          -0.873,
+          6.071,
+          6.2749999999999995
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.935940449617347,
+          6.3717154815051025,
+          6.799503746811225
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-04-0",
+      "chapter": 10,
+      "startFrame": 35533,
+      "endFrame": 35758,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 1184.4411666666667,
+      "cameraStart": {
+        "position": [
+          0.375,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          1.6249261454046642,
+          6,
+          10.8
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-05-0",
+      "chapter": 10,
+      "startFrame": 35758,
+      "endFrame": 35839,
+      "view": "lead",
+      "move": "arc",
+      "performance": "explain",
+      "actionRunStart": 1191.9197083333333,
+      "cameraStart": {
+        "position": [
+          -1.3248786182220926,
+          5.449999999999999,
+          7.46903196570501
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.6668448968600007,
+          5.449999999999999,
+          7.277372175459297
+        ],
+        "target": [
+          -0.8,
+          2.65,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-06-0",
+      "chapter": 10,
+      "startFrame": 35839,
+      "endFrame": 35966,
+      "view": "detail",
+      "move": "hold",
+      "performance": "explain",
+      "actionRunStart": 1191.9197083333333,
+      "cameraStart": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.9,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-06-1",
+      "chapter": 10,
+      "startFrame": 35966,
+      "endFrame": 36093,
+      "view": "wide",
+      "move": "pull",
+      "performance": "explain",
+      "actionRunStart": 1191.9197083333333,
+      "cameraStart": {
+        "position": [
+          1.94,
+          8.305,
+          14.52
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.0799740966411067,
+          8.759915814083596,
+          15.639792773128853
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-07-0",
+      "chapter": 10,
+      "startFrame": 36093,
+      "endFrame": 36140,
+      "view": "wide",
+      "move": "truck",
+      "performance": "explain",
+      "actionRunStart": 1191.9197083333333,
+      "cameraStart": {
+        "position": [
+          1.375,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          2.623326478718592,
+          8.5,
+          15
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-08-0",
+      "chapter": 10,
+      "startFrame": 36140,
+      "endFrame": 36355,
+      "view": "hands",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 1204.683,
+      "cameraStart": {
+        "position": [
+          -10.297761330903562,
+          6.199999999999999,
+          0.8479360218419014
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -11.496405094758927,
+          6.199999999999999,
+          0.704105063569771
+        ],
+        "target": [
+          -10,
+          1.9,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-09-0",
+      "chapter": 10,
+      "startFrame": 36355,
+      "endFrame": 36534,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1204.683,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-09-1",
+      "chapter": 10,
+      "startFrame": 36534,
+      "endFrame": 36712,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1204.683,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.96000660312723,
+          6.1599735874910815,
+          5.57192208309869
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-10-0",
+      "chapter": 10,
+      "startFrame": 36712,
+      "endFrame": 36887,
+      "view": "detail",
+      "move": "truck",
+      "performance": "reflect",
+      "actionRunStart": 1223.7456666666667,
+      "cameraStart": {
+        "position": [
+          -1.525,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -0.27512198250728837,
+          6.199999999999999,
+          6.5
+        ],
+        "target": [
+          0,
+          1.9,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-10-1",
+      "chapter": 10,
+      "startFrame": 36887,
+      "endFrame": 37062,
+      "view": "wide",
+      "move": "arc",
+      "performance": "reflect",
+      "actionRunStart": 1223.7456666666667,
+      "cameraStart": {
+        "position": [
+          3.272238516112002,
+          8.5,
+          14.788997912903566
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.7152198257258071,
+          8.5,
+          15.108645523472443
+        ],
+        "target": [
+          0,
+          2,
+          -1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-11-0",
+      "chapter": 10,
+      "startFrame": 37062,
+      "endFrame": 37195,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-12-0",
+      "chapter": 10,
+      "startFrame": 37195,
+      "endFrame": 37358,
+      "view": "note",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -9.718,
+          7.038,
+          3.611999999999999
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.676004722972735,
+          7.415957493245393,
+          4.283924432436252
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-12-1",
+      "chapter": 10,
+      "startFrame": 37358,
+      "endFrame": 37520,
+      "view": "two",
+      "move": "truck",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -9.625,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.375142301779501,
+          6,
+          5.1000000000000005
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-12-2",
+      "chapter": 10,
+      "startFrame": 37520,
+      "endFrame": 37683,
+      "view": "reverse",
+      "move": "arc",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -6.254106768575255,
+          5.55,
+          1.8880512193339536
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.660444249995168,
+          5.55,
+          2.255630213314224
+        ],
+        "target": [
+          -9.25,
+          2.55,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-13-0",
+      "chapter": 10,
+      "startFrame": 37683,
+      "endFrame": 37804,
+      "view": "note",
+      "move": "hold",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.700000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-13-1",
+      "chapter": 10,
+      "startFrame": 37804,
+      "endFrame": 37925,
+      "view": "two",
+      "move": "pull",
+      "performance": "write",
+      "actionRunStart": 1235.3996458333334,
+      "cameraStart": {
+        "position": [
+          -9.03,
+          5.88,
+          4.7459999999999996
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.960014264256213,
+          6.15994294297515,
+          5.571831681776694
+        ],
+        "target": [
+          -10,
+          2,
+          -6.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-14-0",
+      "chapter": 10,
+      "startFrame": 37925,
+      "endFrame": 38011,
+      "view": "two",
+      "move": "truck",
+      "performance": "check-flow",
+      "actionRunStart": 1264.1548125,
+      "cameraStart": {
+        "position": [
+          -0.625,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.6244968996440574,
+          6,
+          12.8
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-15-0",
+      "chapter": 10,
+      "startFrame": 38011,
+      "endFrame": 38173,
+      "view": "hands",
+      "move": "arc",
+      "performance": "teach",
+      "actionRunStart": 1267.0312916666667,
+      "cameraStart": {
+        "position": [
+          -3.097761330903562,
+          6.199999999999999,
+          11.047936021841902
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.296346877457326,
+          6.199999999999999,
+          10.904116829327027
+        ],
+        "target": [
+          -2.8,
+          1.9,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-15-1",
+      "chapter": 10,
+      "startFrame": 38173,
+      "endFrame": 38334,
+      "view": "lead",
+      "move": "hold",
+      "performance": "teach",
+      "actionRunStart": 1267.0312916666667,
+      "cameraStart": {
+        "position": [
+          -4.8,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -3.5999999999999996,
+          2.65,
+          3.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -4.8,
+          5.449999999999999,
+          11.9
+        ],
+        "target": [
+          -3.5999999999999996,
+          2.65,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-16-0",
+      "chapter": 10,
+      "startFrame": 38334,
+      "endFrame": 38493,
+      "view": "two",
+      "move": "pull",
+      "performance": "check-flow",
+      "actionRunStart": 1277.8104166666667,
+      "cameraStart": {
+        "position": [
+          -0.030000000000000027,
+          5.88,
+          12.446
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          0.03999172819521157,
+          6.159966912780846,
+          13.271902392703497
+        ],
+        "target": [
+          -1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "v2-10-17-0",
+      "chapter": 10,
+      "startFrame": 38493,
+      "endFrame": 38661,
+      "view": "note",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 1283.08825,
+      "cameraStart": {
+        "position": [
+          -10.325000000000001,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.07513233840163,
+          7.2,
+          3.8999999999999995
+        ],
+        "target": [
+          -10.3,
+          1.8,
+          -5.7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-17-1",
+      "chapter": 10,
+      "startFrame": 38661,
+      "endFrame": 38829,
+      "view": "two",
+      "move": "arc",
+      "performance": "phone",
+      "actionRunStart": 1283.08825,
+      "cameraStart": {
+        "position": [
+          -7.060204904861143,
+          6.4,
+          6.182345440401738
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -8.945991084206806,
+          6.4,
+          6.34217391516502
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-18-0",
+      "chapter": 10,
+      "startFrame": 38829,
+      "endFrame": 38948,
+      "view": "wide",
+      "move": "hold",
+      "performance": "phone",
+      "actionRunStart": 1283.08825,
+      "cameraStart": {
+        "position": [
+          -7,
+          16.4,
+          22.5
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7,
+          16.4,
+          22.5
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-19-0",
+      "chapter": 10,
+      "startFrame": 38948,
+      "endFrame": 39036,
+      "view": "hands",
+      "move": "pull",
+      "performance": "phone",
+      "actionRunStart": 1283.08825,
+      "cameraStart": {
+        "position": [
+          -9.873,
+          6.071,
+          1.7749999999999995
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -9.935975778902142,
+          6.371884276976896,
+          2.299798157517844
+        ],
+        "target": [
+          -9,
+          1.9,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-20-0",
+      "chapter": 10,
+      "startFrame": 39036,
+      "endFrame": 39117,
+      "view": "two",
+      "move": "truck",
+      "performance": "phone",
+      "actionRunStart": 1283.08825,
+      "cameraStart": {
+        "position": [
+          -8.625,
+          6.4,
+          6.300000000000001
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -7.375566855022483,
+          6.4,
+          6.300000000000001
+        ],
+        "target": [
+          -9,
+          2.4,
+          -5.5
+        ]
+      }
+    },
+    {
+      "id": "v2-10-21-0",
+      "chapter": 10,
+      "startFrame": 39117,
+      "endFrame": 39211,
+      "view": "lead",
+      "move": "arc",
+      "performance": "measure",
+      "actionRunStart": 1303.90525,
+      "cameraStart": {
+        "position": [
+          10.075121381777906,
+          5.449999999999999,
+          1.4690319657050104
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          8.733000983008655,
+          5.449999999999999,
+          1.2773374143231209
+        ],
+        "target": [
+          10.6,
+          2.65,
+          -7
+        ]
+      }
+    },
+    {
+      "id": "v2-10-22-0",
+      "chapter": 10,
+      "startFrame": 39211,
+      "endFrame": 39439,
+      "view": "detail",
+      "move": "hold",
+      "performance": "inspect",
+      "actionRunStart": 1307.0419166666666,
+      "cameraStart": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          12.1,
+          6.199999999999999,
+          10.8
+        ],
+        "target": [
+          13,
+          1.9,
+          3.3
+        ]
+      }
+    },
+    {
+      "id": "v2-10-23-0",
+      "chapter": 10,
+      "startFrame": 39439,
+      "endFrame": 39499,
+      "view": "detail",
+      "move": "pull",
+      "performance": "reflect",
+      "actionRunStart": 1314.6310416666665,
+      "cameraStart": {
+        "position": [
+          -10.873,
+          6.071,
+          6.074999999999999
+        ],
+        "target": [
+          -10,
+          1.9,
+          -1.2
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -10.935948083333333,
+          6.371751953703701,
+          6.599567361111106
+        ],
+        "target": [
+          -10,
+          1.9,
+          -1.2
+        ]
+      }
+    },
+    {
+      "id": "v2-10-24-0",
+      "chapter": 10,
+      "startFrame": 39499,
+      "endFrame": 39667,
+      "view": "wide",
+      "move": "truck",
+      "performance": "reflect",
+      "actionRunStart": 1314.6310416666665,
+      "cameraStart": {
+        "position": [
+          -4.125,
+          11.7,
+          23
+        ],
+        "target": [
+          -5,
+          1.7,
+          1
+        ]
+      },
+      "cameraEnd": {
+        "position": [
+          -2.8751323384016305,
+          15.699576517114782,
+          28.999364775672174
+        ],
+        "target": [
+          -5,
+          1.7,
+          1
+        ]
+      }
+    }
+  ]
+}

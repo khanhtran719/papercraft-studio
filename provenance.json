@@ -1,0 +1,1184 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "repository": "https://github.com/xikhar/papercraft",
+    "version": "0.7.0",
+    "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8"
+  },
+  "example": {
+    "commit": "4dca3593304d7038a70c2cd4eda5deab6cb57a8d",
+    "kind": "selective-source-copy",
+    "largeMediaIncluded": false
+  },
+  "files": [
+    {
+      "path": "vendor/papercraft/LICENSE",
+      "origin_path": "LICENSE",
+      "component": "papercraft-v0.7.0",
+      "bytes": 1064,
+      "sha256": "af6de1c2f8b64543f158327a80eb008c195825b4400331296b51e1f9f686506c"
+    },
+    {
+      "path": "vendor/papercraft/README.md",
+      "origin_path": "README.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 8057,
+      "sha256": "48f10be052de1ccf63ab210c3b49f9cd680d7f483d303fe775abe356e859d796"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/SKILL.md",
+      "origin_path": "skills/papercraft/SKILL.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 32953,
+      "sha256": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/examples/built-ground.js",
+      "origin_path": "skills/papercraft/assets/examples/built-ground.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 19402,
+      "sha256": "33a96ac7482d7a235fc13bdd2ad1bed221a75b9aff1c73219a5ee1705714824d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/examples/countryside.js",
+      "origin_path": "skills/papercraft/assets/examples/countryside.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 48565,
+      "sha256": "51d0cebf34f118838bb1542c059a95c18fdb5565bba52ee875242af23cba9543"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/autumn-farmland-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/autumn-farmland-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 228871,
+      "sha256": "9e95964b1f4da8cdb94b1e0afcc3547799f9803aa3b1212cc9a3a7da013ad955"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/autumn-farmland.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/autumn-farmland.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 202637,
+      "sha256": "5054a19c300e704a67f8a8575ab091d9e31f863c162ccde008b899a4173345ad"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/desert-oasis-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/desert-oasis-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 221140,
+      "sha256": "534392ee7128cc19cccf8e39448d1733f09d236cfb5e2a556786c5367d8dc304"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/desert-oasis.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/desert-oasis.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 177084,
+      "sha256": "0fae76b3d1dcd0d5654dfd6d53a196be440b7bcffa5e0d891792c731ca72066f"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/pine-forest-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/pine-forest-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 236245,
+      "sha256": "38a7582532810a5c3bd96900675efdbd3aedbf2b4bb25f8d48464bbe91a5914b"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/pine-forest.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/pine-forest.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 207506,
+      "sha256": "b0b8d983f55139e2e2bb414136244da88efaad85e7baafca9c8300882416e530"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/bakery-interior.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/bakery-interior.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 216352,
+      "sha256": "37f3552fc9ecea70ac1fb5d27794ff4fae4a055efba35d993c7615a01467342a"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/canal-town.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/canal-town.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 230221,
+      "sha256": "14144d28442d4103d795e189554458a667ce0e07c7c1f068bb416164cb35051d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/castle-village.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/castle-village.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 201870,
+      "sha256": "b279d278d75fbe11bd16cdaa89bf352e84b79056490ae807e1ddee938ef026b7"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/city-rain-night.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/city-rain-night.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 198522,
+      "sha256": "14af6e1ca2145275964a60860a01110617ee3cfc65b2c552f31083158fa66421"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/crystal-mine.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/crystal-mine.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 161279,
+      "sha256": "878edb1537c338a56a64625e989e05dbdbd4afe66b3c5532d2b633b2ce0b50c7"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/fairground-dusk.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/fairground-dusk.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 183230,
+      "sha256": "c35d305f447334d67c60fe52592fbbc529a216471262617a8fb1b209f30e8845"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/figure-sheet.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/figure-sheet.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 144685,
+      "sha256": "7383517959b0a54ef23a654dc4f67324cf6803bacceea76795b15e7832cc88bd"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/harbour-dusk.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/harbour-dusk.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 196923,
+      "sha256": "13b4b4aacc8b783540f21382cd7c280220bac14e9a89debf612b846cb2a37b69"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/jungle-ruin.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/jungle-ruin.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 211872,
+      "sha256": "02fa18aa65fa3c5be1ac8a35c663ea1c66d2034562fc8767a220792f6d511896"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/material-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/material-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 116937,
+      "sha256": "238a41d8fe5c88d0ea4a87d88f0dfedd4071d2544bb67080746b32cdd2a7bc97"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/night-country.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/night-country.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 201106,
+      "sha256": "449c4ae874a8e9cfa2097c09c8a5dbb0b092ff9cdcd8844ea96a28975edf5c5d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/paper-ui.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/paper-ui.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 168556,
+      "sha256": "00a0ec563c038b60b1902ddc8651661b6b153f4366461269d37415e3b34f128c"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/railway-rising.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/railway-rising.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 168032,
+      "sha256": "b3d500c7f0a11ba6fe72e278ae717f1f6ac0fe1ffff6f60108b336d6970d5a73"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/reef.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/reef.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 204703,
+      "sha256": "557001205c3ac21beb785a2fc3fc34d35fd246a8cc745f1b3c95de6a3b56eee9"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/space-station.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/space-station.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 189528,
+      "sha256": "1add04fb0b855bf73e07ddb9ee2ca30322443711f4c3b8c9794609a0bcb98b73"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/range/volcano-island.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/range/volcano-island.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 180032,
+      "sha256": "a886f85408c6ad6351513514265caca938bb5f0026f04832dd46bdbb2ebacfc2"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/snow-hamlet-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/snow-hamlet-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 205548,
+      "sha256": "7fb6a203c7fb5ad3eeec5bb99d31820bc4d1135154a482b44204fd3db829ee92"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/snow-hamlet-night.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/snow-hamlet-night.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 173230,
+      "sha256": "2388ee777bc781e08c2292276cdab99ef644b7a338c0466f48b00dc362bdc96d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/snow-hamlet.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/snow-hamlet.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 185036,
+      "sha256": "74793841b533c70ba4055ac6f14c8f68a73883674e1b501ca0bc6f3f130f36f0"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/spring-gardens-close.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/spring-gardens-close.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 252650,
+      "sha256": "4fe6d462af0820dd928a069cb9732dbd4cf57e8cb2ed3b0729522c10205ded74"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/gallery/spring-gardens.jpg",
+      "origin_path": "skills/papercraft/assets/gallery/spring-gardens.jpg",
+      "component": "papercraft-v0.7.0",
+      "bytes": 209976,
+      "sha256": "1ac24bf5c9946124c5fcc47d438b25e70fc5e6ba02eb5160e4018f8140e2023e"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-life.js",
+      "origin_path": "skills/papercraft/assets/lib/paper-life.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 32627,
+      "sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "origin_path": "skills/papercraft/assets/lib/paper-motion.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 22402,
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-music.js",
+      "origin_path": "skills/papercraft/assets/lib/paper-music.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 21413,
+      "sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "origin_path": "skills/papercraft/assets/lib/paper-sound.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 28834,
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "origin_path": "skills/papercraft/assets/lib/paperkit-2d.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 70970,
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "origin_path": "skills/papercraft/assets/lib/paperkit-3d.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 88161,
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lights.json",
+      "origin_path": "skills/papercraft/assets/lights.json",
+      "component": "papercraft-v0.7.0",
+      "bytes": 2435,
+      "sha256": "72d05ca5c698d825441d9feb00adda24540bc094c6e597e22664c814e3495206"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-2d/harness-2d.js",
+      "origin_path": "skills/papercraft/assets/templates/popup-2d/harness-2d.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 30661,
+      "sha256": "d9b1d9281a78249da80fd2e866ed86238bc4eacdc8db62d5ce038610e39aeb4f"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-2d/index.html",
+      "origin_path": "skills/papercraft/assets/templates/popup-2d/index.html",
+      "component": "papercraft-v0.7.0",
+      "bytes": 1408,
+      "sha256": "0aad005e909fdb35881cfaa6c0c5f76fbaa6278bbeef7a8bbcc2183c2bfa2f1e"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-2d/scene.js",
+      "origin_path": "skills/papercraft/assets/templates/popup-2d/scene.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 19478,
+      "sha256": "51920d98f37fc4a7b834483965e6636f07a71935f588eeb0aecf39beee0fbb3b"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "origin_path": "skills/papercraft/assets/templates/popup-3d/harness.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 87227,
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/index.html",
+      "origin_path": "skills/papercraft/assets/templates/popup-3d/index.html",
+      "component": "papercraft-v0.7.0",
+      "bytes": 1676,
+      "sha256": "a21a95fc0a328722c298a6621e55d3bcc1d203cdc6c57cad14fcf95172f5ea9d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/scene.js",
+      "origin_path": "skills/papercraft/assets/templates/popup-3d/scene.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 46738,
+      "sha256": "8234cf0606b4c028b16d24859e482b719ebc26ea1075ff613a86ff2884516513"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/structures.html",
+      "origin_path": "skills/papercraft/assets/templates/popup-3d/structures.html",
+      "component": "papercraft-v0.7.0",
+      "bytes": 1527,
+      "sha256": "e86423386764afd1e112eaba02f57dfa228021cff80b512c6cbbea257c090eff"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/structures.js",
+      "origin_path": "skills/papercraft/assets/templates/popup-3d/structures.js",
+      "component": "papercraft-v0.7.0",
+      "bytes": 8402,
+      "sha256": "21040251d03af4098e0a1770447aec4bb4129d455ae34df0a069c3f3789c5d4e"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/engines.md",
+      "origin_path": "skills/papercraft/references/engines.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 7794,
+      "sha256": "d7101c512bd7e810df45c365fe2dffed0d82918302f7bf4939d9a18b6b11e406"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/formats.md",
+      "origin_path": "skills/papercraft/references/formats.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 15741,
+      "sha256": "9c2ab26057e991d6695422f0e62218f0932266661932aecce390ef3088f8db90"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/gallery.md",
+      "origin_path": "skills/papercraft/references/gallery.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 17162,
+      "sha256": "b1a446a5c6ff6647518eb0b0014b63498ee3efba28cda2ec46f26a3b5e8571bd"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/image-gen.md",
+      "origin_path": "skills/papercraft/references/image-gen.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 14974,
+      "sha256": "bb4aa82f4473989b596a1b99e0507d6678fd941e4990527961d670322b832094"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/look.md",
+      "origin_path": "skills/papercraft/references/look.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 35149,
+      "sha256": "7eff60b3fde67e5746fb8460dca5c03c459f6213b8af83c5bf17a27e6f7d88eb"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/mechanisms.md",
+      "origin_path": "skills/papercraft/references/mechanisms.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 60396,
+      "sha256": "8544e7ca6f8d4e676afabd7611debc23c63073312f3234ecd96a1e08ce18ff6d"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/motion.md",
+      "origin_path": "skills/papercraft/references/motion.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 53434,
+      "sha256": "e74c2388e52ae94ae70b6dab8f48d827dea8be7e52c31ec8da878100be061bfb"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/palettes.md",
+      "origin_path": "skills/papercraft/references/palettes.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 9635,
+      "sha256": "0db95f0bc8e69e9cba74bc73e7b8c43621159a1b5d4f32a453832cda56d9c4f1"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/paper-ui.md",
+      "origin_path": "skills/papercraft/references/paper-ui.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 27509,
+      "sha256": "545c4d685af65d159e9ac3f580a592a4c1dece43f736131b3ac059ef05acf3fa"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/procedural-art.md",
+      "origin_path": "skills/papercraft/references/procedural-art.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 53623,
+      "sha256": "0b2aa457c05751e0f66e547dc80c2f0a5226b9f16ae659a9e634eed534823a48"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/process.md",
+      "origin_path": "skills/papercraft/references/process.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 42717,
+      "sha256": "2bff7610ce3e89f58a1d9854990b6aa0d2f8dc85213c5baa97ec3418745e0f6b"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/sound.md",
+      "origin_path": "skills/papercraft/references/sound.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 34020,
+      "sha256": "da3cd5bac0ce441b74c83d8e78c10d6a705f6383e6a563e14fd4c188250bb200"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/structures.md",
+      "origin_path": "skills/papercraft/references/structures.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 19510,
+      "sha256": "2e292d9dafe6e9983f27b9271922c16e101695ea81a3df99003b26724aaa5f2e"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/three-js.md",
+      "origin_path": "skills/papercraft/references/three-js.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 40522,
+      "sha256": "4060341e103af204d5c7ad26daa80a50bba5170784976ea63db395dc1a659468"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/web-2d.md",
+      "origin_path": "skills/papercraft/references/web-2d.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 30712,
+      "sha256": "feb606725430ec83d4a4a051b01ae90fa6f2ccd500bd0a0e45977a24da4cb100"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/references/worlds.md",
+      "origin_path": "skills/papercraft/references/worlds.md",
+      "component": "papercraft-v0.7.0",
+      "bytes": 27997,
+      "sha256": "c18f2a7c3f0eb4ca2fa60f90dc9f03a1e85639d86f4c30f7a354e23f04284a29"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/ab_sheet.py",
+      "origin_path": "skills/papercraft/scripts/ab_sheet.py",
+      "component": "papercraft-v0.7.0",
+      "bytes": 9960,
+      "sha256": "5a5daf73bae9dd897fd8c41583a9f58c058f1c7468b6daa0356f212406f27b77"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+      "origin_path": "skills/papercraft/scripts/capture.py",
+      "component": "papercraft-v0.7.0",
+      "bytes": 46120,
+      "sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/extract_cutouts.py",
+      "origin_path": "skills/papercraft/scripts/extract_cutouts.py",
+      "component": "papercraft-v0.7.0",
+      "bytes": 18720,
+      "sha256": "357e4aed7ebd0ad6d67f8d7b5501214e2e2431015837625087c3c13379bba6f5"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/measure.py",
+      "origin_path": "skills/papercraft/scripts/measure.py",
+      "component": "papercraft-v0.7.0",
+      "bytes": 48373,
+      "sha256": "37686502ed57f6932d20fe303944713776b4461923e9a8eaccf5872994d46c62"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/paper_textures.py",
+      "origin_path": "skills/papercraft/scripts/paper_textures.py",
+      "component": "papercraft-v0.7.0",
+      "bytes": 39522,
+      "sha256": "fcd51b6522982d535d676dc541e0925b364868c444f062ce1ca13bfca95a3d32"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/assets.json",
+      "origin_path": "assets.json",
+      "component": "garment-film-revision-2",
+      "bytes": 5419,
+      "sha256": "138719376ff09551da28f4eaabc08e5bb60078e591f9d5e7d10190fab69277af"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs",
+      "origin_path": "cut2/acceptance.test.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 3759,
+      "sha256": "b835913c9ebc09db57b0c07b51e9df6b31066a88625cabfeb0b63958a49b2125"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/audio.py",
+      "origin_path": "cut2/audio.py",
+      "component": "garment-film-revision-2",
+      "bytes": 5966,
+      "sha256": "613cdb94c309c289bdfd78c8b77d3ed513c2880aab17a1dc4bf9a59e2c694d65"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/camera-timeline.json",
+      "origin_path": "cut2/camera-timeline.json",
+      "component": "garment-film-revision-2",
+      "bytes": 185112,
+      "sha256": "76f87948ac6b12cc9ae7b4056f44524a2875a19d7831e4b75faae660bb1527e9"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/capture.js",
+      "origin_path": "cut2/capture.js",
+      "component": "garment-film-revision-2",
+      "bytes": 3791,
+      "sha256": "29d428ac1c4081e3f9480668be6a5275d80302978cb85999d063fc4505983f50"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/check_audio.py",
+      "origin_path": "cut2/check_audio.py",
+      "component": "garment-film-revision-2",
+      "bytes": 932,
+      "sha256": "d33ab45394dbfd89c53442fb10993dc0555231738c52ab0a7ecd690290afefb5"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/check_boundary.py",
+      "origin_path": "cut2/check_boundary.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2391,
+      "sha256": "36af4b22c0cddff5161bea92b683e11daac0890d7011795996254fb0a7fb87cd"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/check_media.py",
+      "origin_path": "cut2/check_media.py",
+      "component": "garment-film-revision-2",
+      "bytes": 5651,
+      "sha256": "d84b2e125a29a0f5ba663011f84c0d6a94e69b86f5ce78717bfb65c3a328201b"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/check_mux.py",
+      "origin_path": "cut2/check_mux.py",
+      "component": "garment-film-revision-2",
+      "bytes": 4566,
+      "sha256": "d99cdca4884195599dc2d7a048c1861e1c9e5ae4edf2cf4b001523eda8bfd075"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/check_render.py",
+      "origin_path": "cut2/check_render.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1309,
+      "sha256": "001db35a7438b2793c5aa587d228fcedc2a5ae3a60e7de42ca990649dc934b94"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/deliver.py",
+      "origin_path": "cut2/deliver.py",
+      "component": "garment-film-revision-2",
+      "bytes": 7468,
+      "sha256": "4a04685bc9cf780d47c2dfd10b1668d1b6e12f9f28708ba28fff6d7078ff05bd"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/finish.py",
+      "origin_path": "cut2/finish.py",
+      "component": "garment-film-revision-2",
+      "bytes": 6801,
+      "sha256": "40c70dc6d63997fa0fc75b178efefc59922908668cab63da7b4e24585dddcc55"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/mix.py",
+      "origin_path": "cut2/mix.py",
+      "component": "garment-film-revision-2",
+      "bytes": 4256,
+      "sha256": "e2a6cdf6e6354d9526f1fc277f02bd9229d4f43faa55804d4e40000360ada268"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/motion.js",
+      "origin_path": "cut2/motion.js",
+      "component": "garment-film-revision-2",
+      "bytes": 2745,
+      "sha256": "11ffa3e0b4b9878cd057505c844adb6bb8fcc2cb4927fce101b91690cd36e2d1"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/narration.srt",
+      "origin_path": "cut2/narration.srt",
+      "component": "garment-film-revision-2",
+      "bytes": 56667,
+      "sha256": "61e07f1059ae5c6d8c58c840887f9ae1191fcfdc5574f50c5aab223c3aa4952a"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/plan.txt",
+      "origin_path": "cut2/plan.txt",
+      "component": "garment-film-revision-2",
+      "bytes": 2483,
+      "sha256": "b20cef7c52c49eb74a8dea26682b4b61d5f1132b93a5c3a8d738658a937ca0f7"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/review.py",
+      "origin_path": "cut2/review.py",
+      "component": "garment-film-revision-2",
+      "bytes": 3533,
+      "sha256": "2709dbff794f9dd2aeecfcf17e88231b87497158aefad1687fce41087ecfb141"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/rig.js",
+      "origin_path": "cut2/rig.js",
+      "component": "garment-film-revision-2",
+      "bytes": 1435,
+      "sha256": "d2bdeebb648b55b84eacb01975ac9e1ecccdc1d25de9067c1e6726e1584e9610"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/scene.js",
+      "origin_path": "cut2/scene.js",
+      "component": "garment-film-revision-2",
+      "bytes": 11327,
+      "sha256": "6113e2f6df71d58aa4caf615546e07f60528ba157e1b8d72953afd6ae5e53e46"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/score.mjs",
+      "origin_path": "cut2/score.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 2295,
+      "sha256": "9c1c4caa4d17f1e2127fedc75b05d21b7687a8e3f46dc6a265bbe8bea7c135cf"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/server.py",
+      "origin_path": "cut2/server.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1058,
+      "sha256": "8b8c3bb8d0d0e0d808c71a4ead8575d0ada4192d61175008a7b35efb76368c25"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/storyboard-final.json",
+      "origin_path": "cut2/storyboard-final.json",
+      "component": "garment-film-revision-2",
+      "bytes": 275271,
+      "sha256": "54bf114898e70a8506c7999067d029850e1636ecb5ed970dbd2f99690c9dc388"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/storyboard.csv",
+      "origin_path": "cut2/storyboard.csv",
+      "component": "garment-film-revision-2",
+      "bytes": 75556,
+      "sha256": "13710fa7379d635659c30b2f0ec9d79b6db2cd550e8294ed4878f45ef0295727"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/storyboard.json",
+      "origin_path": "cut2/storyboard.json",
+      "component": "garment-film-revision-2",
+      "bytes": 352867,
+      "sha256": "3f42702b55ea22275c72a6564e21e54f906e422e8926cd63d3e2487a61c96cc8"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/technical-evaluation.txt",
+      "origin_path": "cut2/technical-evaluation.txt",
+      "component": "garment-film-revision-2",
+      "bytes": 7250,
+      "sha256": "18f746d1660cda851c9032223fd1eb51152663987c1ece80ff2cbe344ad949be"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/timeline.js",
+      "origin_path": "cut2/timeline.js",
+      "component": "garment-film-revision-2",
+      "bytes": 4672,
+      "sha256": "7479508df051a93452cf09b83b2c2774fc6b075efaf6f6961961226edb69df8b"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/cut2/timeline.json",
+      "origin_path": "cut2/timeline.json",
+      "component": "garment-film-revision-2",
+      "bytes": 274214,
+      "sha256": "6fc77320af2d62ab9f522f62abc97457921a7c8a2bb4c869b5f6bd0b805ce792"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/feature/source-chapters.json",
+      "origin_path": "feature/source-chapters.json",
+      "component": "garment-film-revision-2",
+      "bytes": 41549,
+      "sha256": "53df5e623ac19245fb80a7cef9f2e1e20d2498d09463041d230bfa2d2d652aea"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/feature/source.txt",
+      "origin_path": "feature/source.txt",
+      "component": "garment-film-revision-2",
+      "bytes": 39683,
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/feature/timeline.json",
+      "origin_path": "feature/timeline.json",
+      "component": "garment-film-revision-2",
+      "bytes": 197052,
+      "sha256": "69699e4cef4652984df9956f856a0b1778deab9e34a26b59c4f29622d0a472e8"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/opening/narration.txt",
+      "origin_path": "opening/narration.txt",
+      "component": "garment-film-revision-2",
+      "bytes": 1087,
+      "sha256": "a327b17c1b7c731b49d41754102dfd891c74cf734741ea5ac55abf1391e4cd5f"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/opening/timeline.json",
+      "origin_path": "opening/timeline.json",
+      "component": "garment-film-revision-2",
+      "bytes": 3129,
+      "sha256": "1ffbd93173471fac5fe64eefdeef79562e7ea8d9a26bee568b478c32127e362b"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/package.json",
+      "origin_path": "package.json",
+      "component": "garment-film-revision-2",
+      "bytes": 172,
+      "sha256": "b782bb6feb25dd54a464bcb1ce861fb41b1ba4c6aa2b7cc6d81505eb74956787"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/revision-capture.html",
+      "origin_path": "revision-capture.html",
+      "component": "garment-film-revision-2",
+      "bytes": 743,
+      "sha256": "0a9406c8401d41dfc400c69537598510949808fc7c963497190b377cbb2e9377"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/revision.html",
+      "origin_path": "revision.html",
+      "component": "garment-film-revision-2",
+      "bytes": 582,
+      "sha256": "043cb0419c6ca49bc489dfd29de29860be7f46670e9db153e174027ca3bbd335"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/art.js",
+      "origin_path": "src/art.js",
+      "component": "garment-film-revision-2",
+      "bytes": 2001,
+      "sha256": "a5538e51fc5b6f05f8d35e8cd78a706d49efe23c1be0b93eb010932eecb4c715"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/characters.js",
+      "origin_path": "src/characters.js",
+      "component": "garment-film-revision-2",
+      "bytes": 7578,
+      "sha256": "78d08f288251957ce49b31e508b49e492c89de3b6bf624529a97c546effe6d7d"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/environment.js",
+      "origin_path": "src/environment.js",
+      "component": "garment-film-revision-2",
+      "bytes": 6638,
+      "sha256": "bad425740ba7da56f87a5997bd3ceaf91f19e6c5670e539ec1a053d401265d67"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/feature-scene.js",
+      "origin_path": "src/feature-scene.js",
+      "component": "garment-film-revision-2",
+      "bytes": 9358,
+      "sha256": "060016900c66fb1621926bffbf3727d6aef8baa5ed910365418a9b5c099d6eb6"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/feature-sets.js",
+      "origin_path": "src/feature-sets.js",
+      "component": "garment-film-revision-2",
+      "bytes": 5258,
+      "sha256": "dae57372ea81fa64188ac7995aca07890d755a19ad371b0024f20b6bb8d8bfea"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/feature-timeline.js",
+      "origin_path": "src/feature-timeline.js",
+      "component": "garment-film-revision-2",
+      "bytes": 9712,
+      "sha256": "4162af4ea21452f1610cafba28d094a47ab36ce4abe095d3bd9812ab6d9e6300"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/opening-props.js",
+      "origin_path": "src/opening-props.js",
+      "component": "garment-film-revision-2",
+      "bytes": 3370,
+      "sha256": "b4a1a5a19e2069bc8ea603591a5ab999d2d50d1038175427860a2c642ab26357"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/opening-scene.js",
+      "origin_path": "src/opening-scene.js",
+      "component": "garment-film-revision-2",
+      "bytes": 4515,
+      "sha256": "8dde22bb32c368a5b3c47c5fae6b6bac8f1f509acdf0d9c0c6484a652617599d"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/opening-timeline.js",
+      "origin_path": "src/opening-timeline.js",
+      "component": "garment-film-revision-2",
+      "bytes": 2676,
+      "sha256": "3e5f6cfb31cbbbbb94f1d5be7b6f5515adc3febe1aefb029e9adee45b46fd987"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/pose-math.js",
+      "origin_path": "src/pose-math.js",
+      "component": "garment-film-revision-2",
+      "bytes": 616,
+      "sha256": "1d8ca1d34bde691ad45f0b03919445868a657cab0a1edb2c1312d35f98f63d7a"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/props.js",
+      "origin_path": "src/props.js",
+      "component": "garment-film-revision-2",
+      "bytes": 5089,
+      "sha256": "f160fa815d27b7676e9b95802ed42fa0f49e9a629ae69ec0e77acb850814b9f9"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/registry.js",
+      "origin_path": "src/registry.js",
+      "component": "garment-film-revision-2",
+      "bytes": 3107,
+      "sha256": "953f08632a6f404997a5ac93f81f85fd500ccd6abe45393217b2f7e54492227f"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/scene.js",
+      "origin_path": "src/scene.js",
+      "component": "garment-film-revision-2",
+      "bytes": 6809,
+      "sha256": "f6aa71df3c542492b2ab8d6c38de71de84cffc784dd4a843f05077aad0e74a43"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/src/state.js",
+      "origin_path": "src/state.js",
+      "component": "garment-film-revision-2",
+      "bytes": 1236,
+      "sha256": "652217bf2020d8a76d86f9e6c49ca2ccf150f8f60e1cffc183353a255816b0d1"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/assets.test.mjs",
+      "origin_path": "tests/assets.test.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 2145,
+      "sha256": "3022fa24060b599ac8e9d8e5d5765e355f256268aa211829fdd78e929bbbeed9"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature.test.mjs",
+      "origin_path": "tests/feature.test.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 2428,
+      "sha256": "4661972dc1fd980b23f199f897c607e2fc6347533b2f80d0cf45dbc74c933955"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature_boundary.py",
+      "origin_path": "tests/feature_boundary.py",
+      "component": "garment-film-revision-2",
+      "bytes": 3329,
+      "sha256": "53cd17a55b045a9beb958fff4b0621ed142e77d6ed49f74999d6205018fea266"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature_media.py",
+      "origin_path": "tests/feature_media.py",
+      "component": "garment-film-revision-2",
+      "bytes": 5868,
+      "sha256": "f40bc78f12234862b1f22f62669a3d45b6942fd0690bcd5847983adcadc026b8"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature_mux.py",
+      "origin_path": "tests/feature_mux.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1891,
+      "sha256": "95636ab3c58d5cfb9c66fe303f2a7eb70310e5d8cb34dfdcd80603d87783a4de"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature_patch.py",
+      "origin_path": "tests/feature_patch.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2005,
+      "sha256": "dfd4543895fe94a0d0fa46acee555a1c2099254c44bb33131abf96951716ab7b"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/feature_render.py",
+      "origin_path": "tests/feature_render.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1289,
+      "sha256": "33566606787f719b0fcec0195c121c29ec8931a0000f91642933d009233d8ccf"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/motion_assets.py",
+      "origin_path": "tests/motion_assets.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1108,
+      "sha256": "3de245345d9189ee2ca8e01a5f274d6d056fe1fc284577e25759d6682ce33a62"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/opening.test.mjs",
+      "origin_path": "tests/opening.test.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 1908,
+      "sha256": "e003ffc033139aceeb59688dc6f0e5d349fb786eec1df24197eb5a640e5770f5"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/opening_boundary.py",
+      "origin_path": "tests/opening_boundary.py",
+      "component": "garment-film-revision-2",
+      "bytes": 779,
+      "sha256": "02cc84bdefd0fbe59e28709c4975d5a06195b32759714257131cca6d4135ce88"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/opening_media.py",
+      "origin_path": "tests/opening_media.py",
+      "component": "garment-film-revision-2",
+      "bytes": 3337,
+      "sha256": "7e84ccb9138d8f6862801ba2a02c3e0e8147d16228cd72ee505b965607c9f764"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/opening_routes.py",
+      "origin_path": "tests/opening_routes.py",
+      "component": "garment-film-revision-2",
+      "bytes": 836,
+      "sha256": "00a9a050739f321a8ae8542da99c02469a91b0d9b3486b36c53c55f68f5766e6"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tests/render_assets.py",
+      "origin_path": "tests/render_assets.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1857,
+      "sha256": "968b194eabf7305d79b89496a5eaff35769840370d6a3f17bc286c69993958ea"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/capture-ui.js",
+      "origin_path": "tools/capture-ui.js",
+      "component": "garment-film-revision-2",
+      "bytes": 2801,
+      "sha256": "370b690416fb028e9062882a72206dd3361b44736afd9cf6ead944fa2045e1ab"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/export_previews.py",
+      "origin_path": "tools/export_previews.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2261,
+      "sha256": "ce15cb1ca9e2b0ab85a28dcbfa1880c746823c64ced7ef3826e64f4f5cf435be"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature-capture.js",
+      "origin_path": "tools/feature-capture.js",
+      "component": "garment-film-revision-2",
+      "bytes": 3888,
+      "sha256": "41f08fb95626d6726d246a9cbaf92acc2a13a7e22e651b9737bee86776d6490e"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature-deliverables.mjs",
+      "origin_path": "tools/feature-deliverables.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 5457,
+      "sha256": "2b952612bc5aaaae24b97f6abb6acf5e23ce063cb4b40496b7bcb7e435a1b113"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature-patch-capture.js",
+      "origin_path": "tools/feature-patch-capture.js",
+      "component": "garment-film-revision-2",
+      "bytes": 1127,
+      "sha256": "a009e6f43a9154ca7823173d0c5b5fd076633d42b0606adc80bedf72aba2f8cb"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature-patch-scene.js",
+      "origin_path": "tools/feature-patch-scene.js",
+      "component": "garment-film-revision-2",
+      "bytes": 9485,
+      "sha256": "cf84649cfaaf23e5bd02d8c40dde6eea992798557443aba58a61f0ec88099f22"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature-score.mjs",
+      "origin_path": "tools/feature-score.mjs",
+      "component": "garment-film-revision-2",
+      "bytes": 2301,
+      "sha256": "2578438b7879c5cd878ec027bc6c6f8fa6976984e3b82f721918dfdd26aac446"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_audio.py",
+      "origin_path": "tools/feature_audio.py",
+      "component": "garment-film-revision-2",
+      "bytes": 6652,
+      "sha256": "fc7dd32755cdb70448a03e9a87d40e6f6b472e7f93e23ce9e44ebc6303973254"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_finish.py",
+      "origin_path": "tools/feature_finish.py",
+      "component": "garment-film-revision-2",
+      "bytes": 6128,
+      "sha256": "af7f39a94eea8c7cedbb3bc62b8b4287258ae85cadebd852d5c11571df497fc2"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_mix.py",
+      "origin_path": "tools/feature_mix.py",
+      "component": "garment-film-revision-2",
+      "bytes": 4443,
+      "sha256": "1d702aa8d32e1e76996dbba8c0de375b1a2a5aa35dfdab0883e9782661d3ed35"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_patch.py",
+      "origin_path": "tools/feature_patch.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2290,
+      "sha256": "4ee149949fb3a28ec181ed072fe28549ef3ddd56eceef9e32d25d19aef8c6876"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_patch_server.py",
+      "origin_path": "tools/feature_patch_server.py",
+      "component": "garment-film-revision-2",
+      "bytes": 1089,
+      "sha256": "87fac28162bf1ba3f66caf19ead1033380ec0f28ce50727eec16ddacef514da5"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_review.py",
+      "origin_path": "tools/feature_review.py",
+      "component": "garment-film-revision-2",
+      "bytes": 3504,
+      "sha256": "0ebfba97c2a2a504dcdea1ed9ebaebfc1a564f4f099c18f4904aed7045397e7a"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/feature_server.py",
+      "origin_path": "tools/feature_server.py",
+      "component": "garment-film-revision-2",
+      "bytes": 7948,
+      "sha256": "f6b824d8c2721a8cecbcff836fba704a3c213b36db18c72e7960b9ae46ad1920"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/opening-capture.js",
+      "origin_path": "tools/opening-capture.js",
+      "component": "garment-film-revision-2",
+      "bytes": 2120,
+      "sha256": "17828a7b660689b2bd3681877b48ef3cc8cf315468d4967ff693d8297e948d59"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/opening_audio.py",
+      "origin_path": "tools/opening_audio.py",
+      "component": "garment-film-revision-2",
+      "bytes": 3749,
+      "sha256": "6bb173f050e46c9ecd6d5377ca9a335e9eb2341a9636b27bc9e53d78fdd1e97e"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/opening_finish.py",
+      "origin_path": "tools/opening_finish.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2062,
+      "sha256": "2d753bbb9638c2b5b1c5567d75bfc9517c6d2fb4039629001ddedc8228702928"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/opening_mix.py",
+      "origin_path": "tools/opening_mix.py",
+      "component": "garment-film-revision-2",
+      "bytes": 4310,
+      "sha256": "087d3cd1bef4ecc43840bfffb543edbcef9e4c9b10e24123a67e7a0320f58101"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/tools/serve.py",
+      "origin_path": "tools/serve.py",
+      "component": "garment-film-revision-2",
+      "bytes": 2956,
+      "sha256": "31f02f0a8f3d69e26e3343e9fe58ba1e3fd130f9fc4a4cc4a213a5b592a8c445"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/LICENSE",
+      "origin_path": "vendor/papercraft/LICENSE",
+      "component": "garment-film-revision-2",
+      "bytes": 1064,
+      "sha256": "af6de1c2f8b64543f158327a80eb008c195825b4400331296b51e1f9f686506c"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/README.md",
+      "origin_path": "vendor/papercraft/README.md",
+      "component": "garment-film-revision-2",
+      "bytes": 8057,
+      "sha256": "48f10be052de1ccf63ab210c3b49f9cd680d7f483d303fe775abe356e859d796"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/SKILL.md",
+      "origin_path": "vendor/papercraft/SKILL.md",
+      "component": "garment-film-revision-2",
+      "bytes": 32953,
+      "sha256": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/harness.js",
+      "origin_path": "vendor/papercraft/harness.js",
+      "component": "garment-film-revision-2",
+      "bytes": 87227,
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paper-life.js",
+      "origin_path": "vendor/papercraft/lib/paper-life.js",
+      "component": "garment-film-revision-2",
+      "bytes": 32627,
+      "sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paper-motion.js",
+      "origin_path": "vendor/papercraft/lib/paper-motion.js",
+      "component": "garment-film-revision-2",
+      "bytes": 22402,
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paper-music.js",
+      "origin_path": "vendor/papercraft/lib/paper-music.js",
+      "component": "garment-film-revision-2",
+      "bytes": 21413,
+      "sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paper-sound.js",
+      "origin_path": "vendor/papercraft/lib/paper-sound.js",
+      "component": "garment-film-revision-2",
+      "bytes": 28834,
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paperkit-2d.js",
+      "origin_path": "vendor/papercraft/lib/paperkit-2d.js",
+      "component": "garment-film-revision-2",
+      "bytes": 70970,
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/lib/paperkit-3d.js",
+      "origin_path": "vendor/papercraft/lib/paperkit-3d.js",
+      "component": "garment-film-revision-2",
+      "bytes": 88161,
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/scripts/ab_sheet.py",
+      "origin_path": "vendor/papercraft/scripts/ab_sheet.py",
+      "component": "garment-film-revision-2",
+      "bytes": 9960,
+      "sha256": "5a5daf73bae9dd897fd8c41583a9f58c058f1c7468b6daa0356f212406f27b77"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/scripts/capture.py",
+      "origin_path": "vendor/papercraft/scripts/capture.py",
+      "component": "garment-film-revision-2",
+      "bytes": 46120,
+      "sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/scripts/extract_cutouts.py",
+      "origin_path": "vendor/papercraft/scripts/extract_cutouts.py",
+      "component": "garment-film-revision-2",
+      "bytes": 18720,
+      "sha256": "357e4aed7ebd0ad6d67f8d7b5501214e2e2431015837625087c3c13379bba6f5"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/scripts/measure.py",
+      "origin_path": "vendor/papercraft/scripts/measure.py",
+      "component": "garment-film-revision-2",
+      "bytes": 48373,
+      "sha256": "37686502ed57f6932d20fe303944713776b4461923e9a8eaccf5872994d46c62"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/papercraft/scripts/paper_textures.py",
+      "origin_path": "vendor/papercraft/scripts/paper_textures.py",
+      "component": "garment-film-revision-2",
+      "bytes": 39522,
+      "sha256": "fcd51b6522982d535d676dc541e0925b364868c444f062ce1ca13bfca95a3d32"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/LICENSE",
+      "origin_path": "vendor/three/LICENSE",
+      "component": "garment-film-revision-2",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "origin_path": "vendor/three/three.core.js",
+      "component": "garment-film-revision-2",
+      "bytes": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "origin_path": "vendor/three/three.module.js",
+      "component": "garment-film-revision-2",
+      "bytes": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    }
+  ]
+}

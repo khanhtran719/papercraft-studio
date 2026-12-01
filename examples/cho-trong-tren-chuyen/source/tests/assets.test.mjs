@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {registry,CHARACTERS,PRINCIPALS,STATIONS} from '../src/registry.js';
+import {workshopState,poseAt} from '../src/state.js';
+import {solveArm} from '../src/pose-math.js';
+test('Shared identity survives pose and scene use; invalid IDs cannot replace assets',()=>{const r=registry(),a={pose:'stand'};r.add('lien',a);a.pose='sew';assert.equal(r.get('lien'),a);assert.equal(r.get('lien').pose,'sew');assert.throws(()=>r.add('lien',{}));assert.throws(()=>r.get('absent'));assert.throws(()=>r.add('',{}))});
+test('Five named principals and ten distinct stations are immutable',()=>{assert.deepEqual(PRINCIPALS,['lien','thu','hoa','dung','nhi']);assert.equal(STATIONS.length,10);assert.equal(new Set(STATIONS.map(x=>x.id)).size,10);assert.throws(()=>{CHARACTERS.lien.height=100});assert.throws(()=>{STATIONS[0].x=100})});
+test('Opening has six workers, later stages seven, owner is additional',()=>{assert.equal(workshopState('opening').workerCount,6);for(const mode of ['busy','crisis','balanced'])assert.equal(workshopState(mode).workerCount,7);assert.equal(workshopState('crisis').quarantine,true);assert.equal(workshopState('balanced').smallBatches,true);assert.throws(()=>workshopState('profit'))});
+test('Pose samples are seekable, repeatable and reset every limb',()=>{const a=poseAt('sew',2);poseAt('phone',8);assert.deepEqual(poseAt('sew',2),a);assert.equal(poseAt('stand',4).seat,0);assert.equal(poseAt('sew',1).seat,-.65);assert.deepEqual(poseAt('stand',-1),poseAt('stand',0));assert.throws(()=>poseAt('unknown'));assert.throws(()=>poseAt('stand',NaN))});
+test('All six contact poses have reachable hand targets and rigid bone lengths',()=>{for(const name of ['stand','sew','inspect','carry','phone','point'])for(const t of [0,1,3]){const p=poseAt(name,t);for(const side of [-1,1]){const end=(side===1?p.right:p.left).map((v,i)=>v-[side*.65,2.35,.3][i]);const r=solveArm(end,side);assert.equal(r.clamped,false,`${name} ${side}`);assert.ok(Math.abs(Math.hypot(...r.elbow)-.82)<1e-8);assert.ok(Math.abs(Math.hypot(...r.end.map((v,i)=>v-r.elbow[i]))-.78)<1e-8)}}});

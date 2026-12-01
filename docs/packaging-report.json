@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "scope": "Project-local filmmaking toolkit; no media rerender",
+  "checks": {
+    "initializer_tests": {
+      "status": "pass",
+      "count": 9
+    },
+    "example_logic_tests": {
+      "status": "pass",
+      "count": 17
+    },
+    "skill_validation": {
+      "status": "pass"
+    },
+    "toml_yaml_parse": {
+      "status": "pass"
+    },
+    "package_integrity": {
+      "status": "pass",
+      "pinnedFiles": 167,
+      "pinnedBytes": 10956649,
+      "command": "python3 scripts/check_package.py"
+    },
+    "evidence_validator": {
+      "status": "pass",
+      "claim": "tested",
+      "record": "evidence/packaging.json",
+      "limitations": "Mechanical contract validation; not semantic review or agent runtime activation"
+    },
+    "agent_runtime_invocation": {
+      "status": "not-run",
+      "reason": "No subagent invocation tool available"
+    },
+    "full_film_rerender": {
+      "status": "not-run",
+      "reason": "Outside packaging scope"
+    },
+    "credential_pattern_scan": {
+      "status": "pass",
+      "matchedFiles": 0,
+      "scope": "Common token/private-key signatures in example source; not a comprehensive secret audit"
+    }
+  },
+  "agent": {
+    "name": "papercraft_film_director",
+    "configuredModel": "gpt-6.1-sol",
+    "configuredEffort": "high",
+    "invoked": false
+  },
+  "storage": {
+    "largeMediaCopied": false,
+    "cloudUploadPerformed": false,
+    "mediaLocationChanged": false
+  }
+}

@@ -1,0 +1,38 @@
+Revision 2 — 01/12/2026
+User acceptance: 18–23 minutes; clearer pauses; shorter chapter transitions;
+more character activity and fewer repeated slow push-ins. Preserve all 206
+paragraphs, 516 source cues, staffing and financial/QC distinctions.
+
+Keep version 1 and its immutable renderer/receipts. Reuse character meshes,
+arm IK, environments, Papercraft harness, audio stems and bounded capture.
+New work is isolated in cut2/ plus revision*.html. No new animation engine.
+
+Order: re-edit voice/pause timing → action and camera beat sheet → animation
+and deterministic preview → inspect action poses/encoded preview → capture
+all chapters → fresh music/ambience mix → media checks and final delivery.
+
+Risk MEDIUM: reversible local video. Acceptance scenarios / independent oracle:
+N: source text and order exact; compare against original source-chapters.json.
+T: final 18–23 minutes, 1080p30; contiguous integer frame boundaries and ffprobe.
+A: paragraph/sentence pauses separated; no cue overlap; all voice PCM nonzero.
+C: same asset references and state on seek; source staffing/QC milestones.
+V: distinct camera families and actual arm/prop movement; evaluated poses and
+   contact-sheet/action preview inspection. Camera cuts may change framing.
+M: final full decode; AAC vs authored mix; chapters/subtitles match timeline.
+R: reuse tested bounded localhost encoder; wrong IDs, partial writes and stale
+   revisions rejected. Revision includes every new rendered input.
+
+Target 22–23 min. Voice speed is changed with pitch preserved, independently
+from the animation. End punctuation and paragraph transitions get different
+pauses; safe internal silence near clause punctuation can be lengthened.
+Chapter title holds: first 1.6 s, other chapters 0.8 s; chapter names continue
+as a small overlay while the first action is already visible.
+
+Final mux regression: c09-s01 has 928 frames but container duration 30.933008s
+instead of 928/30. Concat must use frame-derived video durations; validate
+all 39667 PTS on the exact 30fps grid, including the start of chapter 10.
+Portable real-FFmpeg fixture: shorten a seven-frame MP4 endpoint by five
+15360-Hz ticks without deleting frames; following frames must stay on grid.
+AAC endpoint regression: movie timescale 3000 retains the complete frame-derived
+audio sample count while avoiding the previous long-chapter overflow. A 3667-frame
+fixture failed with 5867184 decoded samples and passes with at least 5867200.

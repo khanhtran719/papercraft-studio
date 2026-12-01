@@ -1,0 +1,206 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local filesystem initializer must preserve supplied scripts and refuse overwrites. Packaging does not render or alter existing film media.",
+  "invariants": {
+    "S": "Original script bytes/hash preserved; text never executed.",
+    "W": "No overwrite/traversal; invalid inputs cause no dossier output.",
+    "D": "New dossier has draft/unknown duration and not-run verification; no media or network.",
+    "P": "Pinned source hashes and local links match the copied package."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/brief.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/characters.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/edit-decisions.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/environments.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/review.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/storyboard.csv",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/check_package.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/new_film.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_new_film.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_provenance.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/provenance.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "invariants": [
+        "S",
+        "D"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Source altered or new dossier falsely claims render completion",
+      "technique": "integration",
+      "oracle": "Original UTF-8 bytes including BOM/CRLF, SHA-256, empty authoring state",
+      "check_ids": [
+        "initializer"
+      ]
+    },
+    {
+      "id": "S2",
+      "invariants": [
+        "W"
+      ],
+      "category": "boundary",
+      "failure_mode": "Existing film/symlink overwritten or concurrent create corrupts output",
+      "technique": "integration",
+      "oracle": "Before/after file snapshot and two real processes with exactly one successful create",
+      "check_ids": [
+        "initializer"
+      ]
+    },
+    {
+      "id": "S3",
+      "invariants": [
+        "W"
+      ],
+      "category": "failure",
+      "failure_mode": "Traversal or unreadable/empty/invalid script causes partial output",
+      "technique": "integration",
+      "oracle": "No output directory after rejected inputs; input unchanged",
+      "check_ids": [
+        "initializer"
+      ]
+    },
+    {
+      "id": "S4",
+      "invariants": [
+        "S"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Script text is treated as a command",
+      "technique": "integration",
+      "oracle": "Inert script bytes preserved and shell-command sentinel absent",
+      "check_ids": [
+        "initializer"
+      ]
+    },
+    {
+      "id": "S5",
+      "invariants": [
+        "P"
+      ],
+      "category": "failure",
+      "failure_mode": "Changed/missing pinned source goes undetected",
+      "technique": "integration",
+      "oracle": "Independent digest fixture and same-length byte mutation fail validation",
+      "check_ids": [
+        "initializer"
+      ]
+    },
+    {
+      "id": "S6",
+      "invariants": [
+        "P"
+      ],
+      "category": "boundary",
+      "failure_mode": "Copy is incomplete, altered or includes large media; local links missing",
+      "technique": "integration",
+      "oracle": "Source-byte comparison captured in provenance, manifest checks and real filesystem links",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "initializer",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ .*",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295",
+      "attempt_id": "50080d079aa64079ab784f9f3112e106",
+      "artifact": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/50080d079aa64079ab784f9f3112e106/receipt.json",
+      "artifact_sha256": "fc6b303c7fb5a92b47b829a64a8dd419cec8c69f8cac0b4e5cf94c84cbff7ecf",
+      "attempts": [
+        {
+          "attempt_id": "50080d079aa64079ab784f9f3112e106",
+          "intent": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/50080d079aa64079ab784f9f3112e106/intent.json",
+          "intent_sha256": "3462ae20c2fbe8974b437a65b8ca1dd3b5d8ef41a55321ff68e10768aa213879",
+          "artifact": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/50080d079aa64079ab784f9f3112e106/receipt.json",
+          "artifact_sha256": "fc6b303c7fb5a92b47b829a64a8dd419cec8c69f8cac0b4e5cf94c84cbff7ecf",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "test_[a-z_]+ .*",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295",
+      "attempt_id": "aebdf022ac3f4baab8a0daeefd18d0a2",
+      "artifact": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/aebdf022ac3f4baab8a0daeefd18d0a2/receipt.json",
+      "artifact_sha256": "226d1a3721307ebc604be4f90ee652f46eac5a7d25ef30d3fd348ee2d89ac388",
+      "attempts": [
+        {
+          "attempt_id": "aebdf022ac3f4baab8a0daeefd18d0a2",
+          "intent": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/aebdf022ac3f4baab8a0daeefd18d0a2/intent.json",
+          "intent_sha256": "e2139c854c14e6bfb9ce97830ec4419580c52386c7e07e1e033296aa1bfb1147",
+          "artifact": "check-evidence/df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295/aebdf022ac3f4baab8a0daeefd18d0a2/receipt.json",
+          "artifact_sha256": "226d1a3721307ebc604be4f90ee652f46eac5a7d25ef30d3fd348ee2d89ac388",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Custom agent runtime discovery/invocation is not tested; TOML/YAML validated separately.",
+    "No new full-film render, paid TTS call, cloud upload, or independent skill forward-test.",
+    "Abrupt OS process kill and malicious concurrent directory replacement are not tested."
+  ]
+}

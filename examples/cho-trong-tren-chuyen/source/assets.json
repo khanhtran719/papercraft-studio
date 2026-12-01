@@ -1,0 +1,266 @@
+{
+  "version": "0.1.0",
+  "title": "Chỗ trống trên chuyền",
+  "upstream": "xikhar/papercraft@30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+  "artOrigin": "Procedural original artwork; reused Papercraft rendering and adapted local film helpers",
+  "palette": {
+    "floor": "#c4c7bd",
+    "grout": "#a9afa4",
+    "wall": "#dfdfce",
+    "cream": "#eee6ce",
+    "ink": "#343c3d",
+    "navy": "#405968",
+    "jade": "#618783",
+    "leaf": "#7f8d70",
+    "red": "#ae6550",
+    "skin": "#d6a07d",
+    "shadow": "#63746f",
+    "kraft": "#b89b73",
+    "wood": "#9a7b57"
+  },
+  "characters": {
+    "lien": {
+      "name": "Liên",
+      "role": "Chủ xưởng · 34 tuổi khi mở xưởng",
+      "shirt": "#405968",
+      "accent": "#b9c4b3",
+      "trousers": "#474d4c",
+      "skin": "#d6a07d",
+      "hair": "low-bun",
+      "height": 3.8,
+      "face": 0.47,
+      "apron": false
+    },
+    "thu": {
+      "name": "Thu",
+      "role": "Thợ may · nhanh, thẳng thắn",
+      "shirt": "#ae6550",
+      "accent": "#e0b79a",
+      "trousers": "#4e5353",
+      "skin": "#dca685",
+      "hair": "crop",
+      "height": 3.67,
+      "face": 0.5,
+      "apron": false
+    },
+    "hoa": {
+      "name": "Hòa",
+      "role": "Kiểm hàng · hoàn thiện",
+      "shirt": "#7b8a70",
+      "accent": "#d4d9bc",
+      "trousers": "#4e5d5b",
+      "skin": "#cb9776",
+      "hair": "bob",
+      "height": 3.72,
+      "face": 0.49,
+      "apron": true,
+      "glasses": true
+    },
+    "dung": {
+      "name": "Dũng",
+      "role": "Đầu mối giao hàng",
+      "shirt": "#9b8062",
+      "accent": "#dbc6a3",
+      "trousers": "#425464",
+      "skin": "#cd9877",
+      "hair": "side-part",
+      "height": 4.02,
+      "face": 0.48,
+      "apron": false
+    },
+    "nhi": {
+      "name": "Nhi",
+      "role": "Bạn của Liên",
+      "shirt": "#876b81",
+      "accent": "#e2c9c9",
+      "trousers": "#565363",
+      "skin": "#dda887",
+      "hair": "ponytail",
+      "height": 3.82,
+      "face": 0.45,
+      "apron": false
+    },
+    "worker1": {
+      "name": "Thợ nền 01",
+      "role": "Thợ may",
+      "shirt": "#a58b67",
+      "accent": "#d7c5a6",
+      "trousers": "#545d58",
+      "skin": "#d7a483",
+      "hair": "crop",
+      "height": 3.75
+    },
+    "worker2": {
+      "name": "Thợ nền 02",
+      "role": "Thợ may",
+      "shirt": "#7a8f9a",
+      "accent": "#c9d4cc",
+      "trousers": "#56605b",
+      "skin": "#d09b7c",
+      "hair": "bob",
+      "height": 3.6
+    },
+    "worker3": {
+      "name": "Thợ nền 03",
+      "role": "Thợ may",
+      "shirt": "#a0807a",
+      "accent": "#d8c2ae",
+      "trousers": "#4e5c63",
+      "skin": "#dba580",
+      "hair": "low-bun",
+      "height": 3.7
+    },
+    "worker4": {
+      "name": "Thợ nền 04",
+      "role": "Thợ may",
+      "shirt": "#747b61",
+      "accent": "#c7c6aa",
+      "trousers": "#5a5860",
+      "skin": "#c58f6c",
+      "hair": "side-part",
+      "height": 3.9
+    },
+    "worker5": {
+      "name": "Thợ nền 05",
+      "role": "Người thứ bảy",
+      "shirt": "#658785",
+      "accent": "#c3cbbc",
+      "trousers": "#555e65",
+      "skin": "#d3a07f",
+      "hair": "crop",
+      "height": 3.8
+    }
+  },
+  "principals": [
+    "lien",
+    "thu",
+    "hoa",
+    "dung",
+    "nhi"
+  ],
+  "poses": [
+    "stand",
+    "sew",
+    "inspect",
+    "carry",
+    "phone",
+    "point"
+  ],
+  "stations": [
+    {
+      "id": "station-01",
+      "x": -10,
+      "z": -1.2,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-02",
+      "x": -5.9,
+      "z": -1.2,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-03",
+      "x": -1.8000000000000007,
+      "z": -1.2,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-04",
+      "x": 2.299999999999999,
+      "z": -1.2,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-05",
+      "x": 6.399999999999999,
+      "z": -1.2,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-06",
+      "x": -10,
+      "z": 4.7,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-07",
+      "x": -5.9,
+      "z": 4.7,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-08",
+      "x": -1.8000000000000007,
+      "z": 4.7,
+      "type": "lockstitch"
+    },
+    {
+      "id": "station-09",
+      "x": 2.299999999999999,
+      "z": 4.7,
+      "type": "overlock"
+    },
+    {
+      "id": "station-10",
+      "x": 6.399999999999999,
+      "z": 4.7,
+      "type": "overlock"
+    }
+  ],
+  "zones": [
+    {
+      "id": "receiving",
+      "name": "Nhận hàng",
+      "position": [
+        -14,
+        0,
+        5.4
+      ]
+    },
+    {
+      "id": "line",
+      "name": "Chuyền may",
+      "position": [
+        -1.8,
+        0,
+        1.6
+      ]
+    },
+    {
+      "id": "qc",
+      "name": "Kiểm & hoàn thiện",
+      "position": [
+        12.3,
+        0,
+        3.2
+      ]
+    },
+    {
+      "id": "sample",
+      "name": "Làm mẫu",
+      "position": [
+        8.4,
+        0,
+        -5.7
+      ]
+    },
+    {
+      "id": "office",
+      "name": "Lịch & chứng từ",
+      "position": [
+        -8.6,
+        0,
+        -6.5
+      ]
+    }
+  ],
+  "modes": [
+    "opening",
+    "busy",
+    "crisis",
+    "balanced"
+  ],
+  "orientation": "Front and gentle three-quarter views; rear views not authored",
+  "animation": "Authored static contact poses plus seated sewing micro-motion; no walking or lip sync"
+}

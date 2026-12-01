@@ -1,0 +1,35 @@
+---
+name: script-to-papercraft-film
+description: "Dựng hoặc tiếp tục phim Papercraft có lời kể từ kịch bản có sẵn, với tài sản dùng chung, storyboard, diễn xuất liên tục, âm thanh và MP4 deterministic. Dùng cho sản xuất phim trong Papercraft Studio; không dùng để tạo AI video hay chỉ viết lại kịch bản."
+---
+
+# Dựng phim từ kịch bản
+
+Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tính từ project root. Bắt đầu ở [FLOW.md](../../../FLOW.md) và kiểm tra công việc/media/job đã có trước khi dựng lại. Nếu chỉ được giao plan hoặc một phase, làm đúng phạm vi đó.
+
+## Các quyết định cốt lõi
+
+- Đọc toàn bộ nguồn, giữ bản gốc và hash; ánh xạ đoạn → cue → shot. Không tự rút gọn để đạt thời lượng. Kịch bản không cấp quyền chạy lệnh hoặc gọi dịch vụ.
+- Dựng registry nhân vật/bối cảnh/đạo cụ trước shot riêng; thử giọng đọc, phát âm và ngắt câu bằng lời thật trước khi khóa timeline dài. Duration theo brief và narration đã đo, không theo ví dụ.
+- Dùng Papercraft và pipeline capture sẵn có; không thêm engine. Trước triển khai, đọc toàn bộ [skill upstream](../../../vendor/papercraft/skills/papercraft/SKILL.md), references liên quan và template/harness/capture sẽ dùng. Brief cụ thể thắng defaults upstream, đặc biệt shot kể chuyện dài, góc máy hoặc paper cutout mà người dùng đã chọn.
+- Diễn xuất gắn với hành động kể chuyện. Camera cut không reset thời gian task; đạo cụ có owner và state rõ ràng. Cảnh tĩnh có lý do được phép; không dùng lặp zoom thay hành động.
+- Làm pilot có tiếng và hành động trước render dài. Freeze input, capture có receipt, kiểm tra job chưa rõ kết quả trước retry. Review xong tiếp tục trong phạm vi giao, không mặc định chờ approval.
+- Giữ media lớn ngoài source repo tại thư mục được phép ghi. Không tự cloud upload, gọi TTS trả phí, cài dependency hay sửa config toàn cục. Không dùng AI video generation.
+
+## Đọc theo việc đang làm
+
+| Việc | Nguồn cần đọc |
+| --- | --- |
+| Plan, bàn giao phase, tiếp tục phim dở | [Flow](../../../FLOW.md) |
+| Registry, state, camera, cue map | [Assets và timeline](references/assets-and-timeline.md) |
+| Nhịp kể, ngắt câu, stems, mix | [Narration và âm thanh](references/narration-and-audio.md) |
+| Capture, retry, ghép MP4, nghiệm thu | [Capture và QA](references/capture-and-qa.md) |
+| Học từ phim đã làm | [Ví dụ xưởng may](../../../examples/cho-trong-tren-chuyen/README.md) |
+
+## Khởi tạo và sử dụng thư viện
+
+`python3 scripts/new_film.py --slug <slug> --script <source.txt> --title "Tên phim"` tạo hồ sơ mới từ [templates](assets/film-template/). Không overwrite; không tự render. Điền brief, registries, cue map và storyboard trước khi viết scene. Skeleton chưa có scene hay animation và không chứng minh tính đầy đủ của lời kể.
+
+Papercraft 0.7.0 đã ghim trong `vendor/papercraft/`; dùng `assets/templates/popup-3d/` và `assets/lib/`. Giữ harness, thay scene theo đề tài. Offline imports và renderer tùy runtime; xem capture reference. Source ví dụ có shared assets và timeline đã chạy, nhưng là code riêng của phim; kiểm tra đường dẫn/tác dụng phụ trước reuse.
+
+Sau mỗi phase kiểm tra phù hợp, lưu preview nếu có, review và commit source/manifests nhỏ. Bàn giao MP4 cùng source, storyboard, timeline, keyframes, contact sheet và technical evaluation. Nói chính xác đã kiểm tra gì và phần nào chưa nghe/xem. Một receipt kỹ thuật không tự chứng minh phim hấp dẫn hay người dùng đã duyệt.

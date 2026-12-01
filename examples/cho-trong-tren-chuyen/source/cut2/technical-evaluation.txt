@@ -1,0 +1,52 @@
+CHỖ TRỐNG TRÊN CHUYỀN — BẢN CHỈNH SỬA 2
+Báo cáo đánh giá kỹ thuật · 01/12/2026
+
+KẾT QUẢ
+Hoàn thành bản đầy đủ 22:02.233333, 1920×1080, 30 FPS, 39.667 frame.
+MP4: H.264/yuv420p, AAC stereo 48 kHz, 10 chapter markers và 516 cụm phụ đề tiếng Việt chọn bật.
+Dung lượng final.mp4: 1,330,238,223 byte. SHA-256:
+92802bcba8e6d371508103832a57e91ad69402b05c4df5937aec9afe13696b36
+Giữ nguyên 206 đoạn / 516 cụm lời kể. Bản trước dài 35:37.300; bản này ngắn hơn 13:35.067 do chỉnh nhịp và khoảng chuyển, không lược bỏ nội dung.
+
+NHỊP KỂ VÀ ÂM THANH
+Tái sử dụng toàn bộ giọng đã lưu; không gọi TTS mới. FFmpeg atempo giữ cao độ: thông thường 1,75×; cụm có chữ số 1,60×; lời thoại đặt trong ngoặc kép 1,67×.
+Khoảng nghỉ được đặt riêng: cuối câu 0,40 s, cuối đoạn 0,64 s, tiếp ý 0,18 s, cuối chương 0,55 s. Có 16 lần kéo dài khoảng lặng an toàn bên trong cụm lời kể; đây không phải căn chỉnh từng âm tiết.
+Tên chương đầu giữ 1,6 s; các chương sau 0,8 s. Nhãn nhỏ tiếp tục tới giây 4,6 trong khi hình đã chuyển sang hành động.
+Nhạc felt piano Papercraft và âm nền máy may, không khí, vải, cốc được dựng lại với seed cố định, ở tốc độ tự nhiên. Toàn bộ 40 WAV giọng/nhạc/âm nền/mix được đối chiếu checksum sau xuất phim và không thay đổi.
+Tương quan AAC giao cuối với PCM mix gốc theo từng chương: tối thiểu 0.9998995; sai số RMS tối đa 0.0018813. Đây là phép kiểm tra đường âm thanh, không chứng minh nhịp đọc đã hợp tai người nghe.
+
+HÌNH ẢNH VÀ CONTINUITY
+291 shot gồm 10 thẻ chương, dùng chung nhân vật và bối cảnh. Bảy kiểu bố cục: 66 two-shot, 55 lead, 39 wide, 37 hands, 34 detail, 28 reverse, 22 note.
+Chuyển động máy quay: 71 truck, 70 arc, 70 hold, 70 pull. Các shot giữ máy có diễn hoạt nhân vật, thay vì toàn bộ dựa vào zoom.
+Diễn hoạt gồm may, kiểm hàng, viết, đo, gọi điện, hướng dẫn, giải thích, quan sát chuyền, suy ngẫm, lắng nghe và trao áo. Hành động dùng thời gian tuyệt đối; các lần cắt góc trong cùng một tác vụ tiếp tục tiến trình. Trao áo giữ lại đạo cụ sau khi nhận.
+Giữ các mốc câu chuyện: ngoại ô Hải Phòng hư cấu 2022–2024; Liên; sáu nhân viên ban đầu, bảy từ tháng 10, Liên tính riêng; người ở đoạn đầu khác nhóm về sau; quyền QC; hàng giữ lại khác hàng đã nhận; phải thu khác tiền mặt. Máy tại chỗ trống dừng ở cảnh kết.
+Lỗi cánh tay tách khỏi vai tìm thấy trong preflight đã sửa và toàn bộ capture được chạy lại với tọa độ vai đã hiệu chỉnh.
+
+KIỂM TRA THỰC TẾ
+PASS — unit: nguyên văn, thứ tự kể, thời lượng, nhân sự/QC, phủ frame, camera/tác vụ xác định, đường tay và điểm vai.
+PASS — audio: đủ 516 cụm có tín hiệu, độ dài PCM từng chương và khoảng nghỉ đã đặt.
+PASS — boundary: HTTP localhost và FFmpeg thật, origin/ID/thứ tự/body không hợp lệ, capture thiếu, singleton, abort/restart/cache và receipt cũ.
+PASS — mux: chống tràn chapter dài; fixture 3.667 frame với container ngắn hơn 5 tick vẫn giữ đúng PTS; giải mã AAC không thiếu mẫu.
+PASS — render: 119 PNG native 1080p, 7 lần seek khác thứ tự tái tạo hash chính xác, identity ổn định và trạng thái máy cuối.
+PASS — media: 39.667 PTS đúng lưới 30 FPS; thời lượng cả video và audio 1322.233333 s; 10 chapter markers; 516 phụ đề khớp nguyên văn; 291 keyframe; âm thanh đúng mix; full decode FFmpeg -xerror không lỗi.
+39/39 receipt dùng cùng render revision 1b8df85e836523b77c0027ccf5d58825e222b59ce8d689556fbf0ba65798c1e1.
+308 mẫu diagnostics đúng thời gian frame, identity ổn định. Trình duyệt báo hoàn tất 39 đoạn; không ghi nhận console error trong lượt kiểm tra cuối. Tổng wall time ghi trong segment receipts: 1989.799 s, không bao gồm toàn bộ công tác dựng và kiểm tra.
+Bằng chứng và receipt: ../evidence/revision-2.json; capture-report.json; full-capture-diagnostics.json; media-check.json; visual-review.json.
+
+SỬA LỖI ĐÓNG GÓI CUỐI
+c09-s01 có đủ 928 frame nhưng container ghi 30.933008 s. Tin vào con số đó làm phần sau sớm 5 tick. Danh sách concat hiện lấy thời lượng từ số frame / 30; kiểm tra toàn bộ PTS phát hiện lệch ngay.
+Movie timescale 1000 còn làm thiếu 16 mẫu AAC cuối ở endpoint lẻ mili giây. Bản 2 dùng timescale 3000 để biểu diễn chính xác mốc 30 FPS, vẫn vượt qua test chống tràn chapter. Các ca lỗi được tái hiện trước sửa và qua sau sửa. Không thay đổi renderer bản 1.
+
+PHẠM VI REVIEW VÀ GIỚI HẠN
+Tự review ảnh của đủ 291 shot ở 10 chương; xem các bộ sáu pose trích từ video cho trao áo, viết, may, kiểm, điện thoại, hướng dẫn. Xem riêng ảnh native 1080p của chiếc máy trống tại shot 290.
+Đây là diễn hoạt rối giấy thủ tục. Một số động tác có chu kỳ khoảng sáu giây; vẫn tái sử dụng bố cục và cử chỉ. Chưa thêm lip sync hoặc biên đạo bước đi. Không tuyên bố mọi shot là chuyển động hoàn toàn độc nhất.
+Chưa có người dùng duyệt nghe nhịp mới hoặc xem toàn bộ phim ở tốc độ phát. Chưa có reviewer độc lập; không dùng subagent. Không suy ra chất lượng nghệ thuật đã được chấp nhận chỉ từ các phép kiểm tra kỹ thuật.
+
+SOURCE VÀ TÁI DỰNG
+Papercraft 0.7.0, upstream commit 30e9aaff8aa244e2237f3ea8921952dcd2e8cda8; Three.js 0.187.0. Dùng thư viện, harness và fixed clock có sẵn; không tạo animation engine mới và không dùng AI video generation.
+Môi trường đã chạy: macOS, Python 3.9.13 + numpy/Pillow, Node v24.17.0, FFmpeg 9.0.2. Capture canvas JPEG chất lượng 0,96 qua IAB tới FFmpeg localhost, libx264 CRF21. Export video giữ bitstream các segment, không tái encode hình khi ghép.
+Source ZIP gồm code, vendor, script, timeline, phụ đề, giọng nguồn và audio stems bản 2. Video và keyframes giao riêng. Xem README.txt để tái dựng. Đường dẫn FFmpeg và font dùng môi trường Mac hiện tại; chưa kiểm tra tái dựng trên máy khác.
+Media vật lý lưu ở /Users/trankhanh/Movies/Papercraft; outputs trong workspace là symlink tới đó. Không upload bộ phim ở giai đoạn này, không đổi cài đặt iCloud.
+Bản 1 giữ nguyên: ../feature/final.mp4, 2.323.994.933 byte; checksum đã kiểm lại:
+7053a07f1c4d0955eb1e81ee55ddb7d2a21099a7a7ee466472ce11483776952e
+Các commit triển khai chính: 868bb66 (nhịp), e6f192a (camera/diễn hoạt), 591fe74 (concat theo frame), f109116 (đủ mẫu AAC). Gói bàn giao có commit riêng.

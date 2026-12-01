@@ -1,0 +1,4 @@
+# Cấu hình trong project; không thay đổi ~/.codex/config.toml.
+[agents.papercraft_film_director]
+description = "Dựng phim Papercraft từ kịch bản: trọn nội dung, shared assets, diễn xuất, âm thanh và capture có thể tiếp tục."
+config_file = "agents/papercraft_film_director.toml"

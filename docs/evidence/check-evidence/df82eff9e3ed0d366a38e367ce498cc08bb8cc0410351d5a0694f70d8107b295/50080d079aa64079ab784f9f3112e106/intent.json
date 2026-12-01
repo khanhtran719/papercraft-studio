@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "record_id": "df82eff9e3ed0d366a38e367ce498cc08bb8cc0410351d5a0694f70d8107b295",
+  "check_id": "initializer",
+  "attempt_id": "50080d079aa64079ab784f9f3112e106",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-01T06:54:44.274770+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/brief.md": "78a22c3a0c2408bcfbfc270bd666c913350f745cb001497d8a2ce78cffe9b120",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/characters.json": "38bd6ab96650805cbb6e4f3ead57f28011d6a015f3e55c0d0b232e4aaa6319dd",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/edit-decisions.json": "572d89bd2dbd94270a6c10e4b9ba1c8aeb78a5474c3fba83c0a6119f2b477769",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/environments.json": "286b5a2bcd5673273b6dcd7adceaab655eb70f687cae932e774bc795874f3b25",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/review.md": "d253d0c338110a3f5a94f1675268472b962c8b2c259eb1921e568f7e251329cf",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/storyboard.csv": "45e83d41e71c9ab569ca503772c42c16f2d0d5071564a13f8f3d421fb85ddc19",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/assets/film-template/timeline.json": "047b8d0399c20d0cdbb8a5a6380bb1556f87770f2eee00a9b7d26df246ee81ad",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/check_package.py": "88fe14fceb265d1f4748b3aae030dc5d68d764bad2888a467c6faca73bd7a841",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/new_film.py": "bbeeb81d2a0f39f11e3c505090e7d0ce83e8041f0518e3a8c25346a2ce15981d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_new_film.py": "a00b23956a0960fe5aeeab36a2f902414190610c17e980843ff8138270026d6d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_provenance.py": "b047df55b87bf848f8af8968ca46f3b6da3a83067562cfb7e1d086d592995281",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/provenance.json": "942d2412e8449cb905402c586652b29629936832d7147de159056c823a924d51"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}
