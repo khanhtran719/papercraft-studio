@@ -10,3 +10,11 @@
 - Agent phụ chỉ dùng khi runtime hỗ trợ và cải thiện kết quả. Cấu hình role không chứng minh agent đã chạy. Không sửa cấu hình toàn cục, gọi dịch vụ trả phí hay cài dependency chỉ vì file mẫu có nhắc đến.
 - Sau mỗi phase: kiểm tra phù hợp, preview nếu có hình/tiếng, ghi kết quả và giới hạn; commit riêng các file thuộc phạm vi. Không ghi nhận kiểm tra cũ thành bằng chứng của render mới.
 - Thay đổi helper: chạy `python3 -m unittest discover -s tests -v` và `python3 scripts/check_package.py`. Không chạy server/capture của ví dụ trong kiểm tra đóng gói. Cấu hình agent phải được kiểm tra cú pháp; nạp runtime là kiểm tra khác.
+
+## Studio Foundation V2
+
+Đọc studio/role-matrix.md và task contract khi điều phối. Chín logical roles không là chín agents bắt buộc; reviewer cần identity/context độc lập thật. Dùng studio/skill-registry.md để tải chuyên môn theo việc. Producer sở hữu output; director duy nhất ghi state; reviewer chỉ findings.
+
+Flow V2 tách preliminary narration khỏi measured voice/frame timeline. Stage A/G1 → shared assets/voice/performance/pilot G2 → render/edit/mix/G3 → review/human G4. Mode plan-only/pre-production/pilot-only dừng đúng scope. Pending upstream approval không ngăn pre-production validation nhưng chưa là production approval.
+
+Không bypass stale inputs, blocking findings hoặc evidence thiếu. Ghi self-review nếu coordinator làm trực tiếp. Runtime ngoài validation chỉ là boundary Phase 01, không permission xây engine. Library cần provenance/promotion evidence trước claim reusable asset đã kiểm.
