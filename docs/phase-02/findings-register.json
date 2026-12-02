@@ -15,20 +15,32 @@
     {
       "id": "F13",
       "verdict": "CONFIRMED",
-      "disposition": "OPEN",
-      "reason": "Specific validator patch was rejected earlier; not reapplied. Unrelated sequence gate scope gap persists.",
+      "disposition": "FIXED_TESTED",
       "evidence": [
-        "baseline/contract-probes-v2.txt"
-      ]
+        "baseline/contract-probes-v2.txt",
+        "contract-hardening/red-evidence.json",
+        "contract-hardening/evidence.json",
+        "contract-hardening/validation.json",
+        "../../tests/test_runtime_contracts.py"
+      ],
+      "previous_disposition": "OPEN",
+      "previous_reason": "Specific validator patch was rejected earlier; not reapplied. Unrelated sequence gate scope gap persists.",
+      "resolution": "User authorized implementation; original negative probe and current regression passed. See contract-hardening/README.md."
     },
     {
       "id": "F14",
       "verdict": "CONFIRMED",
-      "disposition": "OPEN",
-      "reason": "Specific source-classification patch was rejected earlier; compiler read flags do not close studio authorization gap. Current pilots source checked exactly.",
+      "disposition": "FIXED_TESTED",
       "evidence": [
-        "baseline/contract-probes-v2.txt"
-      ]
+        "baseline/contract-probes-v2.txt",
+        "contract-hardening/red-evidence.json",
+        "contract-hardening/evidence.json",
+        "contract-hardening/validation.json",
+        "../../tests/test_runtime_contracts.py"
+      ],
+      "previous_disposition": "OPEN",
+      "previous_reason": "Specific source-classification patch was rejected earlier; compiler read flags do not close studio authorization gap. Current pilots source checked exactly.",
+      "resolution": "User authorized implementation; original negative probe and current regression passed. See contract-hardening/README.md."
     },
     {
       "id": "R-AUDIO-CONTENT",

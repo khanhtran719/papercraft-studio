@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "claim": "tested",
+  "checks": {
+    "python": "Ran 114 tests in 3.190s\nOK",
+    "original-probes": "Ran 7 tests in 0.044s\nOK",
+    "compatibility": "PASS dossier validation-retail: source/artifacts/gates preserved; CLI transition verified\nPASS dossier validation-transport: source/artifacts/gates preserved; CLI transition verified\nPASS media validation-retail: bytes preserved; old current-input claim rejected\nPASS media nguoi-viet-phan-tiep-theo: bytes preserved; old current-input claim rejected\nPASS contract compatibility: no new render or audiovisual review",
+    "node": "ℹ tests 7\nℹ pass 7\nℹ fail 0",
+    "package": "PASS package: 167 pinned files, 49 local links; no copied large media"
+  },
+  "limitations": [
+    "Coordinator self-review, no independent agent execution",
+    "No new full-speed audiovisual review, new render or G4",
+    "Actor/provenance strings are contract data, not authentication",
+    "Kids production deferred; full Phase 02 PARTIAL"
+  ]
+}

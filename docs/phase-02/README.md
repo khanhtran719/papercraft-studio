@@ -1,15 +1,14 @@
-# Phase 02 — runtime dùng chung
+# Phase 02 — trạng thái hiện hành
 
-**Mốc runtime + hai migrations Narrative đã được kiểm chứng tích hợp; toàn Phase 02 vẫn PARTIAL.** Làm trực tiếp trên `main`, không tạo nhánh; Kids production hoãn theo người dùng. Không bắt đầu Phase 03.
+**F13/F14 đã sửa và kiểm chứng; toàn Phase 02 vẫn PARTIAL.** Sửa trực tiếp main. Kids production đang hoãn; không Phase 03.
 
-- [Executive summary](executive-summary.md) và [acceptance report](acceptance-report.md): phạm vi đạt và phần còn mở.
-- [Runtime API/cách chạy](../../runtime/README.md), [extraction report](runtime-extraction-report.md), [integration plan](runtime-integration-plan.md).
-- [Migration và hai MP4 local](migration-report.md), [verification data](migration-verification.json), [creative self-review](creative-review.md).
-- [Test results](test-results.json), [evidence contract](runtime-evidence.json), [validator result](runtime-evidence-validation.json).
-- [Production efficiency](production-efficiency-report.md), [metrics](production-metrics.json), [cross-channel status](cross-channel-validation.md).
-- [Findings](findings-register.json), [agent execution evidence](agent-execution-evidence.json), [commit log](commit-log.md), [evidence manifest](evidence-manifest.json).
-- [Brief](brief.md), [implementation plan](implementation-plan.md), [immutable baseline](baseline/README.md).
+- [Báo cáo mới nhất: F13/F14](contract-hardening/README.md), [current test receipts](contract-hardening/evidence.json), [findings](findings-register.json).
+- [Runtime API/cách chạy](../../runtime/README.md), [contracts về state](../../studio/contracts/production-state.md) và [read disposition](../../studio/contracts/cinematic.md).
+- Milestone runtime-r3 trước bản sửa: [executive summary](executive-summary.md), [acceptance report](acceptance-report.md), [commit log](commit-log.md), [migration/media](migration-report.md), [creative self-review](creative-review.md).
+- [Production metrics](production-metrics.json), [cross-channel status](cross-channel-validation.md), [brief](brief.md), [implementation plan](implementation-plan.md), [immutable baseline](baseline/README.md).
 
-97 Python + 42 Node tests đạt. Hai runtime-r3 MP4 giữ nguyên toàn bộ 2.479 decoded frames và voice/mix/master PCM của historical references. Media/QA/keyframes/contact/cut/pose sheets nằm trong `films/<slug>/runtime-pilot/media/runtime-r3/`, không commit media lớn.
+Lượt hiện tại: 114 Python + 7 original contract probes + 7 targeted Node tests đạt; package và CLI compatibility đạt. Source/cinematic/media giữ nguyên; classification decisions được ghi riêng, source approval và quality gates không tự nâng lên.
 
-F12 mitigated trong đường mới; F13/F14 OPEN. Channel profiles CANDIDATE; chưa Kids production, independent review, full-speed audiovisual review hoặc human acceptance mới. [Khuyến nghị](phase-03-recommendations.md) là danh sách bước sau, không phải đã triển khai Phase 03.
+Các báo cáo runtime-r3, runtime-evidence.json và evidence-manifest.json trước đây thuộc snapshot commit 7d71371. Validator đã đổi nên manifest capture và scope hashes của các receipt đó không còn current. Giữ nguyên bằng chứng lịch sử; kết quả mới ở contract-hardening/, không gán test/render cũ cho code mới.
+
+Phần còn lại: review độc lập, nghe/xem video tốc độ thực và Kids production khi được đưa lại vào scope. Hai channel profiles vẫn CANDIDATE.

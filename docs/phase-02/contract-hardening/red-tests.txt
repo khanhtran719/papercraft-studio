@@ -1,0 +1,23 @@
+test_F13_unrelated_pilot_gate_rejected (test_runtime_contracts.ScopeClassificationTests) ... FAIL
+test_F14_prose_relabel_cannot_drop_narration (test_runtime_contracts.ScopeClassificationTests) ... FAIL
+
+======================================================================
+FAIL: test_F13_unrelated_pilot_gate_rejected (test_runtime_contracts.ScopeClassificationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_contracts.py", line 43, in test_F13_unrelated_pilot_gate_rejected
+    validate(self.state, self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F14_prose_relabel_cannot_drop_narration (test_runtime_contracts.ScopeClassificationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_contracts.py", line 51, in test_F14_prose_relabel_cannot_drop_narration
+    validate_cinematic(c, self.root / 'source.txt', {})
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.011s
+
+FAILED (failures=2)

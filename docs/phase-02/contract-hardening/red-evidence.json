@@ -1,0 +1,29 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_runtime_contracts.py",
+    "-k",
+    "unrelated_pilot",
+    "-k",
+    "prose_relabel",
+    "-v"
+  ],
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T06:29:50.907548+00:00",
+  "finished": "2026-12-02T06:29:50.980701+00:00",
+  "exit_code": 1,
+  "tested_commit": "7d713714eb16d4ac7aaae56e2063987c06a844bb",
+  "scope_sha256": {
+    "runtime/validation/studio.py": "e87e7fd6d205392adc855bafec9bc12ca9db182ee304063a1d9a5c062a733e06",
+    "tests/test_runtime_contracts.py": "a045a733887197c9882527f52d345ab2843d0161767cea0b6dfb459296e39a42"
+  },
+  "result": "CONFIRMED: two expected ContractError exceptions were not raised",
+  "output": "red-tests.txt"
+}

@@ -33,3 +33,7 @@ Current work: implement the reviewed plan and tests directly on main; preserve h
 Đã triển khai shared helpers và hai migrations Narrative; 97 Python/42 Node tests, full decode, all 2.479 decoded pixels và PCM exact. Trạng thái chi tiết ở acceptance-report.md; evidence có current input hashes. Các mục trong bảng kế hoạch phía trên là mục tiêu gốc, không đồng nghĩa tất cả đã hoàn thành.
 
 F13/F14 không sửa do patch trước bị từ chối. F12 chỉ mitigated trong đường mới. Kids production/test card/motion DEFERRED_BY_USER; rig/profile consumers chỉ có phạm vi đã ghi trong runtime/README.md. No independent/full-speed AV/G4 claim. Toàn Phase 02 PARTIAL; mốc runtime/two-pilot migration đạt với giới hạn. Commit trực tiếp trên main, không push hoặc Phase 03.
+
+## Checkpoint F13/F14 — sau runtime-r3
+
+Hai findings đã sửa sau khi người dùng cho phép triển khai lại. 114 Python tests/7 probes/7 targeted Node tests và current receipt validation đạt; xem contract-hardening/README.md. Chỉ migrate classification metadata, không sửa source/cinematic/media. Source PENDING/G1 HOLD giữ nguyên. Historical runtime-r3 manifests stale đối với studio.py mới; không relabel bằng chứng. Phase 02 vẫn PARTIAL do creative/independent review và Kids deferred.
