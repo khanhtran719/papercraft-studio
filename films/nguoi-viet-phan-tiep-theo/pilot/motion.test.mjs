@@ -16,3 +16,8 @@ test('An grip follows the moving laptop; ending keeps the ticket unfinished',()=
  for(let f=0;f<tl.total_frames;f++){const s=evaluate(f,tl);assert.deepEqual(s.poses.an.left,s.leftGrip);assert.equal(s.leftGrip[0],s.laptop[0]-.62);}
  assert.equal(evaluate(tl.total_frames-1,tl).screen,'open');assert.equal(evaluate(A.trace_start,tl).screen,'trace');assert.equal(evaluate(A.docs_start,tl).screen,'docs');
 });
+test('withdrawal settles visibly above the desk and left of An instead of disappearing below it',()=>{
+ const s=evaluate(A.withdraw_end,tl);
+ assert.ok(s.poses.minh.right[0]<-.70,'Minh hand must clear An left grip');
+ assert.ok(s.poses.minh.right[1]>1.72,'Hand must stay above the authored 1.66 desk/laptop plane');
+});

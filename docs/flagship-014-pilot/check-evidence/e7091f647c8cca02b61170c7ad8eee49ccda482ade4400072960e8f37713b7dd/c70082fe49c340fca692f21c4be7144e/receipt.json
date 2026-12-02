@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+  "check_id": "finish",
+  "attempt_id": "c70082fe49c340fca692f21c4be7144e",
+  "command": [
+    "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/finish.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T03:36:14.514565+00:00",
+  "finished": "2026-12-02T03:37:04.600408+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/assets.js": "27bb30c464da3bd3a72a6b6ad20df34cb8e07d64e5d48ec95e9cb14ecdbc3a1c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/motion.mjs": "6791bccf96328734a73da5826d921e54cf72ae83bb8bb08f113d83d6f402406f",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/scene.js": "048dea5d12d56fa54e282a479426862f1e3923f4c7e668e45e74fa43fbfdbe03",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/index.html": "12b9462a7e2e758097cd1f55ca8ed239cc2c7a4a4bb8c1db94f2de4cda6f26e7",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.py": "c9ece0fbfe6c149b52799dbdc1765242c29daf4ef31926d11fffb494733397bb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.test.py": "c77311922dfe49e9a769b3209a1eada554a53ded518c4f4cde70e4a78ab28c64",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs": "a7c3dffbadfa1052649b8bcf58e2eae61c6e693ac450b5b409208bdf2c25f70b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.py": "41ad3727fe24ae3dd0cce574f4649ebc5e3310ce97fc98f6a4d9f9f29ae3e820",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.test.py": "56fdd841dea7b69483b1a4b9335f5ff8626dbb4c94ff27f14396004de97b1e38",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/render.py": "622c4acf289edcd8e59a1f4dfc36fd5b04a936778f8ab97e84cbed3e3fd2fade",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/finish.py": "38012d8a57d6b0ed15d38aefdf2abcd25d5760d115a9fe8e4f7893042446373e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/verify_delivery.py": "f7fe96bb9695363c1d12e920f416a923db69a646e608b644869ce3b3460d75d7",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/sound.mjs": "1b8dae076cafeaaeeafde287e37961c998a4733f2128aee78fb8c35095b91a87",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/timeline.json": "44f98e8317da2ef88d4c28197a1302dce4b4553b241211a7ae10e2c23fdf2a49"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 45,
+  "stderr_omitted_lines": 0
+}

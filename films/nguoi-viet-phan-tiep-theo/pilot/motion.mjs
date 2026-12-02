@@ -15,7 +15,11 @@ export function evaluate(frame,tl){
  const rightGrip=[laptop[0]+.62,laptop[1]+.09,laptop[2]-.20];
  const restM=world(minh,yawM,[.60,1.25,.12]);
  const stopped=[.18,1.79,.59];
- let mr=mix(restM,stopped,reach);mr=mix(mr,restM,withdraw);
+ // Retreat toward Minh's side of the desk and settle above its surface.
+ // The old low rest pose hid the choice behind An's arm and below the desk.
+ const withdrawn=[-.78,1.78,.40];
+ let mr=mix(restM,stopped,reach);mr=mix(mr,withdrawn,withdraw);
+ mr[1]+=.28*Math.sin(Math.PI*withdraw); // Lift clear of An's gripping hand during retreat.
  // Mentoring points beside the screen; he never takes An's keyboard.
  mr=mix(mr,[laptop[0]-.73,2.11,laptop[2]+.08],trace*.68*(1-.4*docs));
  const question=ramp(f,A.hold_end,A.hold_end+20)*(1-ramp(f,A.withdraw_start,A.withdraw_end));
@@ -31,13 +35,13 @@ export function evaluate(frame,tl){
  const k=smooth((f-s.start_frame)/Math.max(1,s.end_frame-s.start_frame-1));
  const cameras=[
   {pos:[7.3,6.7,12.7],to:[6.8,6.5,12.1],target:[-.1,1.8,.4],fov:35},
-  {pos:[-1.8,5.6,-4.7],to:[-1.65,5.4,-4.5],target:[.45,1.97,1.04],fov:35},
+  {pos:[.05,5.2,-.35],to:[.08,5.1,-.30],target:[.65,2.05,1.02],fov:39},
   {pos:[-1.0,6.2,2.5],to:[-1.0,6.2,2.5],target:[.22,1.80,.78],fov:36},
   {pos:[2.5,5.8,2.6],to:[2.5,5.8,2.6],target:[.65,1.89,.78],fov:36},
   {pos:[3.3,3.75,6.1],to:[3.15,3.73,5.95],target:[.62,2.58,.04],fov:29},
-  {pos:[-5.1,4.5,7.5],to:[-4.85,4.35,7.2],target:[-.18,2.12,.37],fov:32},
+  {pos:[.05,5.2,-.35],to:[.05,5.3,-.4],target:[-.05,1.85,.6],fov:48},
   {pos:[-1.7,3.6,5.7],to:[-1.7,3.6,5.7],target:[-1.00,2.70,-.02],fov:23},
-  {pos:[5.1,6.3,10.0],to:[5.7,6.6,10.7],target:[-.05,1.98,.55],fov:32}
+  {pos:[0,5.4,-.5],to:[-.15,5.8,-.8],target:[.65,2.05,1.02],fov:39}
  ];
  const cam=cameras[shot];
  const screen=f<A.trace_start?'green':f<A.docs_start?'trace':f<A.unfinished_start?'docs':'open';
