@@ -1,0 +1,20 @@
+PASS validation-retail 1422 frames; decoded pixel differences 0
+PASS nguoi-viet-phan-tiep-theo 1057 frames; decoded pixel differences 0
+       61.07 real        95.06 user         2.29 sys
+           163528704  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               93032  page reclaims
+                1753  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 359  voluntary context switches
+              276447  involuntary context switches
+         72983973660  instructions retired
+         18185899207  cycles elapsed
+            80691776  peak memory footprint

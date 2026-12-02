@@ -37,3 +37,7 @@ F13/F14 không sửa do patch trước bị từ chối. F12 chỉ mitigated tro
 ## Checkpoint F13/F14 — sau runtime-r3
 
 Hai findings đã sửa sau khi người dùng cho phép triển khai lại. 114 Python tests/7 probes/7 targeted Node tests và current receipt validation đạt; xem contract-hardening/README.md. Chỉ migrate classification metadata, không sửa source/cinematic/media. Source PENDING/G1 HOLD giữ nguyên. Historical runtime-r3 manifests stale đối với studio.py mới; không relabel bằng chứng. Phase 02 vẫn PARTIAL do creative/independent review và Kids deferred.
+
+## Checkpoint runtime-r4 — current render verification
+
+Hai Narrative pilots đã capture lại toàn bộ 13 segments trên commit 510092df448cea6fb49737bae142e225aa1932ab; 2.479 decoded frames khớp historical, PCM/subtitle/PTS/full-decode/current manifests đạt. Xem runtime-r4/README.md. Chỉ có still/pose self-review; independent/full-speed AV/human acceptance chưa xác minh. Kids deferred, Phase 02 PARTIAL. Không sửa runtime/source/choreography và không tự mở Phase 03.

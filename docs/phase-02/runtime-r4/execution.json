@@ -1,0 +1,88 @@
+{
+  "actor": "primary /root",
+  "mode": "coordinator-direct",
+  "render_snapshot_commit": "510092df448cea6fb49737bae142e225aa1932ab",
+  "native_dispatch_tools_discovered": false,
+  "subagents_invoked": [],
+  "independent_review": "NOT_VERIFIED",
+  "full_speed_av_review": "NOT_VERIFIED",
+  "human_acceptance": "NOT_REQUESTED_OR_RECORDED",
+  "capability_basis": "Available tool inventory has no spawn_agent/followup_task and no full video/audio perception tool. Image inspection used view_image only. No new chat or CLI reviewer invocation.",
+  "commands": [
+    {
+      "kind": "render",
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "scripts/render_runtime_pilot.py",
+        "--slug",
+        "validation-retail",
+        "--revision",
+        "runtime-r4"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "log": "logs/retail-render.txt"
+    },
+    {
+      "kind": "extract-frames",
+      "argv": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "scripts/runtime_review_frames.py",
+        "films/validation-retail/runtime-pilot/media/runtime-r4"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "result_frames": 28
+    },
+    {
+      "kind": "render",
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "scripts/render_runtime_pilot.py",
+        "--slug",
+        "nguoi-viet-phan-tiep-theo",
+        "--revision",
+        "runtime-r4"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "log": "logs/office-render.txt"
+    },
+    {
+      "kind": "extract-frames",
+      "argv": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "scripts/runtime_review_frames.py",
+        "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "result_frames": 31
+    },
+    {
+      "kind": "verify",
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "scripts/verify_runtime_pilots.py",
+        "--revision",
+        "runtime-r4",
+        "--report",
+        "docs/phase-02/runtime-r4/migration-verification.json"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "log": "logs/verification.txt"
+    }
+  ]
+}

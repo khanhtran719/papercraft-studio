@@ -1,0 +1,62 @@
+{
+  "revision": "runtime-r4",
+  "pilots": [
+    {
+      "slug": "validation-retail",
+      "preparation_seconds": 0.0235625,
+      "capture_seconds": 72.32422191699999,
+      "post_seconds": 25.518759000000003,
+      "verification_seconds": 36.394972792,
+      "rendered_segments": 5,
+      "reused_segments": 0,
+      "voice_cues_reused": 17,
+      "external_voice_requests": 0,
+      "capture_throughput_frames_per_second": 19.661462817144464,
+      "process_resources": {
+        "wall_seconds": 98.23,
+        "user_cpu_seconds": 199.31,
+        "system_cpu_seconds": 16.19,
+        "max_rss_bytes": 722567168,
+        "peak_memory_footprint_bytes": 283509480
+      }
+    },
+    {
+      "slug": "nguoi-viet-phan-tiep-theo",
+      "preparation_seconds": 0.022059374999999992,
+      "capture_seconds": 48.590257583,
+      "post_seconds": 18.08727675,
+      "verification_seconds": 24.612107875,
+      "rendered_segments": 8,
+      "reused_segments": 0,
+      "voice_cues_reused": 14,
+      "external_voice_requests": 0,
+      "capture_throughput_frames_per_second": 21.753331893630598,
+      "process_resources": {
+        "wall_seconds": 67.11,
+        "user_cpu_seconds": 129.68,
+        "system_cpu_seconds": 11.62,
+        "max_rss_bytes": 783106048,
+        "peak_memory_footprint_bytes": 183501424
+      }
+    }
+  ],
+  "verification_process": {
+    "wall_seconds": 61.07,
+    "user_cpu_seconds": 95.06,
+    "system_cpu_seconds": 2.29,
+    "max_rss_bytes": 163528704,
+    "peak_memory_footprint_bytes": 80691776
+  },
+  "resource_method": "macOS /usr/bin/time -l reports for command and descendants; not whole-machine concurrent RAM/GPU telemetry",
+  "gpu_usage": "NOT_MEASURED",
+  "new_runtime_code_lines": 0,
+  "creative_revisions": 0,
+  "authoring_time": "NOT_MEASURED",
+  "review_active_time": "NOT_MEASURED",
+  "agent_tokens_or_cost": "NOT_MEASURED",
+  "notes": [
+    "All 13 segments captured again; no cached segment reuse.",
+    "All 31 measured voice cues reused; no provider/network calls.",
+    "Times are measured run observations, not a controlled performance comparison."
+  ]
+}

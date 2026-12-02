@@ -1,0 +1,11 @@
+{
+  "result": {
+    "status": "pass",
+    "errors": [],
+    "scope": "mechanical evidence contract; not semantic correctness or release approval"
+  },
+  "record": "docs/phase-02/contract-hardening/evidence.json",
+  "record_sha256": "9685950f478aa8240cc9666ecf89894dd7410818599c906fee60268d180a3f6d",
+  "new_test_run": false,
+  "explanation": "Read-only freshness check of existing F13/F14 evidence; not a rerun of 114 Python tests."
+}

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "scope": "r4 documentation, local delivery files and pinned package",
+  "checks": [
+    {
+      "name": "delivery-manifest-readback",
+      "status": "PASS",
+      "files": 87,
+      "method": "recompute each file bytes and SHA-256"
+    },
+    {
+      "name": "documentation-links",
+      "status": "PASS",
+      "links": 44
+    },
+    {
+      "name": "package",
+      "status": "PASS",
+      "pinned_files": 167,
+      "local_links": 49
+    },
+    {
+      "name": "git-diff-check",
+      "status": "PASS"
+    },
+    {
+      "name": "change-scope",
+      "status": "PASS",
+      "allowed": "docs/phase-02 only; media under existing Git-ignored film directories"
+    }
+  ],
+  "limits": [
+    "No independent reviewer",
+    "No full-speed audiovisual perception",
+    "No human acceptance",
+    "Not a new run of the contract-hardening test suite"
+  ]
+}

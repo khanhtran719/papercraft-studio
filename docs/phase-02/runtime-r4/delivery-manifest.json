@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-02T06:53:55.169229+00:00",
+  "render_snapshot_commit": "510092df448cea6fb49737bae142e225aa1932ab",
+  "revision": "runtime-r4",
+  "scope": "Two existing Narrative migration pilots; no new production authorization",
+  "pilots": [
+    {
+      "slug": "validation-retail",
+      "binding": {
+        "film_id": "FLAGSHIP-010",
+        "scope": "sequence:r-open",
+        "revision": "runtime-r4",
+        "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+        "profile_sha256": "bc7994e91ecd458168d7b7ba4ad365607b10de9fad8f99345883625f3869cec9"
+      },
+      "duration_seconds": 47.4,
+      "frames": 1422,
+      "fps": 30,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mp4_sha256": "eb1ccbc29e13f92095ef4ea158a7c7d3334ac3756f8f550c03ee09103747e70b",
+      "same_mp4_bytes_as_runtime_r3": true,
+      "review_sample_frames": [
+        0,
+        169,
+        337,
+        338,
+        409,
+        480,
+        481,
+        512,
+        513,
+        514,
+        529,
+        543,
+        544,
+        559,
+        615,
+        643,
+        649,
+        675,
+        732,
+        843,
+        881,
+        910,
+        920,
+        921,
+        1169,
+        1171,
+        1268,
+        1421
+      ],
+      "files": [
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/timeline.json",
+          "bytes": 13471,
+          "sha256": "f54edca28c1679cb7ceec2822007e1a9aa11ed76a0e1bc36399032144b7877a4"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/subtitle.srt",
+          "bytes": 1896,
+          "sha256": "dd86176a9d163c9cfbe21d9a31ce915c738731a0d3071e26b6287fc4ce7ff91c"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/preparation.json",
+          "bytes": 721,
+          "sha256": "66d3712e0146f59a42178b6102fe8e4aafa4511897808b9433ced28f2017071c"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/migration.json",
+          "bytes": 1040,
+          "sha256": "14356100fc28e47c8231894e3f57c91314320ccb9f1c86d4b0a2e7175f965dc4"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/pilot.mp4",
+          "bytes": 63947328,
+          "sha256": "eb1ccbc29e13f92095ef4ea158a7c7d3334ac3756f8f550c03ee09103747e70b"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/technical-qa.json",
+          "bytes": 1891,
+          "sha256": "109df1e219ffeed1c04dd27b33ac6bcb87a7294fa25aab55d9ee2b8e9e21e182"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/input-manifest.json",
+          "bytes": 27055,
+          "sha256": "cc6df462e50f1a74fc6ede08829af3f465bf297016df4eaa4d161034db3d50af"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/post-input-manifest.json",
+          "bytes": 10709,
+          "sha256": "7a78eb53a4531ee4ae6cfddc0ab2a6bcbdf2846e35a2224153aefcebe2102ec6"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/browser-checks.json",
+          "bytes": 88861,
+          "sha256": "a64fe8aa22e93348b394bcafb56ed3fca30989112eac5e05eb7d5a873e056e25"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/segment-receipts.json",
+          "bytes": 4156,
+          "sha256": "15a1c1cb8720796c8922a97e067838b66c8d1b83bcf1e6e38daaf5deca2393f5"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/frames.json",
+          "bytes": 321,
+          "sha256": "9565afeea41651b1dad213cb4461abc9992b803da2ade49a9d2da24290c49baf"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/contact-sheet.jpg",
+          "bytes": 1141826,
+          "sha256": "a1b3ba8a1337df3c6f384ad199a85328cf60acef79832fec9f85c38f1a4b1f1a"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/cut-boundaries.jpg",
+          "bytes": 336081,
+          "sha256": "c94276d6898cf2ca6cc97772a234ed4625cf045113ff217fc103c5cef30eec32"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00000.jpg",
+          "bytes": 345111,
+          "sha256": "f2ab9c440903742e31244e9e4254f537b03205755781c6c24aa3e5d7deca2b93"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00169.jpg",
+          "bytes": 342737,
+          "sha256": "d33e3996dee013cf0ea4b84150480e04f9bdb4ae6abd73c9df15cf8c9e7e9e30"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00337.jpg",
+          "bytes": 360860,
+          "sha256": "63c573d3707949cbd314856abd71926c80a152f06eb39dddf4701097c8f0a5fa"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00338.jpg",
+          "bytes": 456424,
+          "sha256": "63e5d69b56ae19b09077390f7da99b0c9a8bf73285290f737a1481ffb49a8859"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00409.jpg",
+          "bytes": 466598,
+          "sha256": "6e18e49be90a5ae723962ec09687fdeceee4ffc850400d97b069a2ce1eb50c24"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00480.jpg",
+          "bytes": 457302,
+          "sha256": "dbebfa524f9e7e395add42640b35aa3cb4d659e4c1f9bd32ee08fb841971504f"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00481.jpg",
+          "bytes": 396418,
+          "sha256": "0e32897c713d3faa7a44a4a4502e9c6ccb4707afbed5c0faa7c48ba3f4a299a6"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00512.jpg",
+          "bytes": 394167,
+          "sha256": "6cd95807b4f4f3ef54e15338748044ac339111f5ca91ffb97a32e05e8d4fa2e4"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00513.jpg",
+          "bytes": 390785,
+          "sha256": "27ab9d70516edc6334b3865d1ddc290c0b0525df0beb430b1b1a52be9ac17912"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00514.jpg",
+          "bytes": 397819,
+          "sha256": "0c2b15127ddfe16f08462c31b2d801bc530f2fca90b0f8899357b4e3192f734a"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00529.jpg",
+          "bytes": 396250,
+          "sha256": "87a9e451a034c0715cf4e15a688aa7d039091ca9beac67257f91dc834c3db5bd"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00543.jpg",
+          "bytes": 390582,
+          "sha256": "b9b86fc908fe31bd8f3043b511ff6cf4b777a878d71034b35d3783dfd0c87735"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00544.jpg",
+          "bytes": 448778,
+          "sha256": "2c9065da970da4ebdefb379331862aacf23de244df0a5acc2c79efd3e78e3dd9"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00559.jpg",
+          "bytes": 460903,
+          "sha256": "354f0d88d953e2f0356bbf0ebba33e11fd6b6302680161626cdf7e8033fe09e7"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00615.jpg",
+          "bytes": 463696,
+          "sha256": "b36da59b763619651ba5dc44e59a8f42bc5a283c6e338974739340d662a0d095"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00643.jpg",
+          "bytes": 466056,
+          "sha256": "c485450be6604376fcb99a58fdb0c5ff29536412c0eced8ee2791811a34863bc"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00649.jpg",
+          "bytes": 465293,
+          "sha256": "98d6e2a93cfb0c987a9f3fed1ccbda2e1c6a6df009542d6b6fd35d13d82cdb3f"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00675.jpg",
+          "bytes": 425465,
+          "sha256": "28919d592879b8709db8dd4e462c613bd048348d80a7b69518050cfa444b2937"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00732.jpg",
+          "bytes": 396159,
+          "sha256": "492828e6b76472efd7a3e9d3e5ed07a354225fed385ad01776004140069d8f60"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00843.jpg",
+          "bytes": 311904,
+          "sha256": "531b5c98a2e594138eedb6380d8faf0a7aa1864dd13d366c6224de777a398bfc"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00881.jpg",
+          "bytes": 330153,
+          "sha256": "5f43a2c18da5e02fef854fbd167c1344fede25b408254afdb35920b104dc13b9"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00910.jpg",
+          "bytes": 330013,
+          "sha256": "9e0e8f54bd085b06744d175dcfe14da7f84f33a82420e5d244ca54510146b02b"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00920.jpg",
+          "bytes": 317337,
+          "sha256": "38599d7766d27b5e24fa31044d6e59a8b35b3e6360ee17273261cfcabbc20430"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-00921.jpg",
+          "bytes": 208780,
+          "sha256": "b543f8b326efff4060b1e89619e03c221fcc16ed5f5300b700e9d09749e3d516"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-01169.jpg",
+          "bytes": 201486,
+          "sha256": "12cc28a4c9b00a1b7215e367257b92d9b1fa2758ea13a7d5493a4c4126eca16e"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-01171.jpg",
+          "bytes": 201601,
+          "sha256": "a85a2cde12e5c26fde0f38e45b73b956eb8e08a0105d5e2ff11bbb9951dda03b"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-01268.jpg",
+          "bytes": 202974,
+          "sha256": "e8de5c9f865272e9a2f7df6926ba73a2ad4623b9febc961d3461ca2b1bcdea1e"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/keyframes/frame-01421.jpg",
+          "bytes": 205941,
+          "sha256": "727a3f88d6397829bf5b3315c16c728a4318c175f261e9ef755853a3b8ea79f8"
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/pose-sequence.jpg",
+          "bytes": 474960,
+          "sha256": "f1bfecaa88a21786bfd8154e802c49726e4728bb2ceaf94ac0b3db05b7c1625a"
+        }
+      ]
+    },
+    {
+      "slug": "nguoi-viet-phan-tiep-theo",
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "scope": "sequence:n014-mentor",
+        "revision": "runtime-r4",
+        "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+        "profile_sha256": "02566d75935c5641d6080005c81e41e7409037db884b45eb36057e5c89dab0ff"
+      },
+      "duration_seconds": 35.233333333333334,
+      "frames": 1057,
+      "fps": 30,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mp4_sha256": "b17d198aa6f77c5a8e851c32a915af4cf41cef8911834ffd8e8d3ea4fe204971",
+      "same_mp4_bytes_as_runtime_r3": true,
+      "review_sample_frames": [
+        0,
+        89,
+        178,
+        179,
+        230,
+        281,
+        282,
+        294,
+        310,
+        337,
+        338,
+        341,
+        347,
+        359,
+        379,
+        380,
+        440,
+        499,
+        500,
+        512,
+        524,
+        580,
+        620,
+        660,
+        661,
+        731,
+        801,
+        802,
+        889,
+        929,
+        1056
+      ],
+      "files": [
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/timeline.json",
+          "bytes": 11089,
+          "sha256": "23716efb92ebdbb1dae6c553a850868b551e5cb3a5cb0c3e3f570ae6634c1aa6"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/subtitle.srt",
+          "bytes": 1370,
+          "sha256": "689d9e61e6d57e24d534a11143221639d4b8a5ec2d41225da8bbe2835ecaf5de"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/preparation.json",
+          "bytes": 737,
+          "sha256": "85720483d11f32880f59413169c75407e9cc2470fe16f6b9ca18223c84283f40"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/migration.json",
+          "bytes": 1053,
+          "sha256": "ef7c2aba9281e536553d52b67023a1afff00a15c2e21d904adbb43908bedb8a0"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/pilot.mp4",
+          "bytes": 38766750,
+          "sha256": "b17d198aa6f77c5a8e851c32a915af4cf41cef8911834ffd8e8d3ea4fe204971"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/technical-qa.json",
+          "bytes": 1896,
+          "sha256": "29c81a60a6bd583fb2544d08d480899262edf29a458e199641075d4c52ba2509"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/input-manifest.json",
+          "bytes": 24477,
+          "sha256": "8d9d5e0035c36e81cb1c20db7a784f6cb6155a9b2de158cbd426403810200ce2"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/post-input-manifest.json",
+          "bytes": 10972,
+          "sha256": "7b3350cc082c125ca204636fd00a5731a65bc0ba2f792307b5226aafd25aeed5"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/browser-checks.json",
+          "bytes": 73503,
+          "sha256": "ba093d4640c0e7e6ebecc68f8433e0582f54f37cec1ff4fb666fb248eb6a2aba"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/segments/segment-receipts.json",
+          "bytes": 6744,
+          "sha256": "6b66f2d59fa8474ede06411384ce10f98c15ecc15e62a590d057a8cc672aea76"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/frames.json",
+          "bytes": 344,
+          "sha256": "2b06f2b2ce8497abc2ef73dbd039dcf739f14dba9fd51db506644d9611726f48"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/contact-sheet.jpg",
+          "bytes": 1205585,
+          "sha256": "72636085f46ebebda71b52bb2e32a3c8f853e593e0b70f4f6162da49a74de27e"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/cut-boundaries.jpg",
+          "bytes": 548752,
+          "sha256": "5049f78f0aad689c269e34dd33fa10a2a85af3c7e5a489ffdee51649140f877d"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00000.jpg",
+          "bytes": 386392,
+          "sha256": "a8de74d779764c5368c46bae053be9ae90feed3b87630495b76114a1319d6af0"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00089.jpg",
+          "bytes": 370133,
+          "sha256": "e007ed03db48d4a8e1850b00a4a08c910e9a6ffc17abdd103616eae34ca03ccb"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00178.jpg",
+          "bytes": 383389,
+          "sha256": "9be1c8d16568a4c3091b013df17bba0edacb352b8416bc69880615029adbd44d"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00179.jpg",
+          "bytes": 227723,
+          "sha256": "23c9a9bd9e412bb345e0920abacd5077ab166d2c157abb33a9c64c8db79eabe0"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00230.jpg",
+          "bytes": 226300,
+          "sha256": "1a899f28e626e360b7ab27782d557155b5a13d38bf47f02a97bf62e445680100"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00281.jpg",
+          "bytes": 227417,
+          "sha256": "3118ddcbcd0d666f48da1a414f4c437a2689487c33259039561d6e5e8cb53bb9"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00282.jpg",
+          "bytes": 292482,
+          "sha256": "22a002d68e5a56033e5a7ef347e08e7b1cb0479799b3a16e86a1f08894731f11"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00294.jpg",
+          "bytes": 291697,
+          "sha256": "7ddee9ac0bb1798a510e64f2606b03257dcb081c2bcab0e25f710ead27380e18"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00310.jpg",
+          "bytes": 292740,
+          "sha256": "cf3e9dd2fff04c99aa54bb8783b46becb6f66fa6399add3bfbd1ab0b3730de31"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00337.jpg",
+          "bytes": 292122,
+          "sha256": "bafa5cf23c68b591644302b14aa1615d5da945e9595ef6efc2b601df56ab67e1"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00338.jpg",
+          "bytes": 286184,
+          "sha256": "d3f3884906cd0207543455eb7177de695d9b8b1e10db3d687ee1bd6c66b2eaaf"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00341.jpg",
+          "bytes": 284974,
+          "sha256": "af40d94b047f1c50197eb62e1df3204462956f741a16a880c1a1cebc5abae4f5"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00347.jpg",
+          "bytes": 282127,
+          "sha256": "ecceebcd8f36525bb1b5ccc69b775d86014c3e7a022733adba783ee2fd1048c6"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00359.jpg",
+          "bytes": 284019,
+          "sha256": "dc47d2e77ef680678527661ed558818a1e95a6ac2ba042f05d63c415802f311f"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00379.jpg",
+          "bytes": 279254,
+          "sha256": "a59b412bdd7bceafdbfb7d5efede6715df95ab1c38d06fc0c79c77a7a31fce24"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00380.jpg",
+          "bytes": 361367,
+          "sha256": "3af19076fedfcdf0baacf90b8026a3bb60a9278a71e5261035f652e7a7c049d4"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00440.jpg",
+          "bytes": 362372,
+          "sha256": "0ca78d8c9456382e471a9f637e5fac1937940374a62384af429f2c4af79a1168"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00499.jpg",
+          "bytes": 357981,
+          "sha256": "f66ca26df021eedfecca25f5ac2476e5638cbb5c9061955effc128676e691195"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00500.jpg",
+          "bytes": 211875,
+          "sha256": "0f27c582bdbb04ed41fc7b6837e4080fe6ea3ab62003cfd8d60a5bcec2d6a236"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00512.jpg",
+          "bytes": 211488,
+          "sha256": "ae67bf7b529772aa4caee7a617659ada0c9d1c8f8c33450cd355f32e4b34d060"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00524.jpg",
+          "bytes": 214861,
+          "sha256": "26e1eeb0d4951e7dbcd9c3077974540cd9be2f1b6d7cbdccab3b8324529ee527"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00580.jpg",
+          "bytes": 211220,
+          "sha256": "cbfa9cbfd2380615e0cd1433739d2834d95800f38bfb1ca2e5604bc106cf6213"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00620.jpg",
+          "bytes": 212871,
+          "sha256": "03d563fd31aca0480afa74d10a0d23da4a3a399c1de3d9ef0132bf41024681b9"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00660.jpg",
+          "bytes": 215438,
+          "sha256": "e7e050600b3bd01e06980e869fdff719fd17832fabab858a6f699e0d9dbf7634"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00661.jpg",
+          "bytes": 305995,
+          "sha256": "57ffe7f789a1becfcf77fbf873b9c2995c1da8f912f961b5e5c595dc5c98fbd7"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00731.jpg",
+          "bytes": 316918,
+          "sha256": "b1d96a3d6a47ce4099f97431f51f04a5f2c9e37689bd1d1a6227d6fa72aaf68c"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00801.jpg",
+          "bytes": 307105,
+          "sha256": "7f00e2bcdf0f5d621712c7cb85aa5ce9a7aa7bba3de79dbc812b037304c53d63"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00802.jpg",
+          "bytes": 232901,
+          "sha256": "672b383673a30dcc3f3a67db27d753d6f991e14f577f4556ca3cc2ad3f06fe55"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00889.jpg",
+          "bytes": 234527,
+          "sha256": "d05d565a28228929529415c7c50673a8010869e6c60ed94c47c3fdba236e8531"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-00929.jpg",
+          "bytes": 231579,
+          "sha256": "f7cd65c705fc5274bae9eda2f368100e67f670776b6cb52ea833b5af936cd2e9"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/keyframes/frame-01056.jpg",
+          "bytes": 238864,
+          "sha256": "176069c8ecd6ea89fe4638e40fabbd966fb116ff3be6282240f39ce8f8a0a789"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r4/review/pose-sequence.jpg",
+          "bytes": 346374,
+          "sha256": "f684d9b077516a8c75476e621ca157b98bb25a62020258305dc5696881115436"
+        }
+      ]
+    }
+  ]
+}
