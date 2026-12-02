@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "record_id": "38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4",
+  "check_id": "package",
+  "attempt_id": "62ea4798dc3648caad6fde0d17c385ce",
+  "command": [
+    "python3",
+    "scripts/check_package.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T07:28:58.574526+00:00",
+  "finished": "2026-12-02T07:28:58.742390+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/lucylab_voice.py": "77d5da9569bdd8bec81366c0923dddef2b9ca6d02b5d4291ef579cadff8cb4bf",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_voice.py": "3517f358051ff2f29a877557a574230cca0471f8785b8f133b057231c05cc34d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/audio/production.py": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/timeline/compiler.py": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/check_package.py": "88fe14fceb265d1f4748b3aae030dc5d68d764bad2888a467c6faca73bd7a841",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/verify_live.py": "0cb1d0e05b60f1f8e5fa5f11246362d2428322e5e02c56669b67f78f9d49fcdd",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/source-excerpt.txt": "aae8595037612e7a34b61ce2c3135957a39fb096e35179e522284dd3231ed7d9"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS package: 167 pinned files, 50 local links; no copied large media",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

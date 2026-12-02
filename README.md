@@ -33,6 +33,7 @@ Mặc định kỹ thuật khởi đầu là 1920×1080, 30 FPS, MP4; sửa brie
 | [Phim tham chiếu](examples/cho-trong-tren-chuyen/README.md) | Source bản dựng 2, số liệu riêng và chỉ dẫn tái sử dụng |
 | [Hợp đồng dữ liệu](.agents/skills/script-to-papercraft-film/references/assets-and-timeline.md) | Registry, continuity, cues và timeline theo frame |
 | [Kiểm tra bộ đóng gói](docs/verification.md) | Phạm vi đã kiểm tra và giới hạn |
+| [Thử voice LucyLab](docs/voice-trial/README.md) | Tách lời đọc thành từng câu, lấy WAV và đo thời lượng; mặc định dry-run |
 
 Video/audio và cache của phim xưởng may cũ vẫn ở `~/Movies/Papercraft`; project không sao chép chúng. Pilot mới Phase 01.8 lưu media trong `films/validation-retail/pilot/media/` theo yêu cầu người dùng, Git-ignored. Trước mỗi phim mới, chọn rõ thư mục media cục bộ và kiểm tra quyền ghi; không tự tải lên cloud. `.gitignore` ngăn đưa media vào Git, không điều khiển đồng bộ iCloud hay dịch vụ khác.
 

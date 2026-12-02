@@ -1,0 +1,280 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Bounded external TTS may use credits; secret and local recovery boundaries need negative-path tests.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/lucylab_voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/audio/production.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/timeline/compiler.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/check_package.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/verify_live.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/source-excerpt.txt"
+  ],
+  "invariants": {
+    "I1": "Exact ordered sentence text and offsets; bounded explicit trial only",
+    "I2": "Bearer only to authorized endpoint; sanitized errors; no redirects or secret artifacts",
+    "I3": "No automatic POST retries; ambiguous outcome blocks resume; one directory writer",
+    "I4": "Complete measured PCM and stable hashes before reuse; preserve historical pilots"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "invariants": [
+        "I1"
+      ],
+      "category": "changed-behavior",
+      "technique": "unit",
+      "failure_mode": "Reorder or rewrite words/split decimals and abbreviations",
+      "oracle": "Literal Vietnamese sentences and source slice/whitespace oracle",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S2",
+      "invariants": [
+        "I1",
+        "I2"
+      ],
+      "category": "boundary",
+      "technique": "contract",
+      "failure_mode": "Wrong request body/header/CDN auth",
+      "oracle": "Exact user screenshot payload + separate download request fixture",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S3",
+      "invariants": [
+        "I2"
+      ],
+      "category": "authorization",
+      "technique": "integration",
+      "failure_mode": "Credential echoed/truncated/redirected",
+      "oracle": "Real 3000-character PTY and localhost HTTP redirect with no target request",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S4",
+      "invariants": [
+        "I3"
+      ],
+      "category": "failure",
+      "technique": "contract",
+      "failure_mode": "Timeout or malformed response retriggers TTS",
+      "oracle": "Fault-injected one-POST maximum and durable UNKNOWN",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S5",
+      "invariants": [
+        "I3",
+        "I4"
+      ],
+      "category": "recovery",
+      "technique": "recovery",
+      "failure_mode": "Partial download or interrupted request creates another synthesis",
+      "oracle": "State-file recovery with zero additional POST for completed/unknown operations",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S6",
+      "invariants": [
+        "I3"
+      ],
+      "category": "concurrency",
+      "technique": "concurrency",
+      "failure_mode": "Second process obtains same directory lock",
+      "oracle": "Real child process cannot acquire flock held by parent",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S7",
+      "invariants": [
+        "I4"
+      ],
+      "category": "boundary",
+      "technique": "integration",
+      "failure_mode": "Downloaded WAV corrupt or wrong duration; cache reuse requests network",
+      "oracle": "Recorded live PCM sample counts/hashes + independent ffprobe/full decode + NoNetwork client",
+      "check_ids": [
+        "live-artifacts"
+      ]
+    },
+    {
+      "id": "S8",
+      "invariants": [
+        "I4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Existing helpers or pinned source regress",
+      "oracle": "Existing project suite and pinned provenance manifest",
+      "check_ids": [
+        "python",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS live c\\d+: .*",
+        "PASS cached live samples: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "record_id": "38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4",
+      "attempt_id": "745c7edd8c3d48189066b3922167f9e1",
+      "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/745c7edd8c3d48189066b3922167f9e1/receipt.json",
+      "artifact_sha256": "e2c3abc820bca1e4e1eebb9008bac35076a1dc66ae5f264d155934a7b4bf771c",
+      "attempts": [
+        {
+          "attempt_id": "745c7edd8c3d48189066b3922167f9e1",
+          "intent": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/745c7edd8c3d48189066b3922167f9e1/intent.json",
+          "intent_sha256": "27c103c9fa7d9ba87bc6d6a3c7481227627dbeceb69867f16898e85cd2785a17",
+          "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/745c7edd8c3d48189066b3922167f9e1/receipt.json",
+          "artifact_sha256": "e2c3abc820bca1e4e1eebb9008bac35076a1dc66ae5f264d155934a7b4bf771c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS live c\\d+: .*",
+        "PASS cached live samples: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "record_id": "38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4",
+      "attempt_id": "62ea4798dc3648caad6fde0d17c385ce",
+      "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/62ea4798dc3648caad6fde0d17c385ce/receipt.json",
+      "artifact_sha256": "cbddc7b8965f4e124bf4aa96087539a2c8513f3fdbc720770d81996ac61a1ebd",
+      "attempts": [
+        {
+          "attempt_id": "62ea4798dc3648caad6fde0d17c385ce",
+          "intent": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/62ea4798dc3648caad6fde0d17c385ce/intent.json",
+          "intent_sha256": "095befeac22a28551dffc464837166391af74670f580f3d478122adf628a24d6",
+          "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/62ea4798dc3648caad6fde0d17c385ce/receipt.json",
+          "artifact_sha256": "cbddc7b8965f4e124bf4aa96087539a2c8513f3fdbc720770d81996ac61a1ebd",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "live-artifacts",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS live c\\d+: .*",
+        "PASS cached live samples: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "docs/voice-trial/verify_live.py"
+      ],
+      "record_id": "38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4",
+      "attempt_id": "bb2b5194411746498c0054e6ecfeb067",
+      "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/bb2b5194411746498c0054e6ecfeb067/receipt.json",
+      "artifact_sha256": "4412260c56e4f045632208651a916af6f321774488435e36fa13cf94fdfc0b41",
+      "attempts": [
+        {
+          "attempt_id": "bb2b5194411746498c0054e6ecfeb067",
+          "intent": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/bb2b5194411746498c0054e6ecfeb067/intent.json",
+          "intent_sha256": "a527060063a6d10c8689404ef577d501f6c02baf51ca15c803a97ad863cc1ad6",
+          "artifact": "check-evidence/38a32e916062f9db9508a340abdbe142bb531455b74af4a1620c21014abee5d4/bb2b5194411746498c0054e6ecfeb067/receipt.json",
+          "artifact_sha256": "4412260c56e4f045632208651a916af6f321774488435e36fa13cf94fdfc0b41",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Actual voice quality, pronunciation and natural pauses have not been listened to.",
+    "No independent review or human acceptance.",
+    "No server-side billing/idempotency guarantees; no cross-directory deduplication.",
+    "Provider future errors/formats are not all exercised by the three live successes."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "status": "samples-produced",
+  "provider": "lucylab",
+  "source_sha256": "aae8595037612e7a34b61ce2c3135957a39fb096e35179e522284dd3231ed7d9",
+  "voice_id": "vobfq29MDccJJPpsVLHZxV",
+  "speed": 1,
+  "model": "lucyV1",
+  "media_directory": "films/nguoi-viet-phan-tiep-theo/media/lucylab-trial-20261202",
+  "script_sha256": "77d5da9569bdd8bec81366c0923dddef2b9ca6d02b5d4291ef579cadff8cb4bf",
+  "earlier_attempt": "One HTTP 403 before explicit User-Agent; no audio. See verification.md.",
+  "listening_review": "NOT_VERIFIED",
+  "cues": [
+    {
+      "id": "c0001",
+      "start": 0,
+      "end": 38,
+      "text": "An đem tới một lỗi mà bạn từng sửa hộ.",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-02T07:24:25.091434+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "audio": {
+        "samples": 112553,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9f4aaed15c022b7663516b651032fa9c028ee32bbdb6414320b30b6df41818b5"
+      },
+      "file": "c0001.wav",
+      "duration_seconds": 2.3448541666666665,
+      "credits_used": 0,
+      "credits_remaining": 84
+    },
+    {
+      "id": "c0002",
+      "start": 39,
+      "end": 97,
+      "text": "Cậu đã thử hỏi AI vài lượt; mỗi lượt lại đổi thêm một chỗ.",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-02T07:24:26.422009+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "audio": {
+        "samples": 180769,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6420012a8a5cca50616dc352a942089d0d174940a9c6f4ad3c9d4c8104e8e041"
+      },
+      "file": "c0002.wav",
+      "duration_seconds": 3.766020833333333,
+      "credits_used": 0,
+      "credits_remaining": 84
+    },
+    {
+      "id": "c0003",
+      "start": 98,
+      "end": 171,
+      "text": "Bây giờ bài kiểm tra chạy được, nhưng cậu không biết vì sao kết quả đúng.",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-02T07:24:27.623197+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "audio": {
+        "samples": 200011,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4dde768eaca590c87a1d1f8dd6c76f867000b604230692df60caf6354eb3aa94"
+      },
+      "file": "c0003.wav",
+      "duration_seconds": 4.166895833333333,
+      "credits_used": 0,
+      "credits_remaining": 84
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Thử voice LucyLab theo từng câu
+
+CLI nhỏ: [scripts/lucylab_voice.py](../../scripts/lucylab_voice.py). Dùng Python 3.9+, stdlib và helper WAV/cache identity hiện có; không thêm dependency hoặc sửa runtime render. Hỗ trợ macOS/Linux (terminal và file lock POSIX).
+
+## Cách chạy
+
+Từ project root, xem trước các câu sẽ gửi, **không gọi API**:
+
+```sh
+python3 scripts/lucylab_voice.py \
+  --input films/nguoi-viet-phan-tiep-theo/pilot/source-excerpt.txt \
+  --limit 3
+```
+
+Thực sự lấy voice, có thể tiêu credits tùy provider:
+
+```sh
+python3 scripts/lucylab_voice.py \
+  --input films/nguoi-viet-phan-tiep-theo/pilot/source-excerpt.txt \
+  --limit 3 --run \
+  --output films/nguoi-viet-phan-tiep-theo/media/lucylab-trial-20261202
+```
+
+Nhập token ở prompt ẩn, chỉ nhập giá trị, không thêm `Bearer`. Có thể cấp `LUCYLAB_TOKEN` qua môi trường runtime đang quản lý; không đưa token vào câu lệnh, source, file `.env` của repo hoặc log. Công cụ không lưu token; không chuyển Authorization sang CDN hoặc theo HTTP redirect. Prompt xử lý JWT dài hơn giới hạn dòng terminal macOS và có kiểm thử không echo/truncate.
+
+Mặc định: tối đa **3 câu**, voice ID `vobfq29MDccJJPpsVLHZxV`, `model=lucyV1`, `blockVersion=0`, `speed=1`, endpoint `https://api.lucylab.io/json-rpc` theo ảnh người dùng. Không suy ra tên giọng từ ID. Đổi `--voice-id`, `--speed`, `--limit` khi cần; mỗi cấu hình mới dùng thư mục trial riêng. `--text 'Một câu. Câu tiếp theo.'` dành cho mẫu ngắn.
+
+## Output và resume
+
+- `c0001.wav`, `c0002.wav`…: mỗi câu một WAV nguyên bản từ provider. Không cắt silence, đổi tốc độ hoặc trộn nhạc.
+- `trial.json`: hash source/settings, text và offset từng câu, request state, lịch sử attempt, URL audio đã trả về, credit fields nếu provider có, SHA-256/PCM samples/sample rate/channels/duration đo từ WAV. File này nằm trong media bị Git ignore; URL có thể là quyền truy cập audio nên không commit nguyên manifest trial.
+- Chạy lại **cùng input/settings/output**: kiểm WAV/hash của câu hoàn thành; chỉ gọi TTS cho câu chưa gửi hoặc request đã bị từ chối 401/403. Nếu đã có URL nhưng download thất bại, chỉ tải lại audio.
+- Timeout, HTTP khác, response sai mẫu hoặc tiến trình bị ngắt sau khi bắt đầu POST: giữ `UNKNOWN`/`REQUESTING` và dừng. Không có tự retry/force; kiểm tra kết quả trên provider trước khi quyết định tạo lại. Công cụ không có API tra cứu job/idempotency do mẫu không cung cấp.
+- Hai tiến trình dùng cùng thư mục: chỉ một tiến trình được ghi. Không có chống trùng TTS giữa hai thư mục khác nhau. Không sửa manifest hay audio bằng tay khi trial đang chạy.
+- PCM 16-bit WAV là format hiện được kiểm; format khác được giữ ở `*.download.wav` và báo lỗi để xử lý riêng, không tự gọi lại dịch vụ. File bị hỏng/đã đổi không được xem là cache hợp lệ. Response JSON tối đa 1 MiB, audio tối đa 32 MiB/câu, timeout mạng 45 giây; không giới hạn độ dài câu theo số ký tự.
+
+Splitter giữ nguyên chữ, dấu và thứ tự, lưu offset ký tự Unicode (không phải byte). Cắt ở dấu kết câu và đoạn trống; giữ số thập phân, vài viết tắt phổ biến, không cắt ở mọi dấu phẩy. Đây là heuristic: xem dry-run cho viết tắt lạ, URL, dấu chấm lửng hoặc lời thoại; công cụ không phân biệt tiêu đề/chỉ dẫn hình với narration. Dùng file lời đọc riêng, chưa lấy cả hồ sơ Markdown để đọc. Khoảng nghỉ tự nhiên giữa câu cần nghe sample rồi mới quyết định ghép; duration ở đây chưa là timeline phim khóa frame.
+
+Media lưu cục bộ trong thư mục phim đã chỉ định, ngoài Git. Git ignore không kiểm soát cloud sync. Công cụ không thay voice/timeline các pilot và không tự chuyển trạng thái nghiệm thu.
+
+## Kiểm chứng của lần triển khai
+
+Xem [verification](verification.md), [scenario matrix](plan.md), [evidence](evidence.json). Tests dùng giọng WAV tổng hợp fixture chỉ để kiểm code; mẫu thật được ghi riêng. Review là coordinator self-review, chưa đánh giá nghe/phát âm hoặc chấp nhận chất giọng thay người dùng.
