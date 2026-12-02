@@ -12,6 +12,8 @@ Chọn khoảng nghỉ ở dấu phẩy, hết câu, đổi ý và đổi chươ
 
 ## Tạo và tái sử dụng voice
 
+Với kênh Narrative, dùng [skill narrative-voice](../../narrative-voice/SKILL.md) và [giọng đã chọn](../../../../profiles/channels/narrative/voice-selection.md). Token hết hạn do người dùng cung cấp lại; lựa chọn này không áp cho Kids.
+
 Trước call TTS: xác định provider được phép, giọng, ngôn ngữ, format, chi phí nếu có và cache hiện hữu. Request dựng phim không mặc nhiên cho phép mọi dịch vụ bên ngoài. Cache theo hash văn bản đã chuẩn hóa để đọc + voice/model/settings/version; lưu raw voice, cue metadata và stem đã xử lý tách nhau. Sửa vài câu thì làm lại các cue liên quan, tránh tạo lại tất cả. Không đưa khóa API vào source/log.
 
 Nếu chưa có voice hợp lệ hoặc chưa được phép dùng provider, vẫn tiến hành asset/storyboard độc lập; đánh dấu narration/preview có tiếng bị chặn, không thay sample giả rồi gọi là đã chốt nhịp. Không clone giọng một người khi chưa có quyền thích hợp.

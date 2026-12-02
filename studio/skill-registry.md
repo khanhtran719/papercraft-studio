@@ -9,4 +9,6 @@ Entrypoint: [script-to-papercraft-film](../.agents/skills/script-to-papercraft-f
 - [film-quality-review](../.agents/skills/film-quality-review/SKILL.md): Review sáng tạo/kỹ thuật theo evidence và stage, phát hiện blocking findings và gate claims sai; dùng review hoặc recheck, không đồng nhất self-review với độc lập hay human acceptance.
 - [narrative-lab-intake](../.agents/skills/narrative-lab-intake/SKILL.md): Tiếp nhận kịch bản và context từ Narrative Lab với provenance, approval, ledger và coverage; dùng chuyển giao sang phim, không sửa canonical hay coi trạng thái upstream là nghiệm thu phim.
 
+- [narrative-voice](../.agents/skills/narrative-voice/SKILL.md): Voice tiếng Việt theo câu bằng LucyLab cho Narrative; giọng đã chọn, token renewal, cache/resume và measured narration.
+
 P1 art/performance/editing ở [creative practice](workflows/creative-practice.md); audio/capture/technical QA giữ references entrypoint. Không nhân bản vendor knowledge.

@@ -1,5 +1,7 @@
 # Thử voice LucyLab theo từng câu
 
+Đã đóng gói thành [skill narrative-voice](../../.agents/skills/narrative-voice/SKILL.md). Người dùng đã chốt giọng này cho Narrative: [quyết định và phạm vi](../../profiles/channels/narrative/voice-selection.md).
+
 CLI nhỏ: [scripts/lucylab_voice.py](../../scripts/lucylab_voice.py). Dùng Python 3.9+, stdlib và helper WAV/cache identity hiện có; không thêm dependency hoặc sửa runtime render. Hỗ trợ macOS/Linux (terminal và file lock POSIX).
 
 ## Cách chạy

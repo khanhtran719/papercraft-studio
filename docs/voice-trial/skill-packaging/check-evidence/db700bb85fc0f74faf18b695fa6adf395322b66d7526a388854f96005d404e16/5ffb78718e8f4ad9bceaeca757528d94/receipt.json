@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "record_id": "db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16",
+  "check_id": "packaging",
+  "attempt_id": "5ffb78718e8f4ad9bceaeca757528d94",
+  "command": [
+    "/opt/homebrew/bin/python3.13",
+    "-B",
+    "docs/voice-trial/skill-packaging/check.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T07:38:16.749165+00:00",
+  "finished": "2026-12-02T07:38:17.032326+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/profile.json": "371d27277cdd87070be3eb384a0dcaf51c8eba64de33e5e642d5684e55d45c87",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/voice-selection.md": "af41dc75a9a2fec22ab8ce3842ddf4606f7c1cddf6094316f194d11ce66e462f",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/profile.json": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/studio.json": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_voice_profile.py": "b5361ce5112b354bafe0a562cca867c1df92bc2eb7f74cda6e956b1277902e53",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py": "6c583305161845a22294989127edb930f50f818d8e4229eb755a34e659b07bc4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/SKILL.md": "fff0390d86d31185cb0ca21d1ad0e227d67a6a7fe1ad2db6c7048bcd3d187895",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/agents/openai.yaml": "112cab6db566af034de7bc88175d3b0482e8f46c681b99bb40dbbd2e796ecbfc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.codex/agents/papercraft_sound.toml": "b2ad19fec077a76a80617a5ed66469f98191ab30dfc5cc11c0e0db652221816f",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/skill-registry.md": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/agent-skill-matrix.md": "c40c231fe5de625cd37d9d678eba1fa577eed6eaf3558ee0ceb9f7f5f6c1f7b4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/SKILL.md": "ee751b78640a3927c1691c8e91b214c2b53a1d1dc2667932fcea0bdb329564a8",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/references/narration-and-audio.md": "7fbd60a4ec3b8d1ec29e75ac9c2aa534f33e14992cad785eb4abe262a14da776",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/skill-packaging/check.py": "bd73b92c3d8f68be214456c46235c67fe15c90783646a6a85655d94d69b65527"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS skill YAML, metadata, project TOML and routing links (static only)\nPASS preserved Kids, studio defaults, LucyLab CLI and frozen pilot profiles",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

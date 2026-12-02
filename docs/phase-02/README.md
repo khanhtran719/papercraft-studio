@@ -15,3 +15,5 @@ Các báo cáo runtime-r3, runtime-evidence.json và evidence-manifest.json trư
 Runtime-r4 đã render lại hai pilot bằng code sau F13/F14 và xác minh đủ 2.479 decoded frames; r3 vẫn là snapshot lịch sử.
 
 Phần còn lại: review độc lập, nghe/xem video tốc độ thực và Kids production khi được đưa lại vào scope. Hai channel profiles vẫn CANDIDATE.
+
+Ngày 02/12/2026: người dùng đã chốt [giọng Narrative LucyLab](../../profiles/channels/narrative/voice-selection.md); có [skill vận hành](../../.agents/skills/narrative-voice/SKILL.md). Profile authoring Narrative lên 1.1.0; r4 vẫn thuộc frozen profile cũ. Bước tiếp theo là một revision pilot FLAGSHIP-014 dùng giọng mới: reuse ba mẫu hợp lệ, tạo phần lời còn lại, biên tập khoảng thở, khóa measured timeline, chỉnh diễn xuất/camera theo action clock rồi mix/render/review. Việc chọn giọng không tự đóng G2/G4 hoặc Phase 02.

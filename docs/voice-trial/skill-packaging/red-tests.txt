@@ -1,0 +1,24 @@
+test_new_voice_requires_new_audio_evidence_not_refreezing_history (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... FAIL
+test_real_cli_inherits_voice_only_for_narrative (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... FAIL
+test_voice_swap_requires_explicit_film_override (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... ok
+
+======================================================================
+FAIL: test_new_voice_requires_new_audio_evidence_not_refreezing_history (test_narrative_voice_profile.NarrativeVoiceProfileTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_voice_profile.py", line 44, in test_new_voice_requires_new_audio_evidence_not_refreezing_history
+    self.assertEqual(new['values']['narration']['voice_id'], VOICE)
+AssertionError: None != 'vobfq29MDccJJPpsVLHZxV'
+
+======================================================================
+FAIL: test_real_cli_inherits_voice_only_for_narrative (test_narrative_voice_profile.NarrativeVoiceProfileTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_voice_profile.py", line 35, in test_real_cli_inherits_voice_only_for_narrative
+    self.assertEqual(resolved['values']['narration']['voice_id'], expected)
+AssertionError: None != 'vobfq29MDccJJPpsVLHZxV'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.046s
+
+FAILED (failures=2)

@@ -2,12 +2,12 @@
   "schema_version": 1,
   "kind": "channel",
   "id": "narrative",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "channel_id": "narrative",
   "status": "CANDIDATE",
   "provenance": {
-    "source": "docs/phase-02/brief.md",
-    "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59"
+    "source": "profiles/channels/narrative/voice-selection.md",
+    "sha256": "af41dc75a9a2fec22ab8ce3842ddf4606f7c1cddf6094316f194d11ce66e462f"
   },
   "values": {
     "identity": {
@@ -59,10 +59,10 @@
     },
     "narration": {
       "mode": "narration-led",
-      "voice_id": null
+      "voice_id": "vobfq29MDccJJPpsVLHZxV"
     },
     "sound": {
-      "identity": "Natural Vietnamese speech, restrained score and location ambience; voice selected per film."
+      "identity": "Natural Vietnamese LucyLab narration using the user-selected Narrative voice; restrained score and location ambience."
     },
     "typography": {
       "family": "sans-serif"

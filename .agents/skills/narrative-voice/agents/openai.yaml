@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Narrative — LucyLab"
+  short_description: "Dựng voice Narrative từng câu bằng giọng đã chốt"
+  default_prompt: "Dùng $narrative-voice tạo lời đọc từng câu bằng giọng Narrative đã chốt, tái dùng audio hợp lệ và báo khi cần token mới."

@@ -22,6 +22,7 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 | --- | --- |
 | Plan, bàn giao phase, tiếp tục phim dở | [Flow](../../../FLOW.md) |
 | Registry, state, camera, cue map | [Assets và timeline](references/assets-and-timeline.md) |
+| Voice Narrative, LucyLab, token renewal | [narrative-voice](../narrative-voice/SKILL.md) |
 | Nhịp kể, ngắt câu, stems, mix | [Narration và âm thanh](references/narration-and-audio.md) |
 | Capture, retry, ghép MP4, nghiệm thu | [Capture và QA](references/capture-and-qa.md) |
 | Học từ phim đã làm | [Ví dụ xưởng may](../../../examples/cho-trong-tren-chuyen/README.md) |

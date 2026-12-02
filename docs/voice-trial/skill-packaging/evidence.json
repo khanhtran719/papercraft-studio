@@ -1,0 +1,221 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Channel voice configuration changes new resolutions; preserve channel isolation, provenance and historical delivery evidence.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/voice-selection.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/studio.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_voice_profile.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/SKILL.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/agents/openai.yaml",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.codex/agents/papercraft_sound.toml",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/skill-registry.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/agent-skill-matrix.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/SKILL.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/references/narration-and-audio.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/skill-packaging/check.py"
+  ],
+  "invariants": {
+    "I1": "User-selected voice is a Narrative channel default only",
+    "I2": "New voice requires new audio evidence, not historical approval",
+    "I3": "Voice swap requires explicit override; profiles retain provenance",
+    "I4": "Skill metadata and routing valid; old snapshots and other channels unchanged"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "invariants": [
+        "I1"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Voice missing from Narrative or leaked to Kids",
+      "technique": "integration",
+      "oracle": "User supplied voice ID vs Kids null through real profile CLI",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S2",
+      "invariants": [
+        "I2"
+      ],
+      "category": "boundary",
+      "failure_mode": "Historical voice evidence incorrectly reusable",
+      "technique": "contract",
+      "oracle": "Impact on narration must be STALE compared to actual frozen office profile",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S3",
+      "invariants": [
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Silent alternate voice or stale provenance accepted",
+      "technique": "contract",
+      "oracle": "Unannounced film override rejected, explicit override accepted; actual provenance hash verified by load()",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "S4",
+      "invariants": [
+        "I4"
+      ],
+      "category": "boundary",
+      "failure_mode": "Broken routing, malformed config or changed historical snapshot",
+      "technique": "contract",
+      "oracle": "Ruby YAML/Python TOML parse, local link targets and pre-edit hash equality",
+      "check_ids": [
+        "packaging",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS skill YAML,.*",
+        "PASS preserved Kids,.*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "record_id": "db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16",
+      "attempt_id": "012040ce374442f58f219c48b16fb4d0",
+      "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/012040ce374442f58f219c48b16fb4d0/receipt.json",
+      "artifact_sha256": "c6b6a669cbc21dfe7052ec33159b91b612115bcf2fea3219e1703a44bfcc3474",
+      "attempts": [
+        {
+          "attempt_id": "012040ce374442f58f219c48b16fb4d0",
+          "intent": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/012040ce374442f58f219c48b16fb4d0/intent.json",
+          "intent_sha256": "49bcbe87d168e669960f89d212fe83c6487d5ab62e76dec2d1f0758ae476d343",
+          "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/012040ce374442f58f219c48b16fb4d0/receipt.json",
+          "artifact_sha256": "c6b6a669cbc21dfe7052ec33159b91b612115bcf2fea3219e1703a44bfcc3474",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS skill YAML,.*",
+        "PASS preserved Kids,.*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "record_id": "db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16",
+      "attempt_id": "9b3a9bc2b3d444a094fea78a70552672",
+      "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/9b3a9bc2b3d444a094fea78a70552672/receipt.json",
+      "artifact_sha256": "46bdd7c9881c87d82bcc51c4fe13f9cb4292764e3fe2d9bd2e963a8b5f0d8fc6",
+      "attempts": [
+        {
+          "attempt_id": "9b3a9bc2b3d444a094fea78a70552672",
+          "intent": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/9b3a9bc2b3d444a094fea78a70552672/intent.json",
+          "intent_sha256": "47013cb9e6908396c7b4d89416e8cea06ff2c154ecd4669c6ab5d5e54d0879d4",
+          "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/9b3a9bc2b3d444a094fea78a70552672/receipt.json",
+          "artifact_sha256": "46bdd7c9881c87d82bcc51c4fe13f9cb4292764e3fe2d9bd2e963a8b5f0d8fc6",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "packaging",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS skill YAML,.*",
+        "PASS preserved Kids,.*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "/opt/homebrew/bin/python3.13",
+        "-B",
+        "docs/voice-trial/skill-packaging/check.py"
+      ],
+      "record_id": "db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16",
+      "attempt_id": "5ffb78718e8f4ad9bceaeca757528d94",
+      "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/5ffb78718e8f4ad9bceaeca757528d94/receipt.json",
+      "artifact_sha256": "7c032be3ea4dc8ef33db4da4b39addeea550144f74fa17a6b78a8ec1be286814",
+      "attempts": [
+        {
+          "attempt_id": "5ffb78718e8f4ad9bceaeca757528d94",
+          "intent": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/5ffb78718e8f4ad9bceaeca757528d94/intent.json",
+          "intent_sha256": "043b9079128d05662a4b85987392421cc61d469c7380a809cffc375a88f03e24",
+          "artifact": "check-evidence/db700bb85fc0f74faf18b695fa6adf395322b66d7526a388854f96005d404e16/5ffb78718e8f4ad9bceaeca757528d94/receipt.json",
+          "artifact_sha256": "7c032be3ea4dc8ef33db4da4b39addeea550144f74fa17a6b78a8ec1be286814",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Bundled quick_validate unavailable due missing PyYAML; alternative real YAML/schema/link/TOML checks used, no dependency installed.",
+    "No actual agent dispatch or independent forward test; coordinator self-review.",
+    "No new TTS/render/audio review this turn. User accepted voice choice only; film gates and overall Phase 02 unchanged."
+  ]
+}
