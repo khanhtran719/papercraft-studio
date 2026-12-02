@@ -1,0 +1,54 @@
+{
+  "task": "n014-current-delivery-review",
+  "revision": "r1",
+  "actor": "Codex CLI generic independent reviewer",
+  "context_id": "01a234c4-b233-7ef2-a3bc-3649bb431550",
+  "native_custom_role_invoked": false,
+  "role_remit": "papercraft_reviewer",
+  "model_identity": null,
+  "model_limitation": "Not exposed by runtime receipt; no override",
+  "exit_code": 0,
+  "outcome": "turn.completed",
+  "verdict": "HOLD G2: missing continuous AV evidence; two MINOR visual findings",
+  "delivery_sha256": "2c19bc2a9a4f7853cd7011ec2b5f24a5b51d8e605d0d5088ec1a5bc96a683459",
+  "input_snapshot": {
+    "path": "docs/flagship-014-pilot/reviewer-inputs-r1.json",
+    "sha256": "96aa3c8b91984734ab09570833802962ed5821d453af70dede84848ee4295118",
+    "bytes": 13131
+  },
+  "input_prompt": {
+    "path": "docs/flagship-014-pilot/review-task.txt",
+    "sha256": "837c9251bee0f2c4270ef2b11c75bb960d72815210909773ad7a49ebb646ec15",
+    "bytes": 3278
+  },
+  "output": {
+    "path": "docs/flagship-014-pilot/independent-review-r1.md",
+    "sha256": "93650824f18cce40a9485bddcc405ca09bd0cff10ffc5d8c51a1cf615ac98ab9",
+    "bytes": 5269
+  },
+  "raw_events": {
+    "path": "docs/flagship-014-pilot/reviewer-events-retry.jsonl",
+    "sha256": "18b6855265e37b7e179e55fa901bd4e9ce0f2cdc848ec25714bc63300b10f5d9",
+    "bytes": 302417
+  },
+  "stderr_and_time": {
+    "path": "docs/flagship-014-pilot/reviewer-stderr-retry.txt",
+    "sha256": "82b0575dcca2cb89d2a5929a4056ad2214f0ba95bc1df1c26009cc440e4e764c",
+    "bytes": 4135
+  },
+  "usage_reported_by_runtime": {
+    "input_tokens": 1396320,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25894,
+    "reasoning_output_tokens": 0
+  },
+  "measured_wall_seconds": 340.72,
+  "measured_user_cpu_seconds": 37.55,
+  "measured_system_cpu_seconds": 6.27,
+  "maxrss_bytes": 365412352,
+  "independence_evidence": "Fresh ephemeral context; distinct thread.started ID; raw final preserved",
+  "first_failed_attempt": "review-attempt-1.json",
+  "scope": "code/receipts/encoded stills, no continuous AV",
+  "observed_at": "2026-12-02T03:29:02.734857+00:00"
+}

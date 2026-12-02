@@ -1,0 +1,42 @@
+2026-12-02T03:39:15.586979Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/.tmp/marketplaces/stitch-skills/plugins/stitch-utilities/.codex-plugin/plugin.json
+2026-12-02T03:39:16.073173Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/plugins/cache/stitch-skills/stitch-utilities/1.0.0/.codex-plugin/plugin.json
+2026-12-02T03:39:16.074109Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:39:16.074157Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:39:16.112765Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.133800Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.150033Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.159108Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.166869Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.174636Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.185466Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:39:16.205122Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:39:16.216626Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:39:16.231776Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:39:16.484289Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-02T03:39:16.485039Z  WARN codex_core::client: falling back to HTTP
+2026-12-02T03:39:49.300015Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:39:49.300047Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:40:08.500946Z  WARN codex_sandboxing::violation: recorded sandbox violation: resource=filesystem backend=seatbelt reason=operation_not_permitted path=unknown
+2026-12-02T03:41:13.750902Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 194ms)... turn_id=01a234d5-cbad-7da0-a231-761e3a05f96f retries=1 max_retries=5 sampling_error=unexpected status 403 Forbidden: Your service license has expired. Renew it through the issuer, then check the license again., url: http://127.0.0.1:18457/v1/responses
+2026-12-02T03:41:13.956964Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (2/5 in 29.999913584s)... turn_id=01a234d5-cbad-7da0-a231-761e3a05f96f retries=2 max_retries=5 sampling_error=unexpected status 403 Forbidden: {"error":{"code":"license_expired","license_expires_at":1796182873122,"recovery":"renew_license"}}, url: http://127.0.0.1:18457/v1/responses
+2026-12-02T03:43:47.577059Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (3/5 in 29.999825625s)... turn_id=01a234d5-cbad-7da0-a231-761e3a05f96f retries=3 max_retries=5 sampling_error=unexpected status 403 Forbidden: {"error":{"code":"license_expired","license_expires_at":1796182873122,"recovery":"renew_license"}}, url: http://127.0.0.1:18457/v1/responses
+2026-12-02T03:44:18.062146Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (4/5 in 1.505s)... turn_id=01a234d5-cbad-7da0-a231-761e3a05f96f retries=4 max_retries=5 sampling_error=unexpected status 403 Forbidden: Your service license has expired. Renew it through the issuer, then check the license again., url: http://127.0.0.1:18457/v1/responses
+2026-12-02T03:44:19.586782Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (5/5 in 29.999845792s)... turn_id=01a234d5-cbad-7da0-a231-761e3a05f96f retries=5 max_retries=5 sampling_error=unexpected status 403 Forbidden: {"error":{"code":"license_expired","license_expires_at":1796182873122,"recovery":"renew_license"}}, url: http://127.0.0.1:18457/v1/responses
+      335.63 real         3.77 user         2.99 sys
+           420790272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              306274  page reclaims
+               11653  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                1064  messages sent
+               22113  messages received
+                 459  signals received
+                7137  voluntary context switches
+               53330  involuntary context switches
+         14124580129  instructions retired
+          6590180959  cycles elapsed
+           361055456  peak memory footprint

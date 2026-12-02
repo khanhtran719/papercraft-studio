@@ -1,0 +1,36 @@
+2026-12-02T03:11:53.745514Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/.tmp/marketplaces/stitch-skills/plugins/stitch-utilities/.codex-plugin/plugin.json
+2026-12-02T03:11:54.652239Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/plugins/cache/stitch-skills/stitch-utilities/1.0.0/.codex-plugin/plugin.json
+2026-12-02T03:11:54.653077Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:11:54.653113Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:11:54.732943Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.743137Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.752040Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.762334Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.771543Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.779146Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-02T03:11:54.804386Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:11:54.818920Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:11:54.833945Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-02T03:11:55.083610Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-02T03:11:55.084565Z  WARN codex_core::client: falling back to HTTP
+2026-12-02T03:12:44.364913Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:12:44.364969Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-02T03:16:42.372183Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf("/Users/trankhanh/.codex/shell_snapshots/01a234bc-b8d6-7993-911b-2ca7f6cfb73f.1796181114670062000.sh"): Os { code: 2, kind: NotFound, message: "No such file or directory" }
+      290.19 real         5.01 user         3.70 sys
+           495910912  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              434529  page reclaims
+               14436  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                1798  messages sent
+               25158  messages received
+                 535  signals received
+                7369  voluntary context switches
+               65270  involuntary context switches
+         17922055875  instructions retired
+          8190779970  cycles elapsed
+           432932232  peak memory footprint

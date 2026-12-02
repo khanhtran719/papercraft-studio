@@ -1,0 +1,57 @@
+{
+  "scope": "FLAGSHIP-014/n014-mentor",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "production_source_commit": "9191f41b553ef9d04b4a6370c4def493c8f7be01",
+  "delivery_artifacts_commit": "9191f41b553ef9d04b4a6370c4def493c8f7be01",
+  "media": {
+    "media": "films/nguoi-viet-phan-tiep-theo/pilot/media/pilot.mp4",
+    "sha256": "cb95b23a6e8f77934cffa15350c33b05214f5602b519fd64f6cfeee59ef1c9dc",
+    "bytes": 38766777,
+    "frames": 1057,
+    "fps": 30,
+    "duration_seconds": 35.233333333333334,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "files": {
+    "films/nguoi-viet-phan-tiep-theo/pilot/input-manifest.json": "fd1b430aae1af0eb060dcc5c472381556b2d04903d1b7fb7fb2df779e93a8a8e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/post-input-manifest.json": "e7d76d86018722c76857d3dc3f66dba8191d2e38b9d8a520fb437798c15664ee",
+    "films/nguoi-viet-phan-tiep-theo/pilot/technical-qa.json": "6be0d6de512c3742e8f5de35d8b381d7e738c0355029899fc055064d972aa28e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/delivery-check.json": "72e7cd9f6cf30a3e317cf60a4413df0728271e464f6283ca9d564c79853a1457",
+    "films/nguoi-viet-phan-tiep-theo/pilot/contact-sheet.jpg": "d605d69cf730ec9b3e5256a247ee4ed8e3093c953b79ba7fbc04091d9f6160e7",
+    "films/nguoi-viet-phan-tiep-theo/pilot/interaction-poses.jpg": "a3c2b1e23dbe86c00202565cc2a2c217ddcecc5ef45cb83372e53a4470344021",
+    "films/nguoi-viet-phan-tiep-theo/pilot/cut-boundaries.jpg": "05f60dc494e4b5f675ba1c1bef8b31895fa2a21588b2b3e5004a0e4886c2f899",
+    "films/nguoi-viet-phan-tiep-theo/pilot/subtitle.srt": "689d9e61e6d57e24d534a11143221639d4b8a5ec2d41225da8bbe2835ecaf5de"
+  },
+  "human_acceptance": null,
+  "full_av_perception": "NOT_VERIFIED",
+  "phase02_started": false,
+  "revision": "r2",
+  "independent_review": {
+    "status": "COMPLETED_WITH_LIMITATIONS",
+    "context_id": "01a234e5-3dfd-7b91-a9d7-3c7f0d67045e",
+    "report": {
+      "path": "docs/flagship-014-pilot/independent-review.md",
+      "sha256": "2fb7333a75081fdd5115575b2eb942ce1fa18e618f584c2d13c9b2b78541adc0",
+      "bytes": 2524
+    },
+    "receipt": {
+      "path": "docs/flagship-014-pilot/execution-receipt.json",
+      "sha256": "e1cfb4a731f1d795f9ef4bc169bef3ad6e6fcaf3a7bfbda2d6fff193f09430fb"
+    }
+  },
+  "pilot_production": "COMPLETE",
+  "technical_checks": "PASS",
+  "gates": {
+    "G2": "HOLD",
+    "G4": "PENDING"
+  },
+  "findings": {
+    "N014-R01": "RESOLVED_SAMPLE_SCOPE",
+    "N014-R02": "PARTIALLY_RESOLVED",
+    "N014-NV01": "OPEN_NOT_VERIFIED"
+  },
+  "closeout_recorded_at": "2026-12-02T03:59:50.660528+00:00"
+}

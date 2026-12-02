@@ -1,7 +1,32 @@
 {
   "started_at": "2026-12-02T02:57:20.722176+00:00",
   "mode": "pilot-only",
-  "phase": "intake",
+  "phase": "pilot-delivery-ready",
   "full_av_perception": "NOT_VERIFIED",
-  "human_acceptance": null
+  "human_acceptance": null,
+  "revision_rounds": 2,
+  "scope": "FLAGSHIP-014/n014-mentor",
+  "phase02_started": false,
+  "independent_r1": {
+    "context": "01a234c4-b233-7ef2-a3bc-3649bb431550",
+    "verdict": "HOLD G2; minor visual revisions and missing continuous AV evidence",
+    "raw_report": "independent-review-r1.md"
+  },
+  "closeout_recorded_at": "2026-12-02T03:59:50.660528+00:00",
+  "pilot_production": "COMPLETE",
+  "technical_checks": "PASS",
+  "g2": "HOLD",
+  "g4": "PENDING",
+  "independent_r2": {
+    "context": "01a234e5-3dfd-7b91-a9d7-3c7f0d67045e",
+    "outcome": "turn.completed",
+    "raw_report": "independent-review.md",
+    "receipt": "execution-receipt.json",
+    "findings": {
+      "N014-R01": "RESOLVED_SAMPLE_SCOPE",
+      "N014-R02": "PARTIALLY_RESOLVED",
+      "N014-NV01": "OPEN_NOT_VERIFIED"
+    }
+  },
+  "next_owner": "User: watch/listen to R2 at 1x and evaluate the representative pilot before deciding workflow acceptance"
 }

@@ -1,0 +1,40 @@
+{
+  "task": "n014-r2-focused-recheck",
+  "revision": "r2",
+  "attempt": 1,
+  "context_id": "01a234d5-c636-7ec1-8d71-1163918ab75c",
+  "outcome": "turn.failed",
+  "exit_code": null,
+  "exit_code_limitation": "Original process session had ended before resumption; numeric exit status was not retained. Terminal turn.failed is directly present in raw events.",
+  "error_reported_by_runtime": {
+    "message": "unexpected status 403 Forbidden: {\"error\":{\"code\":\"license_expired\",\"license_expires_at\":1796182873122,\"recovery\":\"renew_license\"}}, url: http://127.0.0.1:18457/v1/responses"
+  },
+  "independent_verdict": null,
+  "delivery_sha256": "cb95b23a6e8f77934cffa15350c33b05214f5602b519fd64f6cfeee59ef1c9dc",
+  "input_prompt": {
+    "path": "docs/flagship-014-pilot/recheck-task.txt",
+    "sha256": "c49be391317ab9b003ca13e3467d80dd80096efa83482434c50f062fb46551e2",
+    "bytes": 2007
+  },
+  "input_snapshot": {
+    "path": "docs/flagship-014-pilot/reviewer-inputs-r2.json",
+    "sha256": "dc165881a3f76dec993c0d00953c98bbb07e418313ac6691fcf95e7f40e22ebe",
+    "bytes": 13309
+  },
+  "raw_events": {
+    "path": "docs/flagship-014-pilot/recheck-events.jsonl",
+    "sha256": "14df5a6e04d3b4bdb72e625c215729d499e2f3a59faf2c3a1b1a38c1212753ef",
+    "bytes": 128680
+  },
+  "stderr_and_time": {
+    "path": "docs/flagship-014-pilot/recheck-stderr.txt",
+    "sha256": "5ab11aef01cadd727c283adc9129fd87103c56616b8306b731054064c92457c0",
+    "bytes": 6217
+  },
+  "measured_wall_seconds": 335.63,
+  "measured_user_cpu_seconds": 3.77,
+  "measured_system_cpu_seconds": 2.99,
+  "maxrss_bytes": 420790272,
+  "reconciliation": "Prior process was confirmed ended before one user-authorized retry; no license/configuration changes and no duplicate recheck launched during closeout.",
+  "recorded_at": "2026-12-02T03:59:50.660528+00:00"
+}

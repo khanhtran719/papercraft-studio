@@ -1,0 +1,22 @@
+{
+  "task": "n014-current-delivery-review",
+  "attempt": 1,
+  "context_id": "01a234bc-b8d6-7993-911b-2ca7f6cfb73f",
+  "exit_code": 1,
+  "outcome": "turn.failed",
+  "reason": "Connection interrupted after accepted request a196151e-05d0-4315-a894-8abf3118bc4d",
+  "measured_wall_seconds": 290.19,
+  "measured_user_cpu_seconds": 5.01,
+  "measured_system_cpu_seconds": 3.7,
+  "maxrss_bytes": 495910912,
+  "independent_verdict": null,
+  "reconciliation": {
+    "retry_safe": true,
+    "evidence": "Session 43053 completed exit 1; terminal turn.failed event; reviewer read-only; all 98 frozen inputs rehashed unchanged; no delivery mutation"
+  },
+  "raw_files": {
+    "reviewer-events.jsonl": "3c582fc4ddd5ece8bcd405fd77dbb64322da193f1e0fed48ba8b8a374396e15c",
+    "reviewer-stderr.txt": "14955344383e154bd54c3a21b7a7b6c3da473a8be5604f32bd3fb4759a969067"
+  },
+  "observed_at": "2026-12-02T03:17:52.408148+00:00"
+}

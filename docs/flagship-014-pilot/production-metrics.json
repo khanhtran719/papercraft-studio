@@ -1,0 +1,96 @@
+{
+  "scope": "FLAGSHIP-014/n014-mentor",
+  "measured_at": "2026-12-02T03:39:16.061301+00:00",
+  "preproduction_seconds": null,
+  "asset_preparation_seconds": null,
+  "animation_authoring_seconds": null,
+  "unmeasured_reason": "No stage timer captured for human/agent authoring; no estimates represented as measured telemetry",
+  "voice_generation_seconds": 5.746091,
+  "external_voice_requests": 14,
+  "sound_synthesis_seconds": 1.292715375,
+  "preview_runs_seconds": [
+    14.801050916000001,
+    13.185007125
+  ],
+  "render": {
+    "elapsed_seconds": 54.758408209,
+    "self_cpu_seconds": 0.784924,
+    "children_cpu_seconds": 128.608301,
+    "maxrss_self_bytes": 186892288,
+    "maxrss_children_bytes": 996573184,
+    "platform": "macOS",
+    "note": "ru_maxrss is high-water mark, not aggregate concurrent process RAM",
+    "segments": 8
+  },
+  "segment_capture_encode_seconds_sum": 37.521388207,
+  "postproduction_mix_encode_extract_qa_seconds": 49.882996542,
+  "delivery_check_seconds": 5.391449832999999,
+  "rendered_contact_samples": 280,
+  "observed_numeric_contact_failures": 0,
+  "continuity_limit": "No full collision or real-time AV review; zero detected numeric failures is not zero possible visual defects",
+  "preview_revision_rounds": 2,
+  "production_render_attempts": 2,
+  "shots": 8,
+  "frames": 1057,
+  "narration_cues": 14,
+  "encoded_keyframes": 31,
+  "minimum_runtime_capture_files": 18,
+  "postproduction_input_files": 23,
+  "new_scene_instances": {
+    "characters": 2,
+    "environments": 1,
+    "owned_laptops": 1
+  },
+  "promoted_library_assets_reused": 0,
+  "reuse_families": [
+    "Papercraft/PaperKit material and sound primitives, pinned harness/capture",
+    "Retail r4/r5 layered front/rear rig and box/card mechanics",
+    "r5 voice cache identity and phrase pause functions",
+    "r5 frame-exact mix, encode and verification pattern"
+  ],
+  "reuse_count_limitation": "Technique families, not independent reusable production-asset promotions",
+  "new_or_adapted_film_local_code": {
+    "assets.js": 180,
+    "finish.py": 71,
+    "index.html": 2,
+    "motion.mjs": 49,
+    "motion.test.mjs": 23,
+    "preview.py": 26,
+    "receipt_checks.py": 19,
+    "receipt_checks.test.py": 16,
+    "render.py": 51,
+    "scene.js": 31,
+    "sound.mjs": 17,
+    "verify_delivery.py": 106,
+    "voice_reference.py": 102,
+    "voice_reference.test.py": 31
+  },
+  "orchestration_only_overhead_seconds": null,
+  "review_agent_metrics": [
+    "review-attempt-1.json",
+    "execution-receipt-r1.json",
+    "recheck-attempt-1.json",
+    "execution-receipt.json"
+  ],
+  "revision": "r2",
+  "preview_invocations_observed": 5,
+  "preview_intermediate_elapsed_seconds": null,
+  "preview_intermediate_limitation": "Two intermediate R2 framing previews succeeded but timing records were overwritten; not estimated",
+  "final_revision_preview_seconds": 13.732905208,
+  "prior_revision_metrics": "history-r1/production-metrics.json",
+  "review_r2_attempts": {
+    "failed": {
+      "measured_wall_seconds": 335.63,
+      "measured_user_cpu_seconds": 3.77,
+      "measured_system_cpu_seconds": 2.99,
+      "maxrss_bytes": 420790272
+    },
+    "completed": {
+      "measured_wall_seconds": 109.32,
+      "measured_user_cpu_seconds": 3.59,
+      "measured_system_cpu_seconds": 2.96,
+      "maxrss_bytes": 244924416
+    }
+  },
+  "review_metrics_recorded_at": "2026-12-02T03:59:50.660528+00:00"
+}

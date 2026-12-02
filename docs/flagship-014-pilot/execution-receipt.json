@@ -1,0 +1,63 @@
+{
+  "task": "n014-r2-focused-recheck",
+  "revision": "r2",
+  "attempt": 2,
+  "actor": "Codex CLI generic independent reviewer",
+  "context_id": "01a234e5-3dfd-7b91-a9d7-3c7f0d67045e",
+  "native_custom_role_invoked": false,
+  "role_remit": "papercraft_reviewer",
+  "model_identity": null,
+  "model_limitation": "Not exposed by runtime receipt; no override",
+  "exit_code": 0,
+  "exit_code_evidence": "Observed tools.write_stdin session 48187 completion: exit_code 0",
+  "outcome": "turn.completed",
+  "verdict": "R01 RESOLVED within encoded still samples; R02 PARTIALLY RESOLVED, playback remains open; N014-NV01 OPEN/NOT_VERIFIED; G2 HOLD; G4 PENDING",
+  "delivery_sha256": "cb95b23a6e8f77934cffa15350c33b05214f5602b519fd64f6cfeee59ef1c9dc",
+  "input_snapshot": {
+    "path": "docs/flagship-014-pilot/reviewer-inputs-r2.json",
+    "sha256": "dc165881a3f76dec993c0d00953c98bbb07e418313ac6691fcf95e7f40e22ebe",
+    "bytes": 13309
+  },
+  "input_prompt": {
+    "path": "docs/flagship-014-pilot/recheck-task.txt",
+    "sha256": "c49be391317ab9b003ca13e3467d80dd80096efa83482434c50f062fb46551e2",
+    "bytes": 2007
+  },
+  "output": {
+    "path": "docs/flagship-014-pilot/independent-review.md",
+    "sha256": "2fb7333a75081fdd5115575b2eb942ce1fa18e618f584c2d13c9b2b78541adc0",
+    "bytes": 2524
+  },
+  "raw_events": {
+    "path": "docs/flagship-014-pilot/recheck-events-retry.jsonl",
+    "sha256": "7daf242dfd67b16824642868f47671046f2a8c609b906323823f9c11021e5223",
+    "bytes": 138829
+  },
+  "stderr_and_time": {
+    "path": "docs/flagship-014-pilot/recheck-stderr-retry.txt",
+    "sha256": "ddd9b9db0f25bddcd6eaf7dc7ca8020cbf3fa16304e83a89cad2ce33b2085f2b",
+    "bytes": 3733
+  },
+  "usage_reported_by_runtime": {
+    "input_tokens": 389280,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8441,
+    "reasoning_output_tokens": 0
+  },
+  "measured_wall_seconds": 109.32,
+  "measured_user_cpu_seconds": 3.59,
+  "measured_system_cpu_seconds": 2.96,
+  "maxrss_bytes": 244924416,
+  "independence_evidence": "Fresh CLI context distinct from producer and R1 reviewer, identified by thread.started; read-only assignment; exact raw final preserved",
+  "scope": "Two R1 visual findings, code/technical summaries, encoded f230/500/512/524/580/620/929 and seven cut-boundary pairs; no continuous audiovisual perception",
+  "snapshot_recheck": {
+    "file_count": 99,
+    "mismatches": [],
+    "checked_at": "2026-12-02T03:59:50.660528+00:00"
+  },
+  "tool_limitations": "Two reviewer shell checks initially exited 1 (path/glob and snapshot-shape assumptions); corrected snapshot check passed. No full AV or fresh validator run claimed by reviewer.",
+  "first_failed_attempt": "recheck-attempt-1.json",
+  "human_acceptance": "PENDING",
+  "observed_at": "2026-12-02T03:59:50.660528+00:00"
+}
