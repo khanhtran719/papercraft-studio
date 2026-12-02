@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "film_id": "validation-transport",
-  "revision": 1,
+  "revision": 2,
   "mode": "pre-production",
   "stage": "A",
   "source_id": "source",
@@ -931,6 +931,27 @@
           "sha256": "408e81309d84d7b129bb3e67b4dce247380a9d602387416cda32eba31cdb9c1c"
         }
       ]
+    },
+    {
+      "id": "source-classification",
+      "path": "source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "a05529934c797029d42a5ff843466352ae77ded3481bdf7eb365b5958a43c748",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        },
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "c41f76d7e3cc68fd235bc11a8c3632cc7cda2f0c43514f6673e9fdee6b15fbca"
+        }
+      ]
     }
   ],
   "tasks": [],
@@ -1000,6 +1021,13 @@
       "stage": "A",
       "source_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
       "next_action": "Handover Phase01; independent review and detailed remaining storyboard before whole-film production"
+    },
+    {
+      "id": "phase02-f14-classification",
+      "revision": 2,
+      "stage": "A",
+      "source_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "next_action": "Tiếp tục pre-production; giữ G1 HOLD và source PENDING."
     }
   ],
   "outstanding_decisions": [

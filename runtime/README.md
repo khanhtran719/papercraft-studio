@@ -25,7 +25,8 @@ Từ repo root, chọn revision chưa có; thay `python` bằng interpreter có 
 
 ```sh
 python scripts/render_runtime_pilot.py --slug nguoi-viet-phan-tiep-theo --revision revision-moi
-python scripts/verify_runtime_pilots.py --revision runtime-r3
+python scripts/render_runtime_pilot.py --slug validation-retail --revision revision-moi
+python scripts/verify_runtime_pilots.py --revision revision-moi
 ```
 
 `--stage prepare|capture|finish` tách công đoạn. `--stage capture --resume` chỉ dùng sau kiểm tra process/outcome. Resume xác minh current manifest, in-memory timeline/diagnostics, browser output, complete prefix và file hashes. Có `.capture.lock`, partial hoặc orphan chưa có receipt thì dừng để reconcile hoặc chọn revision mới; không xóa tự động. Post-production chưa có automatic recovery. Một capture/process vì server upstream có lifetime theo process.
@@ -34,9 +35,11 @@ python scripts/verify_runtime_pilots.py --revision runtime-r3
 
 - Profile mới áp dụng năm màu vào hai renderer tham chiếu; lighting, proportions, camera/performance vẫn do film author. Không tuyên bố mọi profile field tự điều khiển runtime.
 - Rig hiện tại là layered humanoid đã chứng minh; two-proportion unit fixture chưa là Kids art/motion validation.
-- Timeline yêu cầu caller cung cấp read disposition và source units đã kiểm; không thay thế source approval/gate policy. F13/F14 của studio validator vẫn OPEN, chưa sửa.
+- Timeline yêu cầu caller cung cấp read disposition và source units đã kiểm; không thay thế source approval/gate policy. Studio validator đã bổ sung F13/F14 scope/classification contracts; xem docs/phase-02/contract-hardening/README.md.
 - Capture inputs đang conservative, chưa có dependency closure tối thiểu để cache mọi thay đổi không liên quan. Không suy reuse từ mtime.
 - Font `sans-serif` của hệ điều hành chưa portable; same-machine regression không chứng minh raster giống trên OS khác.
 - Technical checks không thay real-speed watching/listening, independent review hoặc human acceptance. Kids production đang hoãn.
 
 Xem [báo cáo hiện hành](../docs/phase-02/README.md).
+
+Sau F13/F14, manifest runtime-r3 lịch sử bị stale vì freeze có studio.py. Giữ nguyên media/receipts; không sửa hash cũ để PASS. Muốn verification hiện tại cần revision render mới hoặc dependency proof được review riêng.

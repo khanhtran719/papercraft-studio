@@ -8,7 +8,7 @@ Phase 01.8 hardening: PASS gate evidence requires a `binding` object with
 `film_id`, state `revision`, `production_scope` (defaults to `full-film`), gate
 `scope`, and current `source` snapshot `{version, sha256}`. G4 human acceptance
 and independent review must each target the single delivery verified at G3.
-Historical HOLD/NOT_RUN dossiers remain readable; older PASS records require
+Dossiers with omitted headings/framing now need a source_classification artifact; older PASS records require
 reassessment/binding and must not be silently relabelled current.
 
 `source_approval` is UNKNOWN/PENDING/APPROVED/REJECTED. APPROVED requires
@@ -21,4 +21,4 @@ authenticate an actor or replace real user approval.
 
 ## Media Phase 02
 
-`media.py` kiểm delivery thực bằng FFprobe/FFmpeg, PCM content và phụ đề. Đây là technical QA, không promote G3/G4. F13 (scope prerequisite) và F14 (source classification) trong studio validator vẫn OPEN; không dùng test runtime mới để tuyên bố hai findings này đã sửa.
+`media.py` kiểm delivery thực bằng FFprobe/FFmpeg, PCM content và phụ đề. Đây là technical QA, không promote G3/G4. F13/F14 đã có scope prerequisite và reviewed read-disposition checks; xem [báo cáo](../../docs/phase-02/contract-hardening/README.md). Classification provenance không tự xác thực reviewer hoặc cấp approval.

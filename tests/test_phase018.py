@@ -114,9 +114,9 @@ class PilotContracts(unittest.TestCase):
         with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
 
     def test_F03_pilot_authority_does_not_authorize_full_film(self):
-        self.design();self.state.update(mode='pilot-only',stage='B',source_approval='PENDING',production_scope='sequence:r-open')
+        self.design();self.state.update(mode='pilot-only',stage='B',source_approval='PENDING',production_scope='sequence:seq')
         for e in self.state['evidence']: e['binding']=self.binding()
-        self.state['pilot_authorization']=dict(actor='user',external_provenance='explicit pilot request fixture',film_id='test-film',source=self.snap(self.state['artifacts'][0]),scope='sequence:r-open')
+        self.state['pilot_authorization']=dict(actor='user',external_provenance='explicit pilot request fixture',film_id='test-film',source=self.snap(self.state['artifacts'][0]),scope='sequence:seq')
         self.assertEqual(validate(self.state,self.root)['status'],'PASS')
         self.state['mode']='full-production'
         with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)

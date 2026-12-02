@@ -25,3 +25,15 @@ State là map `entity_id.property` → JSON scalar. `owner` chỉ một ID trong
 Ledger đầy đủ theo dõi identity/age/appearance/costume/location/time/emotion/relationships/prop ownership+state/environment/occupation/business/financial facts/unresolved events. Mỗi milestone nêu source refs, entry/exit và assumptions. Chi tiết sequence có initial state bắt nguồn milestone; time jump giữa sequence phải được nêu trong ledger, không suy continuous action giữa hai đoạn sample xa nhau.
 
 Camera axis/eyeline/light/audio có intent trong shot/ledger, review dựng thật sau này. Intentional discontinuity cần reason/source và trạng thái thay đổi rõ; vẫnness/repeated work được phép nếu giữ tension/tiến độ/motif. Anti-patterns: literal illustration từng câu, đổi góc không thêm thông tin, ba pushes cùng bố cục, idle thay nghề, hậu quả không nguyên nhân, đổi số liệu/danh tính, infographic quá tải hoặc motion tranh giọng.
+
+## Read disposition — F14
+
+Default là đọc toàn bộ source units. Nhãn heading/framing, beat mapping hoặc exclusion reason riêng lẻ không cấp quyền bỏ lời đọc. Mọi unit không được cue đọc phải có decision trong classification review hiện tại; narration luôn phải được đọc.
+
+Review JSON v1 gồm `source_sha256`, `source_units_sha256`, `actor`, `context`, `provenance`, `decisions`. Unit digest là SHA-256 UTF-8 của `json.dumps(source_units, ensure_ascii=False, sort_keys=True, separators=(',', ':'))`, bao gồm IDs, line spans, kind và text hashes. Đổi nguồn hoặc phân loại thì review cũ không hợp lệ.
+
+Mỗi decision có `source_unit_id`, `kind` trùng current unit, `disposition` enum `read|not-spoken|visual-only`, `reason`. IDs không trùng/không lạ. `read` vẫn cần cue; nonspoken không được đồng thời có cue. `not-spoken` chỉ dành heading/framing và cần coverage_exclusions; `visual-only` chỉ dành framing/heading và thêm `beat_ids` không rỗng, mỗi beat phải map unit đó và có visual_representation. Không dùng regex heading thay semantic review.
+
+Validator nhận `validate_cinematic(..., classification_review=record)`. Khi validate toàn state, record được nạp từ source_classification artifact có dependency tới cinematic/source; không tự tin một file nằm cạnh source. Xem hai hồ sơ validation-retail/validation-transport để có ví dụ đã gắn hash.
+
+Review có thể là coordinator self-review; provenance ghi đúng phạm vi quan sát. Contract không xác thực actor, không chứng minh chất lượng phân loại và không thay source/user approval. Chỉ review nội dung không đọc; không tự đổi canonical source hoặc lời kể để làm gate pass.

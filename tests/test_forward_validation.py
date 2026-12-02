@@ -40,6 +40,6 @@ class ForwardTests(unittest.TestCase):
         # Select final source unit so a bug hiding an omitted ending cannot pass.
         last=c['source_units'][-1]['id']
         c['beats']=[dict(b,source_unit_ids=[u for u in b['source_unit_ids'] if u!=last]) for b in c['beats']]
-        with self.assertRaises(ContractError): validate_cinematic(c,root/'source.txt',{})
+        with self.assertRaises(ContractError): validate_cinematic(c,root/'source.txt',{},classification_review=load_json(root/'source-classification.json'))
         c=load_json(root/'cinematic.json');c['shots'][3]['entry_state']['bag.owner']='shop4'
-        with self.assertRaisesRegex(ContractError,'continuity'): validate_cinematic(c,root/'source.txt',{})
+        with self.assertRaisesRegex(ContractError,'continuity'): validate_cinematic(c,root/'source.txt',{},classification_review=load_json(root/'source-classification.json'))

@@ -15,3 +15,13 @@ Finding: id/severity/blocking/status/summary/locator/affected. CRITICAL/MAJOR op
 Checkpoint: id/revision/stage/source_sha256/next_action; append-only khi so previous. Resume báo repair file/hash trước reconcile RUNNING, rồi stale/review/dependencies, task chưa xong và gate đầu chưa đạt. Không dispatch/retry. Impact nhận artifact IDs, lan downstream theo graph; unrelated branch giữ nguyên. Whole source đổi affects tất cả dependents; selective chapter chỉ khi có chapter dependency/hash tách thật.
 
 Transitions: artifact DRAFT→READY→FROZEN, READY/FROZEN→STALE, STALE→DRAFT/READY khi revalidate; FROZEN revision mới bắt đầu DRAFT/READY. Tasks PENDING→RUNNING/BLOCKED/CANCELLED, RUNNING→COMPLETE/PARTIAL/BLOCKED/FAILED, PARTIAL/BLOCKED/FAILED→RUNNING/CANCELLED. COMPLETE/CANCELLED terminal; revision cần task ID mới. Stage tiến một bước và predecessor gate PASS đúng scope; rewind có revision_reason. Không coi lịch sử COMPLETE là evidence current sau revision.
+
+## Scope binding — F13
+
+Scopes đã hỗ trợ: `full-film` hoặc `sequence:<stable-id>`; không suy quan hệ từ prefix hay label `pilot`. Sequence phải có storyboard chi tiết trong cinematic được G1 review. Trong stage A, G1 representative được phép; khi bắt đầu production, G1 phải phủ production_scope. Full-film phủ sequence; hai sequence khác nhau không phủ nhau.
+
+G2 nằm trong production_scope và phạm vi G1. G3/G4 phải bằng production_scope; G4 vẫn trỏ đúng single delivery snapshot của G3. Scoped revision có thể dùng G1 cùng sequence, nhưng vẫn cần source authority hợp lệ.
+
+Nếu G2 là sequence đại diện còn G3 là full-film, G3 phải có `pilot_prerequisite`: `binding` giống G2 hiện tại (film_id/revision/production_scope/scope/source), `evidence_snapshots` là map evidence ID → `{sha256, targets}` đúng toàn evidence G2, và `reason` giải thích tính đại diện. Không có policy hoặc policy stale thì không PASS. Đây là prerequisite kỹ thuật đã khai báo, không mở rộng source approval/human acceptance.
+
+Source classification là artifact `kind=source_classification`, READY/FROZEN, có dependency snapshots tới source và cinematic. G1 phải target artifact này nếu cinematic dùng nó; thay review/classification làm evidence tương ứng stale.

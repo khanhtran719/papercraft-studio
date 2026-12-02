@@ -142,6 +142,95 @@ GATE_CHECKS={
 GATE_KINDS={'G1':{'source','cinematic','visual_bible','narration','editing','technical'},'G2':{'pilot','audio','input_manifest'},'G3':{'delivery','timeline'},'G4':{'delivery'}}
 
 
+def scope_covers(parent, child):
+    """Only full-film and explicit sequence IDs; no implicit hierarchy by prefix."""
+    for value in (parent, child):
+        need(isinstance(value, str) and (value == 'full-film' or
+             re.fullmatch(r'sequence:[A-Za-z][A-Za-z0-9_.-]{0,127}', value)),
+             'invalid production/gate scope')
+    return parent == 'full-film' or parent == child
+
+
+def validate_gate_scope(g, gate, state, evidence, cinematic, source):
+    production = state.get('production_scope', 'full-film')
+    scope = gate['scope']
+    scope_covers(production, scope)  # Validate both forms even for representative G1.
+    design_targets = {k for eid in state['gates']['G1']['evidence_ids']
+                      for k in evidence[eid]['targets']}
+    checked_scope = production if g == 'G1' and state['stage'] != 'A' else scope
+    if checked_scope != 'full-film':
+        seq_id = checked_scope.split(':', 1)[1]
+        need(any(any(s['id'] == seq_id and s['detail'] == 'shot' for s in c['sequences'])
+                 for k, c in cinematic.items() if k in design_targets),
+             'sequence scope lacks reviewed detailed storyboard')
+    if g == 'G1':
+        targets = {k for eid in gate['evidence_ids'] for k in evidence[eid]['targets']}
+        if scope != 'full-film':
+            seq_id = scope.split(':', 1)[1]
+            need(any(any(s['id'] == seq_id and s['detail'] == 'shot' for s in c['sequences'])
+                     for k, c in cinematic.items() if k in targets),
+                 'G1 sequence scope lacks detailed storyboard')
+        if state['stage'] != 'A':
+            need(scope_covers(scope, production), 'G1 scope does not cover production scope')
+        return
+    need(scope_covers(production, scope), g + ' scope exceeds production scope')
+    need(scope_covers(state['gates']['G1']['scope'], scope), g + ' scope not covered by G1')
+    if g in {'G3', 'G4'}:
+        need(scope == production, g + ' scope must match production scope')
+    if g == 'G3':
+        pilot = state['gates']['G2']
+        if pilot['scope'] != scope or 'pilot_prerequisite' in gate:
+            need(scope_covers(scope, pilot['scope']), 'G2 pilot scope unrelated to delivery')
+            policy = gate.get('pilot_prerequisite')
+            fields(policy, ['binding', 'evidence_snapshots', 'reason'], 'pilot prerequisite')
+            expected = dict(film_id=state['film_id'], revision=state['revision'],
+                            production_scope=production, scope=pilot['scope'], source=snapshot(source))
+            snapshots = {eid: {'sha256': evidence[eid]['sha256'], 'targets': evidence[eid]['targets']}
+                         for eid in pilot['evidence_ids']}
+            need(policy['binding'] == expected and policy['evidence_snapshots'] == snapshots
+                 and text(policy['reason']), 'pilot prerequisite stale or incomplete')
+
+
+def validate_read_dispositions(c, units, cue_units, review):
+    """Explicit omissions, bound to source/classification; not reviewer authentication."""
+    decisions = {}
+    if review is not None:
+        fields(review, ['schema_version', 'source_sha256', 'source_units_sha256',
+                        'actor', 'context', 'provenance', 'decisions'], 'source classification')
+        digest = hashlib.sha256(json.dumps(c['source_units'], ensure_ascii=False,
+                                sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+        need(type(review['schema_version']) is int and review['schema_version'] == 1
+             and review['source_sha256'] == c['source_sha256']
+             and review['source_units_sha256'] == digest, 'source classification snapshot mismatch')
+        need(all(text(review[k]) for k in ['actor', 'context', 'provenance']),
+             'source classification review provenance missing')
+        need(isinstance(review['decisions'], list), 'source classification decisions must be list')
+        for row in review['decisions']:
+            fields(row, ['source_unit_id', 'kind', 'disposition', 'reason'], 'read disposition')
+            uid = row['source_unit_id']
+            need(isinstance(uid, str) and uid in units and uid not in decisions,
+                 'read disposition unknown/duplicate unit')
+            need(row['kind'] == units[uid]['kind'] and text(row['reason']),
+                 'read disposition classification/reason mismatch')
+            need(isinstance(row['disposition'], str) and row['disposition'] in {'read', 'not-spoken', 'visual-only'},
+                 'read disposition enum')
+            if row['disposition'] != 'read':
+                need(units[uid]['kind'] != 'narration', 'narration requires read disposition')
+            if row['disposition'] == 'not-spoken':
+                need(any(x['source_unit_id'] == uid for x in c['coverage_exclusions']),
+                     'not-spoken classification requires coverage exclusion')
+            if row['disposition'] == 'visual-only':
+                ids = row.get('beat_ids')
+                beats = {b['id']: b for b in c['beats']}
+                need(isinstance(ids, list) and ids and all(isinstance(b, str) and b in beats
+                     and uid in beats[b]['source_unit_ids'] and text(beats[b]['visual_representation'])
+                     for b in ids), 'visual-only classification requires mapped beats')
+            decisions[uid] = row
+    omitted = {uid for uid, row in decisions.items() if row['disposition'] != 'read'}
+    need(not omitted.intersection(cue_units), 'read disposition contradicts spoken cues')
+    need(set(units) - set(cue_units) <= omitted, 'source classification/read disposition missing')
+
+
 def impact(state, changed):
     artifacts=index(state['artifacts'],'artifacts')
     need(bool(changed) and all(x in artifacts for x in changed),'unknown impact artifact')
@@ -183,9 +272,22 @@ def validate(state, root, previous=None):
         need(isinstance(approval,dict) and text(approval.get('actor')) and text(approval.get('external_provenance'))
              and approval.get('source')==snapshot(source) and approval.get('scope')=='full-film',
              'source approval provenance missing or stale')
+    classifications = {}
     for key,a in artifacts.items():
         if a['kind']=='cinematic' and a['status'] in {'READY','FROZEN'}:
-            c=load_json(path_at(root,a['path']));validate_cinematic(c,path_at(root,source['path']),artifacts);cinematic[key]=c
+            reviews = [r for r in artifacts.values() if r['kind'] == 'source_classification'
+                       and r['status'] in {'READY', 'FROZEN'} and any(d['id'] == key for d in r['dependencies'])]
+            need(len(reviews) <= 1, 'ambiguous source classification review')
+            review = None
+            if reviews:
+                r = reviews[0]
+                need(any(d['id'] == state['source_id'] for d in r['dependencies']),
+                     'source classification requires source dependency')
+                review = load_json(path_at(root, r['path']))
+                classifications[key] = r['id']
+            c=load_json(path_at(root,a['path']))
+            validate_cinematic(c,path_at(root,source['path']),artifacts,classification_review=review)
+            cinematic[key]=c
     tasks=index(state['tasks'],'tasks'); evidence=index(state['evidence'],'evidence')
     findings=index(state['findings'],'findings');index(state['checkpoints'],'checkpoints')
     for e in evidence.values():
@@ -256,6 +358,10 @@ def validate(state, root, previous=None):
         binding=dict(film_id=state['film_id'],revision=state['revision'],
                      production_scope=state.get('production_scope','full-film'),scope=gate['scope'],source=snapshot(source))
         need(all(e.get('binding')==binding for e in es),'gate evidence binding mismatch')
+        validate_gate_scope(g, gate, state, evidence, cinematic, source)
+        if g == 'G1':
+            need(all(classifications[k] in targets for k in targets if k in classifications),
+                 'G1 evidence missing source classification review')
         need(not any(f['blocking'] and f['severity'] in {'CRITICAL','MAJOR'} and f['status']!='RESOLVED' and set(f['affected'])&targets for f in findings.values()),'blocking finding')
         need(not any(d['blocking'] and (not d['scope'] or set(d['scope'])&targets) for d in state['outstanding_decisions']),'blocking decision')
         if g=='G1' and gate['scope']=='full-film':
@@ -284,7 +390,8 @@ def validate(state, root, previous=None):
         need(state['source_approval']=='APPROVED' or pilot,'source approval required; pilot authority must match exact scope/source')
         for g in GATES[:'ABCD'.index(state['stage'])]:
             need(state['gates'][g]['status'] in PASS,'stage missing gate '+g)
-        need(state['mode']=='pilot-only' or state['gates']['G1']['scope']=='full-film','representative G1 cannot authorize full film')
+        need(scope_covers(state['gates']['G1']['scope'], state.get('production_scope', 'full-film')),
+             'representative G1 scope cannot authorize production scope')
     for c in state['checkpoints']:
         fields(c,['revision','stage','source_sha256','next_action'],'checkpoint')
         need(integer(c['revision']) and c['revision']<=state['revision'] and c['stage'] in ['A','B','C','D'] and text(c['next_action']),'checkpoint invalid')
@@ -336,7 +443,7 @@ def resume(state,root):
     return {'action':'HANDOVER_ACCEPTED_REVISION','dispatch':False}
 
 
-def validate_cinematic(c, source_path, artifacts):
+def validate_cinematic(c, source_path, artifacts, *, classification_review=None):
     required=['schema_version','source_sha256','detail_scope','source_units','chapters','sequences','scenes','beats','characters','environments','props','cues','actions','shots','coverage_exclusions']
     fields(c,required,'cinematic')
     need(c['schema_version']==2 and c['source_sha256']==sha(source_path),'cinematic source hash')
@@ -385,6 +492,7 @@ def validate_cinematic(c, source_path, artifacts):
         cue_units.extend(cue['source_unit_ids'])
     need(len(cue_units)==len(set(cue_units)) and {k for k,u in units.items() if u['kind']=='narration'}<=set(cue_units),'cue coverage missing/duplicate source')
     need(cue_units==sorted(cue_units,key=lambda u: units[u]['line_start']),'cue source order mismatch')
+    validate_read_dispositions(c, units, cue_units, classification_review)
     for a in tables['actions'].values():
         fields(a,['actor_id','prop_id','clock','phases','shot_ids'],'action')
         need(a['actor_id'] in tables['characters'] and (a['prop_id'] is None or a['prop_id'] in tables['props']),'action actor/prop')

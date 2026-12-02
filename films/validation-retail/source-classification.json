@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "source_units_sha256": "5fcba08cf9fad904c0429d6f3748d8bc54a0b30dac0a6c687665451c5faac864",
+  "actor": "coordinator",
+  "context": "phase-02-f14-classification-review",
+  "provenance": "Coordinator đọc đối chiếu nguyên văn các tiêu đề, phụ đề và disclaimer hư cấu đã được loại khỏi lời đọc trong cinematic hiện có. Self-review metadata; không human/source approval hoặc independent review.",
+  "decisions": [
+    {
+      "source_unit_id": "u001",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u002",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u003",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u016",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u030",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u043",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u055",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u066",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u080",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    },
+    {
+      "source_unit_id": "u094",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Self-review giữ quyết định authoring hiện có: heading/framing preserved; not silently read as narration; show opening fiction notice"
+    }
+  ]
+}
