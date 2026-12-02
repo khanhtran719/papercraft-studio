@@ -23,3 +23,8 @@ python films/muoi-mot-hai-muoi-probe/production.py verify --revision r4
 Một process/capture. Adapter chỉ dành riêng scope này, chưa hỗ trợ resume; ambiguous output cần reconciliation. Dùng shared capture session/receipts và upstream renderer. Khâu finish cục bộ chỉ nối hình silent; shared audio finish yêu cầu tín hiệu âm thanh thật. Không đưa code này thành engine/framework mới.
 
 Asset import từ ../nguoi-viet-phan-tiep-theo/runtime-pilot/assets.js; đây là phụ thuộc film-owned đã khai báo/hash, không phải library asset canonical. Adapter ẩn An, thay screen và dời sổ/bút; không sửa factory, phim cũ, frozen profiles, runtime hoặc vendor. Cần cùng repository và local Three.js ghim để tái dựng.
+
+
+## Vai trò mẫu tham chiếu
+
+Sau bàn giao, người dùng đã chấp nhận phần hình và đánh giá camera/dựng nối/animation mượt: [quyết định đúng delivery r3](../../docs/phase-02/workflow-check/reference-decision.json). [Skill tái sử dụng](../../.agents/skills/script-to-papercraft-film/references/reusable-production.md) đóng gói nguyên tắc và source cần đọc. Nhân vật/bối cảnh mới vẫn được thiết kế theo kịch bản; không áp Minh/office, camera hoặc timing của mẫu cho mọi phim. Feedback này không là nghiệm thu audio hoặc toàn Phase 02; report kỹ thuật lịch sử giữ nguyên.

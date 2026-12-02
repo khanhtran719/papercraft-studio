@@ -23,6 +23,8 @@ source facts, registry, shots, action runs, timeline mode, continuity ledger. Th
 
 Tay lấy hóa đơn từ bàn: cùng run qua insert và medium. Sau cut hóa đơn vẫn ở tay cho tới event đặt xuống; không để bản sao ở cả bàn lẫn tay.
 
+Khi triển khai hành động mới hoặc reuse rig, đọc [mẫu production liên tục](../script-to-papercraft-film/references/reusable-production.md): world anchors, match-on-action, seek và visual checks; không lấy tọa độ/ngưỡng của phim mẫu làm mặc định.
+
 ## Outputs
 
 continuity-ledger.json; action-beats.json; interaction-plan.json; continuity findings theo locator. Stable IDs và hash/source refs theo contracts trong studio; phần estimate phải ghi rõ là estimate.

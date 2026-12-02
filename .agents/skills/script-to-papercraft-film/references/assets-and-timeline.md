@@ -6,6 +6,8 @@ Từ project root: `vendor/papercraft/skills/papercraft/assets/templates/popup-3
 
 Source tham chiếu: `examples/cho-trong-tren-chuyen/source/src/registry.js`, `characters.js`, `environment.js`, `pose-math.js`; `cut2/motion.js`, `rig.js`, `timeline.js`. Chỉ lấy cấu trúc phù hợp. Nhân sự, máy may, 206 đoạn/516 cues và các duration trong đó là dữ liệu của phim cũ.
 
+Khi lập assets, chọn rõ **dùng lại / tạo biến thể / thiết kế mới** theo identity, bối cảnh và hành động của kịch bản. Ghi parent/version/provenance và preview cần kiểm vào registry hoặc asset plan hiện có; không ép tài sản cũ vào câu chuyện mới. [Hướng dẫn và mẫu r3](reusable-production.md) mô tả lựa chọn, preview cho asset mới và kỹ thuật giữ action clock qua cut.
+
 ## Hợp đồng authoring
 
 Các file JSON trong skeleton là sổ authoring, chưa phải schema renderer. Điền các trường sau rồi viết adapter scene cho phim, giữ logic đơn giản và cục bộ:

@@ -51,6 +51,10 @@ Không dùng kết quả từ segment A thay cho segment B, receipt cũ thay cho
 
 Sau mỗi phase commit source/manifests nhỏ khi có Git. Không commit audio/video/cache lớn vào Git; media local theo thư mục người dùng cho phép; không suy luận Git ignore đã ngăn cloud sync. Phê duyệt chủ quan của người xem chỉ ghi khi người đó thực sự cho biết.
 
+## Mẫu capture và dựng nối đã kiểm
+
+[Workflow r3](reusable-production.md) dẫn tới source và feedback người dùng cho camera/dựng nối/animation. Khi tái sử dụng, giữ deterministic clock, range/receipt và phép kiểm nối frame; thay dữ liệu phim, không copy các số frame hay ngưỡng của mẫu. Mẫu silent có adapter finish cục bộ; dùng audio pipeline hiện hành cho phim có lời.
+
 ## Adapter chung hiện hành
 
 Xem [runtime capture](../../../../runtime/README.md). `scripts/render_runtime_pilot.py` là migration adapter cho đúng hai pilot tham chiếu; `scripts/verify_runtime_pilots.py` kiểm source/timeline/PCM và decode mọi frame đối chiếu. Với phim mới, truyền contact validator và dependency inputs đúng scope. Không dùng receipt của migration làm nghiệm thu mới.

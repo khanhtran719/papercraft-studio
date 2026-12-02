@@ -23,7 +23,7 @@ flowchart LR
 
 1. **Narrative intake** — đọc hết source; bản nguyên byte/hash, project/revision, approval, ledger/profiles/research context; đánh dấu facts và constraints. Canonical pending vẫn được validation pre-production, chưa là quyền sản xuất final đã duyệt.
 2. **Cinematic adaptation** — Film → Chapter → Sequence → Scene → Beat → Shot → Action. Beat là thay đổi ý định/tình huống, không paragraph. Viết analysis, treatment, visual storytelling và emotional arc; map toàn nội dung và factual guardrails.
-3. **Art direction** — visual bible, identity/age/costume variants, environment/props, paper materials/light/scale, reuse/new asset plan. Không xây asset nặng trước khi hướng truyện ổn.
+3. **Art direction** — visual bible, identity/age/costume variants, environment/props, paper materials/light/scale; chọn dùng lại / tạo biến thể / thiết kế mới theo kịch bản. Mẫu đã chốt là tham chiếu chất lượng, không bắt phim mới dùng cùng nhân vật/bối cảnh. [Hướng dẫn tái sử dụng](.agents/skills/script-to-papercraft-film/references/reusable-production.md) chỉ rõ preview cần kiểm trước animation. Không xây asset nặng trước khi hướng truyện ổn.
 4. **Storyboard & narration planning** — scene/shot purpose, action/visual information/emotion, camera motivation, entry/exit state và transitions; narration/pronunciation/silence, timing ước tính, editing intent. Chưa gọi estimate là frame timeline.
 
 **G1 Production Design Ready:** source/constraints rõ, full content coverage, key beats có visual treatment, bible dùng được, storyboard có purpose/continuity, findings blocking đã giải quyết, evidence đúng revision. Phân đoạn chi tiết chỉ được PASS cho scope phân đoạn; chưa đủ storyboard toàn phim thì whole-film G1 HOLD. Review độc lập có thể diễn ra sớm, không chỉ cuối.

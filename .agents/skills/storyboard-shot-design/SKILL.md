@@ -24,6 +24,8 @@ beats, treatment, visual bible, narration cues/estimates, continuity. Thiếu in
 
 Nhân vật kiểm hàng: wide đặt người và kệ; insert tay đối chiếu nhãn; medium reaction khi phát hiện lệch; trở lại hai người cùng quyết định. Không ba slow pushes cùng góc.
 
+Khi kế thừa cách quay/dựng đã được đánh giá tốt, đọc [mẫu camera và cut liên tục](../script-to-papercraft-film/references/reusable-production.md); lấy nguyên tắc shot motivation/action clock, chọn lại góc máy và timing theo beat của phim mới.
+
 ## Outputs
 
 scene-breakdown.json; shot-list.json; storyboard.json; camera-plan.json; transition-map.json; editing-plan.md. Stable IDs và hash/source refs theo contracts trong studio; phần estimate phải ghi rõ là estimate.

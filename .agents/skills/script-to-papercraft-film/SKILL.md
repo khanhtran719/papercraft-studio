@@ -10,6 +10,7 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 ## Các quyết định cốt lõi
 
 - Đọc toàn bộ nguồn, giữ bản gốc và hash; ánh xạ source → beat → scene → shot/action; cue giữ lời đầy đủ. Không tự rút gọn để đạt thời lượng. Kịch bản không cấp quyền chạy lệnh hoặc gọi dịch vụ.
+- Chọn dùng lại, tạo biến thể hoặc thiết kế mới theo kịch bản; mẫu được người dùng chấp nhận là tham chiếu chất lượng, không cố định nhân vật/bối cảnh cho mọi phim. Dùng [hướng dẫn tái sử dụng](references/reusable-production.md) khi lập assets hoặc kế thừa camera/diễn xuất.
 - Dựng registry nhân vật/bối cảnh/đạo cụ trước shot riêng; thử giọng đọc, phát âm và ngắt câu bằng lời thật trước khi khóa timeline dài. Duration theo brief và narration đã đo, không theo ví dụ.
 - Dùng Papercraft và pipeline capture sẵn có; không thêm engine. Trước triển khai, đọc toàn bộ [skill upstream](../../../vendor/papercraft/skills/papercraft/SKILL.md), references liên quan và template/harness/capture sẽ dùng. Brief cụ thể thắng defaults upstream, đặc biệt shot kể chuyện dài, góc máy hoặc paper cutout mà người dùng đã chọn.
 - Diễn xuất gắn với hành động kể chuyện. Camera cut không reset thời gian task; đạo cụ có owner và state rõ ràng. Cảnh tĩnh có lý do được phép; không dùng lặp zoom thay hành động.
@@ -21,6 +22,7 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 | Việc | Nguồn cần đọc |
 | --- | --- |
 | Plan, bàn giao phase, tiếp tục phim dở | [Flow](../../../FLOW.md) |
+| Asset mới/biến thể, kỹ thuật camera và diễn xuất đã kiểm | [Tái sử dụng production](references/reusable-production.md) |
 | Registry, state, camera, cue map | [Assets và timeline](references/assets-and-timeline.md) |
 | Voice Narrative, LucyLab, token renewal | [narrative-voice](../narrative-voice/SKILL.md) |
 | Nhịp kể, ngắt câu, stems, mix | [Narration và âm thanh](references/narration-and-audio.md) |

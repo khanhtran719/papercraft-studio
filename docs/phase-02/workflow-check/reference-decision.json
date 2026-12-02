@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "status": "USER_ACCEPTED_VISUAL_AND_MOTION_REFERENCE",
+  "reference": {
+    "film_id": "muoi-mot-hai-muoi-probe",
+    "scope": "preproduction-u004-silent",
+    "revision": "r3",
+    "source_commit": "aadf12fc8ec8f3290824df2f90c3aca2c83a1b6a",
+    "delivery": "films/muoi-mot-hai-muoi-probe/media/r3/preview.mp4",
+    "sha256": "b80dafae03e7b9a757be0a5f016db5e94f2af55d2c6c2af4790f768a32857332",
+    "bytes": 7133280,
+    "input_manifest_sha256": "0f8c032a1a8b4be3d71c95bb09404a34108aaff4d7e20241d4aad276eeba2aef",
+    "duration_seconds": 8,
+    "fps": 30
+  },
+  "provenance": {
+    "kind": "explicit_user_feedback_in_current_chat",
+    "recorded_by": "coordinator-direct /root",
+    "quotes": [
+      "Trông rất oke rồi đấy",
+      "Oke, nhưng nếu sau có nhân vật mới, bối cảnh mới. Hăocj cái gì đó khác đi thì mình vẫn nên tại lại các cái này chứ",
+      "Oke chốt phương án này nhé. Tôi thấy kĩ thuật quay ghép video và animation nhân vật ở video mới nhất rất mượt đấy. Nếu cần thiết thì note lại vào skill nhé. Đóng gói để sử dụng lại"
+    ]
+  },
+  "accepted_scope": [
+    "Visual direction of r3",
+    "User-reported smooth camera/editing and character animation in r3",
+    "Reuse / variant / new asset decisions according to script",
+    "Package existing technique into project skills"
+  ],
+  "reusable_principles": [
+    "Script-driven asset choice",
+    "Absolute action clock and shared world state across camera cuts",
+    "Motivated camera coverage and match-on-action",
+    "World contact anchors and reachable rig targets",
+    "Deterministic capture and frame-exact editing with current evidence"
+  ],
+  "not_global_defaults": [
+    "Minh or the office artwork",
+    "Palette, camera coordinates or lenses",
+    "8-second duration, two shots or cut frame105",
+    "Rig proportions/hand offset, thresholds or material values",
+    "Narrative voices for other channels"
+  ],
+  "limits": {
+    "user_playback_method": "Not specified; record the feedback without inventing a review method",
+    "coordinator_full_speed_viewing": "NOT_VERIFIED",
+    "independent_review": "BLOCKED_CAPABILITY",
+    "audio": "NONE_BY_DESIGN; not reviewed in this silent reference",
+    "formal_G2_G4": "Not changed by this scoped reference decision",
+    "voice_integration": "DEFERRED_BY_USER",
+    "phase_02": "PARTIAL",
+    "library_asset_promotion": "NOT_PERFORMED"
+  },
+  "historical_evidence": {
+    "technical_qa": {
+      "path": "docs/phase-02/workflow-check/probe-technical-qa.json",
+      "sha256": "5d2085b6b9634589b89947b38ac0931e412b546e2e9b6502723c7dde93c27d3a"
+    },
+    "production_report": {
+      "path": "docs/phase-02/workflow-check/probe-report.md",
+      "sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679"
+    }
+  },
+  "skill_reference": ".agents/skills/script-to-papercraft-film/references/reusable-production.md"
+}
