@@ -18,3 +18,7 @@ an explicit `pilot_authorization` names the designated human, external
 provenance, film_id, exact source snapshot and a non-full-film production_scope
 matching a pilot-only run. This local contract records authority; it does not
 authenticate an actor or replace real user approval.
+
+## Media Phase 02
+
+`media.py` kiểm delivery thực bằng FFprobe/FFmpeg, PCM content và phụ đề. Đây là technical QA, không promote G3/G4. F13 (scope prerequisite) và F14 (source classification) trong studio validator vẫn OPEN; không dùng test runtime mới để tuyên bố hai findings này đã sửa.
