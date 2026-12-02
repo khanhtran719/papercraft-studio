@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "record_id": "26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef",
+  "check_id": "python",
+  "attempt_id": "81d4e609d20f497f83a1e170d5f5d40b",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T08:07:53.093265+00:00",
+  "finished": "2026-12-02T08:07:57.487197+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/voice.py": "908c2ab321f78dd29fef820bdc45bfdfe59a7ff34698c03f203aab49779707fd",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/production.py": "ca542f77b759a4720bb0dfdf3d8147ff12df1fa2b549cea94b73bcee28397d83",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/motion.mjs": "8795b83dfad70ed40c045c3c4468977d633a01e609ac7edd7f56a8e9fa9070af",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/scene.js": "6dcbda8d6e6b1e60eeea85522363f5bd86d99fbc01b6621353d117eadfb57feb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/sound.mjs": "fa465e8eae6914d16750087c9ea7c38d7bf5d30f51533aa7307ea78da1db6e89",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/review.py": "bfaa270c53a46fb2de42780705c947f6a9e96af68fc7e443c1c54d4be5dd12ad",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/check-motion.mjs": "8bb12b6553e85fb9dc5f8dc1bce1cfcb36b36f0d8ea604278de263b89ef0b94b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json": "569321d43d1ce50fe0a000951635a9cb1f5e38da505403ff214e52e439ed506d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/effective-profile.json": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/subtitle.srt": "e3fefad5e4e6a368dc2e0f0876e490873f247d863091e07d53547548677fcdd5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_pilot.py": "df774b423705901ec8ea3899b88a5e8717264c009fc978f2f6fe1ca0e968c9ea"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 140 tests in 4.250s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 143
+}

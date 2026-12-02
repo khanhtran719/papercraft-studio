@@ -1,0 +1,225 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Film-local reuse and timing affect local cache and frame state; preserve source and historical output; no shared/provider behavior change.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/production.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/sound.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/review.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/check-motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/effective-profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/subtitle.srt",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_pilot.py"
+  ],
+  "invariants": {
+    "I1": "Only verified sample bytes are reused; partial/stale outputs preserved and blocked",
+    "I2": "Fourteen verbatim ordered cues timed from actual sample counts; no stretch",
+    "I3": "Absolute actor/prop clock independent of camera cuts; one laptop owner",
+    "I4": "Pinned dependencies and existing helpers keep their regressions"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "V1",
+      "invariants": [
+        "I1"
+      ],
+      "category": "boundary",
+      "failure_mode": "Wrong source/key/hash or overwritten partial seed",
+      "technique": "integration",
+      "oracle": "Real temporary WAV bytes/sample count; preserved source/output files; no provider invocation",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "V2",
+      "invariants": [
+        "I1",
+        "I2"
+      ],
+      "category": "failure",
+      "failure_mode": "Tampered audio or reordered/missing narration accepted",
+      "technique": "contract",
+      "oracle": "Fixture negative inputs must reject; untouched bytes",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "T1",
+      "invariants": [
+        "I2"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Audio rounded down/truncated or gap missing",
+      "technique": "unit",
+      "oracle": "Independent integer sample/frame arithmetic and original sentence text",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "M1",
+      "invariants": [
+        "I3"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Actor resets with shot or laptop teleports; final explanation one pose",
+      "technique": "property",
+      "oracle": "Same actor poses under single-shot vs eight-shot timelines; specified .24 travel, An ownership and distinct gestures",
+      "check_ids": [
+        "motion"
+      ]
+    },
+    {
+      "id": "D1",
+      "invariants": [
+        "I4"
+      ],
+      "category": "boundary",
+      "failure_mode": "Existing pipeline contracts or pinned dependencies changed",
+      "technique": "contract",
+      "oracle": "Existing regression suite and package provenance manifest",
+      "check_ids": [
+        "python",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "timeout_seconds": 240,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "record_id": "26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef",
+      "attempt_id": "81d4e609d20f497f83a1e170d5f5d40b",
+      "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/81d4e609d20f497f83a1e170d5f5d40b/receipt.json",
+      "artifact_sha256": "86098bbb1de86ed3759bb1bc3dace1a5462bbb26f1c7a7dc2e19a50fedcd6039",
+      "attempts": [
+        {
+          "attempt_id": "81d4e609d20f497f83a1e170d5f5d40b",
+          "intent": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/81d4e609d20f497f83a1e170d5f5d40b/intent.json",
+          "intent_sha256": "97b6d6901e088762a10e5c79fc91db0072a5fd51b8af110d02ad7f189ae1ae02",
+          "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/81d4e609d20f497f83a1e170d5f5d40b/receipt.json",
+          "artifact_sha256": "86098bbb1de86ed3759bb1bc3dace1a5462bbb26f1c7a7dc2e19a50fedcd6039",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "timeout_seconds": 240,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "record_id": "26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef",
+      "attempt_id": "34d13296b219426a88dd91194dccc17b",
+      "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/34d13296b219426a88dd91194dccc17b/receipt.json",
+      "artifact_sha256": "6bda4f1513132e35d344b661fcf9d75e71989dc86d17d2cf41d0580d8566ead3",
+      "attempts": [
+        {
+          "attempt_id": "34d13296b219426a88dd91194dccc17b",
+          "intent": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/34d13296b219426a88dd91194dccc17b/intent.json",
+          "intent_sha256": "2eb95fd4e71953475e0824fa14159db0d8bbdb3e153466bb18bbdd2ae214ab22",
+          "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/34d13296b219426a88dd91194dccc17b/receipt.json",
+          "artifact_sha256": "6bda4f1513132e35d344b661fcf9d75e71989dc86d17d2cf41d0580d8566ead3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "timeout_seconds": 240,
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "films/nguoi-viet-phan-tiep-theo/narrative-pilot/check-motion.mjs"
+      ],
+      "record_id": "26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef",
+      "attempt_id": "0a2129425db24031836c2796946cad04",
+      "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/0a2129425db24031836c2796946cad04/receipt.json",
+      "artifact_sha256": "6f4209b3f2dbd6a8b4d435c09815d28555a8eb81713a69971fb9f6965910bbd3",
+      "attempts": [
+        {
+          "attempt_id": "0a2129425db24031836c2796946cad04",
+          "intent": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/0a2129425db24031836c2796946cad04/intent.json",
+          "intent_sha256": "b1f517152b775e42fab4d9541fa2cdbed7a9d554de2a3497a04a00156f458a4d",
+          "artifact": "check-evidence/26d0bc80fbc2175ac228f41f240132b78b6b868e0afe6e682804ddd5cf7eedef/0a2129425db24031836c2796946cad04/receipt.json",
+          "artifact_sha256": "6f4209b3f2dbd6a8b4d435c09815d28555a8eb81713a69971fb9f6965910bbd3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Fresh browser/encoded checks kept in delivery evidence; full-speed audiovisual perception, independent review and human acceptance not established."
+  ],
+  "setup_note": "First runner invocation rejected invalid safe_argv_indices before creating intent/executing a subprocess; no test attempt occurred. Corrected argument ranges after inspection."
+}
