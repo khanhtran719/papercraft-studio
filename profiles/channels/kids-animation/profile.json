@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "kind": "channel",
+  "id": "kids-animation",
+  "version": "1.0.0",
+  "channel_id": "kids-animation",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "docs/phase-02/baseline/upstream-inputs.json",
+    "sha256": "19a6157b2e37539ce63e45b5c0b1cd47359478826536db71eaf6ae61aabd57d1"
+  },
+  "values": {
+    "identity": {
+      "channel_id": "kids-animation"
+    },
+    "audience": {
+      "age_band": "4-6",
+      "min_age": 4,
+      "max_age": 6
+    },
+    "language": "en",
+    "storytelling": "Visible goal, understandable cause and effect, cooperation and gentle comic payoff; narrator optional.",
+    "visual": {
+      "style": "Playful Paper Storybook"
+    },
+    "character": {
+      "design": "Distinct rounded silhouettes and legible expressions; species, proportions and recurring cast belong to approved series bible."
+    },
+    "environment": {
+      "design": "Whimsical paper spaces, clear foreground/background and character-friendly scale."
+    },
+    "materials": {
+      "style": "Soft matte paper grain, readable layered shapes and distinct front/rear prints."
+    },
+    "color": {
+      "palette": [
+        "#F0D892",
+        "#729F97",
+        "#C87964"
+      ]
+    },
+    "lighting": {
+      "style": "Soft readable facial light; controlled contrast and clear action."
+    },
+    "animation": {
+      "style": "Readable anticipation, action, reaction and follow-through; intensity by beat, never constant exaggeration.",
+      "intensity": 1.25
+    },
+    "camera": {
+      "style": "Clear action staging and spatial orientation; limited motion and purposeful cuts.",
+      "max_speed": 1.5
+    },
+    "editing": {
+      "principles": [
+        "Allow action comprehension",
+        "Keep quiet beats",
+        "Repeat only with purpose",
+        "Make the payoff visible"
+      ]
+    },
+    "narration": {
+      "mode": "optional",
+      "voice_id": null
+    },
+    "sound": {
+      "identity": "Natural English or nonverbal storytelling; series voices, playful sparse effects, intelligibility before volume."
+    },
+    "typography": {
+      "family": "sans-serif"
+    },
+    "safety": {
+      "constraints": [
+        "No dangerous imitation",
+        "No inappropriate fear",
+        "No sexualized content",
+        "No exploitative manipulation",
+        "No sensory overload",
+        "No inappropriate advertising",
+        "Respect originality and rights"
+      ]
+    },
+    "quality": {
+      "checks": [
+        "Age suitability",
+        "Visual comprehension",
+        "Emotional clarity",
+        "Friendly character treatment",
+        "Series continuity",
+        "Natural English",
+        "Safe behavior portrayal"
+      ]
+    },
+    "variations": [
+      "Approved series characters and world",
+      "Explicit episode age interval",
+      "Dialogue or nonverbal story",
+      "Series palette and music motifs"
+    ],
+    "references": [
+      "docs/phase-02/baseline/upstream-inputs.json",
+      "docs/phase-02/baseline/upstream-research-mapping.md"
+    ]
+  },
+  "overrides": [],
+  "locks": [
+    "visual.style",
+    "language",
+    "safety"
+  ]
+}

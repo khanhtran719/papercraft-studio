@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "kind": "studio",
+  "id": "studio",
+  "version": "1.0.0",
+  "channel_id": null,
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "docs/phase-02/brief.md",
+    "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59"
+  },
+  "values": {
+    "technical": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "sample_rate": 48000,
+      "deterministic": true,
+      "source_fidelity": true
+    }
+  },
+  "overrides": [],
+  "locks": []
+}

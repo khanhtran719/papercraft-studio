@@ -1,0 +1,251 @@
+{
+  "risk": "HIGH",
+  "risk_reason": "A profile leak can alter identity/source constraints or invalidate production evidence.",
+  "invariants": {
+    "P1": "Deterministic closed schema and explicit channel hierarchy",
+    "P2": "Locked identity, series canon and age constraints",
+    "P3": "Frozen profile hash and dependency proof",
+    "P4": "Existing toolkit remains compatible"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/age-bands/2-3.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/age-bands/4-6.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/age-bands/7-10.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/examples/kids-design-only.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/examples/office.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/examples/retail.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/formats/cinematic-story.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/formats/kids-story.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/schemas/creative-profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/studio.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_channels.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_profiles.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "not-applicable",
+      "reason": "Pure resolver has no shared state; exclusive freeze refuses an existing file, no multi-process production orchestrator introduced."
+    },
+    "recovery": {
+      "status": "not-applicable",
+      "reason": "No retry or partial-run recovery; invalid/truncated snapshots fail JSON/integrity and overwrite is refused."
+    }
+  },
+  "scenarios": [
+    {
+      "id": "P01",
+      "invariants": [
+        "P1"
+      ],
+      "category": "changed-behavior",
+      "technique": "contract",
+      "failure_mode": "Channel leakage or implicit precedence",
+      "oracle": "Explicit Vietnamese/English fixtures and independent expected values",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P02",
+      "invariants": [
+        "P2"
+      ],
+      "category": "authorization",
+      "technique": "contract",
+      "failure_mode": "Lower layer overrides canonical identity/safety",
+      "oracle": "Forbidden mutations from Phase 02 brief",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P03",
+      "invariants": [
+        "P1",
+        "P2"
+      ],
+      "category": "failure",
+      "technique": "mutation",
+      "failure_mode": "Unknown schema/value/age/lock accepted",
+      "oracle": "Malformed and conflicting fixture rejection",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P04",
+      "invariants": [
+        "P3"
+      ],
+      "category": "boundary",
+      "technique": "integration",
+      "failure_mode": "Overwrite or stale hash/dependency reused",
+      "oracle": "Actual temporary file mutation/exclusive freeze and declared-path impact",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P05",
+      "invariants": [
+        "P4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Existing contracts regress",
+      "oracle": "Existing 57 studio tests and pinned provenance",
+      "check_ids": [
+        "studio"
+      ]
+    },
+    {
+      "id": "P06",
+      "invariants": [
+        "P4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Vendor/source package changes",
+      "oracle": "167 pinned file checks",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "profiles",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-p",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e",
+      "attempt_id": "f4d4ef15842d4ac48adb1a8954624045",
+      "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/f4d4ef15842d4ac48adb1a8954624045/receipt.json",
+      "artifact_sha256": "dd198c31a8594f149341809069d385919b27627bfda5a5f0ce7176954ba20532",
+      "attempts": [
+        {
+          "attempt_id": "f4d4ef15842d4ac48adb1a8954624045",
+          "intent": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/f4d4ef15842d4ac48adb1a8954624045/intent.json",
+          "intent_sha256": "8dde0501987857b91f62d1353a6e3a3ddf8371d6ceb6b8ccfc6d4d8fa478a6ce",
+          "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/f4d4ef15842d4ac48adb1a8954624045/receipt.json",
+          "artifact_sha256": "dd198c31a8594f149341809069d385919b27627bfda5a5f0ce7176954ba20532",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e",
+      "attempt_id": "2321517787434144b885bcf3353aefaa",
+      "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/2321517787434144b885bcf3353aefaa/receipt.json",
+      "artifact_sha256": "c6d991f154513d5e2c4d39b280ca2224d63c813c6905debd5014fd302b9ee213",
+      "attempts": [
+        {
+          "attempt_id": "2321517787434144b885bcf3353aefaa",
+          "intent": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/2321517787434144b885bcf3353aefaa/intent.json",
+          "intent_sha256": "f48e597717d4e8a0f93400882bf72bf9ddb41e5ab12ac0986cfc29a23e332525",
+          "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/2321517787434144b885bcf3353aefaa/receipt.json",
+          "artifact_sha256": "c6d991f154513d5e2c4d39b280ca2224d63c813c6905debd5014fd302b9ee213",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e",
+      "attempt_id": "b6c12b905e6c47c08e3577a5c2bc0284",
+      "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/b6c12b905e6c47c08e3577a5c2bc0284/receipt.json",
+      "artifact_sha256": "1bbcd5038a4d066aa31a441b2eccf072de3983d34f1192065307cf3bfa560391",
+      "attempts": [
+        {
+          "attempt_id": "b6c12b905e6c47c08e3577a5c2bc0284",
+          "intent": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/b6c12b905e6c47c08e3577a5c2bc0284/intent.json",
+          "intent_sha256": "39a3c94ded0bdc882f6a92b9384ed36688a33028f246456b53f132753446ea6a",
+          "artifact": "check-evidence/a463b5310baa060a62aa70002a04e35c34585835182a45f1c1de002251a2307e/b6c12b905e6c47c08e3577a5c2bc0284/receipt.json",
+          "artifact_sha256": "1bbcd5038a4d066aa31a441b2eccf072de3983d34f1192065307cf3bfa560391",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "Kids production deferred; profiles remain CANDIDATE; no current audiovisual acceptance."
+  ]
+}

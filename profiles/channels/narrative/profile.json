@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "kind": "channel",
+  "id": "narrative",
+  "version": "1.0.0",
+  "channel_id": "narrative",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "docs/phase-02/brief.md",
+    "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59"
+  },
+  "values": {
+    "identity": {
+      "channel_id": "narrative"
+    },
+    "audience": {
+      "age_band": "adult",
+      "min_age": 18,
+      "max_age": 120
+    },
+    "language": "vi",
+    "storytelling": "Character-led stories of work, business, decisions and tradeoffs; preserve source facts.",
+    "visual": {
+      "style": "Cinematic Paper Documentary"
+    },
+    "character": {
+      "design": "Grounded silhouettes; occupation-specific costume and naturalistic proportions."
+    },
+    "environment": {
+      "design": "Three-dimensional paper spaces with environmental storytelling; film owns location."
+    },
+    "materials": {
+      "style": "Layered matte paper, quiet fibres, visible cut edges and separate rear prints."
+    },
+    "color": {
+      "palette": [
+        "#D4C7AD",
+        "#6D8583",
+        "#AB795B"
+      ]
+    },
+    "lighting": {
+      "style": "Motivated key and fill; film-specific time of day and practical lights."
+    },
+    "animation": {
+      "style": "Purposeful gestures, eye contact, restrained reaction and deliberate pauses.",
+      "intensity": 1
+    },
+    "camera": {
+      "style": "Observational, motivated inserts/reactions, stable axis; no cycling.",
+      "max_speed": 2
+    },
+    "editing": {
+      "principles": [
+        "Cause before effect",
+        "Cut for information or reaction",
+        "Keep continuous absolute action time"
+      ]
+    },
+    "narration": {
+      "mode": "narration-led",
+      "voice_id": null
+    },
+    "sound": {
+      "identity": "Natural Vietnamese speech, restrained score and location ambience; voice selected per film."
+    },
+    "typography": {
+      "family": "sans-serif"
+    },
+    "safety": {
+      "constraints": [
+        "Preserve source facts",
+        "No unsupported professional or financial claims"
+      ]
+    },
+    "quality": {
+      "checks": [
+        "Source fidelity",
+        "Visual causality",
+        "Character motivation",
+        "Emotional progression",
+        "Meaningful ending"
+      ]
+    },
+    "variations": [
+      "Film palette",
+      "Location",
+      "Costume",
+      "Voice with provenance",
+      "Authored camera blocking"
+    ],
+    "references": [
+      "films/nguoi-viet-phan-tiep-theo/pilot/README.md",
+      "films/validation-retail/pilot/README.md"
+    ]
+  },
+  "overrides": [],
+  "locks": [
+    "visual.style",
+    "language"
+  ]
+}

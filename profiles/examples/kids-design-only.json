@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "film",
+  "id": "KIDS-DESIGN-ONLY",
+  "version": "1.0.0",
+  "channel_id": "kids-animation",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "docs/phase-02/brief.md",
+    "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59"
+  },
+  "values": {
+    "identity": {
+      "film_id": "KIDS-DESIGN-ONLY"
+    },
+    "audience": {
+      "min_age": 5
+    },
+    "narration": {
+      "mode": "non-verbal"
+    }
+  },
+  "overrides": [
+    "audience.min_age",
+    "narration.mode"
+  ],
+  "locks": []
+}
