@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "slug": "validation-retail",
+  "browser": "158.0.8127.38",
+  "size": [
+    1920,
+    1080
+  ],
+  "rows": [
+    {
+      "mode": "characters",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "environment",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "test",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 337,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 338,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 480,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 481,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 513,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 514,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 529,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 543,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 544,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 559,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 615,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 643,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 649,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 675,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 920,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 921,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 1421,
+      "pixel_equal": true,
+      "difference_bbox": null
+    }
+  ],
+  "seek_repeat_exact": true,
+  "page_errors": [],
+  "elapsed_seconds": 48.358523041999995,
+  "input_hashes": {
+    "runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "runtime/animation/math.mjs": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+    "runtime/animation/actions.mjs": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+    "runtime/characters/layered-rig.mjs": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+    "runtime/assets/paper.mjs": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+    "runtime/assets/registry.mjs": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+    "films/validation-retail/pilot/delivery-check.json": "1ef3ccbb6e7d9d7133976b1fb0d586d16372f9bb095d356128c1df22f3f2bfaa",
+    "films/validation-retail/pilot/voice-provenance.json": "6d5d22f8b3447c1e074dc6d711fb7962654d12cfacf29befb8563c4dc1444122",
+    "films/validation-retail/pilot/browser-checks.json": "14f65397bbacbc1948c25b7979bc964adedd8d3dad530b3646065bf24c34cd4e",
+    "films/validation-retail/pilot/cut-boundaries.json": "6133edf6e53a40c199749b6f14f01b2e9358cf2643c6d73eb1498645b8c4788b",
+    "films/validation-retail/pilot/index.html": "1d6b17de496af639c56b3c72804ae78ba6ac59b6f6a1f5c39ce93a364f0d781f",
+    "films/validation-retail/pilot/input-manifest.json": "0bef4ef8ff9946c16a11f3141e05e082273689cb140275dacb6aece7acfcd28e",
+    "films/validation-retail/pilot/animation-clock.json": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+    "films/validation-retail/pilot/scene.js": "2ceeeee5064e5f0a0f0fd6d502576c6c0135d869ac11b07d6ebbf7d905c5c028",
+    "films/validation-retail/pilot/post-input-manifest.json": "31500c5fae34e4c5939e5fafb26207ca00600c2f3a4f6b39b77cb606f238dc19",
+    "films/validation-retail/pilot/motion.mjs": "471ce93ccc5cdc871cc58e7aff49f8c33a0c97bda57b14b4ed4a738ea32286ae",
+    "films/validation-retail/pilot/motion.test.mjs": "3e57c77b3ac76f6db155623316547c9a79c4b31c4da8aa8ca3091e648ca01aa0",
+    "films/validation-retail/pilot/upstream-demo.html": "15a5f15d3b59c7a7dcb766bbe36bf49702afd7298eef03fa18aa5d3c705f6807",
+    "films/validation-retail/pilot/narration-script.json": "0ee256c7c6077fa3010a371c4c7c44fdd9d33eee11cd3d7fa0c9c2e142f45e79",
+    "films/validation-retail/pilot/segment-receipts.json": "8e98c2e99f0da193f1f2f985332776fce4a429e246d9f7a23a54d9b3ecb0065c",
+    "films/validation-retail/pilot/retiming.test.mjs": "129deee2e42a9d2137d0bbddaf796f38bedf5198ab630b5bb9e46bd7bf6eaaf7",
+    "films/validation-retail/pilot/authorization.json": "f7aa561a4e53a1ebb109960f435cd595ff67333aa244105b1bd44f23ec6b187a",
+    "films/validation-retail/pilot/timeline.json": "a3e3f53d7aa89957c0906ee38b4e85d7b4920bf4566ced8c655ee047e67b5c22",
+    "films/validation-retail/pilot/camera-timeline.json": "b2bbf1a21c45973245a4c31f980b40fb046e47fee27db90525334efdff02522a",
+    "films/validation-retail/pilot/pose-sequence.json": "419ca232606c5388513555ef9ad53d25b8e57a5a95903e9919c9155cba9485fe",
+    "films/validation-retail/pilot/orientation.test.mjs": "ebf3fb63c0bca6502239c2555fbce5bb539cb9715eb7fb673c0e439a5bbf8e4f",
+    "films/validation-retail/pilot/sound-cues.json": "2cedd5adbd2dbbf661ad1a4e5dd32c7a45662b00eaf417e82a2b163f3cdc98b0",
+    "films/validation-retail/pilot/render-metrics.json": "b3a5b4e6b63386090e45172252af7fdb3541f9539c4b62a72d0d0b9fb08e15f2",
+    "films/validation-retail/pilot/technical-qa.json": "48b7b4c988ba7225aea3d58f8056324889f326adc1788a35144be15e1f975d33",
+    "films/validation-retail/pilot/sound.mjs": "e52ce9fdaa42001950b174624bd2cddc8e3122f003fe9324484e21381e771c0b",
+    "films/validation-retail/pilot/assets.js": "77c2d98194cceb8e087dddd26e30bf473f48952dc7a8c70afbeec7cbc8de19bc",
+    "films/validation-retail/runtime-pilot/index.html": "1d6b17de496af639c56b3c72804ae78ba6ac59b6f6a1f5c39ce93a364f0d781f",
+    "films/validation-retail/runtime-pilot/effective-profile.json": "fca86504e118d289facdb91d9390cda5d799c5f1854bf325ff0cdf11dd2378ca",
+    "films/validation-retail/runtime-pilot/scene.js": "e3c90495294da51a9747109b8ae092e4979e1123478e6616587a780a92691498",
+    "films/validation-retail/runtime-pilot/motion.mjs": "8f367fcbe79c7bb7ab72ca9f9ea4c7e292c0d8f0faf5c00f1cfde9fdfb6a5a03",
+    "films/validation-retail/runtime-pilot/assets.js": "787c8c151410920c91c0456a8004c433a9ea86453006763df756d2214deeafc2"
+  },
+  "limitations": [
+    "Sampled raster equivalence, not complete video rendering",
+    "No full-speed audiovisual perception",
+    "No human acceptance"
+  ]
+}

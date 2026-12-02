@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "slug": "nguoi-viet-phan-tiep-theo",
+  "browser": "158.0.8127.38",
+  "size": [
+    1920,
+    1080
+  ],
+  "rows": [
+    {
+      "mode": "characters",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "environment",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "test",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 0,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 178,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 179,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 281,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 282,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 294,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 337,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 338,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 341,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 347,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 359,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 379,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 380,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 499,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 500,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 512,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 524,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 660,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 661,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 801,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 802,
+      "pixel_equal": true,
+      "difference_bbox": null
+    },
+    {
+      "mode": "film",
+      "frame": 1056,
+      "pixel_equal": true,
+      "difference_bbox": null
+    }
+  ],
+  "seek_repeat_exact": true,
+  "page_errors": [],
+  "elapsed_seconds": 50.654637124999994,
+  "input_hashes": {
+    "runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "runtime/animation/math.mjs": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+    "runtime/animation/actions.mjs": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+    "runtime/characters/layered-rig.mjs": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+    "runtime/assets/paper.mjs": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+    "runtime/assets/registry.mjs": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/delivery-check.json": "72e7cd9f6cf30a3e317cf60a4413df0728271e464f6283ca9d564c79853a1457",
+    "films/nguoi-viet-phan-tiep-theo/pilot/voice-provenance.json": "0e5623659d1aeddf07d4d955745a2c8ae7fdb3856304f43d149cc916ccf1012a",
+    "films/nguoi-viet-phan-tiep-theo/pilot/browser-checks.json": "d25c790d49e1a34c0c3c89e488ab33e602960040dbfa54b8d97f938c94e0828b",
+    "films/nguoi-viet-phan-tiep-theo/pilot/index.html": "12b9462a7e2e758097cd1f55ca8ed239cc2c7a4a4bb8c1db94f2de4cda6f26e7",
+    "films/nguoi-viet-phan-tiep-theo/pilot/input-manifest.json": "fd1b430aae1af0eb060dcc5c472381556b2d04903d1b7fb7fb2df779e93a8a8e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/scene.js": "048dea5d12d56fa54e282a479426862f1e3923f4c7e668e45e74fa43fbfdbe03",
+    "films/nguoi-viet-phan-tiep-theo/pilot/post-input-manifest.json": "e7d76d86018722c76857d3dc3f66dba8191d2e38b9d8a520fb437798c15664ee",
+    "films/nguoi-viet-phan-tiep-theo/pilot/motion.mjs": "6791bccf96328734a73da5826d921e54cf72ae83bb8bb08f113d83d6f402406f",
+    "films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs": "a7c3dffbadfa1052649b8bcf58e2eae61c6e693ac450b5b409208bdf2c25f70b",
+    "films/nguoi-viet-phan-tiep-theo/pilot/narration-script.json": "279f9d1b632a6de5d4f909bc13db5aa49e4149617119a9381bbd624af8afbb7e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/segment-receipts.json": "578cd45dedc8a4ad78063acd5c861d6c5b2778db460a7707643c48aec35aedc7",
+    "films/nguoi-viet-phan-tiep-theo/pilot/authorization.json": "b69c6522ad945ff32354b5069805aea4006037272c430c59c40ff811a7325ed1",
+    "films/nguoi-viet-phan-tiep-theo/pilot/timeline.json": "44f98e8317da2ef88d4c28197a1302dce4b4553b241211a7ae10e2c23fdf2a49",
+    "films/nguoi-viet-phan-tiep-theo/pilot/camera-timeline.json": "382abc45810fbd417908626ba1d27aa94546b81a522379bebb24ed2b098d7f9d",
+    "films/nguoi-viet-phan-tiep-theo/pilot/pose-sequence.json": "0e98387747daa43cee9ca3427d7b046238bc897843ed80e363765981d7cec26b",
+    "films/nguoi-viet-phan-tiep-theo/pilot/sound-cues.json": "07a1fd38cb43862e06bcc2bc323640ce51813757ab72a8bb58f15faca950bf1e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/render-metrics.json": "1684b5ed67105c7964ba2cb2a20d78450d9e03938c32a116d822e69cd2b051ed",
+    "films/nguoi-viet-phan-tiep-theo/pilot/technical-qa.json": "6be0d6de512c3742e8f5de35d8b381d7e738c0355029899fc055064d972aa28e",
+    "films/nguoi-viet-phan-tiep-theo/pilot/sound.mjs": "1b8dae076cafeaaeeafde287e37961c998a4733f2128aee78fb8c35095b91a87",
+    "films/nguoi-viet-phan-tiep-theo/pilot/assets.js": "27bb30c464da3bd3a72a6b6ad20df34cb8e07d64e5d48ec95e9cb14ecdbc3a1c",
+    "films/nguoi-viet-phan-tiep-theo/runtime-pilot/index.html": "12b9462a7e2e758097cd1f55ca8ed239cc2c7a4a4bb8c1db94f2de4cda6f26e7",
+    "films/nguoi-viet-phan-tiep-theo/runtime-pilot/effective-profile.json": "6b92d472f60fce9203ce9335d3618ca05bbab817c86835373a512f255be88504",
+    "films/nguoi-viet-phan-tiep-theo/runtime-pilot/scene.js": "3445cb7e0fdc7894b3e612da730ee6a03eb945bb2cb7a6d05ff224c9c9a8bd4d",
+    "films/nguoi-viet-phan-tiep-theo/runtime-pilot/motion.mjs": "6f587aea525c31f06311bf85a41a8b0a7ec05dda3e7035f7e64dde87fc5e7b90",
+    "films/nguoi-viet-phan-tiep-theo/runtime-pilot/assets.js": "a4f17ff272dd9d9527cb40c2b57d36e19896b16f628d92b8d7be957dc8d9318e"
+  },
+  "limitations": [
+    "Sampled raster equivalence, not complete video rendering",
+    "No full-speed audiovisual perception",
+    "No human acceptance"
+  ]
+}
