@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "film_id": "FLAGSHIP-014",
-  "revision": 1,
+  "revision": 2,
   "mode": "full-production",
-  "stage": "C",
+  "stage": "D",
   "production_scope": "full-film",
   "source_id": "source",
   "source_approval": "APPROVED",
@@ -651,6 +651,180 @@
           "sha256": "54ded2f72caef77f3464ca38767695e1b5a5abe14eb0b926cd943bf080009508"
         }
       ]
+    },
+    {
+      "id": "full-capture-manifest",
+      "path": "media/full-r1/r1-full/segments/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "96ec1a0ab3cce3bca1d7e3a2f7c13734f132dd27d58459da25f91201c67720c5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "full-repair-manifest",
+      "path": "media/full-r1/r1-full/segments/timestamp-repair-r1/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "808f07689f6959df42c2b70da8ffa518de677186b96972c856f414f2b570638c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-capture-manifest",
+          "version": 1,
+          "sha256": "96ec1a0ab3cce3bca1d7e3a2f7c13734f132dd27d58459da25f91201c67720c5"
+        }
+      ]
+    },
+    {
+      "id": "full-master",
+      "path": "media/full-r1/r1-full/segments/master.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "aa0b14452624da6a52bb7b7ac2faabcfb8bfa8ff5abc8f85f5fc0bcb5170ede4",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        }
+      ]
+    },
+    {
+      "id": "full-delivery",
+      "path": "media/full-r1/delivery-r1/Nguoi-viet-phan-tiep-theo-full-r1.mp4",
+      "kind": "delivery",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-capture-manifest",
+          "version": 1,
+          "sha256": "96ec1a0ab3cce3bca1d7e3a2f7c13734f132dd27d58459da25f91201c67720c5"
+        },
+        {
+          "id": "full-repair-manifest",
+          "version": 1,
+          "sha256": "808f07689f6959df42c2b70da8ffa518de677186b96972c856f414f2b570638c"
+        },
+        {
+          "id": "full-master",
+          "version": 1,
+          "sha256": "aa0b14452624da6a52bb7b7ac2faabcfb8bfa8ff5abc8f85f5fc0bcb5170ede4"
+        }
+      ]
+    },
+    {
+      "id": "full-technical-qa",
+      "path": "media/full-r1/r1-full/segments/technical-qa.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "77a04064913922227ab152b63bbc5836bf10e3b1342b7dd82f480e7b85c275e8",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-delivery",
+          "version": 1,
+          "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997"
+        },
+        {
+          "id": "full-master",
+          "version": 1,
+          "sha256": "aa0b14452624da6a52bb7b7ac2faabcfb8bfa8ff5abc8f85f5fc0bcb5170ede4"
+        }
+      ]
+    },
+    {
+      "id": "full-encoded-review",
+      "path": "media/full-r1/r1-full/encoded-review/report.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "83aacb0adb02fe3860acf995001ed764a6093f8d967fed44d9c87903ea194b43",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-delivery",
+          "version": 1,
+          "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997"
+        },
+        {
+          "id": "full-technical-qa",
+          "version": 1,
+          "sha256": "77a04064913922227ab152b63bbc5836bf10e3b1342b7dd82f480e7b85c275e8"
+        }
+      ]
+    },
+    {
+      "id": "full-delivery-manifest",
+      "path": "media/full-r1/delivery-r1/manifest.json",
+      "kind": "delivery_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e2c25d92f5a29c887108eedee58d920fca86a6d30092cbf9931be629a72e1746",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-delivery",
+          "version": 1,
+          "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997"
+        }
+      ]
+    },
+    {
+      "id": "full-storyboard",
+      "path": "full-film/storyboard.md",
+      "kind": "storyboard",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "4330d5aa32f7ceaa686b22f8d5ad1a8daf906940ad38d87847cffd9e7bad7669",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "full-camera-timeline",
+      "path": "full-film/camera-timeline.json",
+      "kind": "camera_timeline",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "eb2eb01efd11f50182901c7f80858c72c05ed13af50caa55c3cd63cfddc8a9f0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        },
+        {
+          "id": "motion-mjs",
+          "version": 1,
+          "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+        }
+      ]
     }
   ],
   "tasks": [],
@@ -813,9 +987,294 @@
         }
       },
       "sha256": "25373a7e1dabbba10fb6ff78ffeb6f25927772dd71e43bbc5ac33c07fe54ca38"
+    },
+    {
+      "id": "G1-design-state2",
+      "path": "full-film/g1-revalidated-state2.json",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "flagship014-full-postproduction-2026-12-03",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "authority": {
+          "version": 1,
+          "sha256": "3039d13b140dd2b1b129aaf322921f1faeef1d62e5b375b84acf1abfeee1faa3"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "857d6ca5209399b455fb9b77289a1277e15c1bacd74f371e26bf453b9dbf2c0a"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "6f096e79146ed55c8a10ffd2e90feabd2a668406baf8da1bc666be767e45cb58"
+        },
+        "bible": {
+          "version": 1,
+          "sha256": "c3bfdcf23910ae5d2e908a20ade08934cd082f3b83851af09150d899a6a50c09"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "8a3000777d04a9c0ca6d8d007c2e0687aada6434c347450998eb1323f33e72a4"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "608d1f6553c25a8fbaf520c406d17eec89212b09dcdcf6925a15afc98bf4d013"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "692da3b09119c093bd68fc71de7a28d82756447a3f4b858c7a250515306958ae"
+        },
+        "cue-map": {
+          "version": 1,
+          "sha256": "6a5b5d0ba83c0d8e51c728790f305ccc132bd1ac8772ce209049299149773d77"
+        },
+        "timeline": {
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        },
+        "assets-js": {
+          "version": 1,
+          "sha256": "ef9c073d86c1938f36e598761eaab9e21bcf6c77b77a1eb2a6450a318ede2055"
+        },
+        "motion-mjs": {
+          "version": 1,
+          "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+        },
+        "scene-js": {
+          "version": 1,
+          "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+        },
+        "effective-profile-json": {
+          "version": 1,
+          "sha256": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Self-review; G1 design only, not full encoded audiovisual review.",
+        "Historical lookdev-r5 not claimed as frozen current render evidence.",
+        "State2 revalidation of unchanged artifacts; original review/user feedback remains the evidence."
+      ],
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "revision": 2,
+        "production_scope": "full-film",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      },
+      "revalidated_from": {
+        "path": "full-film/design-review-r1.json",
+        "sha256": "fe36ba798d70800638f2ef2b7aabdad210b12b556e0a9da2715283417fc45998",
+        "reason": "All target bytes and snapshots checked unchanged. State revision changes only; no new creative/pilot viewing claim."
+      },
+      "sha256": "681afcf7423001d946bfda05640aa91abb32eaec16774103161cbb36391ad9c0"
+    },
+    {
+      "id": "G2-pilot-state2",
+      "path": "full-film/g2-revalidated-state2.json",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "flagship014-full-postproduction-2026-12-03",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "mentor-pilot": {
+          "version": 1,
+          "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+        },
+        "mentor-audio": {
+          "version": 1,
+          "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc"
+        },
+        "mentor-manifest": {
+          "version": 1,
+          "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e"
+        },
+        "mentor-qa": {
+          "version": 1,
+          "sha256": "c2544020614a0ab1a3fbdcaded6343e6fd2b9520bf3c884e0231caea544628d1"
+        },
+        "user-pilot-feedback": {
+          "version": 1,
+          "sha256": "b824aefffb9172c55a8975d04ca18419614d99fd6bc2df088a0fa5c8ac97a7b8"
+        },
+        "motion-mjs": {
+          "version": 1,
+          "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+        },
+        "scene-js": {
+          "version": 1,
+          "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "actual_video",
+        "actual_audio",
+        "meaningful_action",
+        "representative_transition",
+        "continuity",
+        "voice_review",
+        "cinematic_review",
+        "input_manifest"
+      ],
+      "limitations": [
+        "Coordinator inspected encoded stills and numeric contact; user supplied actual 1x viewing/listening review.",
+        "Representative pilot only; other three preview hashes are in user feedback; full-film G3/G4 pending.",
+        "Independent reviewer NOT_VERIFIED.",
+        "State2 revalidation of unchanged artifacts; original review/user feedback remains the evidence."
+      ],
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "revision": 2,
+        "production_scope": "full-film",
+        "scope": "sequence:mentor",
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      },
+      "revalidated_from": {
+        "path": "full-film/pilot-review-r1.json",
+        "sha256": "25373a7e1dabbba10fb6ff78ffeb6f25927772dd71e43bbc5ac33c07fe54ca38",
+        "reason": "All target bytes and snapshots checked unchanged. State revision changes only; no new creative/pilot viewing claim."
+      },
+      "sha256": "160e15d45652fd3148f6e3d85882e201f0323ea3caad026d49a32dc1eb9087e0"
+    },
+    {
+      "id": "G3-full-r1",
+      "path": "full-film/g3-technical-r1.json",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "flagship014-full-postproduction-2026-12-03",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "timeline": {
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        },
+        "full-capture-manifest": {
+          "version": 1,
+          "sha256": "96ec1a0ab3cce3bca1d7e3a2f7c13734f132dd27d58459da25f91201c67720c5"
+        },
+        "full-repair-manifest": {
+          "version": 1,
+          "sha256": "808f07689f6959df42c2b70da8ffa518de677186b96972c856f414f2b570638c"
+        },
+        "full-master": {
+          "version": 1,
+          "sha256": "aa0b14452624da6a52bb7b7ac2faabcfb8bfa8ff5abc8f85f5fc0bcb5170ede4"
+        },
+        "full-delivery": {
+          "version": 1,
+          "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997"
+        },
+        "full-technical-qa": {
+          "version": 1,
+          "sha256": "77a04064913922227ab152b63bbc5836bf10e3b1342b7dd82f480e7b85c275e8"
+        },
+        "full-encoded-review": {
+          "version": 1,
+          "sha256": "83aacb0adb02fe3860acf995001ed764a6093f8d967fed44d9c87903ea194b43"
+        },
+        "full-delivery-manifest": {
+          "version": 1,
+          "sha256": "e2c25d92f5a29c887108eedee58d920fca86a6d30092cbf9931be629a72e1746"
+        },
+        "full-storyboard": {
+          "version": 1,
+          "sha256": "4330d5aa32f7ceaa686b22f8d5ad1a8daf906940ad38d87847cffd9e7bad7669"
+        },
+        "full-camera-timeline": {
+          "version": 1,
+          "sha256": "eb2eb01efd11f50182901c7f80858c72c05ed13af50caa55c3cd63cfddc8a9f0"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "frame_coverage",
+        "pts",
+        "audio_sync",
+        "full_decode",
+        "source_fidelity",
+        "subtitle_coverage",
+        "determinism",
+        "delivery_integrity"
+      ],
+      "limitations": [
+        "Self-review:135 shot midpoints +60 cut frames; no full-speed full-film listening/viewing.",
+        "Two MINOR composition/pose notes disclosed; no new blocking finding in sampled images.",
+        "Independent reviewer execution and full human acceptance pending."
+      ],
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "revision": 2,
+        "production_scope": "full-film",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      },
+      "observations": {
+        "frames": 29122,
+        "all_decoded_frame_order": "PASS",
+        "subtitle_cues": 272,
+        "pts_max_error_seconds": 3.333333467026023e-07,
+        "decoded_samples": 46595200,
+        "aac_tail_samples": 0,
+        "browser_samples": 2408,
+        "still_samples_generated": 1365,
+        "delivery_manifest_readback": "PASS"
+      },
+      "sha256": "5ed9c3b1ea9b7b6eaff0d5593ca950fce067b4e13450b1d713afed194474e140"
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "full-r1-title-forehead",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "DISCLOSED",
+      "summary": "Chapter5 heading overlaps hair/forehead in close-up; eyes and phone remain readable; image not revised.",
+      "locator": "new-expectations-s01; frame19296; shots-08.jpg",
+      "affected": [
+        "full-delivery"
+      ]
+    },
+    {
+      "id": "full-r1-near-shoulder",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "DISCLOSED",
+      "summary": "Minh arm travels close to adjacent shoulder in time-budget; potentially awkward silhouette, not changed.",
+      "locator": "time-budget-s01/s04/s05; frames18112/18861/19076; shots-08.jpg",
+      "affected": [
+        "full-delivery"
+      ]
+    }
+  ],
   "checkpoints": [
     {
       "id": "resume-pilots-r1",
@@ -824,6 +1283,14 @@
       "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
       "completed_scope": "Four previews: 5852 frames, encoded QA; user pilot review received.",
       "next_action": "Prepare/capture/finish scope full r1; do not rerun completed preview revisions."
+    },
+    {
+      "id": "full-r1-technical-delivered",
+      "revision": 2,
+      "stage": "D",
+      "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "completed_scope": "Six chapters,135 shots,29122 frames; technical and ordered decoded-frame QA PASS; named package delivered.",
+      "next_action": "Independent reviewer and user watch/listen full delivery hash75eeea8e... at1x for G4; do not reuse four-pilot approval or rerun immutable r1 outputs."
     }
   ],
   "outstanding_decisions": [],
@@ -832,20 +1299,74 @@
       "status": "PASS",
       "scope": "full-film",
       "evidence_ids": [
-        "G1-design"
+        "G1-design-state2"
       ]
     },
     "G2": {
       "status": "PASS",
       "scope": "sequence:mentor",
       "evidence_ids": [
-        "G2-pilot"
+        "G2-pilot-state2"
       ]
     },
     "G3": {
-      "status": "NOT_RUN",
+      "status": "PASS",
       "scope": "full-film",
-      "evidence_ids": []
+      "evidence_ids": [
+        "G3-full-r1"
+      ],
+      "pilot_prerequisite": {
+        "binding": {
+          "film_id": "FLAGSHIP-014",
+          "revision": 2,
+          "production_scope": "full-film",
+          "scope": "sequence:mentor",
+          "source": {
+            "version": 1,
+            "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+          }
+        },
+        "evidence_snapshots": {
+          "G2-pilot-state2": {
+            "sha256": "160e15d45652fd3148f6e3d85882e201f0323ea3caad026d49a32dc1eb9087e0",
+            "targets": {
+              "source": {
+                "version": 1,
+                "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+              },
+              "mentor-pilot": {
+                "version": 1,
+                "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+              },
+              "mentor-audio": {
+                "version": 1,
+                "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc"
+              },
+              "mentor-manifest": {
+                "version": 1,
+                "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e"
+              },
+              "mentor-qa": {
+                "version": 1,
+                "sha256": "c2544020614a0ab1a3fbdcaded6343e6fd2b9520bf3c884e0231caea544628d1"
+              },
+              "user-pilot-feedback": {
+                "version": 1,
+                "sha256": "b824aefffb9172c55a8975d04ca18419614d99fd6bc2df088a0fa5c8ac97a7b8"
+              },
+              "motion-mjs": {
+                "version": 1,
+                "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+              },
+              "scene-js": {
+                "version": 1,
+                "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+              }
+            }
+          }
+        },
+        "reason": "Mentor pilot exercises continuous global-clock hand/laptop ownership and camera cuts with actual voice; three further user-reviewed pilots cover opening, phone dialogue and music. Full delivery has separate current technical QA."
+      }
     },
     "G4": {
       "status": "PENDING",
@@ -856,5 +1377,6 @@
   "limitations": [
     "Reconstructed current dossier after interrupted work; no retroactive claim of earlier gate evaluation.",
     "No independent reviewer execution; G4 cannot pass without it and actual full-film acceptance."
-  ]
+  ],
+  "revision_reason": "Dossier transition to full technical verification; media revision remains full-r1-timestamp-repair-r1. Existing G1/G2 artifact bytes unchanged, revalidated in new assessment wrappers."
 }

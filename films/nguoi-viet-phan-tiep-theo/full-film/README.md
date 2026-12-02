@@ -24,3 +24,9 @@ python films/nguoi-viet-phan-tiep-theo/full-film/review_media.py --scope full --
 ```
 
 Đây là thứ tự công việc, không là lệnh chạy lại mù: luôn kiểm checkpoint/receipt/process trước resume; prepare/finish/review từ chối overwrite. Bản hiện hành và giới hạn xem báo cáo `docs/flagship-014-full/`.
+
+## Bản đầy đủ r1 — hậu kỳ 03/12/2026
+
+Capture đã xong. Không chạy lại prepare/capture/finish cho r1. Finish cũ lỗi tích lũy rounding PTS; `repair_timestamps.py` tạo bản ghép riêng, giữ nguyên mọi captured input và output lỗi. MP4 đã qua technical QA tại `../media/full-r1/delivery-r1/Nguoi-viet-phan-tiep-theo-full-r1.mp4`,1080p30,29.122 frame/970,733333 giây,272 cue; SHA-256 `75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997`.
+
+`review_full.py` xử lý full-film frame-order/stills bằng FFmpeg expression cân bằng; reviewer pilot cũ dùng expression tuyến tính không phù hợp hàng nghìn mẫu. QA report được tái sử dụng chỉ khi cùng delivery/input hashes và còn nằm trong evidence scope hiện hành. Không đổi voice, nội dung hoặc ngưỡng kiểm. Kết quả cuối, giới hạn và hai ghi chú hình nhỏ xem [full review](../../../docs/flagship-014-full/full-review-r1.md). G4 vẫn chờ independent review và người dùng xem/nghe đúng bản đầy đủ.

@@ -648,12 +648,53 @@
           "outcome": "COMPLETED"
         }
       ]
+    },
+    {
+      "id": "encoded-full",
+      "required": false,
+      "status": "fail",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 1800,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "safe_output_patterns": [
+        "PASS encoded-review full [0-9]+ frames"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "films/nguoi-viet-phan-tiep-theo/full-film/review_media.py",
+        "--scope",
+        "full",
+        "--revision",
+        "r1"
+      ],
+      "record_id": "8445d5066ed35c423bb6664109453fe2801c1794e442cb26cedc8ad697322186",
+      "attempt_id": "567e1a9365914c2aa4096ae857e4203b",
+      "artifact": "check-evidence/8445d5066ed35c423bb6664109453fe2801c1794e442cb26cedc8ad697322186/567e1a9365914c2aa4096ae857e4203b/receipt.json",
+      "artifact_sha256": "c5e6c4f0e1c19608a8a3486dc819a8d8acf456a29026a7db6f45edcbbcbdcb5a",
+      "attempts": [
+        {
+          "attempt_id": "567e1a9365914c2aa4096ae857e4203b",
+          "intent": "check-evidence/8445d5066ed35c423bb6664109453fe2801c1794e442cb26cedc8ad697322186/567e1a9365914c2aa4096ae857e4203b/intent.json",
+          "intent_sha256": "ba7423dc127246b05d25984961b50d79ca743617eaeeda694338650387d6a869",
+          "artifact": "check-evidence/8445d5066ed35c423bb6664109453fe2801c1794e442cb26cedc8ad697322186/567e1a9365914c2aa4096ae857e4203b/receipt.json",
+          "artifact_sha256": "c5e6c4f0e1c19608a8a3486dc819a8d8acf456a29026a7db6f45edcbbcbdcb5a",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "reason": "Historical full attempt stopped during redundant technical recheck after FFmpeg linear-select depth failure was independently reproduced; no encoded-review output existed. Superseded by required full review in evidence-full-review-r1.json, retaining this failed receipt."
     }
   ],
-  "claim": "tested",
+  "claim": "integration-verified",
   "unverified": [
-    "Real-time viewing/listening NOT_VERIFIED; encoded still review separate.",
-    "Independent reviewer unavailable; G2/G4 not granted.",
-    "Full 29122-frame movie not yet rendered."
+    "This record covers source/timing/motion and four pilot media scopes; full delivery is required separately in evidence-full-review-r1.json and evidence-timestamp-r1.json.",
+    "User approved four pilots at 1x; full-film viewing/listening and independent review remain pending."
   ]
 }

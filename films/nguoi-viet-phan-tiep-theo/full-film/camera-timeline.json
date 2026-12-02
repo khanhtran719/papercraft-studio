@@ -1,0 +1,7704 @@
+{
+  "schema_version": 1,
+  "method": "Camera samples at shot start/mid/end, actual deterministic motion.mjs; full curve remains in source.",
+  "fps": 30,
+  "motion_sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df",
+  "timeline_sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742",
+  "shots": [
+    {
+      "id": "framing-s01",
+      "start_frame": 0,
+      "end_frame": 358,
+      "view": "wide",
+      "purpose": "Thế giới hư cấu và tên phim",
+      "samples": [
+        {
+          "frame": 0,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 179,
+          "camera": {
+            "pos": [
+              7.148949582579228,
+              6.399579833031691,
+              12.849369749547536
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 357,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "export-s01",
+      "start_frame": 358,
+      "end_frame": 461,
+      "view": "hands",
+      "purpose": "Ngừng gõ ở 11:20",
+      "samples": [
+        {
+          "frame": 358,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 409,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 460,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "export-s02",
+      "start_frame": 461,
+      "end_frame": 907,
+      "view": "screen",
+      "purpose": "Bản xuất lịch đầu tiên",
+      "samples": [
+        {
+          "frame": 461,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 684,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 906,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "export-s03",
+      "start_frame": 907,
+      "end_frame": 1105,
+      "view": "medium",
+      "purpose": "Minh phát hiện xếp sai thứ tự",
+      "samples": [
+        {
+          "frame": 907,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 1006,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 1104,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "export-s04",
+      "start_frame": 1105,
+      "end_frame": 1142,
+      "view": "reaction",
+      "purpose": "Kết quả đúng sau lần sửa",
+      "samples": [
+        {
+          "frame": 1105,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 1123,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 1141,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "identity-s01",
+      "start_frame": 1142,
+      "end_frame": 1355,
+      "view": "medium",
+      "purpose": "Minh và kinh nghiệm làm nghề",
+      "samples": [
+        {
+          "frame": 1142,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 1248,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 1354,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "identity-s02",
+      "start_frame": 1355,
+      "end_frame": 1663,
+      "view": "board",
+      "purpose": "Công việc nhỏ trên bảng",
+      "samples": [
+        {
+          "frame": 1355,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1509,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1662,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "identity-s03",
+      "start_frame": 1663,
+      "end_frame": 1808,
+      "view": "wide",
+      "purpose": "Khoảng cách với người dùng",
+      "samples": [
+        {
+          "frame": 1663,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1735,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1807,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch-s01",
+      "start_frame": 1808,
+      "end_frame": 1956,
+      "view": "wide",
+      "purpose": "Đi ăn đúng giờ",
+      "samples": [
+        {
+          "frame": 1808,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1882,
+          "camera": {
+            "pos": [
+              7.14744901894304,
+              6.398979607577216,
+              12.848469411365823
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 1955,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch-s02",
+      "start_frame": 1956,
+      "end_frame": 2101,
+      "view": "meal",
+      "purpose": "Đĩa cơm còn món cá",
+      "samples": [
+        {
+          "frame": 1956,
+          "camera": {
+            "pos": [
+              -2.2,
+              4.8,
+              4.2
+            ],
+            "target": [
+              -0.8,
+              1.7,
+              1.15
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 2028,
+          "camera": {
+            "pos": [
+              -2.2,
+              4.8,
+              4.2
+            ],
+            "target": [
+              -0.8,
+              1.7,
+              1.15
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 2100,
+          "camera": {
+            "pos": [
+              -2.2,
+              4.8,
+              4.2
+            ],
+            "target": [
+              -0.8,
+              1.7,
+              1.15
+            ],
+            "fov": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch-s03",
+      "start_frame": 2101,
+      "end_frame": 2261,
+      "view": "phone",
+      "purpose": "Tin nhắn tập đàn",
+      "samples": [
+        {
+          "frame": 2101,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 2181,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 2260,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch-s04",
+      "start_frame": 2261,
+      "end_frame": 2488,
+      "view": "medium",
+      "purpose": "Ký ức về những lần lỡ hẹn",
+      "samples": [
+        {
+          "frame": 2261,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 2374,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 2487,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "assistant-s01",
+      "start_frame": 2488,
+      "end_frame": 2689,
+      "view": "over-shoulder",
+      "purpose": "Cửa sổ trợ lý bên cạnh việc thật",
+      "samples": [
+        {
+          "frame": 2488,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 2588,
+          "camera": {
+            "pos": [
+              -2.4,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 2688,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "assistant-s02",
+      "start_frame": 2689,
+      "end_frame": 3059,
+      "view": "screen",
+      "purpose": "Phạm vi công cụ có giới hạn",
+      "samples": [
+        {
+          "frame": 2689,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 2874,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 3058,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "assistant-s03",
+      "start_frame": 3059,
+      "end_frame": 3195,
+      "view": "medium",
+      "purpose": "Minh đọc bản có sẵn",
+      "samples": [
+        {
+          "frame": 3059,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 3127,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 3194,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "delivered-s01",
+      "start_frame": 3195,
+      "end_frame": 3446,
+      "view": "phone",
+      "purpose": "Người dùng đã nhận lịch",
+      "samples": [
+        {
+          "frame": 3195,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 3320,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 3445,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "delivered-s02",
+      "start_frame": 3446,
+      "end_frame": 3673,
+      "view": "medium",
+      "purpose": "Minh lưu phản hồi",
+      "samples": [
+        {
+          "frame": 3446,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 3559,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 3672,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "delivered-s03",
+      "start_frame": 3673,
+      "end_frame": 3860,
+      "view": "wide",
+      "purpose": "Kết quả ra khỏi bản trình diễn",
+      "samples": [
+        {
+          "frame": 3673,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 3766,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 3859,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "volunteer-s01",
+      "start_frame": 3860,
+      "end_frame": 3996,
+      "view": "two",
+      "purpose": "Hương giao việc mới",
+      "samples": [
+        {
+          "frame": 3860,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 3928,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 3995,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "volunteer-s02",
+      "start_frame": 3996,
+      "end_frame": 4066,
+      "view": "reaction",
+      "purpose": "Minh giơ tay sớm",
+      "samples": [
+        {
+          "frame": 3996,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 4031,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 4065,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "volunteer-s03",
+      "start_frame": 4066,
+      "end_frame": 4536,
+      "view": "medium",
+      "purpose": "Mong muốn sở hữu một phần sản phẩm",
+      "samples": [
+        {
+          "frame": 4066,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 4301,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 4535,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "volunteer-s04",
+      "start_frame": 4536,
+      "end_frame": 4638,
+      "view": "board",
+      "purpose": "Việc khảo sát được giao",
+      "samples": [
+        {
+          "frame": 4536,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 4587,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 4637,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "early-music-s01",
+      "start_frame": 4638,
+      "end_frame": 4725,
+      "view": "wide",
+      "purpose": "Minh đến phòng tập sớm",
+      "samples": [
+        {
+          "frame": 4638,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 4681,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 4724,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "early-music-s02",
+      "start_frame": 4725,
+      "end_frame": 4861,
+      "view": "phone",
+      "purpose": "Thẻ mới còn phần mô tả trống",
+      "samples": [
+        {
+          "frame": 4725,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 4793,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 4860,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "early-music-s03",
+      "start_frame": 4861,
+      "end_frame": 4970,
+      "view": "medium",
+      "purpose": "Cất điện thoại, nhìn đàn",
+      "samples": [
+        {
+          "frame": 4861,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 4915,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 4969,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-s01",
+      "start_frame": 4970,
+      "end_frame": 5055,
+      "view": "wide",
+      "purpose": "Trung tâm dùng thử",
+      "samples": [
+        {
+          "frame": 4970,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 5012,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 5054,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-s02",
+      "start_frame": 5055,
+      "end_frame": 5241,
+      "view": "calendar",
+      "purpose": "Đổi cả khóa sang phòng khác",
+      "samples": [
+        {
+          "frame": 5055,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 5148,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 5240,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-s03",
+      "start_frame": 5241,
+      "end_frame": 5422,
+      "view": "medium",
+      "purpose": "Thảo theo dõi thao tác",
+      "samples": [
+        {
+          "frame": 5241,
+          "camera": {
+            "pos": [
+              -1.85,
+              3.4,
+              6.5
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 5331,
+          "camera": {
+            "pos": [
+              -1.85,
+              3.4,
+              6.5
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 5421,
+          "camera": {
+            "pos": [
+              -1.85,
+              3.4,
+              6.5
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-s04",
+      "start_frame": 5422,
+      "end_frame": 5517,
+      "view": "reaction",
+      "purpose": "Phản hồi trực tiếp của Thảo",
+      "samples": [
+        {
+          "frame": 5422,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 5469,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 5516,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "clean-data-s01",
+      "start_frame": 5517,
+      "end_frame": 5878,
+      "view": "over-shoulder",
+      "purpose": "Chuẩn bị dữ liệu không định danh",
+      "samples": [
+        {
+          "frame": 5517,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 5697,
+          "camera": {
+            "pos": [
+              -2.4,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 5877,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "clean-data-s02",
+      "start_frame": 5878,
+      "end_frame": 6348,
+      "view": "calendar",
+      "purpose": "Lịch mẫu thành đáp án",
+      "samples": [
+        {
+          "frame": 5878,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6113,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6347,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "clean-data-s03",
+      "start_frame": 6348,
+      "end_frame": 6651,
+      "view": "two",
+      "purpose": "Hương yêu cầu tách bản thay đổi",
+      "samples": [
+        {
+          "frame": 6348,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 6499,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 6650,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "clean-data-s04",
+      "start_frame": 6651,
+      "end_frame": 6796,
+      "view": "screen",
+      "purpose": "Mẫu thử đều giống nhau",
+      "samples": [
+        {
+          "frame": 6651,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6723,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6795,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "quick-help-s01",
+      "start_frame": 6796,
+      "end_frame": 6965,
+      "view": "wide",
+      "purpose": "Hai đầu việc đang chạy",
+      "samples": [
+        {
+          "frame": 6796,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6880,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 6964,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "quick-help-s02",
+      "start_frame": 6965,
+      "end_frame": 7227,
+      "view": "two",
+      "purpose": "An hỏi về ngày giờ",
+      "samples": [
+        {
+          "frame": 6965,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 7096,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 7226,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "quick-help-s03",
+      "start_frame": 7227,
+      "end_frame": 7301,
+      "view": "medium",
+      "purpose": "Minh gửi lời giải rồi quay lại",
+      "samples": [
+        {
+          "frame": 7227,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 7264,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 7300,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "quick-help-s04",
+      "start_frame": 7301,
+      "end_frame": 7395,
+      "view": "board",
+      "purpose": "Thẻ đổi màu; hiểu biết chưa đổi",
+      "samples": [
+        {
+          "frame": 7301,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7348,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7394,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "launch-s01",
+      "start_frame": 7395,
+      "end_frame": 7558,
+      "view": "wide",
+      "purpose": "Một trung tâm được mở tính năng",
+      "samples": [
+        {
+          "frame": 7395,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7476,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7557,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "launch-s02",
+      "start_frame": 7558,
+      "end_frame": 7793,
+      "view": "calendar",
+      "purpose": "Phòng mới hiện thành công",
+      "samples": [
+        {
+          "frame": 7558,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7675,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 7792,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "launch-s03",
+      "start_frame": 7793,
+      "end_frame": 7866,
+      "view": "phone",
+      "purpose": "Cuộc gọi trở lại sau một giờ",
+      "samples": [
+        {
+          "frame": 7793,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 7829,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 7865,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s01",
+      "start_frame": 7866,
+      "end_frame": 7978,
+      "view": "medium",
+      "purpose": "Nghe Thảo hỏi về giờ học",
+      "samples": [
+        {
+          "frame": 7866,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 7922,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 7977,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s02",
+      "start_frame": 7978,
+      "end_frame": 8133,
+      "view": "calendar",
+      "purpose": "17:00 trong lịch hiện tại",
+      "samples": [
+        {
+          "frame": 7978,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8055,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8132,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s03",
+      "start_frame": 8133,
+      "end_frame": 8179,
+      "view": "reaction",
+      "purpose": "Minh trả lời theo mẫu",
+      "samples": [
+        {
+          "frame": 8133,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 8156,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 8178,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s04",
+      "start_frame": 8179,
+      "end_frame": 8328,
+      "view": "phone",
+      "purpose": "Lời hẹn 19:00 với gia đình",
+      "samples": [
+        {
+          "frame": 8179,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 8253,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 8327,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s05",
+      "start_frame": 8328,
+      "end_frame": 8578,
+      "view": "screen",
+      "purpose": "Thông báo đã gửi sai",
+      "samples": [
+        {
+          "frame": 8328,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8453,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8577,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrong-hour-s06",
+      "start_frame": 8578,
+      "end_frame": 8784,
+      "view": "calendar",
+      "purpose": "Bản sao còn 19:00",
+      "samples": [
+        {
+          "frame": 8578,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8681,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8783,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing-promise-s01",
+      "start_frame": 8784,
+      "end_frame": 8996,
+      "view": "screen",
+      "purpose": "Code và kiểm tra dùng chung lịch mẫu",
+      "samples": [
+        {
+          "frame": 8784,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8890,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 8995,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing-promise-s02",
+      "start_frame": 8996,
+      "end_frame": 9222,
+      "view": "over-shoulder",
+      "purpose": "Đọc lại đề bài",
+      "samples": [
+        {
+          "frame": 8996,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 9109,
+          "camera": {
+            "pos": [
+              -2.399333337722908,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 9221,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing-promise-s03",
+      "start_frame": 9222,
+      "end_frame": 9325,
+      "view": "reaction",
+      "purpose": "Không có ngoại lệ trong yêu cầu",
+      "samples": [
+        {
+          "frame": 9222,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 9273,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 9324,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "stop-s01",
+      "start_frame": 9325,
+      "end_frame": 9466,
+      "view": "two",
+      "purpose": "Hương dừng mở rộng",
+      "samples": [
+        {
+          "frame": 9325,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 9395,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 9465,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "stop-s02",
+      "start_frame": 9466,
+      "end_frame": 9629,
+      "view": "screen",
+      "purpose": "Giữ dữ liệu trước và sau",
+      "samples": [
+        {
+          "frame": 9466,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 9547,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 9628,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "stop-s03",
+      "start_frame": 9629,
+      "end_frame": 9867,
+      "view": "medium",
+      "purpose": "Minh không áp dụng bản sửa ngay",
+      "samples": [
+        {
+          "frame": 9629,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 9748,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 9866,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s01",
+      "start_frame": 9867,
+      "end_frame": 10283,
+      "view": "calendar",
+      "purpose": "Sáu buổi khác giờ, chưa kết luận tất cả sai",
+      "samples": [
+        {
+          "frame": 9867,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 10075,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 10282,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s02",
+      "start_frame": 10283,
+      "end_frame": 10565,
+      "view": "wide",
+      "purpose": "Thảo phải ra quầy đón học viên",
+      "samples": [
+        {
+          "frame": 10283,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 10424,
+          "camera": {
+            "pos": [
+              7.148665486060712,
+              6.399466194424285,
+              12.849199291636427
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 10564,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s03",
+      "start_frame": 10565,
+      "end_frame": 10899,
+      "view": "phone",
+      "purpose": "Theo dõi từng xác nhận",
+      "samples": [
+        {
+          "frame": 10565,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 10732,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 10898,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s04",
+      "start_frame": 10899,
+      "end_frame": 10994,
+      "view": "two",
+      "purpose": "Minh đề xuất tin chung",
+      "samples": [
+        {
+          "frame": 10899,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 10946,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 10993,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s05",
+      "start_frame": 10994,
+      "end_frame": 11083,
+      "view": "reaction",
+      "purpose": "Thảo cần biết người nhận đã đọc gì",
+      "samples": [
+        {
+          "frame": 10994,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 11038,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 11082,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "reconcile-s06",
+      "start_frame": 11083,
+      "end_frame": 11131,
+      "view": "hands",
+      "purpose": "Ngừng soạn thông báo chung",
+      "samples": [
+        {
+          "frame": 11083,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 11107,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 11130,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "visit-s01",
+      "start_frame": 11131,
+      "end_frame": 11200,
+      "view": "wide",
+      "purpose": "Minh tới trung tâm thật",
+      "samples": [
+        {
+          "frame": 11131,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 11165,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 11199,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "visit-s02",
+      "start_frame": 11200,
+      "end_frame": 11387,
+      "view": "calendar",
+      "purpose": "Các nét gạch trên lịch",
+      "samples": [
+        {
+          "frame": 11200,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 11293,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 11386,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "visit-s03",
+      "start_frame": 11387,
+      "end_frame": 11761,
+      "view": "two",
+      "purpose": "Thảo chỉ những cuộc hẹn",
+      "samples": [
+        {
+          "frame": 11387,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 11574,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 11760,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "visit-s04",
+      "start_frame": 11761,
+      "end_frame": 11956,
+      "view": "reaction",
+      "purpose": "Giữ lời hẹn khi đổi phòng",
+      "samples": [
+        {
+          "frame": 11761,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 11858,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 11955,
+          "camera": {
+            "pos": [
+              -1.0499999999999998,
+              3.5,
+              5.6
+            ],
+            "target": [
+              0.9,
+              2.55,
+              0
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s01",
+      "start_frame": 11956,
+      "end_frame": 12178,
+      "view": "over-shoulder",
+      "purpose": "Tạo khóa học giả có ngoại lệ",
+      "samples": [
+        {
+          "frame": 11956,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 12067,
+          "camera": {
+            "pos": [
+              -2.3993212716005883,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 12177,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s02",
+      "start_frame": 12178,
+      "end_frame": 12361,
+      "view": "calendar",
+      "purpose": "Giữ 19:00 khi đổi phòng",
+      "samples": [
+        {
+          "frame": 12178,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 12269,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 12360,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s03",
+      "start_frame": 12361,
+      "end_frame": 12591,
+      "view": "screen",
+      "purpose": "Thấy lỗi trước khi sửa",
+      "samples": [
+        {
+          "frame": 12361,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 12476,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 12590,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s04",
+      "start_frame": 12591,
+      "end_frame": 12820,
+      "view": "hands",
+      "purpose": "Thử lại và bổ sung tình huống",
+      "samples": [
+        {
+          "frame": 12591,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 12705,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 12819,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s05",
+      "start_frame": 12820,
+      "end_frame": 13115,
+      "view": "two",
+      "purpose": "Đối chiếu khôi phục với Hương",
+      "samples": [
+        {
+          "frame": 12820,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 12967,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 13114,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "regression-s06",
+      "start_frame": 13115,
+      "end_frame": 13204,
+      "view": "wide",
+      "purpose": "Công việc còn ngoài phần code",
+      "samples": [
+        {
+          "frame": 13115,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 13159,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 13203,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "cost-s01",
+      "start_frame": 13204,
+      "end_frame": 13532,
+      "view": "two",
+      "purpose": "Hương cùng nhận thiếu sót",
+      "samples": [
+        {
+          "frame": 13204,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 13368,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 13531,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "cost-s02",
+      "start_frame": 13532,
+      "end_frame": 13936,
+      "view": "board",
+      "purpose": "Mảng thông báo sang người khác",
+      "samples": [
+        {
+          "frame": 13532,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 13734,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 13935,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "cost-s03",
+      "start_frame": 13936,
+      "end_frame": 14118,
+      "view": "reaction",
+      "purpose": "Minh mở thiết kế rồi dừng",
+      "samples": [
+        {
+          "frame": 13936,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 14027,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 14117,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "reopen-s01",
+      "start_frame": 14118,
+      "end_frame": 14235,
+      "view": "wide",
+      "purpose": "Mở lại theo đợt nhỏ",
+      "samples": [
+        {
+          "frame": 14118,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 14176,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 14234,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "reopen-s02",
+      "start_frame": 14235,
+      "end_frame": 14423,
+      "view": "calendar",
+      "purpose": "Thảo kiểm ngoại lệ",
+      "samples": [
+        {
+          "frame": 14235,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 14329,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 14422,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "reopen-s03",
+      "start_frame": 14423,
+      "end_frame": 14610,
+      "view": "medium",
+      "purpose": "Kết quả thật và phần phải làm lại",
+      "samples": [
+        {
+          "frame": 14423,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 14516,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 14609,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "review-queue-s01",
+      "start_frame": 14610,
+      "end_frame": 15024,
+      "view": "board",
+      "purpose": "Cột chờ đọc dài ra",
+      "samples": [
+        {
+          "frame": 14610,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 14817,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 15023,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "review-queue-s02",
+      "start_frame": 15024,
+      "end_frame": 15192,
+      "view": "medium",
+      "purpose": "Minh nhận đọc bản của người khác",
+      "samples": [
+        {
+          "frame": 15024,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 15108,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 15191,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "review-queue-s03",
+      "start_frame": 15192,
+      "end_frame": 15463,
+      "view": "screen",
+      "purpose": "Phạm vi thừa và nhánh dữ liệu cũ bị xóa",
+      "samples": [
+        {
+          "frame": 15192,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 15327,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 15462,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorities-s01",
+      "start_frame": 15463,
+      "end_frame": 15717,
+      "view": "two",
+      "purpose": "Nêu thời gian đọc chưa được tính",
+      "samples": [
+        {
+          "frame": 15463,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 15590,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 15716,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorities-s02",
+      "start_frame": 15717,
+      "end_frame": 16009,
+      "view": "board",
+      "purpose": "Giảm số việc mới",
+      "samples": [
+        {
+          "frame": 15717,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 15863,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 16008,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorities-s03",
+      "start_frame": 16009,
+      "end_frame": 16225,
+      "view": "wide",
+      "purpose": "Nhóm chọn ưu tiên thực",
+      "samples": [
+        {
+          "frame": 16009,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 16117,
+          "camera": {
+            "pos": [
+              7.148255826530997,
+              6.399302330612398,
+              12.848953495918598
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 16224,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "priorities-s04",
+      "start_frame": 16225,
+      "end_frame": 16766,
+      "view": "over-shoulder",
+      "purpose": "Lịch sử code sửa lời giải nghe hợp lý",
+      "samples": [
+        {
+          "frame": 16225,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 16495,
+          "camera": {
+            "pos": [
+              -2.4,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 16765,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s01",
+      "start_frame": 16766,
+      "end_frame": 17107,
+      "view": "two",
+      "purpose": "An mang lỗi chưa hiểu",
+      "samples": [
+        {
+          "frame": 16766,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 16936,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17106,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s02",
+      "start_frame": 17107,
+      "end_frame": 17169,
+      "view": "hands",
+      "purpose": "Minh định làm hộ",
+      "samples": [
+        {
+          "frame": 17107,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17138,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17168,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s03",
+      "start_frame": 17169,
+      "end_frame": 17215,
+      "view": "hands-tight",
+      "purpose": "An giữ laptop",
+      "samples": [
+        {
+          "frame": 17169,
+          "camera": {
+            "pos": [
+              -1,
+              6.2,
+              2.5
+            ],
+            "target": [
+              0.22,
+              1.8,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17192,
+          "camera": {
+            "pos": [
+              -1,
+              6.2,
+              2.5
+            ],
+            "target": [
+              0.22,
+              1.8,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17214,
+          "camera": {
+            "pos": [
+              -1,
+              6.2,
+              2.5
+            ],
+            "target": [
+              0.22,
+              1.8,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s04",
+      "start_frame": 17215,
+      "end_frame": 17323,
+      "view": "reaction-an",
+      "purpose": "An yêu cầu được học",
+      "samples": [
+        {
+          "frame": 17215,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        },
+        {
+          "frame": 17269,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        },
+        {
+          "frame": 17322,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s05",
+      "start_frame": 17323,
+      "end_frame": 17454,
+      "view": "two",
+      "purpose": "Minh rút tay",
+      "samples": [
+        {
+          "frame": 17323,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17388,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17453,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s06",
+      "start_frame": 17454,
+      "end_frame": 17521,
+      "view": "screen",
+      "purpose": "Cùng mở tài liệu",
+      "samples": [
+        {
+          "frame": 17454,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 17487,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 17520,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s07",
+      "start_frame": 17521,
+      "end_frame": 17692,
+      "view": "reaction",
+      "purpose": "Minh nhận phần chưa biết",
+      "samples": [
+        {
+          "frame": 17521,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 17606,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 17691,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "mentor-s08",
+      "start_frame": 17692,
+      "end_frame": 18023,
+      "view": "two",
+      "purpose": "An chỉ nơi cần kiểm",
+      "samples": [
+        {
+          "frame": 17692,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 17857,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 18022,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-budget-s01",
+      "start_frame": 18023,
+      "end_frame": 18201,
+      "view": "two",
+      "purpose": "Xin giờ hướng dẫn cố định",
+      "samples": [
+        {
+          "frame": 18023,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 18112,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 18200,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-budget-s02",
+      "start_frame": 18201,
+      "end_frame": 18347,
+      "view": "phone",
+      "purpose": "Lịch tập đàn đã bỏ",
+      "samples": [
+        {
+          "frame": 18201,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 18274,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 18346,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-budget-s03",
+      "start_frame": 18347,
+      "end_frame": 18748,
+      "view": "board",
+      "purpose": "Bớt một cải tiến để dành thời gian",
+      "samples": [
+        {
+          "frame": 18347,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 18547,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 18747,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-budget-s04",
+      "start_frame": 18748,
+      "end_frame": 18975,
+      "view": "two",
+      "purpose": "An dần tự tìm lỗi",
+      "samples": [
+        {
+          "frame": 18748,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 18861,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 18974,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-budget-s05",
+      "start_frame": 18975,
+      "end_frame": 19178,
+      "view": "reaction",
+      "purpose": "Minh nói chưa biết sớm hơn",
+      "samples": [
+        {
+          "frame": 18975,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 19076,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 19177,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-expectations-s01",
+      "start_frame": 19178,
+      "end_frame": 19414,
+      "view": "phone",
+      "purpose": "Thảo gửi bản thử AI",
+      "samples": [
+        {
+          "frame": 19178,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 19296,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 19413,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-expectations-s02",
+      "start_frame": 19414,
+      "end_frame": 19735,
+      "view": "screen",
+      "purpose": "Cách chọn lớp tốt hơn",
+      "samples": [
+        {
+          "frame": 19414,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 19574,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 19734,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-expectations-s03",
+      "start_frame": 19735,
+      "end_frame": 20145,
+      "view": "two",
+      "purpose": "Kỳ vọng cụ thể từ người dùng",
+      "samples": [
+        {
+          "frame": 19735,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 19940,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 20144,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "new-expectations-s04",
+      "start_frame": 20145,
+      "end_frame": 20537,
+      "view": "wide",
+      "purpose": "Tầng sửa chữa, phòng piano khác phòng ghế",
+      "samples": [
+        {
+          "frame": 20145,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 20341,
+          "camera": {
+            "pos": [
+              7.149040922807236,
+              6.399616369122894,
+              12.849424553684342
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 20536,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "co-build-s01",
+      "start_frame": 20537,
+      "end_frame": 20715,
+      "view": "two",
+      "purpose": "An dựng bản đầu",
+      "samples": [
+        {
+          "frame": 20537,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 20626,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 20714,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "co-build-s02",
+      "start_frame": 20715,
+      "end_frame": 21091,
+      "view": "hands",
+      "purpose": "Minh giữ phần đã đáp ứng yêu cầu",
+      "samples": [
+        {
+          "frame": 20715,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 20903,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 21090,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "co-build-s03",
+      "start_frame": 21091,
+      "end_frame": 21232,
+      "view": "phone",
+      "purpose": "Thảo thử giữa lúc bận",
+      "samples": [
+        {
+          "frame": 21091,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 21161,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 21231,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "stale-preview-s01",
+      "start_frame": 21232,
+      "end_frame": 21407,
+      "view": "screen",
+      "purpose": "Giờ đổi trong lúc preview chờ",
+      "samples": [
+        {
+          "frame": 21232,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 21319,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 21406,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "stale-preview-s02",
+      "start_frame": 21407,
+      "end_frame": 21584,
+      "view": "hands",
+      "purpose": "An xác nhận bản xem trước cũ",
+      "samples": [
+        {
+          "frame": 21407,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 21495,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 21583,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "stale-preview-s03",
+      "start_frame": 21584,
+      "end_frame": 21708,
+      "view": "reaction",
+      "purpose": "Minh nhận ra cảm giác quen",
+      "samples": [
+        {
+          "frame": 21584,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 21646,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 21707,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "stale-preview-s04",
+      "start_frame": 21708,
+      "end_frame": 21966,
+      "view": "calendar",
+      "purpose": "Dữ liệu đúng lúc đọc, cũ lúc ghi",
+      "samples": [
+        {
+          "frame": 21708,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 21837,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 21965,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "stale-preview-s05",
+      "start_frame": 21966,
+      "end_frame": 22289,
+      "view": "over-shoulder",
+      "purpose": "Hai cửa sổ tái hiện lỗi",
+      "samples": [
+        {
+          "frame": 21966,
+          "camera": {
+            "pos": [
+              -2.5,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 22127,
+          "camera": {
+            "pos": [
+              -2.4,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        },
+        {
+          "frame": 22288,
+          "camera": {
+            "pos": [
+              -2.3,
+              4.8,
+              -1.8
+            ],
+            "target": [
+              -0.4,
+              1.95,
+              0.9
+            ],
+            "fov": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "concurrency-s01",
+      "start_frame": 22289,
+      "end_frame": 22625,
+      "view": "screen",
+      "purpose": "Kiểm và ghi trong cùng thao tác",
+      "samples": [
+        {
+          "frame": 22289,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 22457,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 22624,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "concurrency-s02",
+      "start_frame": 22625,
+      "end_frame": 22884,
+      "view": "calendar",
+      "purpose": "Chỉ báo phần vừa thay đổi",
+      "samples": [
+        {
+          "frame": 22625,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 22754,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 22883,
+          "camera": {
+            "pos": [
+              -0.6,
+              3.6,
+              9.2
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "concurrency-s03",
+      "start_frame": 22884,
+      "end_frame": 23095,
+      "view": "two",
+      "purpose": "An giữ lựa chọn không bị ảnh hưởng",
+      "samples": [
+        {
+          "frame": 22884,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 22989,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 23094,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "concurrency-s04",
+      "start_frame": 23095,
+      "end_frame": 23274,
+      "view": "screen",
+      "purpose": "So hai phương án trên môi trường thử",
+      "samples": [
+        {
+          "frame": 23095,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 23184,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 23273,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "concurrency-s05",
+      "start_frame": 23274,
+      "end_frame": 23534,
+      "view": "medium",
+      "purpose": "Chọn cách dễ giải thích",
+      "samples": [
+        {
+          "frame": 23274,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 23404,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 23533,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "rollout-s01",
+      "start_frame": 23534,
+      "end_frame": 23723,
+      "view": "two",
+      "purpose": "Hương giới hạn đợt mở",
+      "samples": [
+        {
+          "frame": 23534,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 23628,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 23722,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "rollout-s02",
+      "start_frame": 23723,
+      "end_frame": 23921,
+      "view": "board",
+      "purpose": "Một nhóm lớp chờ thêm tuần",
+      "samples": [
+        {
+          "frame": 23723,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 23822,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 23920,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "rollout-s03",
+      "start_frame": 23921,
+      "end_frame": 24159,
+      "view": "phone",
+      "purpose": "Thảo yêu cầu danh sách bàn giao",
+      "samples": [
+        {
+          "frame": 23921,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 24040,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 24158,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "rollout-s04",
+      "start_frame": 24159,
+      "end_frame": 24339,
+      "view": "wide",
+      "purpose": "Thêm công việc, không có lời khen",
+      "samples": [
+        {
+          "frame": 24159,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 24249,
+          "camera": {
+            "pos": [
+              7.147905049727663,
+              6.399162019891064,
+              12.848743029836596
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 24338,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "an-leads-s01",
+      "start_frame": 24339,
+      "end_frame": 24537,
+      "view": "two",
+      "purpose": "An chủ trì thử tiếp",
+      "samples": [
+        {
+          "frame": 24339,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 24438,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 24536,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "an-leads-s02",
+      "start_frame": 24537,
+      "end_frame": 24677,
+      "view": "screen",
+      "purpose": "Hệ thống chỉ đúng buổi cần xem lại",
+      "samples": [
+        {
+          "frame": 24537,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 24607,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 24676,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "an-leads-s03",
+      "start_frame": 24677,
+      "end_frame": 24831,
+      "view": "reaction-an",
+      "purpose": "An ghi câu hỏi chưa trả lời",
+      "samples": [
+        {
+          "frame": 24677,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        },
+        {
+          "frame": 24754,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        },
+        {
+          "frame": 24830,
+          "camera": {
+            "pos": [
+              3.3,
+              3.5,
+              6
+            ],
+            "target": [
+              0.8,
+              2.7,
+              0
+            ],
+            "fov": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "an-leads-s04",
+      "start_frame": 24831,
+      "end_frame": 24936,
+      "view": "reaction",
+      "purpose": "Minh không trả lời thay",
+      "samples": [
+        {
+          "frame": 24831,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 24883,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 24935,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "assessment-s01",
+      "start_frame": 24936,
+      "end_frame": 25059,
+      "view": "wide",
+      "purpose": "Bản tự đánh giá cuối năm",
+      "samples": [
+        {
+          "frame": 24936,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 24997,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 25058,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "assessment-s02",
+      "start_frame": 25059,
+      "end_frame": 25506,
+      "view": "screen",
+      "purpose": "Liệt kê trách nhiệm đã làm",
+      "samples": [
+        {
+          "frame": 25059,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 25282,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 25505,
+          "camera": {
+            "pos": [
+              0,
+              3.1,
+              8.8
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "assessment-s03",
+      "start_frame": 25506,
+      "end_frame": 25743,
+      "view": "hands",
+      "purpose": "Bỏ số dòng tự gõ",
+      "samples": [
+        {
+          "frame": 25506,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 25624,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 25742,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "assessment-s04",
+      "start_frame": 25743,
+      "end_frame": 25972,
+      "view": "reaction",
+      "purpose": "Dừng ở việc chưa thể giao lại",
+      "samples": [
+        {
+          "frame": 25743,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 25857,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        },
+        {
+          "frame": 25971,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.5,
+              5.6
+            ],
+            "target": [
+              -0.85,
+              2.75,
+              0.05
+            ],
+            "fov": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "responsibility-s01",
+      "start_frame": 25972,
+      "end_frame": 26459,
+      "view": "two",
+      "purpose": "Quyền nhỏ hơn điều từng hình dung",
+      "samples": [
+        {
+          "frame": 25972,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 26215,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 26458,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "responsibility-s02",
+      "start_frame": 26459,
+      "end_frame": 26723,
+      "view": "medium",
+      "purpose": "Hiểu phần việc ngoài code",
+      "samples": [
+        {
+          "frame": 26459,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 26591,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        },
+        {
+          "frame": 26722,
+          "camera": {
+            "pos": [
+              -3.6,
+              3.4,
+              6.5
+            ],
+            "target": [
+              -0.7,
+              2.1,
+              0.35
+            ],
+            "fov": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "responsibility-s03",
+      "start_frame": 26723,
+      "end_frame": 27196,
+      "view": "board",
+      "purpose": "Bảo vệ giờ hướng dẫn và thêm người hiểu lịch",
+      "samples": [
+        {
+          "frame": 26723,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 26959,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 27195,
+          "camera": {
+            "pos": [
+              0.5,
+              3.2,
+              9.3
+            ],
+            "target": [
+              0,
+              2.45,
+              3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "close-day-s01",
+      "start_frame": 27196,
+      "end_frame": 27598,
+      "view": "two",
+      "purpose": "An nhận góp ý, không nhờ sửa hộ",
+      "samples": [
+        {
+          "frame": 27196,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 27397,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 27597,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "close-day-s02",
+      "start_frame": 27598,
+      "end_frame": 27804,
+      "view": "hands",
+      "purpose": "Minh đóng việc đọc đúng giờ",
+      "samples": [
+        {
+          "frame": 27598,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 27701,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 27803,
+          "camera": {
+            "pos": [
+              -0.1,
+              5.8,
+              2.7
+            ],
+            "target": [
+              -0.8,
+              1.82,
+              0.78
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "close-day-s03",
+      "start_frame": 27804,
+      "end_frame": 28200,
+      "view": "phone",
+      "purpose": "Tin công cụ mới vẫn tiếp tục",
+      "samples": [
+        {
+          "frame": 27804,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 28002,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        },
+        {
+          "frame": 28199,
+          "camera": {
+            "pos": [
+              -2.8,
+              4,
+              4.1
+            ],
+            "target": [
+              -0.5,
+              2.3,
+              0.5
+            ],
+            "fov": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "close-day-s04",
+      "start_frame": 28200,
+      "end_frame": 28265,
+      "view": "wide",
+      "purpose": "Minh rời bàn, chưa bỏ nghề",
+      "samples": [
+        {
+          "frame": 28200,
+          "camera": {
+            "pos": [
+              7.4,
+              6.5,
+              13
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 28232,
+          "camera": {
+            "pos": [
+              7.15,
+              6.4,
+              12.85
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 28264,
+          "camera": {
+            "pos": [
+              6.9,
+              6.3,
+              12.7
+            ],
+            "target": [
+              0,
+              2,
+              0.25
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "play-together-s01",
+      "start_frame": 28265,
+      "end_frame": 28467,
+      "view": "wide",
+      "purpose": "Phòng tập cùng những người khác",
+      "samples": [
+        {
+          "frame": 28265,
+          "camera": {
+            "pos": [
+              5.8,
+              4.9,
+              10.8
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 28366,
+          "camera": {
+            "pos": [
+              6.40447757499722,
+              5.20223878749861,
+              11.505223837496757
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 28466,
+          "camera": {
+            "pos": [
+              7,
+              5.5,
+              12.2
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "play-together-s02",
+      "start_frame": 28467,
+      "end_frame": 28621,
+      "view": "guitar",
+      "purpose": "Tay trái chậm một nhịp",
+      "samples": [
+        {
+          "frame": 28467,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 28544,
+          "camera": {
+            "pos": [
+              -2.699019621803468,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 28620,
+          "camera": {
+            "pos": [
+              -2.6,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "play-together-s03",
+      "start_frame": 28621,
+      "end_frame": 28835,
+      "view": "two",
+      "purpose": "Xin chơi lại; người chơi trống nhìn giờ",
+      "samples": [
+        {
+          "frame": 28621,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 28728,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        },
+        {
+          "frame": 28834,
+          "camera": {
+            "pos": [
+              -3.7,
+              4.2,
+              8.8
+            ],
+            "target": [
+              0,
+              2.1,
+              0.25
+            ],
+            "fov": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "play-together-s04",
+      "start_frame": 28835,
+      "end_frame": 28976,
+      "view": "guitar",
+      "purpose": "Chỉnh dây đeo",
+      "samples": [
+        {
+          "frame": 28835,
+          "camera": {
+            "pos": [
+              -2.8,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 28905,
+          "camera": {
+            "pos": [
+              -2.7,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        },
+        {
+          "frame": 28975,
+          "camera": {
+            "pos": [
+              -2.6,
+              3.4,
+              5.4
+            ],
+            "target": [
+              -0.9,
+              1.9,
+              0.4
+            ],
+            "fov": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "play-together-s05",
+      "start_frame": 28976,
+      "end_frame": 29122,
+      "view": "wide",
+      "purpose": "Chơi được cùng nhau, kết mở",
+      "samples": [
+        {
+          "frame": 28976,
+          "camera": {
+            "pos": [
+              5.8,
+              4.9,
+              10.8
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 29049,
+          "camera": {
+            "pos": [
+              6.406206798146705,
+              5.203103399073353,
+              11.50724126450449
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        },
+        {
+          "frame": 29121,
+          "camera": {
+            "pos": [
+              7,
+              5.5,
+              12.2
+            ],
+            "target": [
+              0.7,
+              1.9,
+              -0.3
+            ],
+            "fov": 38
+          }
+        }
+      ]
+    }
+  ]
+}

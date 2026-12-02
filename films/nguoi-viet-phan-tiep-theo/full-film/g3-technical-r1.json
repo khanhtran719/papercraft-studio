@@ -1,0 +1,90 @@
+{
+  "id": "G3-full-r1",
+  "path": "full-film/g3-technical-r1.json",
+  "kind": "assessment",
+  "actor": "coordinator",
+  "context": "flagship014-full-postproduction-2026-12-03",
+  "targets": {
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    },
+    "timeline": {
+      "version": 1,
+      "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+    },
+    "full-capture-manifest": {
+      "version": 1,
+      "sha256": "96ec1a0ab3cce3bca1d7e3a2f7c13734f132dd27d58459da25f91201c67720c5"
+    },
+    "full-repair-manifest": {
+      "version": 1,
+      "sha256": "808f07689f6959df42c2b70da8ffa518de677186b96972c856f414f2b570638c"
+    },
+    "full-master": {
+      "version": 1,
+      "sha256": "aa0b14452624da6a52bb7b7ac2faabcfb8bfa8ff5abc8f85f5fc0bcb5170ede4"
+    },
+    "full-delivery": {
+      "version": 1,
+      "sha256": "75eeea8ea36ba14eeda159bb27ef09f914158794d7a041fde23df67fa4b4b997"
+    },
+    "full-technical-qa": {
+      "version": 1,
+      "sha256": "77a04064913922227ab152b63bbc5836bf10e3b1342b7dd82f480e7b85c275e8"
+    },
+    "full-encoded-review": {
+      "version": 1,
+      "sha256": "83aacb0adb02fe3860acf995001ed764a6093f8d967fed44d9c87903ea194b43"
+    },
+    "full-delivery-manifest": {
+      "version": 1,
+      "sha256": "e2c25d92f5a29c887108eedee58d920fca86a6d30092cbf9931be629a72e1746"
+    },
+    "full-storyboard": {
+      "version": 1,
+      "sha256": "4330d5aa32f7ceaa686b22f8d5ad1a8daf906940ad38d87847cffd9e7bad7669"
+    },
+    "full-camera-timeline": {
+      "version": 1,
+      "sha256": "eb2eb01efd11f50182901c7f80858c72c05ed13af50caa55c3cd63cfddc8a9f0"
+    }
+  },
+  "result": "PASS",
+  "checks": [
+    "frame_coverage",
+    "pts",
+    "audio_sync",
+    "full_decode",
+    "source_fidelity",
+    "subtitle_coverage",
+    "determinism",
+    "delivery_integrity"
+  ],
+  "limitations": [
+    "Self-review:135 shot midpoints +60 cut frames; no full-speed full-film listening/viewing.",
+    "Two MINOR composition/pose notes disclosed; no new blocking finding in sampled images.",
+    "Independent reviewer execution and full human acceptance pending."
+  ],
+  "binding": {
+    "film_id": "FLAGSHIP-014",
+    "revision": 2,
+    "production_scope": "full-film",
+    "scope": "full-film",
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    }
+  },
+  "observations": {
+    "frames": 29122,
+    "all_decoded_frame_order": "PASS",
+    "subtitle_cues": 272,
+    "pts_max_error_seconds": 3.333333467026023e-07,
+    "decoded_samples": 46595200,
+    "aac_tail_samples": 0,
+    "browser_samples": 2408,
+    "still_samples_generated": 1365,
+    "delivery_manifest_readback": "PASS"
+  }
+}
