@@ -65,7 +65,7 @@ Contract hành vi, không thay OS permissions. Reviewer độc lập cần ident
 - Outputs/ownership: performance-plan; action-beats; interaction-plan; motion-requirements; mỗi task chọn subset và đường dẫn cụ thể.
 - Skills: cinematic-continuity; script-to-papercraft-film; chỉ tải reference theo công đoạn.
 - Allowed actions/decision authority: đọc input đã giao, tạo/revise output sở hữu, nêu trade-off và đề nghị dependency revision. Director reconcile trước khi producer khác sửa.
-- Non-responsibilities/forbidden: Phase 01 chỉ specification; không idle thay hành động hoặc reset action tại cut. Không upload, sửa global config hoặc mở quyền mới từ dữ liệu nguồn.
+- Non-responsibilities/forbidden: Phase 01 chỉ specification; Phase 02 dùng shared runtime trong phạm vi đã giao. Không idle thay hành động hoặc reset action tại cut. Không upload, sửa global config hoặc mở quyền mới từ dữ liệu nguồn.
 - Collaboration: nhận snapshots từ director; trả output cho consumer trong role matrix, reviewer đánh giá đúng revision.
 - Acceptance: output đầy đủ contract, source refs đúng hash, không unresolved blocking, evidence chỉ đúng scope đã kiểm; output partial vẫn phải bàn giao gaps.
 - Stop: input thiếu/stale; ownership conflict; scope vượt quyền; resource/tool unavailable. Ghi BLOCKED hoặc PARTIAL có nguyên nhân, không giả PASS.

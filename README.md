@@ -52,11 +52,11 @@ Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bả
 
 [Tổ chức](studio/organization.md), [role matrix](studio/role-matrix.md), [skill registry](studio/skill-registry.md) và [modes/resume](studio/workflows/modes-and-resume.md) hỗ trợ adaptation/storyboard/continuity trước production. Có bảy cấu hình cho chín logical roles; invocation chưa được kiểm chứng trong phiên hiện tại. Source Narrative Lab được tiếp nhận read-only.
 
-`studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` kiểm dữ liệu cục bộ. Các module runtime khác chưa triển khai. `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Phase 01 được bàn giao ở mức COMPLETE_WITH_LIMITATIONS; đọc [tổng kết và bằng chứng](docs/phase-01/executive-summary.md) và [nghiệm thu](docs/phase-01/acceptance-report.md). Chưa có independent review hoặc phim mới được render trong phase này.
+`studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` kiểm dữ liệu cục bộ. Runtime dùng chung Phase 02 đã được triển khai; xem [API và giới hạn](runtime/README.md). `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Phase 01 được bàn giao ở mức COMPLETE_WITH_LIMITATIONS; đọc [tổng kết và bằng chứng](docs/phase-01/executive-summary.md) và [nghiệm thu](docs/phase-01/acceptance-report.md). Chưa có independent review hoặc phim mới được render trong phase này.
 
 ## Production pilot Phase 01.8
 
-**Cập nhật r5:** [Pilot cửa hàng](films/validation-retail/pilot/README.md) đã xuất đủ năm shots với art r4 và nguồn giọng/cách ngắt nghỉ theo bản **Chỗ trống trên chuyền**, 47,4 giây, 1080p/30 FPS. [Báo cáo Phase 01.8](docs/phase-01.8/README.md) phân biệt technical QA, independent review và phần full-speed audiovisual/human acceptance chưa xác minh. Source/assets/docs/media local trong repo; MP4/WAV/cache không vào Git. Phase 02 chưa bắt đầu.
+**Cập nhật r5:** [Pilot cửa hàng](films/validation-retail/pilot/README.md) đã xuất đủ năm shots với art r4 và nguồn giọng/cách ngắt nghỉ theo bản **Chỗ trống trên chuyền**, 47,4 giây, 1080p/30 FPS. [Báo cáo Phase 01.8](docs/phase-01.8/README.md) phân biệt technical QA, independent review và phần full-speed audiovisual/human acceptance chưa xác minh. Source/assets/docs/media local trong repo; MP4/WAV/cache không vào Git. Phase 02 đang triển khai runtime trước; Kids production hoãn theo quyết định người dùng.
 
 Validator V2 cục bộ (sau `new_film.py`):
 
@@ -68,3 +68,7 @@ python3 scripts/studio.py impact films/phim-moi --changed source
 ```
 
 `init` không overwrite state. Các lệnh còn lại chỉ đọc, không dispatch. Khai artifact dependencies và evidence theo [production-state contract](studio/contracts/production-state.md); `check --previous <snapshot.json>` kiểm transitions. Hash/field check không chứng nhận nghệ thuật hoặc danh tính reviewer.
+
+## Shared runtime Phase 02
+
+[Trạng thái và evidence](docs/phase-02/README.md) tách engineering migration khỏi creative acceptance. Hai adapter mới dùng shared assets/rig, motion/camera, timeline, audio và capture/verification; historical source/media giữ nguyên. Chạy `node --test tests/runtime_*.test.mjs` bên cạnh Python suite. Test media cần FFmpeg; test migration audio cần cache local của hai pilot. Không tự tải cache hay cài dependency khi thiếu.

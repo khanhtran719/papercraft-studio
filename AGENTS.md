@@ -17,4 +17,4 @@
 
 Flow V2 tách preliminary narration khỏi measured voice/frame timeline. Stage A/G1 → shared assets/voice/performance/pilot G2 → render/edit/mix/G3 → review/human G4. Mode plan-only/pre-production/pilot-only dừng đúng scope. Pending upstream approval không ngăn pre-production validation nhưng chưa là production approval.
 
-Không bypass stale inputs, blocking findings hoặc evidence thiếu. Ghi self-review nếu coordinator làm trực tiếp. Runtime ngoài validation chỉ là boundary Phase 01, không permission xây engine. Library cần provenance/promotion evidence trước claim reusable asset đã kiểm.
+Không bypass stale inputs, blocking findings hoặc evidence thiếu. Ghi self-review nếu coordinator làm trực tiếp. Phase 01 chỉ có validation; Phase 02 đã cho phép shared helpers trong runtime/README.md, không xây engine. Library cần provenance/promotion evidence trước claim reusable asset đã kiểm.

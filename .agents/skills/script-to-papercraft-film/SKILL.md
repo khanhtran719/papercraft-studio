@@ -14,7 +14,7 @@ Skill này đi cùng project Papercraft Studio; đường dẫn trong lệnh tí
 - Dùng Papercraft và pipeline capture sẵn có; không thêm engine. Trước triển khai, đọc toàn bộ [skill upstream](../../../vendor/papercraft/skills/papercraft/SKILL.md), references liên quan và template/harness/capture sẽ dùng. Brief cụ thể thắng defaults upstream, đặc biệt shot kể chuyện dài, góc máy hoặc paper cutout mà người dùng đã chọn.
 - Diễn xuất gắn với hành động kể chuyện. Camera cut không reset thời gian task; đạo cụ có owner và state rõ ràng. Cảnh tĩnh có lý do được phép; không dùng lặp zoom thay hành động.
 - Làm pilot có tiếng và hành động trước render dài. Freeze input, capture có receipt, kiểm tra job chưa rõ kết quả trước retry. Review xong tiếp tục trong phạm vi giao, không mặc định chờ approval.
-- Giữ media lớn ngoài source repo tại thư mục được phép ghi. Không tự cloud upload, gọi TTS trả phí, cài dependency hay sửa config toàn cục. Không dùng AI video generation.
+- Giữ media lớn ngoài Git tại thư mục cục bộ riêng từng phim đã được phép ghi. Không tự cloud upload, gọi TTS trả phí, cài dependency hay sửa config toàn cục. Không dùng AI video generation.
 
 ## Đọc theo việc đang làm
 
@@ -39,3 +39,7 @@ Sau mỗi phase kiểm tra phù hợp, lưu preview nếu có, review và commit
 Intake → adaptation/treatment → art + storyboard/narration planning → G1 → shared assets/voice/animatic/performance/pilot → G2 → segments/edit/mix/encode → G3 → independent review và human acceptance G4. Plan-only/pre-production dừng đúng scope, không bắt buộc media.
 
 Tải skill theo [registry](../../../studio/skill-registry.md), ranh giới vai ở [role matrix](../../../studio/role-matrix.md). Pilot có measured voice trước render dài; preliminary timing không phải final. Resume kiểm snapshots/checkpoint; task complete không là film accepted.
+
+## Shared production runtime
+
+Khi triển khai production dùng [runtime hiện hành](../../../runtime/README.md): freeze effective profile trước asset production; dùng shared registry/rig/math/camera/timeline/audio/capture phù hợp. Chỉ tạo film adapter cho artwork, blocking, source scope và contact oracle. Không sao chép pipeline của phim cũ hoặc coi hai migration scripts là renderer cho mọi phim. Profile candidate không cấp quyền sản xuất; luôn giữ absolute action clock.

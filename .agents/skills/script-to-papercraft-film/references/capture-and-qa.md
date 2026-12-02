@@ -49,4 +49,8 @@ Không dùng kết quả từ segment A thay cho segment B, receipt cũ thay cho
 
 `final.mp4`, editable source, storyboard, timeline + camera timeline, subtitle, keyframes/contact sheet, technical evaluation, delivery manifest và trạng thái kiểm tra. Media ở đường dẫn cục bộ riêng; source archive có media hay không phải ghi rõ. Report nêu revision, format, duration/frame count, hash, commands và pass/fail/blocked/not-run, phạm vi tự review/độc lập, phần chưa nghe/xem.
 
-Sau mỗi phase commit source/manifests nhỏ khi có Git. Không đưa audio/video/cache vào repo vì tiện đóng gói; không suy luận Git ignore đã ngăn cloud sync. Phê duyệt chủ quan của người xem chỉ ghi khi người đó thực sự cho biết.
+Sau mỗi phase commit source/manifests nhỏ khi có Git. Không commit audio/video/cache lớn vào Git; media local theo thư mục người dùng cho phép; không suy luận Git ignore đã ngăn cloud sync. Phê duyệt chủ quan của người xem chỉ ghi khi người đó thực sự cho biết.
+
+## Adapter chung hiện hành
+
+Xem [runtime capture](../../../../runtime/README.md). `scripts/render_runtime_pilot.py` là migration adapter cho đúng hai pilot tham chiếu; `scripts/verify_runtime_pilots.py` kiểm source/timeline/PCM và decode mọi frame đối chiếu. Với phim mới, truyền contact validator và dependency inputs đúng scope. Không dùng receipt của migration làm nghiệm thu mới.

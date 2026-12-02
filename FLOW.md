@@ -43,7 +43,7 @@ flowchart LR
 
 9. **Segmented rendering** — benchmark đo thời gian/tài nguyên; capture theo shot/chapter với manifest/receipts, deterministic seed/frame clock; check process/outcome trước retry. Giữ cache không ảnh hưởng khi dependency proof đủ.
 10. **Editing & sound mixing** — edit theo measured frame endpoints, voice/music/ambience stems, cue coverage; narrative pauses và chapter transitions theo ý nghĩa. Contact sheet + frame mỗi shot, thêm boundaries/contact poses và sequence real-time.
-11. **Final encoding & packaging** — MP4 + source/storyboard/timeline/camera/cues/subtitles/keyframes/contact sheet/report/hash manifest. Media lớn ngoài repo. [Capture/QA](.agents/skills/script-to-papercraft-film/references/capture-and-qa.md) là checklist kỹ thuật cụ thể.
+11. **Final encoding & packaging** — MP4 + source/storyboard/timeline/camera/cues/subtitles/keyframes/contact sheet/report/hash manifest. Media lớn ngoài Git, trong thư mục cục bộ đã được người dùng cho phép. [Capture/QA](.agents/skills/script-to-papercraft-film/references/capture-and-qa.md) là checklist kỹ thuật cụ thể.
 
 **G3 Technical Verification:** current evidence cho frame coverage, PTS, audio sync/end, full decode, source fidelity, subtitle coverage, deterministic seek/render và delivery integrity; applicability exceptions phải có lý do. Đếm file không chứng minh decode pass. Lấy frame từ MP4 đã encode, không chỉ preview trước encode.
 
@@ -56,3 +56,9 @@ flowchart LR
 ## Kết thúc bước và revision
 
 Ghi output, đúng input snapshots, checks pass/fail/blocked/not-run, preview nếu có media, findings, limits và next owner. Commit riêng mỗi sub-phase đã kiểm; không push nếu chưa yêu cầu. Không sửa vendor/provenance hoặc historical film để làm test pass. Review và acceptance tách nhau: [quality gates](studio/quality-gates/README.md). Resume không tự dispatch hoặc overwrite outputs.
+
+## Shared runtime Phase 02
+
+Trước assets: resolve đúng channel/format/series/film và freeze effective profile; dependency impact khi profile đổi. CANDIDATE là trạng thái creative, không source/production approval. Dùng [runtime đã triển khai](runtime/README.md); scene/motion/props/camera intent vẫn film-local.
+
+Capture dùng source/profile/scope/revision binding cùng timeline/diagnostics; không gọi server ví dụ lịch sử. Contact oracle do film adapter cung cấp. Sau concat/mix/mux, kiểm decoded audio content và endpoints, PTS/subtitles/full decode; chỉ publish final sau checks. Khi resume kiểm writer/process và verified prefix, giữ partial không rõ kết quả. Regression của hai pilot không tự là G2/G4 cho phim mới.
