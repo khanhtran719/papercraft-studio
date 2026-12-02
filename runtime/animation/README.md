@@ -1,3 +1,5 @@
 # animation
 
-Ranh giới: sample action runs theo thời gian tuyệt đối; contact/ownership. Chưa triển khai ở Phase 01; không có renderer API giả. Xem runtime/README.md và Phase 02 backlog.
+`math.mjs` giữ interpolation và arithmetic grouping của hai pilot; `actions.mjs` có reach và ownership trên absolute sequence clock. Choreography phim chưa được thay bằng generic action catalog.
+
+API, cách chạy và giới hạn: [runtime](../README.md).

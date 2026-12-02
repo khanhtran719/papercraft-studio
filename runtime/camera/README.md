@@ -1,3 +1,5 @@
 # camera
 
-Ranh giới: camera motivated cuts, không reset world state. Chưa triển khai ở Phase 01; không có renderer API giả. Xem runtime/README.md và Phase 02 backlog.
+`cameraAt`, `shotProgress`, `applyCamera`, `checkCameraSpeed`. Hai convention endpoint giữ explicit. Composition/eyeline cần review hình; numeric speed không thay review.
+
+API, cách chạy và giới hạn: [runtime](../README.md).
