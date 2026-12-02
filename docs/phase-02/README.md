@@ -21,3 +21,5 @@ Ngày 02/12/2026: [Narrative r1](narrative-r1/README.md) đã hoàn thành rende
 [API danh sách giọng và trial thoại An](../voice-trial/voice-list-and-dialogue/README.md) đã triển khai/test ở commit 419ed81. Người dùng đã [tạm chấp nhận hai mẫu thoại nam](../../profiles/channels/narrative/dialogue-sample-decision.json), giữ giọng narrator; ghép thoại vào phim DEFERRED_BY_USER. Không gọi thêm TTS hoặc đổi delivery từ quyết định này.
 
 [Đợt kiểm workflow hiện hành](workflow-check/README.md) theo chỉ đạo tiếp tục: đồng bộ hồ sơ, review đúng phạm vi khả dụng, khởi tạo dossier và preview hình từ một đoạn nguồn khác bằng shared runtime. Kids vẫn hoãn; không tự đóng Phase 02 hoặc mở Phase 03.
+
+Bài thử dossier mới đã có [preview r3 và evidence](workflow-check/probe-report.md):2shot/8giây silent,3nhóm artwork tái sử dụng; numeric continuity, full decode và146regression tests đạt. Đây là kiểm pre-production, không thay independent/full-speed review và không đóng Phase02.

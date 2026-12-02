@@ -1,0 +1,22 @@
+{
+  "creative_revisions": 1,
+  "revisions": [
+    {
+      "revision": "r1",
+      "status": "SUPERSEDED_VISUAL_LAYOUT",
+      "finding": "Notebook under laptop in f048 full-resolution test card",
+      "capture_seconds": 320.199,
+      "code_fix": "film adapter repositions notebook/pen; original office factory unchanged"
+    },
+    {
+      "revision": "r2",
+      "status": "SUPERSEDED_PREFLIGHT_ONLY",
+      "reason": "Edit guarded until capture completed; shell continued to preview after guard failed, rendering unchanged input; no video capture"
+    },
+    {
+      "revision": "r3",
+      "status": "TECHNICAL_VERIFIED_SELF_REVIEW_LIMITED",
+      "change": "Clear desktop prop overlap"
+    }
+  ]
+}

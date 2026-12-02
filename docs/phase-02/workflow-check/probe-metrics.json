@@ -1,0 +1,181 @@
+{
+  "clock_intervals": {
+    "stages": [
+      {
+        "name": "preproduction",
+        "from": 1796203071245,
+        "to": 1796203397013,
+        "scope": "Read references, initialize dossier, write intake/storyboard, resolve profile",
+        "start_utc": "2026-12-02T09:17:51.245Z",
+        "end_utc": "2026-12-02T09:23:17.013Z",
+        "elapsed_seconds": 325.768,
+        "method": "Clock observations in orchestration code; includes calls/waits, not active CPU or pure production labor"
+      },
+      {
+        "name": "asset_and_animation_authoring",
+        "from": 1796203397013,
+        "to": 1796203477480,
+        "scope": "Film adapter, motion evaluator, scene and focused test; combined, not separable",
+        "start_utc": "2026-12-02T09:23:17.013Z",
+        "end_utc": "2026-12-02T09:24:37.480Z",
+        "elapsed_seconds": 80.467,
+        "method": "Clock observations in orchestration code; includes calls/waits, not active CPU or pure production labor"
+      },
+      {
+        "name": "capture_adapter_authoring",
+        "from": 1796203477480,
+        "to": 1796203597641,
+        "scope": "Initial local preview/capture/finish adapter; subsequent repairs excluded",
+        "start_utc": "2026-12-02T09:24:37.480Z",
+        "end_utc": "2026-12-02T09:26:37.641Z",
+        "elapsed_seconds": 120.161,
+        "method": "Clock observations in orchestration code; includes calls/waits, not active CPU or pure production labor"
+      }
+    ],
+    "limitations": "Instrumented intervals only; unmeasured earlier work, later investigation/revisions/reporting and permission wait cannot be separated. Not an end-to-end active-time benchmark."
+  },
+  "stage_runs": {
+    "r1": {
+      "preview": {
+        "seconds": 15.50892325,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r1/preview-run-1796203682602333000.json"
+      },
+      "capture": {
+        "seconds": 320.199356458,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r1/capture-run-1796204426646050000.json"
+      },
+      "capture_driver": {
+        "elapsed_seconds": 320.074058417,
+        "segments": 2,
+        "reused_segments": 0,
+        "rendered_segments": 2,
+        "fps": 30,
+        "resources": "NOT_MEASURED",
+        "agent_execution": "coordinator-direct"
+      },
+      "segment_seconds": {
+        "p-s01": 8.58752025,
+        "p-s02": 4.156499875
+      }
+    },
+    "r2": {
+      "preview": {
+        "seconds": 15.367842207999999,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r2/preview-run-1796204248361319000.json"
+      }
+    },
+    "r3": {
+      "preview": {
+        "seconds": 21.751966459000002,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r3/preview-run-1796204560475283000.json"
+      },
+      "capture": {
+        "seconds": 47.767449833,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r3/capture-run-1796204676469076000.json"
+      },
+      "finish": {
+        "seconds": 5.88594425,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r3/finish-run-1796204704584638000.json"
+      },
+      "verify": {
+        "seconds": 3.948693042,
+        "receipt": "films/muoi-mot-hai-muoi-probe/media/r3/verify-run-1796204778884905000.json"
+      },
+      "capture_driver": {
+        "elapsed_seconds": 47.581615458,
+        "segments": 2,
+        "reused_segments": 0,
+        "rendered_segments": 2,
+        "fps": 30,
+        "resources": "NOT_MEASURED",
+        "agent_execution": "coordinator-direct"
+      },
+      "segment_seconds": {
+        "p-s01": 10.247361417000002,
+        "p-s02": 4.61131
+      }
+    }
+  },
+  "assets_reused": {
+    "count": 3,
+    "items": [
+      "Minh layered character",
+      "office furniture/environment",
+      "laptop geometry"
+    ],
+    "status": "Film-owned dependency, not promoted library"
+  },
+  "new_artwork": [
+    "January laptop screen: XUẤT LỊCH DẠY / 11:20"
+  ],
+  "creative_revisions": 1,
+  "revision_outputs": {
+    "r1": "captured then superseded layout",
+    "r2": "unmodified preflight only due shell dependency error",
+    "r3": "current verified preview"
+  },
+  "continuity": {
+    "confirmed_numeric_violations": 0,
+    "browser_frames_checked": 240,
+    "visual_layout_defects_fixed": 1,
+    "not_established": "Smoothness or match-on-action legibility at 1x"
+  },
+  "new_code": {
+    "assets.js": {
+      "lines": 21,
+      "sha256": "38fb1d68f6a84c462e27ef03a734b37b468ec92d1f99a0fdb5e36672022a0770",
+      "role": "film-local production"
+    },
+    "scene.js": {
+      "lines": 35,
+      "sha256": "2fccda735faa22560761dd3cef59add87f0b9ca70a43617401dfef5dcb857c25",
+      "role": "film-local production"
+    },
+    "motion.mjs": {
+      "lines": 16,
+      "sha256": "784537ed90850fc864a1d410b680c67bd49786b10fca166d62c857611898847d",
+      "role": "film-local production"
+    },
+    "index.html": {
+      "lines": 2,
+      "sha256": "9f5dc4e5804ae39523acb9d58b084cc3527940d63943da0b8fe65e375d3eff80",
+      "role": "film-local production"
+    },
+    "production.py": {
+      "lines": 131,
+      "sha256": "05bfb63bc63ebc56c4063b3770dbdd78e99f1bef90e8943ffee35949062f5824",
+      "role": "film-local production"
+    },
+    "check-motion.mjs": {
+      "lines": 26,
+      "sha256": "07563b1d905912b19987984669e11736a76d19250eb5df5c200e7848fa9d4dae",
+      "role": "test"
+    },
+    "check-probe.py": {
+      "lines": 26,
+      "sha256": "5534b312cb497af80a742ca610bdda68db9993406dda364b19ff6000b82c8883",
+      "role": "test"
+    }
+  },
+  "artifacts": {
+    "initializer_files": 9,
+    "render_inputs_in_manifest": 52,
+    "film_local_files_before_report": 22,
+    "measured_audio_files": 0
+  },
+  "agent_execution": {
+    "mode": "coordinator-direct",
+    "child_invocations": 0,
+    "independent_reviewer_invocations": 0,
+    "execution_time": null,
+    "orchestration_overhead": null,
+    "reason": "No native dispatch/telemetry; wall intervals are not agent-overhead measurements"
+  },
+  "resources": "NOT_MEASURED",
+  "untimed_friction": [
+    "Initial check-probe.py had literal newline syntax error; fixed before test passed",
+    "Evidence runner rejected invalid argv allowlist before subprocess; no attempt/UNKNOWN created",
+    "r2 preflight continued after guarded edit failed; no video capture, retained as superseded",
+    "r1 capture session took 320.199s, segment work 12.744s; r3 capture 47.767s. Root cause of r1 extra time not established; no kill/retry of active capture occurred."
+  ]
+}

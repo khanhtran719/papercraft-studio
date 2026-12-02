@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "binding": {
+    "film_id": "muoi-mot-hai-muoi-probe",
+    "scope": "preproduction-u004-silent",
+    "revision": "r3",
+    "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+    "profile_sha256": "b0808e0759cf4319f8c8420b945a6ea0101c39d0f725efedbdb7325310132fb5"
+  },
+  "input_manifest_sha256": "0f8c032a1a8b4be3d71c95bb09404a34108aaff4d7e20241d4aad276eeba2aef",
+  "sha256": "b80dafae03e7b9a757be0a5f016db5e94f2af55d2c6c2af4790f768a32857332",
+  "bytes": 7133280,
+  "frames": 240,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "seconds": 8,
+  "audio": "NONE_BY_DESIGN",
+  "full_decode": "PASS",
+  "all_pts": "PASS",
+  "all_decoded_frames_match_segments": "PASS",
+  "browser_contact": {
+    "status": "PASS",
+    "frames": 240,
+    "max_hand_anchor_error": 2.482534153247273e-16,
+    "owner": "minh",
+    "scope": "Numeric anchors; not visual contact or acting review"
+  },
+  "pixel_seek_repeat": "PASS",
+  "audiovisual_review": "NOT_VERIFIED",
+  "G2": "NOT_VERIFIED"
+}

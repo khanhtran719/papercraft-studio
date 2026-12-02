@@ -1,0 +1,54 @@
+[
+  {
+    "shot": "p-s01",
+    "start_frame": 0,
+    "end_frame": 105,
+    "frames": 105,
+    "binding": {
+      "film_id": "muoi-mot-hai-muoi-probe",
+      "scope": "preproduction-u004-silent",
+      "revision": "r3",
+      "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "profile_sha256": "b0808e0759cf4319f8c8420b945a6ea0101c39d0f725efedbdb7325310132fb5"
+    },
+    "input_manifest_sha256": "0f8c032a1a8b4be3d71c95bb09404a34108aaff4d7e20241d4aad276eeba2aef",
+    "sha256": "a7cae52183fdd3dfe8bd884bc70069d1a0724d1d17642db8c7a2dd6caee195be",
+    "bytes": 2597979,
+    "elapsed_seconds": 10.247361417000002,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 105,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 7.815100792000001,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "p-s02",
+    "start_frame": 105,
+    "end_frame": 240,
+    "frames": 135,
+    "binding": {
+      "film_id": "muoi-mot-hai-muoi-probe",
+      "scope": "preproduction-u004-silent",
+      "revision": "r3",
+      "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "profile_sha256": "b0808e0759cf4319f8c8420b945a6ea0101c39d0f725efedbdb7325310132fb5"
+    },
+    "input_manifest_sha256": "0f8c032a1a8b4be3d71c95bb09404a34108aaff4d7e20241d4aad276eeba2aef",
+    "sha256": "723d150efb12d829ea9f6c8ff2ea586ab973140c3df112ea2325f3e4c5543f3e",
+    "bytes": 4535510,
+    "elapsed_seconds": 4.61131,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 135,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.3215774170000003,
+      "mode": "quantizer"
+    }
+  }
+]
