@@ -1,0 +1,27 @@
+{
+  "schema": "lucylab-trial-v1",
+  "endpoint": "https://api.lucylab.io/json-rpc",
+  "model": "lucyV1",
+  "block_version": 0,
+  "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+  "speed": 1,
+  "source_sha256": "f1fb1152db64eb6efa197c056268c5e5db9b9206f088b26e1f840fc85bc78aa2",
+  "total_sentences": 2,
+  "cues": [
+    {
+      "id": "c0001",
+      "start": 0,
+      "end": 34,
+      "text": "“Anh chỉ em tìm từ đâu được không?",
+      "key": "151c6d6c2257b3e165d55a6b66db9d58a8ddef40d111d42a6f8200cb7dccf563"
+    },
+    {
+      "id": "c0002",
+      "start": 35,
+      "end": 76,
+      "text": "Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”",
+      "key": "0c1dc05ae78ae54e490f6398c49ed6d3008b2be5379f0418edca39afdf0182c1"
+    }
+  ],
+  "identity": "6bc540ab01bc40bbccb6f6a1cb64a5b634db8f3c60095b1ab66e4e88afdb26d0"
+}

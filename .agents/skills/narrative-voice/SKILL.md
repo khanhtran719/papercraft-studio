@@ -1,17 +1,30 @@
 ---
 name: narrative-voice
-description: "Tạo hoặc tiếp tục voice tiếng Việt từng câu bằng LucyLab cho kênh Narrative trong Papercraft Studio; dùng khi thử giọng, dựng narration hoặc thay token hết hạn."
+description: "Tạo hoặc tiếp tục voice tiếng Việt từng câu bằng LucyLab cho kênh Narrative trong Papercraft Studio; dùng khi liệt kê giọng, thử narration/thoại nhân vật hoặc thay token hết hạn."
 ---
 
 # Voice Narrative
 
 Dùng [CLI hiện có](../../../scripts/lucylab_voice.py), không sao chép provider client hoặc tạo service mới. [Quyết định giọng](../../../profiles/channels/narrative/voice-selection.md) là nguồn lựa chọn của người dùng; [profile Narrative](../../../profiles/channels/narrative/profile.json) cung cấp `narration.voice_id` cho lần resolve mới.
 
-Giọng đã chốt riêng cho **Narrative**: LucyLab `vobfq29MDccJJPpsVLHZxV`, `lucyV1`, `blockVersion=0`, tốc độ khởi đầu `1`. Không gán tên người/giọng chưa có bằng chứng, không áp ID này cho Kids hoặc studio chung. Khác giọng chỉ khi người dùng đổi lựa chọn hoặc film có override được phép. Chấp nhận sample là chấp nhận lựa chọn giọng, không là nghiệm thu mọi phim hay quyền gọi dịch vụ không giới hạn.
+Giọng đã chốt cho **người kể của Narrative**: LucyLab `vobfq29MDccJJPpsVLHZxV`, `lucyV1`, `blockVersion=0`, tốc độ khởi đầu `1`. Không gán tên người/giọng chưa có bằng chứng, không áp ID này cho Kids hoặc studio chung. Khác giọng chỉ khi người dùng đổi lựa chọn hoặc film có override được phép. Chấp nhận sample là chấp nhận lựa chọn giọng, không là nghiệm thu mọi phim hay quyền gọi dịch vụ không giới hạn.
+
+## Chọn giọng theo vai
+
+Phân loại từng cue thành narration hoặc dialogue, ghi speaker trước khi gọi API. Giọng narrator trong profile không tự áp cho thoại nhân vật. [Danh sách giọng thoại](../../../profiles/channels/narrative/dialogue-voices.json) lưu mã `ijtrbdnpVgXpMzzpCKoHP6` do người dùng chọn để thử cho An và giữ cho vai nam về sau; trạng thái nghe chưa được chốt. Không suy ra tuổi/chất giọng hay tên từ mã. Khi thử một vai, chỉ tạo những cue của vai đó; tái dùng narration đã kiểm hash. Xem [cue map thử An](../../../films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json) để giữ ID nguồn khi trial đánh số lại từ đầu. Casting của phim mới vẫn phải phù hợp nhân vật, không mặc nhiên áp một giọng cho mọi vai nam.
+
+## Danh sách giọng LucyLab
+
+```sh
+python3 scripts/lucylab_voice.py --list-voices --page-size 10 --page 1
+python3 scripts/lucylab_voice.py --list-voices --page-size 10 --page 1 --run
+```
+
+Lệnh đầu chỉ in request; lệnh có `--run` gọi đúng một page của `getUserVoices` với token nhập ẩn. `--page-size` ánh xạ `input.limit`, `--page` ánh xạ `input.page`; `--limit` vẫn chỉ dành cho số câu TTS. CLI in `result` đúng trường provider trả, không tự đặt display name, lấy toàn bộ trang hoặc tải demo. Một lần list rỗng không chứng minh các voice ID đã chọn không sử dụng được. `LIST_FAILED` không tự retry; không in raw lỗi/token. Lỗi HTTP 401/403 là `AUTH_REQUIRED`.
 
 ## Dựng lời đọc
 
-1. Đọc toàn bộ phần nguồn được giao, chọn file lời đọc UTF-8 riêng. Giữ chữ/thứ tự, phân biệt narration, thoại và chỉ dẫn hình. Kiểm trial/cache đã có trước khi gửi API.
+1. Đọc toàn bộ phần nguồn được giao, chọn file lời đọc UTF-8 riêng. Giữ chữ/thứ tự, phân biệt narration, thoại và chỉ dẫn hình; chọn voice đúng vai theo mục trên. Kiểm trial/cache đã có trước khi gửi API.
 2. Chạy dry-run, xem từng câu và source offsets. CLI mặc định ba câu; `--limit` là số câu thực sự thuộc task, không tự mở rộng thành toàn phim. Splitter giữ dấu phẩy, số thập phân và vài viết tắt; xem lại tên riêng/viết tắt/thoại thay vì coi heuristic là biên tập ngôn ngữ hoàn chỉnh.
 3. Trong phạm vi sản xuất đã được giao, dùng `--run` để gọi tuần tự và lưu media tại thư mục riêng trong phim. Giữ User-Agent của CLI. Không đặt token trong argv, source, báo cáo, manifest hay Git.
 4. Đối chiếu text/key, source hash, WAV hash và số samples trước reuse. Giữ raw từng câu riêng, chưa trim/time-stretch ngầm. Nghe các chỗ nối và phát âm trước khi chọn khoảng thở rồi mới khóa timeline frame theo audio thực đo.

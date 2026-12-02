@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small, explicit LucyLab sentence trial; never invoked by the film runtime."""
+"""Explicit LucyLab sentence trials and voice listing; no implicit film calls."""
 import argparse
 from contextlib import contextmanager
 from datetime import datetime, timezone
@@ -90,6 +90,12 @@ def make_plan(source, *, voice_id=DEFAULT_VOICE, speed=1, limit=3):
     return plan
 
 
+def voice_list_request(*, limit=10, page=1):
+    if any(type(value) is not int or value <= 0 for value in (limit, page)):
+        raise TrialError('INPUT', 'Page và page-size phải là số nguyên dương.')
+    return {'method': 'getUserVoices', 'input': {'limit': limit, 'page': page}}
+
+
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
@@ -117,8 +123,8 @@ class LucyClient:
         self.timeout = timeout
         self.opener = build_opener(NoRedirect())
 
-    def _fetch(self, request, *, maximum, synthesis):
-        code = 'UNKNOWN' if synthesis else 'DOWNLOAD_FAILED'
+    def _fetch(self, request, *, maximum, synthesis, listing=False):
+        code = 'LIST_FAILED' if listing else ('UNKNOWN' if synthesis else 'DOWNLOAD_FAILED')
         try:
             with self.opener.open(request, timeout=self.timeout) as response:
                 data = response.read(maximum + 1)
@@ -129,11 +135,33 @@ class LucyClient:
             status = exc.code
             kind = 'JSON' if 'json' in exc.headers.get('Content-Type', '') else 'non-JSON'
             exc.close()
-            if synthesis and status in (401, 403):
+            if (synthesis or listing) and status in (401, 403):
                 raise TrialError('AUTH_REQUIRED', f'HTTP {status} ({kind}); cần kiểm tra token/quyền hoặc lớp chặn HTTP.') from None
             raise TrialError(code, f'HTTP {status}; không tự retry.') from None
         except (URLError, OSError, http.client.HTTPException):
             raise TrialError(code, 'Lỗi mạng/timeout; không tự retry.') from None
+
+    def list_voices(self, *, limit=10, page=1):
+        body = voice_list_request(limit=limit, page=page)
+        request = Request(ENDPOINT, data=json.dumps(body).encode(),
+                          headers={'Authorization': 'Bearer ' + self.token,
+                                   'Content-Type': 'application/json', 'Accept': 'application/json',
+                                   'User-Agent': 'PapercraftStudio-VoiceTrial/1.0'}, method='POST')
+        raw = self._fetch(request, maximum=1024 * 1024, synthesis=False, listing=True)
+        try:
+            payload = json.loads(raw)
+            if not isinstance(payload, dict) or payload.get('error') is not None:
+                raise ValueError()
+            result = payload['result']
+            # Preserve provider fields: no guessed voice-name/ID schema.
+            if not isinstance(result, (dict, list)):
+                raise ValueError()
+            serialized = json.dumps(result, ensure_ascii=False, allow_nan=False)
+            if self.token in serialized:
+                raise ValueError()
+            return result
+        except (ValueError, TypeError, KeyError, UnicodeError, RecursionError):
+            raise TrialError('LIST_FAILED', 'Response JSON lỗi/không đúng mẫu; không in nội dung lỗi hay tự retry.') from None
 
     def synthesize(self, text, voice_id, speed):
         body = {'method': 'tts', 'input': {'text': text, 'userVoiceId': voice_id,
@@ -283,35 +311,57 @@ def hidden_token():
         termios.tcsetattr(fd, termios.TCSAFLUSH, original)
 
 
+def read_token():
+    token = os.environ.pop('LUCYLAB_TOKEN', '').strip()
+    if not token:
+        if not sys.stdin.isatty():
+            raise TrialError('AUTH_REQUIRED', 'Đặt LUCYLAB_TOKEN hoặc chạy từ terminal để nhập ẩn.')
+        token = hidden_token()
+    return token
+
+
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='LucyLab: tách câu để thử giọng; mặc định chỉ in plan, không gọi API.')
+    parser = argparse.ArgumentParser(description='LucyLab: thử từng câu hoặc liệt kê giọng; mặc định dry-run, không gọi API.')
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--input', type=Path, help='Văn bản UTF-8 để đọc, không phải toàn bộ hồ sơ Markdown.')
     source.add_argument('--text', help='Văn bản ngắn; token không được đặt tại đây.')
+    source.add_argument('--list-voices', action='store_true', help='Liệt kê một trang giọng của tài khoản.')
+    parser.add_argument('--page', type=int, help='Trang giọng, mặc định 1; chỉ dùng với --list-voices.')
+    parser.add_argument('--page-size', type=int, help='Số giọng/trang, mặc định 10; chỉ dùng với --list-voices.')
     parser.add_argument('--voice-id', default=DEFAULT_VOICE)
     parser.add_argument('--speed', type=float, default=1)
-    parser.add_argument('--limit', type=int, default=3, help='Số câu đầu tối đa; mặc định 3.')
+    parser.add_argument('--limit', type=int, help='Số câu đầu tối đa; mặc định 3.')
     parser.add_argument('--output', type=Path, help='Thư mục riêng; chạy lại cùng input để resume.')
     parser.add_argument('--run', action='store_true', help='Thực sự gọi API, có thể dùng credits.')
     args = parser.parse_args(argv)
     try:
+        if args.list_voices:
+            if args.limit is not None or args.output is not None or args.voice_id != DEFAULT_VOICE or args.speed != 1:
+                raise TrialError('INPUT', '--list-voices không dùng limit/output/voice-id/speed của TTS.')
+            request = voice_list_request(limit=10 if args.page_size is None else args.page_size,
+                                         page=1 if args.page is None else args.page)
+            if not args.run:
+                print(json.dumps(request, ensure_ascii=False, indent=2))
+                return 0
+            token = read_token()
+            result = LucyClient(token).list_voices(**request['input'])
+            print(json.dumps({'result': result}, ensure_ascii=False, indent=2, allow_nan=False))
+            return 0
+        if args.page is not None or args.page_size is not None:
+            raise TrialError('INPUT', '--page/--page-size chỉ dùng với --list-voices.')
         if args.input:
             # newline='' keeps original CRLF offsets and source digest.
             with args.input.open(encoding='utf-8', newline='') as stream:
                 text = stream.read()
         else:
             text = args.text
-        plan = make_plan(text, voice_id=args.voice_id, speed=args.speed, limit=args.limit)
+        plan = make_plan(text, voice_id=args.voice_id, speed=args.speed, limit=3 if args.limit is None else args.limit)
         if not args.run:
             print(json.dumps(plan, ensure_ascii=False, indent=2))
             return 0
         if args.output is None:
             raise TrialError('INPUT', '--run cần --output là thư mục trial riêng.')
-        token = os.environ.pop('LUCYLAB_TOKEN', '').strip()
-        if not token:
-            if not sys.stdin.isatty():
-                raise TrialError('AUTH_REQUIRED', 'Đặt LUCYLAB_TOKEN hoặc chạy từ terminal để nhập ẩn.')
-            token = hidden_token()
+        token = read_token()
         result = run_trial(plan, args.output, LucyClient(token))
         for cue in result['cues']:
             print(f'{cue["id"]}: {cue["duration_seconds"]:.3f}s → {(args.output / cue["file"]).resolve()}')

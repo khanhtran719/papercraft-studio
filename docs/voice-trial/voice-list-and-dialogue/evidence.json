@@ -1,0 +1,292 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "New bounded bearer-authenticated read RPC; preserve paid TTS recovery and narrator/profile compatibility.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/lucylab_voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_voice_list.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_voice_profile.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/audio/production.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/timeline/compiler.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/check_package.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/SKILL.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/narrative-voice/agents/openai.yaml",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/dialogue-voices.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/narrative/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/dialogue-trial/an.txt",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/dialogue-trial/plan.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/voice-list-and-dialogue/verify_trial.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/voice-trial/voice-list-and-dialogue/live-result.json"
+  ],
+  "invariants": {
+    "I1": "Exact getUserVoices body with explicit positive pagination; one request only",
+    "I2": "No credential leakage/redirect/automatic retry; preserve synthesis/download error semantics",
+    "I3": "No regression to TTS defaults, cache, lock, token prompt or historical deliveries",
+    "I4": "Two exact An cues only; separate candidate dialogue voice and unchanged narrator"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "L1",
+      "invariants": [
+        "I1"
+      ],
+      "category": "changed-behavior",
+      "technique": "contract",
+      "failure_mode": "Wrong RPC or pagination; fabricated result schema",
+      "oracle": "User supplied literal request and observed empty-result JSON; fixture and CLI tests",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "L2",
+      "invariants": [
+        "I1",
+        "I3"
+      ],
+      "category": "boundary",
+      "technique": "unit",
+      "failure_mode": "Invalid pagination or mixed CLI mode calls network",
+      "oracle": "Positive integer and dry-run requirements; unchanged default three TTS cues",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "L3",
+      "invariants": [
+        "I2"
+      ],
+      "category": "failure",
+      "technique": "contract",
+      "failure_mode": "Unbounded/malformed response or timeout leaks bearer or retries",
+      "oracle": "Fault injection HTTP/JSON/network errors and 1 MiB cap; one POST",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "L4",
+      "invariants": [
+        "I2"
+      ],
+      "category": "authorization",
+      "technique": "integration",
+      "failure_mode": "Redirect forwards bearer or PTY echoes/truncates token",
+      "oracle": "Existing real localhost redirect and long hidden PTY tests; new auth denial fixtures",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "L5",
+      "invariants": [
+        "I3"
+      ],
+      "category": "recovery",
+      "technique": "recovery",
+      "failure_mode": "Ambiguous/complete TTS reposts",
+      "oracle": "Existing durable-state tests and real cached two-line trial with NoNetwork client",
+      "check_ids": [
+        "python",
+        "trial-artifacts"
+      ]
+    },
+    {
+      "id": "L6",
+      "invariants": [
+        "I3"
+      ],
+      "category": "concurrency",
+      "technique": "concurrency",
+      "failure_mode": "Second writer acquires same trial",
+      "oracle": "Existing subprocess flock test",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "L7",
+      "invariants": [
+        "I3",
+        "I4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Existing profile/helper or pinned source changes",
+      "oracle": "Full project suite, pinned manifest, historical WAV and MP4 hashes",
+      "check_ids": [
+        "python",
+        "package",
+        "trial-artifacts"
+      ]
+    },
+    {
+      "id": "L8",
+      "invariants": [
+        "I4"
+      ],
+      "category": "boundary",
+      "technique": "integration",
+      "failure_mode": "Dialogue text/order or PCM changed; candidate is claimed accepted",
+      "oracle": "Source u066 plus original cue map, ffprobe sample counts and FFmpeg full PCM equality; recorded selection statuses",
+      "check_ids": [
+        "trial-artifacts"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS dialogue c\\d+: .*",
+        "PASS source map, candidate registry, cached resume and unchanged narrative-r1"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6",
+      "attempt_id": "0aaf1d6a25ce47aa9cae552b4e46b912",
+      "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/0aaf1d6a25ce47aa9cae552b4e46b912/receipt.json",
+      "artifact_sha256": "88786b680c21b503722e000c3cea3991db7948eda19f87f540fea866b16cd76a",
+      "attempts": [
+        {
+          "attempt_id": "0aaf1d6a25ce47aa9cae552b4e46b912",
+          "intent": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/0aaf1d6a25ce47aa9cae552b4e46b912/intent.json",
+          "intent_sha256": "2ad26e2d4d3fc0d517756b88c4785416f5c14301c4d121e8db2d0b03b9478d1f",
+          "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/0aaf1d6a25ce47aa9cae552b4e46b912/receipt.json",
+          "artifact_sha256": "88786b680c21b503722e000c3cea3991db7948eda19f87f540fea866b16cd76a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS dialogue c\\d+: .*",
+        "PASS source map, candidate registry, cached resume and unchanged narrative-r1"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6",
+      "attempt_id": "bea63927b36b4bb7bf8c1ad28e708fee",
+      "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/bea63927b36b4bb7bf8c1ad28e708fee/receipt.json",
+      "artifact_sha256": "58d0b36d7cc684b05b07a9e4e71735eeabe870a5a1ae223f78905c17be1b9592",
+      "attempts": [
+        {
+          "attempt_id": "bea63927b36b4bb7bf8c1ad28e708fee",
+          "intent": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/bea63927b36b4bb7bf8c1ad28e708fee/intent.json",
+          "intent_sha256": "f3347694bd1fa7a5cf9869dfc5b903406a5e73cd19fd072d2ba3af636d7601cb",
+          "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/bea63927b36b4bb7bf8c1ad28e708fee/receipt.json",
+          "artifact_sha256": "58d0b36d7cc684b05b07a9e4e71735eeabe870a5a1ae223f78905c17be1b9592",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "trial-artifacts",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-B",
+        "docs/voice-trial/voice-list-and-dialogue/verify_trial.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS dialogue c\\d+: .*",
+        "PASS source map, candidate registry, cached resume and unchanged narrative-r1"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6",
+      "attempt_id": "326cb82fd2b544859dbb96123d55a83b",
+      "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/326cb82fd2b544859dbb96123d55a83b/receipt.json",
+      "artifact_sha256": "5ed300fa63eaa53d4c7a92daf6bf1e422e39936a555a94639ed368ad485d35ec",
+      "attempts": [
+        {
+          "attempt_id": "326cb82fd2b544859dbb96123d55a83b",
+          "intent": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/326cb82fd2b544859dbb96123d55a83b/intent.json",
+          "intent_sha256": "9a27b6a325b7c2ab4a18567b93117c4e32732cddc32c7242b594dba29926a077",
+          "artifact": "check-evidence/bb362a9bd2671ba21b7311f8d275d0dcb9611b04bffe2e696d246f8dfd4234f6/326cb82fd2b544859dbb96123d55a83b/receipt.json",
+          "artifact_sha256": "5ed300fa63eaa53d4c7a92daf6bf1e422e39936a555a94639ed368ad485d35ec",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Listening quality, pronunciation, emotion and subjective pacing of new dialogue; awaiting audition.",
+    "Nonempty provider catalogue/name fields and server billing/idempotency; live page was empty.",
+    "Independent review and human acceptance; no retimed pilot delivered.",
+    "Skill creator quick_validate unavailable (PyYAML absent); YAML/link fallback recorded separately."
+  ]
+}

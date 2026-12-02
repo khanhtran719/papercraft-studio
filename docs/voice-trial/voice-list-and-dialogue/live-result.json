@@ -1,0 +1,83 @@
+{
+  "type": "observed_live_results",
+  "date": "2026-12-02",
+  "listing": {
+    "execution": "CLI hidden PTY; session 72762; exit 0",
+    "request": {
+      "method": "getUserVoices",
+      "input": {
+        "limit": 10,
+        "page": 1
+      }
+    },
+    "result": {
+      "page": 1,
+      "limit": 10,
+      "total": 0,
+      "offset": 0,
+      "hasNext": false,
+      "items": []
+    },
+    "omitted_fields": [
+      "cursor"
+    ],
+    "prior_attempt": "LIST_FAILED after local token transcription error; no TTS requested; corrected input then one explicit read-only retry"
+  },
+  "dialogue": {
+    "execution": "CLI hidden PTY; session 94237; exit 0",
+    "started_at": "2026-12-02T08:48:05.077439+00:00",
+    "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+    "model": "lucyV1",
+    "speed": 1,
+    "media_dir": "films/nguoi-viet-phan-tiep-theo/media/an-dialogue-trial-20261202",
+    "cues": [
+      {
+        "id": "c0001",
+        "text": "“Anh chỉ em tìm từ đâu được không?",
+        "status": "COMPLETE",
+        "audio": {
+          "samples": 29385,
+          "channels": 1,
+          "sample_rate": 24000,
+          "sample_width": 2,
+          "sha256": "38b239f44b920b43b56f3fd3230b3f87a0224f2c519d547bd597b57ed68cd8d2"
+        },
+        "duration_seconds": 1.224375,
+        "attempts": [
+          {
+            "started_at": "2026-12-02T08:48:05.078614+00:00",
+            "status": "AUDIO_READY"
+          }
+        ],
+        "credits": {
+          "creditsUsed": 0,
+          "creditsRemaining": 84
+        }
+      },
+      {
+        "id": "c0002",
+        "text": "Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”",
+        "status": "COMPLETE",
+        "audio": {
+          "samples": 37979,
+          "channels": 1,
+          "sample_rate": 24000,
+          "sample_width": 2,
+          "sha256": "fc75524a38db37cb9a3f0fd4d6b931ce22a5ed5451935b59446fc2c062645515"
+        },
+        "duration_seconds": 1.5824583333333333,
+        "attempts": [
+          {
+            "started_at": "2026-12-02T08:48:06.279617+00:00",
+            "status": "AUDIO_READY"
+          }
+        ],
+        "credits": {
+          "creditsUsed": 0,
+          "creditsRemaining": 84
+        }
+      }
+    ]
+  },
+  "review": "Technical evidence only; listening and voice quality NOT_VERIFIED; no pilot retiming"
+}

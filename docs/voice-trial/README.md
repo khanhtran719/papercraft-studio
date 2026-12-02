@@ -4,7 +4,22 @@
 
 CLI nhỏ: [scripts/lucylab_voice.py](../../scripts/lucylab_voice.py). Dùng Python 3.9+, stdlib và helper WAV/cache identity hiện có; không thêm dependency hoặc sửa runtime render. Hỗ trợ macOS/Linux (terminal và file lock POSIX).
 
-## Cách chạy
+## Liệt kê giọng
+
+```sh
+python3 scripts/lucylab_voice.py --list-voices --page-size 10 --page 1
+python3 scripts/lucylab_voice.py --list-voices --page-size 10 --page 1 --run
+```
+
+Dry-run không cần token; `--run` gọi đúng một POST `getUserVoices` với `input.limit=10`, `input.page=1` và bearer nhập ẩn. `--page-size` và `--page` phải là số nguyên dương. Không tự chạy trang sau hoặc gọi TTS. Output giữ nguyên `result` JSON của provider; không đoán schema từng giọng. Lỗi listing là `LIST_FAILED`, HTTP 401/403 là `AUTH_REQUIRED`; response giới hạn 1 MiB, chặn redirect và không tự retry. Không lưu token hoặc raw error.
+
+Kết quả live 02/12/2026: API trả trang 1 có `total=0`, `items=[]`, `hasNext=false`. Đây là dữ liệu của lần gọi, không kết luận danh mục toàn hệ thống. [Báo cáo thay đổi và thử thoại An](voice-list-and-dialogue/README.md).
+
+## Giọng theo vai
+
+Giọng profile Narrative dành cho narrator. [Registry thoại nam](../../profiles/channels/narrative/dialogue-voices.json) lưu lựa chọn để thử `ijtrbdnpVgXpMzzpCKoHP6`; chưa là nghe đạt. Dùng `--voice-id` khi tạo riêng cue thoại, giữ cue map về kịch bản. Không đổi narrator profile để thay giọng một nhân vật.
+
+## Cách chạy TTS
 
 Từ project root, xem trước các câu sẽ gửi, **không gọi API**:
 

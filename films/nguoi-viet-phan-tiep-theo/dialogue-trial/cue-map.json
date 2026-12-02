@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "scope": "Two-line voice trial only; no pilot retiming or acceptance",
+  "source": "films/nguoi-viet-phan-tiep-theo/pilot/source-excerpt.txt",
+  "source_sha256": "aae8595037612e7a34b61ce2c3135957a39fb096e35179e522284dd3231ed7d9",
+  "reference_timeline": "films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json",
+  "reference_timeline_sha256": "569321d43d1ce50fe0a000951635a9cb1f5e38da505403ff214e52e439ed506d",
+  "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+  "narrator_voice_id": "vobfq29MDccJJPpsVLHZxV",
+  "cues": [
+    {
+      "trial_cue_id": "c0001",
+      "original_cue_id": "c0006",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "speaker": "an",
+      "role": "dialogue",
+      "text": "“Anh chỉ em tìm từ đâu được không?"
+    },
+    {
+      "trial_cue_id": "c0002",
+      "original_cue_id": "c0007",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "speaker": "an",
+      "role": "dialogue",
+      "text": "Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”"
+    }
+  ],
+  "unchanged_narrator_cues": [
+    "c0001",
+    "c0002",
+    "c0003",
+    "c0004",
+    "c0005",
+    "c0008",
+    "c0009",
+    "c0010",
+    "c0011",
+    "c0012",
+    "c0013",
+    "c0014"
+  ]
+}
