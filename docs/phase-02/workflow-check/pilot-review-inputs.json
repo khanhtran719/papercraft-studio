@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "film": "validation-retail",
+      "revision": "runtime-r4",
+      "artifacts": [
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/segments/pilot.mp4",
+          "sha256": "eb1ccbc29e13f92095ef4ea158a7c7d3334ac3756f8f550c03ee09103747e70b",
+          "bytes": 63947328
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/contact-sheet.jpg",
+          "sha256": "a1b3ba8a1337df3c6f384ad199a85328cf60acef79832fec9f85c38f1a4b1f1a",
+          "bytes": 1141826
+        },
+        {
+          "path": "films/validation-retail/runtime-pilot/media/runtime-r4/review/pose-sequence.jpg",
+          "sha256": "f1bfecaa88a21786bfd8154e802c49726e4728bb2ceaf94ac0b3db05b7c1625a",
+          "bytes": 474960
+        }
+      ]
+    },
+    {
+      "film": "nguoi-viet-phan-tiep-theo",
+      "revision": "narrative-r1",
+      "artifacts": [
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/pilot.mp4",
+          "sha256": "dcbcb6dd794c5ef69cedef6e44e2b1970cb9f71ee39a8c883147dd2811c5ee3b",
+          "bytes": 49797977
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/media/narrative-r1/review/contact-sheet.jpg",
+          "sha256": "a39b12007b7ecde2661161d38b4c8f3f95ff36ae65796ec11769607d8782956c",
+          "bytes": 406471
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/media/narrative-r1/review/pose-sequence.jpg",
+          "sha256": "b2324120e7131e91ccd81266b11375842c2b0252c3bd8d3d00c3f2e9b53ff029",
+          "bytes": 539214
+        }
+      ]
+    }
+  ],
+  "method": "Read local MP4 bytes for hash; visually inspected four existing encoded contact/pose sheets"
+}
