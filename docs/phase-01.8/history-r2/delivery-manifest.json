@@ -1,0 +1,447 @@
+{
+  "scope": "validation-retail/r-open",
+  "revision": "phase-01.8-r2",
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "delivery_sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+  "files": [
+    {
+      "path": "films/validation-retail/pilot/.gitignore",
+      "sha256": "8ab7d03add805281bc6b1c5c967b4c80b75fb30b6f2ed82150302118354ff504",
+      "bytes": 108,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/README.md",
+      "sha256": "0afbd978526ece3fe0b9e8ce79ce994756395c35b7c70066aa4d4a78b0c063e2",
+      "bytes": 5030,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/assets/registry.json",
+      "sha256": "4d89a70385a546b2313f33580f3fb2eb90db886649accc295258034d1a59aa6a",
+      "bytes": 1138,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/assets.js",
+      "sha256": "7ae47551a1e9afc4253fa93061ef78fe440b28d87339fa3bacf08d8cc18a94a1",
+      "bytes": 11023,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/authorization.json",
+      "sha256": "f7aa561a4e53a1ebb109960f435cd595ff67333aa244105b1bd44f23ec6b187a",
+      "bytes": 526,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/browser-checks.json",
+      "sha256": "7a281a923548e6ec8059cbccf101552a69f3c14764b32a219ce8829984d597fc",
+      "bytes": 4323,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/camera-timeline.json",
+      "sha256": "a24491688779e5ffd5ccc5fd78947fddfd1049b4a924d3188c9ac1112b7c4f37",
+      "bytes": 2609,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/contact-sheet.jpg",
+      "sha256": "7a6dd5812097e9da28d6607c3d7750dd555781a50ddf7d594c47ee5939c747d9",
+      "bytes": 1203285,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/cut-boundaries.jpg",
+      "sha256": "44194185ccaa0ae4cf705b34d028b9dc6973d339bc5dcf7a4d3a8377f93ec9e2",
+      "bytes": 396182,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/cut-boundaries.json",
+      "sha256": "03605d70485593538e98e779996c0dfded4a2caddaaf9f1f20076eea184c9c10",
+      "bytes": 17293,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/delivery-check.json",
+      "sha256": "aa839079735c2cc3ce3cd4dd8593c7c88538af8dd130b4a9b0c68da5b7e3afb5",
+      "bytes": 1647,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/finish.py",
+      "sha256": "e92ab54bb5229ff541dcbf726ed5822de0fdf0a98b611cfc521056cccb110723",
+      "bytes": 6800,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/handoff-poses.jpg",
+      "sha256": "3158ad24078ad566a76e7a2e2c8b7bb3333c8d7f8f65182d0b249e9bf3466394",
+      "bytes": 571611,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/index.html",
+      "sha256": "1d6b17de496af639c56b3c72804ae78ba6ac59b6f6a1f5c39ce93a364f0d781f",
+      "bytes": 476,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/input-manifest.json",
+      "sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+      "bytes": 2464,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00000.jpg",
+      "sha256": "74079c7858b60b51843e2701ec3c733e0a9a9dc24abc873626981c5fae6c6279",
+      "bytes": 424721,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00277.jpg",
+      "sha256": "a4b28fda53a7118c28ad635426bacf290ad804e311075636591cee24e6a40b48",
+      "bytes": 423549,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00553.jpg",
+      "sha256": "9e297b157adede8ec35666283f7bbb3833803d054e826056960adaba7de9b936",
+      "bytes": 436722,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00554.jpg",
+      "sha256": "80d3364707dca6431f45fb57903661fb18b7eb32e320b333c6a4ab6990878956",
+      "bytes": 494500,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00673.jpg",
+      "sha256": "7cda5ae12a031397721f93fbed69ac748a4e9878898438f27c41d0b7c7170fe2",
+      "bytes": 498948,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00791.jpg",
+      "sha256": "6c6b0c57eb04b4fa19fff0cf8a707d4d4b7830a16cba86e776fcf635c89b6309",
+      "bytes": 497755,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00792.jpg",
+      "sha256": "552e99bd3c0c10e7452cc58be2a829f55b165842bfc04bfcdddb261592ea4966",
+      "bytes": 485793,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00846.jpg",
+      "sha256": "5cb1caf45dc82f5b6b6c6356ce1ef43c5a3c1272f5c503208fff698da1f82f0b",
+      "bytes": 465853,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00848.jpg",
+      "sha256": "362ae8b25626088493171704522f4b500350835b4e2d8422c7af50b247878f3c",
+      "bytes": 455817,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00849.jpg",
+      "sha256": "f047e0380671de19bfff36fce81397df06411cffb1edc32375cec9cc870b1104",
+      "bytes": 464333,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00875.jpg",
+      "sha256": "8c620041cf09d30559755430de42a2adb0b0769592e0696f8ab6df276de47dd0",
+      "bytes": 453758,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00900.jpg",
+      "sha256": "faf3609f1be9b23abff4352b05ccab3f41e0dbf7b4ab863729f1e69915a0e62f",
+      "bytes": 462015,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00901.jpg",
+      "sha256": "2aaacac069bfbcac89fde33f09557077aedc43c7ad4c8cabdb0bf9a620c0b4be",
+      "bytes": 482059,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00927.jpg",
+      "sha256": "edfdaafffbb53c8272f54cd587b4675b45068194918d7b28a7966397669148c8",
+      "bytes": 485747,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01026.jpg",
+      "sha256": "80737ae2ef81dadc9cc28c0dbb8ed9551a72a06532d6b765b7d4c880f1801752",
+      "bytes": 496510,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01070.jpg",
+      "sha256": "48a4aac2c3782ffdb01eb00e31eff55a6217145e2be899d2519a5e27cc102991",
+      "bytes": 494435,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01071.jpg",
+      "sha256": "6b3b93cea1c455128a6fcb0b8af1cd60a0337af2f1b916da206b6e8cb0b24c84",
+      "bytes": 494632,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01081.jpg",
+      "sha256": "33c11a0ba54afd477e666ac74430425d61ff104390536bfebb286c90cd46ab27",
+      "bytes": 493861,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01122.jpg",
+      "sha256": "040a9643ae7dd1811731f87451a1d4a88e7f54765a258bb2fb41f11d16c574eb",
+      "bytes": 456660,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01209.jpg",
+      "sha256": "f941dd5667a62eb444b39f73f99f72032569d2169b7099089dc417988ca2b89c",
+      "bytes": 435508,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01517.jpg",
+      "sha256": "cb165b8910a961a97bff854b62e3e0c64b6cb579d09952aa31c3dba1f56fd339",
+      "bytes": 382802,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01518.jpg",
+      "sha256": "f168b683ca1f5b24c75315684168ea77f28938c2c944038a80a62427ceaa7b2b",
+      "bytes": 413876,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01937.jpg",
+      "sha256": "2d12a14a4d9e124023001c033db2d9a9c0c7ef3fbd1ef899e1b4dac6ca23ae1c",
+      "bytes": 397332,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/02355.jpg",
+      "sha256": "2a09aa1db111b2df851ec7fce098faf64d6b27a77c4c4e314cfb56905babf4af",
+      "bytes": 437617,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/media/ambience.wav",
+      "sha256": "ece9285e7037a00f61b881bb9fbaec3ea2b5fe4243f84a0242f377f810e41c14",
+      "bytes": 15078444,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/media/master.wav",
+      "sha256": "fe078cee611ac06d5982305d3b91ca7fb0a9a47c80acc5d4c8281cb5f2f81098",
+      "bytes": 15078478,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/media/music.wav",
+      "sha256": "00cb90a0c7caeaf4f10ece09ede329a0db6162e8a461999cc1a9185f5173bcf1",
+      "bytes": 15078444,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/media/pilot.mp4",
+      "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+      "bytes": 147662863,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/media/sfx.wav",
+      "sha256": "a788742f04c6748caa12a80c4d1fd414e01db6ec380d428ace9feeb9548cbe35",
+      "bytes": 15078444,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/media/voice.wav",
+      "sha256": "07a22f733d36242ad8ebca6205220d07426437453c5f8fba133370e90ed828cb",
+      "bytes": 7539244,
+      "in_git": false
+    },
+    {
+      "path": "films/validation-retail/pilot/motion.mjs",
+      "sha256": "26052bba4c563c9682ca192e15225b90693e8d80e1fb17627b9f663a2da307ba",
+      "bytes": 4752,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/motion.test.mjs",
+      "sha256": "ad14b98d204ffc6821eacdc91807cf4a3d3632bc7b87b94bb43b44f1b33e93ef",
+      "bytes": 2350,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/narration-script.json",
+      "sha256": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
+      "bytes": 3508,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/pose-sequence.json",
+      "sha256": "c3d76547c2590c4589147d8c8bfc6e982afb5780c8a43f88df0eb049611113c7",
+      "bytes": 23123,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/post-input-manifest.json",
+      "sha256": "62268b6d49c1784587f28bbf68557b8eeadb4e46c4b7e1a5df3767f4af692553",
+      "bytes": 2484,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/prepare.py",
+      "sha256": "e8f10ae7216f444e7ca516630f42a9df14dc5687a67abe3beef7b7aa691dd351",
+      "bytes": 4215,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/character-sheet.jpg",
+      "sha256": "7fadda92eb9e024f279b4ec2d41d5babc4b260d24a48ff2345b918e3e956d59f",
+      "bytes": 243796,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/environment.jpg",
+      "sha256": "9c9125198f886761d7ac008a10e8aa6333494048772d0a4fd03313d5142d71f0",
+      "bytes": 462338,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s01.jpg",
+      "sha256": "ca9a6e64ccfc7944935b8d53ef0d1bcd4c35701df1d74f8ac8dcebf72eb0e7f3",
+      "bytes": 495977,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s02.jpg",
+      "sha256": "b9abdc4746c15c1a60ef0b0fddafca505b1eac1b3c05b86e9abca1b3b041a61b",
+      "bytes": 541987,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s03.jpg",
+      "sha256": "d34258604beaa7c746bc70d390a6a9f156da4ba56ef15ff0ba6075a6685bcbfc",
+      "bytes": 524848,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s04.jpg",
+      "sha256": "7a21b10514fe4738b62adbf7c319d0d7d533fe51b9d6e6af1a3726f8e04a83ee",
+      "bytes": 540649,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s05.jpg",
+      "sha256": "82132b7db292f6e7d5c718f581d804e799d2385491d9e2dda65c0ef8f783971f",
+      "bytes": 497343,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/upstream-demo.jpg",
+      "sha256": "cf398d4fc60c25278d38b81ea7f32bc061b316202bac25a8b82a38bea712ae47",
+      "bytes": 252459,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/visual-test.jpg",
+      "sha256": "24a41735e79ad6411f612788b3ff4150b55ada6e55581bb7523ae4693c40198c",
+      "bytes": 225325,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/render-metrics.json",
+      "sha256": "5e2baa4f8f3ec722448922a1778bc800dd57f13775bba811a9c7b323dbd1a198",
+      "bytes": 311,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/render.py",
+      "sha256": "592e4e5b5436d64155e44da372e19a4dbab7228baa6c191f6a30033eedc72fe5",
+      "bytes": 5028,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/scene.js",
+      "sha256": "3fb812bc07b7e80ad4956c0f173929435a462952cf30c9efa7edcb0de9e410f9",
+      "bytes": 3841,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/segment-receipts.json",
+      "sha256": "88fe41745de30b9a8d891b7a23cda27c94a663c1cac5631d87fe10a195b029aa",
+      "bytes": 3100,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/sound-cues.json",
+      "sha256": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
+      "bytes": 6484,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "2f0852703c786dcb75fbc6a97e107ff48e50749be708244ff9c9c93a1bca8a4b",
+      "bytes": 2745,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/source-excerpt.txt",
+      "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+      "bytes": 1331,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/storyboard.md",
+      "sha256": "05d54dce537298374106c96e1cb7e29cc4a4f6402cde2d87d5e5bd62130a121e",
+      "bytes": 2947,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/subtitle.srt",
+      "sha256": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+      "bytes": 1896,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/technical-qa.json",
+      "sha256": "90a2ddbbf16ea2b63be706f935097b39481977cda47624f877c66bc6231b5e7e",
+      "bytes": 1259,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/timeline.json",
+      "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+      "bytes": 8024,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/upstream-demo.html",
+      "sha256": "15a5f15d3b59c7a7dcb766bbe36bf49702afd7298eef03fa18aa5d3c705f6807",
+      "bytes": 483,
+      "in_git": true
+    },
+    {
+      "path": "films/validation-retail/pilot/verify_delivery.py",
+      "sha256": "d9e9ebb54b2dd33d9ff01b2329160b9f4496cd6f720848c137f65d3fff551fa0",
+      "bytes": 5130,
+      "in_git": true
+    }
+  ],
+  "excluded": "Working PNG/H264/AIFF/individual WAVs/logs/cache; cue WAV hashes in timeline.json. Reports separately versioned by commit."
+}

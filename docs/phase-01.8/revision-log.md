@@ -10,4 +10,15 @@ Hai vòng creative sửa có phạm vi, ghi theo nhóm thay đổi đã thực h
 | Metadata D1 | registry bag anchor z=0.8 là giá trị cũ, evaluator/render dùng 0.35 | Sửa registry thành [1,2.62,0.35], khai paper-layer offset +0.06 | `verify_delivery.py` đối chiếu với rendered anchor f0 và các contact samples; không đổi picture/input capture. |
 | QA helper T2 | Python hệ thống không có `hashlib.file_digest` | Hash theo block bằng stdlib tương thích phiên bản hiện có | Helper chạy thành công; đây là lỗi portability của script kiểm tra, không lỗi video. |
 
-Không có vòng creative R3. Các C01–C05 chưa giải quyết được giữ OPEN/DISCLOSED; không đổi thành RESOLVED để đóng báo cáo. Không render lại vì sửa tài liệu không ảnh hưởng input manifest. MP4 r2 đã đo/verify, không chỉnh âm thầm sau creative review.
+## Follow-up R3 theo yêu cầu tiếp tục
+
+User yêu cầu hoàn thành các phần còn lại; [authorization](revision-followup/authorization.json) ghi phạm vi bổ sung sau hai vòng gốc. Đây là một revision tập trung, không mở rộng engine hoặc Phase 02.
+
+- C01: tách phố tối xanh và cửa hàng sáng ấm; bổ sung practical lamps, giảm độ gắt chất liệu.
+- C02: thay silhouette miệng, nghiêng đầu, đưa tay về ngực và đổi gaze khi băn khoăn. Source/audio/action transfer giữ nguyên.
+- C03: dời nhân viên khỏi silhouette An, giảm texture/grid. Không tuyên bố mọi background tangent đã hết.
+- Preview sáu mốc + boards trước capture; render lại toàn bộ năm shots do input thay đổi. R2 MP4/master bảo toàn tại media/revisions/r2/.
+- Bổ sung pre-mix input freeze và stale-hash negative check; toàn bộ QA chạy lại cho r3, không dùng PASS r2.
+- F03-R1/F01-R1 tái hiện trước sửa; independent engineering recheck đóng cả hai. Raw reviews được giữ nguyên.
+
+Kết quả creative cuối và phần chưa kiểm chứng xem creative-review.md. Chưa có full-speed audiovisual review/human acceptance; không tự coi follow-up request là acceptance. Không mở revision mỹ thuật thứ tư hoặc Phase 02.

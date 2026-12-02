@@ -1,0 +1,39 @@
+2026-12-01T10:17:12.496304Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/.tmp/marketplaces/stitch-skills/plugins/stitch-utilities/.codex-plugin/plugin.json
+2026-12-01T10:17:12.852651Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/plugins/cache/stitch-skills/stitch-utilities/1.0.0/.codex-plugin/plugin.json
+2026-12-01T10:17:12.856048Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:17:12.856081Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:17:12.911828Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:17:12.930666Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:17:12.943487Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:17:12.952852Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:17:13.019063Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-01T10:17:13.032572Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-01T10:17:13.059059Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-01T10:17:13.432883Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-01T10:17:13.433818Z  WARN codex_core::client: falling back to HTTP
+2026-12-01T10:18:07.285990Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:18:07.286095Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:19:40.950214Z  WARN codex_sandboxing::violation: recorded sandbox violation: resource=filesystem backend=seatbelt reason=operation_not_permitted path=/Users/trankhanh/.rvm/scripts/rvm:29
+2026-12-01T10:19:41.013136Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:19:41.013182Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:20:43.913136Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:20:43.913185Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:22:16.375016Z  WARN codex_core::shell_snapshot: Failed to delete shell snapshot at AbsolutePathBuf("/Users/trankhanh/.codex/shell_snapshots/01a2311b-bf6a-73b3-aac3-cb5f2b35a83f.1796120232882716000.sh"): Os { code: 2, kind: NotFound, message: "No such file or directory" }
+      307.36 real         6.06 user         4.42 sys
+           318685184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              427391  page reclaims
+               14220  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                1395  messages sent
+               25551  messages received
+                 520  signals received
+                5803  voluntary context switches
+               85388  involuntary context switches
+         15011998579  instructions retired
+          8222698029  cycles elapsed
+           314852600  peak memory footprint

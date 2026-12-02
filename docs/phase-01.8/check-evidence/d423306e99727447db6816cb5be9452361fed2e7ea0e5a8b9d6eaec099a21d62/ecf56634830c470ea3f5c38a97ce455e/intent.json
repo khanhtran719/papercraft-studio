@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "record_id": "d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62",
+  "check_id": "delivery",
+  "attempt_id": "ecf56634830c470ea3f5c38a97ce455e",
+  "command": [
+    "python3",
+    "films/validation-retail/pilot/verify_delivery.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-01T10:22:38.920941+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py": "7f1c18c690b4643c13dbf4d573b4a79a2ac1c2c97f4f74579f0f7911c7a6eb0c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/finish.py": "2d6ef813c378e5ebfff8d36ed6e673e6b4ff2e92410b9259b68a0c19d75ff77c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/render.py": "592e4e5b5436d64155e44da372e19a4dbab7228baa6c191f6a30033eedc72fe5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/scene.js": "87755e5172070404c729c32d3087c63259d5cb2f2752b5d85c91e336e2f1c904",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets.js": "77d7eab105c8df7d89cdaf065e3abe2ea6bfc48e5e0afbe5dd322d56f7747f2d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs": "986db28f1c08d2757fea330a367eb4754ae914b078a599bb8754a709c6a9d653",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/subtitle.srt": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/input-manifest.json": "c9f732ab7210d98be19bee2931997ce25f2917b91d25ec981421eceeabb84161",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/segment-receipts.json": "a79e5ba5035264539e54d3e5b72101ccebdd52c9695c9e54071ad180d9a38a6b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/browser-checks.json": "5a1a0d4a3e066c46a5e779b07f625b94f36b8bcc7a2b98bb7675b25ad8bd8334",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/technical-qa.json": "51560a7c401674dd8e159fff6cc04a8aea6b66dacb838ccf4652f97d70aaac14",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets/registry.json": "4d89a70385a546b2313f33580f3fb2eb90db886649accc295258034d1a59aa6a",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/media/pilot.mp4": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/post-input-manifest.json": "8a2619f346f50c060f40a7a127b2c54da9a8f5a61a0df39866cf8a61f5ef8f7f"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

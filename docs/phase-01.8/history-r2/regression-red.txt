@@ -1,0 +1,145 @@
+test_F01_different_accepted_delivery (test_phase018.PilotContracts) ... FAIL
+test_F01_missing_binding (test_phase018.PilotContracts) ... FAIL
+test_F01_review_has_no_delivery (test_phase018.PilotContracts) ... FAIL
+test_F01_valid_control (test_phase018.PilotContracts) ... ok
+test_F01_wrong_binding (test_phase018.PilotContracts) ... test_F02_permuted_cues (test_phase018.PilotContracts) ... FAIL
+test_F03_approved_needs_provenance (test_phase018.PilotContracts) ... FAIL
+test_F03_pilot_authority_does_not_authorize_full_film (test_phase018.PilotContracts) ... ERROR
+test_F03_unknown_missing_invalid (test_phase018.PilotContracts) ... FAIL
+
+======================================================================
+ERROR: test_F03_pilot_authority_does_not_authorize_full_film (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 103, in test_F03_pilot_authority_does_not_authorize_full_film
+    self.assertEqual(validate(self.state,self.root)['status'],'PASS')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py", line 261, in validate
+    need(state.get('source_approval')!='PENDING','pending source is pre-production only')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py", line 15, in need
+    raise ContractError(message)
+runtime.validation.studio.ContractError: pending source is pre-production only
+
+======================================================================
+FAIL: test_F01_different_accepted_delivery (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 63, in test_F01_different_accepted_delivery
+    with self.assertRaisesRegex(ContractError,'delivery'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_missing_binding (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 58, in test_F01_missing_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_review_has_no_delivery (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 72, in test_F01_review_has_no_delivery
+    with self.assertRaisesRegex(ContractError,'delivery'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_wrong_binding (test_phase018.PilotContracts) (key='film_id')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 53, in test_F01_wrong_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_wrong_binding (test_phase018.PilotContracts) (key='revision')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 53, in test_F01_wrong_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_wrong_binding (test_phase018.PilotContracts) (key='scope')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 53, in test_F01_wrong_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_wrong_binding (test_phase018.PilotContracts) (key='production_scope')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 53, in test_F01_wrong_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F01_wrong_binding (test_phase018.PilotContracts) (key='source')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 53, in test_F01_wrong_binding
+    with self.assertRaisesRegex(ContractError,'binding'): validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F02_permuted_cues (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 77, in test_F02_permuted_cues
+    with self.assertRaisesRegex(ContractError,'cue.*order'):validate_cinematic(c,self.root/'source.txt',{})
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_approved_needs_provenance (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 93, in test_F03_approved_needs_provenance
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_unknown_missing_invalid (test_phase018.PilotContracts) (approval='UNKNOWN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 87, in test_F03_unknown_missing_invalid
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_unknown_missing_invalid (test_phase018.PilotContracts) (approval='REJECTED')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 87, in test_F03_unknown_missing_invalid
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_unknown_missing_invalid (test_phase018.PilotContracts) (approval='yes')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 87, in test_F03_unknown_missing_invalid
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_unknown_missing_invalid (test_phase018.PilotContracts) (approval=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 87, in test_F03_unknown_missing_invalid
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F03_unknown_missing_invalid (test_phase018.PilotContracts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py", line 89, in test_F03_unknown_missing_invalid
+    with self.assertRaisesRegex(ContractError,'approval|pending source'):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.065s
+
+FAILED (failures=15, errors=1)

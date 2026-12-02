@@ -1,0 +1,132 @@
+{
+  "stage": "pilot",
+  "kind": "self-review",
+  "execution_identity": "primary coordinator /root; also producer",
+  "scope": "sequence:r-open, sampled encoded stills only",
+  "targets": {
+    "delivery": {
+      "version": 1,
+      "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777"
+    }
+  },
+  "categories": {
+    "narrative_fidelity": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "visual_storytelling": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "scene_continuity": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "cinematography": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "character_performance": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "art_direction": {
+      "status": "VERIFIED",
+      "score": 3,
+      "assessment_type": "actual",
+      "evidence": [
+        {
+          "artifact_id": "delivery",
+          "locator": "encoded frames 0, 849, 901, 1071, 1518, 1937, 2355; extracted contact/pose sheets"
+        }
+      ],
+      "rationale": "Consistent paper identity and material; weak evening mood and stage depth in inspected stills"
+    },
+    "narration_quality": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "editing_pacing": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    },
+    "emotional_impact": {
+      "status": "NOT_VERIFIED",
+      "score": null,
+      "assessment_type": "actual",
+      "evidence": [],
+      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+    }
+  },
+  "findings": [
+    {
+      "id": "C01",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "OPEN",
+      "summary": "Evening shop mood not conveyed clearly by inspected frames",
+      "locator": "creative-review.md / C01"
+    },
+    {
+      "id": "C02",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "OPEN",
+      "summary": "Final pride-to-concern reaction insufficiently readable in sampled poses",
+      "locator": "creative-review.md / C02"
+    },
+    {
+      "id": "C03",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "OPEN",
+      "summary": "Background head overlap and strong texture/grid compete with foreground",
+      "locator": "creative-review.md / C03"
+    },
+    {
+      "id": "C04",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "OPEN",
+      "summary": "Locomotion and full continuity not reviewed at real speed",
+      "locator": "creative-review.md / C04"
+    },
+    {
+      "id": "C05",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "OPEN",
+      "summary": "Independent full-speed audiovisual verification unavailable",
+      "locator": "creative-review.md / C05"
+    }
+  ],
+  "verdict": "HOLD",
+  "limitations": [
+    "Full-speed video not viewed",
+    "Audio not listened to",
+    "Independent review NOT_VERIFIED",
+    "Human acceptance PENDING",
+    "Actual score only for art in inspected stills; 10/100 weight"
+  ]
+}

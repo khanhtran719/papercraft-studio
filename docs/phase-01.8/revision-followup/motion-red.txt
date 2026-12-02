@@ -1,0 +1,36 @@
+✔ continuous 2356-frame world, no reset at camera cuts (16.687667ms)
+✔ bag single owner, contact points match the absolute action run (10.894459ms)
+✔ reverse seek yields same poses and camera (0.349083ms)
+✔ cue text and order reproduce all four frozen source paragraphs (1.441ms)
+✖ final call has a settled questioning pose distinct from opening pride (5.188333ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.089708
+
+✖ failing tests:
+
+test at films/validation-retail/pilot/motion.test.mjs:32:1
+✖ final call has a settled questioning pose distinct from opening pride (5.188333ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(opening.smile>.8)
+  
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs:34:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

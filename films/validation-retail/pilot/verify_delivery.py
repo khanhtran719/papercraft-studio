@@ -45,6 +45,10 @@ def verify():
     manifest = read('input-manifest.json')
     for path, digest in manifest['files'].items():
         assert sha(ROOT / path) == digest, f'Stale capture input: {path}'
+    post_manifest = read('post-input-manifest.json')
+    assert post_manifest.get('frozen_before_mix_at'), 'Post inputs not frozen before mix'
+    for path, digest in post_manifest['files'].items():
+        assert sha(ROOT / path) == digest, f'Stale post input: {path}'
     receipts = read('segment-receipts.json')
     assert len(receipts) == len(timeline['shots']) == 5
     for receipt, shot in zip(receipts, timeline['shots']):
@@ -99,6 +103,7 @@ def verify():
     result = {
         'status': 'PASS', 'scope': 'encoded delivery and sampled rendered contacts',
         'delivery_sha256': sha(movie), 'capture_manifest_sha256': sha(P / 'input-manifest.json'),
+        'post_manifest_sha256': sha(P / 'post-input-manifest.json'),
         'frames': 2356, 'subtitle_cues_verified': len(rows),
         'rendered_contacts': contact, 'max_contact_error_units': max(x['error_units'] for x in contact),
         'elapsed_seconds': time.monotonic() - started,

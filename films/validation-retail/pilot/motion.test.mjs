@@ -28,3 +28,11 @@ test('cue text and order reproduce all four frozen source paragraphs',()=>{
  let end=0;for(const c of tl.cues){assert.ok(c.start_frame>=end);assert.ok(c.end_frame*1600>=c.start_frame*1600+c.samples);end=c.end_frame;}
  assert.ok(tl.total_frames>end);
 });
+
+test('final call has a settled questioning pose distinct from opening pride',()=>{
+ const opening=evaluate(150,tl).poses.an,question=evaluate(2100,tl).poses.an;
+ assert.ok(opening.smile>.8);assert.ok(question.smile<.2);assert.ok(question.concern>.8);
+ assert.ok(dist(question.left,evaluate(1500,tl).poses.an.left)>.3,'free hand participates in the reaction');
+ assert.ok(Math.abs(question.headTilt-opening.headTilt)>.08);
+ for(const f of [1517,1518,1800,2100,2355])assert.equal(evaluate(f,tl).bagOwner,'customer');
+});

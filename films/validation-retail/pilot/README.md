@@ -8,7 +8,9 @@ Pilot Phase 01.8 của **Cửa hàng ở bên kia đường**, FLAGSHIP-010. Nă
 - [Contact sheet](contact-sheet.jpg), [trao túi](handoff-poses.jpg), [cut boundaries](cut-boundaries.jpg), [keyframes](keyframes/).
 - [Báo cáo Phase 01.8](../../../docs/phase-01.8/README.md), [technical checks](technical-qa.json), [delivery checks](delivery-check.json).
 
-**Tình trạng:** đã có bản phim và mechanical QA; creative acceptance **HOLD**, independent review **NOT_VERIFIED**, human acceptance **PENDING**. Chưa có full-speed audiovisual review. Những score/ảnh trong báo cáo không thay nghiệm thu phim.
+**Tình trạng r3:** mechanical QA **PASS**; engineering reviewer **PASS**, independent still/pose review **PASS_WITH_NOTES**. Full-speed audiovisual review **NOT_VERIFIED**, G2 **HOLD**, human acceptance **PENDING**. [Bước review cuối](../../../docs/phase-01.8/review-request.md). Những score/ảnh không thay nghiệm thu phim.
+
+Delivery SHA-256: `a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47`. R2 được giữ trong `media/revisions/r2/`; current file là r3. Hai notes minor về gaze pride và tangency tay nhân vật nền được công khai trong creative review.
 
 ## Source và cấu trúc
 

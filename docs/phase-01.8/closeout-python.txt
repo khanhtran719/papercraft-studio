@@ -8,12 +8,14 @@ test_invalid_source_leaves_no_output (test_new_film.NewFilmTests) ... ok
 test_script_content_is_never_executed (test_new_film.NewFilmTests) ... ok
 test_symlink_film_and_parent_refused (test_new_film.NewFilmTests) ... ok
 test_two_initializers_do_not_overwrite_each_other (test_new_film.NewFilmTests) ... ok
+test_F01_R1_acceptance_cannot_expand_technical_scope (test_phase018.PilotContracts) ... ok
 test_F01_different_accepted_delivery (test_phase018.PilotContracts) ... ok
 test_F01_missing_binding (test_phase018.PilotContracts) ... ok
 test_F01_review_has_no_delivery (test_phase018.PilotContracts) ... ok
 test_F01_valid_control (test_phase018.PilotContracts) ... ok
 test_F01_wrong_binding (test_phase018.PilotContracts) ... ok
 test_F02_permuted_cues (test_phase018.PilotContracts) ... ok
+test_F03_R1_stage_cannot_hide_production_gates (test_phase018.PilotContracts) ... ok
 test_F03_approved_needs_provenance (test_phase018.PilotContracts) ... ok
 test_F03_pilot_authority_does_not_authorize_full_film (test_phase018.PilotContracts) ... ok
 test_F03_unknown_missing_invalid (test_phase018.PilotContracts) ... ok
@@ -55,6 +57,6 @@ test_strict_json_duplicate_and_nan_rejected (test_studio.StudioTests) ... ok
 test_symlink_inside_film_is_rejected (test_studio.StudioTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 55 tests in 1.105s
+Ran 57 tests in 1.123s
 
 OK

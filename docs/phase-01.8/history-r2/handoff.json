@@ -1,0 +1,34 @@
+{
+  "film_id": "validation-retail",
+  "revision": "phase-01.8-r2",
+  "production_scope": "pilot-only",
+  "scope": [
+    "sequence:r-open"
+  ],
+  "source": {
+    "version": 1,
+    "sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873"
+  },
+  "delivery": {
+    "version": 1,
+    "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777"
+  },
+  "source_approval": "PENDING",
+  "pilot_authority": "explicit user Phase 01.8 mission",
+  "whole_film_authorization": false,
+  "phase_disposition": "DELIVERED_WITH_OPEN_CREATIVE_FINDINGS",
+  "G2": "HOLD",
+  "G3": "NOT_PROMOTED",
+  "G3_raw_technical_checks": "PASS",
+  "G4": "PENDING",
+  "independent_review": "NOT_VERIFIED",
+  "human_acceptance_evidence": null,
+  "open_findings": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "note": "Report snapshot only; historical whole-film state not relabelled. Does not grant gate acceptance."
+}

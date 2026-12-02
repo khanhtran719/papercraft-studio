@@ -1,0 +1,18 @@
+{
+  "baseline": "96fd716549a73a6997bf3a227e3d9be0c879cd59",
+  "execution_mode": "coordinator-direct",
+  "available_dispatch_tools": [],
+  "project_configs_present": 7,
+  "agent_invocation": "NOT_RUN",
+  "independent_review": "NOT_VERIFIED",
+  "reason": "No supported spawn/followup tool exposed; no new sidebar threads or simulated receipts.",
+  "media_root": "films/validation-retail/pilot/media",
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "source_matches_frozen": true,
+  "source_approval_snapshot": {
+    "status": "PENDING",
+    "evidence": "Narrative Lab state checkpoint human_acceptance, no G5 human acceptance evidence",
+    "upstream_state_sha256": "07bfa8ace133cbc5fff502c6a12f21d10e52e7f57582672fafb049dab7557bac"
+  },
+  "storage_decision": "User explicitly requested all assets/documents/media inside repository; media ignored by Git. No cloud actions."
+}

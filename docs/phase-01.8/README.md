@@ -1,57 +1,61 @@
-# Phase 01.8 — Production pilot & verification
+# Phase 01.8 — Production pilot & independent verification
 
-Ngày báo cáo: **01/12/2026, giờ Việt Nam**. Baseline `96fd716549a73a6997bf3a227e3d9be0c879cd59`.
+Chốt báo cáo **02/12/2026, giờ Việt Nam**; các jobs/reviews đo thực ngày 01/12/2026. Baseline `96fd716549a73a6997bf3a227e3d9be0c879cd59`. Current delivery **phase-01.8-r3**.
 
 ## 1. Executive summary
 
-Đã dựng và bàn giao [pilot.mp4](../../films/validation-retail/pilot/media/pilot.mp4), năm shot liên tục của `validation-retail/r-open`: **78,53 giây, 1920×1080, 30 FPS**, narration tiếng Việt, nhạc/ambience/SFX và subtitle. Toàn bộ source, assets và media nằm trong repo; media lớn Git-ignored theo quyết định mới nhất của người dùng.
+Đã hoàn tất focused revision r3 và xuất [pilot.mp4](../../films/validation-retail/pilot/media/pilot.mp4): năm shots liên tục `r-open`, **78,53 giây, 1920×1080, 30 FPS**, narration/nhạc/ambience/SFX/subtitle. Source, assets, docs và media đều trong repo; media lớn Git-ignored. Bản r2 được giữ riêng.
 
-**Disposition: DELIVERED_WITH_OPEN_CREATIVE_FINDINGS.** Mechanical QA đạt. Pilot chưa chứng minh đầy đủ mục tiêu điện ảnh: creative review HOLD, chưa nghe/xem toàn clip và chưa có reviewer độc lập. Không tự ghi human acceptance; không bắt đầu Phase 02.
+**Disposition: DELIVERED_PENDING_FULL_AV_REVIEW_AND_HUMAN_ACCEPTANCE.** Mechanical QA PASS; independent engineering PASS; independent still/pose review PASS_WITH_NOTES. Phần triển khai/bàn giao đã xong; **Phase 01.8 chưa được nghiệm thu đầy đủ** vì chưa có xem/nghe toàn phim ở tốc độ thật và human acceptance. G2 HOLD, G3 NOT_PROMOTED (raw checks PASS), G4 PENDING. Không bắt đầu Phase 02.
 
 ## 2. Engineering findings và regression results
 
-[Findings F01–F05](findings.md), [red](regression-red.txt), [green](regression-green.txt). F01–F03 được tái hiện trước khi sửa validator: scope/revision/source/delivery binding, narration cue order, source approval enum/provenance/fail-closed và pilot-only authority. Baseline đã chặn PENDING đúng; không gọi phần đó là bug. F04/F05 CONFIRMED là design/evidence gaps, không giả là regression runtime.
+[Findings F01–F05 và follow-up](findings.md). F01–F03 đã tái hiện và sửa ở lượt trước. Independent review phát hiện thêm **F03-R1** (backdate Stage A để bypass authority) và **F01-R1** (G4 full-film dựa vào G3 pilot). Hai negative reproductions fail trước sửa, **57 Python tests PASS** sau sửa. [Raw review](revision-followup/independent-engineering.md), [raw recheck PASS](revision-followup/independent-engineering-recheck.md).
 
-55 Python tests PASS, 4 pilot Node tests PASS, 17 historical Node tests PASS; package 167 pinned files/42 local links PASS. [Engineering evidence](engineering-evidence.json) và [delivery evidence](delivery-evidence.json) đã kiểm bằng executable receipt validator. Gate validator là contract cục bộ, không xác thực danh tính người duyệt ở mức OS.
+**5 pilot Node tests PASS**, package 167 pinned files/42 links PASS. 17 historical Node tests là evidence r2 cho code lịch sử không đổi, không ghi thành lần chạy mới. [Engineering receipts](engineering-evidence.json) đã executable-validate. Reviewer riêng chạy 11 test bodies + 428 probes trong RAM; coordinator suite dùng filesystem thật. Validator là contract cục bộ, không xác thực OS identity.
 
 ## 3. Actual agent execution results
 
-[Actual execution](agent-execution.md): bảy role configs có thật, **không có invocation tools callable**. Coordinator-direct; không giả dispatch hoặc independent review. [Snapshots và receipts](agent-execution-evidence.json) gắn actor, task scope và hashes; không đo được agent overhead.
+[Actual execution](agent-execution.md), [receipts/input-output hashes](agent-execution-evidence.json). Production coordinator-direct; **không native named custom-role dispatch**. Có ba generic fresh Codex CLI read-only reviewer contexts thực: initial engineering, engineering recheck, encoded stills. Một initialization failure được lưu riêng. Không giả bảy agents đã chạy hoặc model identity không được runtime expose.
 
 ## 4. Pilot production report
 
-Nguồn FLAGSHIP-010, u004–u007 giữ nguyên. Upstream source approval PENDING tại intake; quyền pilot đến từ mission Phase 01.8 của người dùng, không phải canonical whole-film approval. [Authorization](../../films/validation-retail/pilot/authorization.json).
+FLAGSHIP-010 u004–u007 giữ nguyên, source approval **PENDING** tại intake; authority chỉ cho experimental pilot theo user mission, không canonical whole-film approval. [Authorization](../../films/validation-retail/pilot/authorization.json). An/khách/Huyền/nhân viên, shop/quầy/kệ/cửa/outside/túi/nước giặt/phone được author riêng trên Papercraft 0.7.0, PaperKit, Three r187 và harness/capture ghim; không copy xưởng may, AI video hoặc engine mới.
 
-Tạo riêng An, khách quen, Huyền, một nhân viên, cửa hàng/quầy/kệ/cửa/outside, túi có quai/nước giặt/phone. PaperKit/Papercraft 0.7.0/Three r187 và harness/capture được tái dùng nguyên trạng. Không copy nhân vật/xưởng may, không AI video, không engine mới.
+R3 sửa warm shop/cool evening, questioning mouth/head/free-hand reaction, vị trí nhân viên nền và độ gắt paper texture. Một registry/action clock xuyên năm shots. Lấy túi f849 → cut f901 → chuyển owner f1071 → settle f1122. [Storyboard](../../films/validation-retail/pilot/storyboard.md), [camera](../../films/validation-retail/pilot/camera-timeline.json), [poses](../../films/validation-retail/pilot/pose-sequence.json).
 
-[Storyboard](../../films/validation-retail/pilot/storyboard.md) và [camera timeline](../../films/validation-retail/pilot/camera-timeline.json) khai axis, eyeline pose, entry/exit và lý do cuts. Một evaluator theo frame tuyệt đối giữ world state; lấy túi f849, cut giữa lift f901, chuyển owner f1071, settle f1122. Camera cut không reset animation.
-
-17 câu dùng Linh local rate 185, duration từ sample counts, không time-stretch. Timeline 2.356 frames thay vì ép 63 giây. Nhạc felt piano nguyên bản, foley từ synth MIT và ambience tổng hợp; không paid provider. [Measured timeline](../../films/validation-retail/pilot/timeline.json), [voice text](../../films/validation-retail/pilot/narration-script.json), [sound cues](../../films/validation-retail/pilot/sound-cues.json).
+17 câu giọng macOS Linh local rate 185; [timeline](../../films/validation-retail/pilot/timeline.json) khóa theo measured sample counts, không ép 63s/time-stretch. Music/ambience/foley synth đã có được tái dùng, không paid service. [Subtitle](../../films/validation-retail/pilot/subtitle.srt), [sound cues](../../films/validation-retail/pilot/sound-cues.json).
 
 ## 5. Technical QA
 
-[Technical verification](technical-verification.md): đủ frames, PTS, full decode, segment hashes, source/subtitle fidelity và audio endpoint. Loudness −18,01 LUFS, true peak −5,10 dBTP; PCM/AAC correlation 0,9999594. 24 encoded keyframes và sheets đã xuất. Raw mechanical checks PASS; không promote G3 chính thức qua G2 còn HOLD.
+[Report](technical-verification.md), [raw QA](../../films/validation-retail/pilot/technical-qa.json), [delivery verification](../../films/validation-retail/pilot/delivery-check.json). Full decode, mọi PTS, đủ 2.356 frames, receipts/hashes, 17 subtitle cues/source fidelity, deterministic reverse-seek và 11 rendered contact samples PASS. PCM/AAC correlation 0,9999594; master/decoded cùng 3.769.600 samples; −18,01 LUFS / −5,10 dBTP. R3 post-input manifest **frozen trước mix**, stale-stem mutation bị reject. [Delivery evidence](delivery-evidence.json) executable-validated.
 
 ## 6. Creative QA
 
-[Creative review](creative-review.md), [machine-readable verdict](review-verdict.json), [rubric validation](creative-check.json). Character/material nhất quán và action transfer có evidence mẫu; mood buổi tối, chiều sâu sân khấu, silhouette và reaction cuối còn hạn chế. Chỉ chấm art direction trên stills **3/5, observed weight 10/100**; 90/100 chưa đánh giá, không đưa điểm toàn phim. Narration, actual animation, pacing và emotional impact chưa chấm.
+[Creative reconciliation](creative-review.md), [independent raw review](revision-followup/independent-art-review.md), [verdict](review-verdict.json). C01 mood và C02 permanent-smile endpoint đã xử lý trong still scope; C03 overlap An được sửa, residual background arm tangency giữ disclosed. Reviewer có hai notes MINOR: gaze pride và tay Huyền/nhân viên chồng.
+
+Chỉ canonical Art Direction **4/5 trên stills, 10/100 weight được đánh giá**, không overall film score. Raw review có thêm static composition/pose subscores nhưng không coi actual animation/emotional impact đã đạt. Narration, pacing và full continuity chưa nghe/xem. C04/C05 còn mở; C05 là verification blocker.
 
 ## 7. Production metrics
 
-[Efficiency report](production-efficiency.md) và [raw metrics](production-metrics.json). Voice generation 16,255s; synth stems 2,667s; capture năm segments 105,561s; edit/mix/encode/QA/extract 113,534s. Đây là thời gian jobs, không phải tổng thời gian sản xuất. Authoring/pre-production/asset/animation active time không instrument đầy đủ → NOT_MEASURED. Không suy tốc độ dựng phim dài từ tốc độ encode.
+[Efficiency](production-efficiency.md), [raw metrics](production-metrics.json). R3 preview 19,587s; capture **100.043s**; edit/mix/encode/QA/extract **107.728s**. CLI recheck 307,36s; still review 249,20s. Active preproduction/assets/animation và orchestration-only overhead NOT_MEASURED; không suy active time từ handoff/mtime.
+
+Hai revisions gốc + một focused follow-up theo yêu cầu mới nhất. Reuse bốn upstream code families; không có historical garment scene assets được reuse. Code/artifact/resource inventories có định nghĩa trong raw report, không giả productivity metric.
 
 ## 8. Outstanding limitations
 
-Không independent reviewer, không full-speed audiovisual review, không human acceptance. Hai vòng creative revision đã dùng; C01–C05 giữ mở, không bắt đầu vòng thứ ba. [Revision log](revision-log.md). System font/GPU không portable-frozen, audio post manifest là snapshot sau mix, voice cache theo filename cần invalidation khi đổi input. Numeric contacts không là full collision/acting proof. Các limitation này không bị che bởi status PASS kỹ thuật.
+**Thiếu full-speed audiovisual review và human acceptance**; xem [review request đúng delivery](review-request.md). Runtime cảm nhận được ảnh tĩnh, không liên tục video/audio. Independent CLI reviewer cũng công khai cùng giới hạn. Hai notes MINOR giữ disclosed, không mở vòng mỹ thuật vô hạn. [Revision log](revision-log.md).
+
+System font/GPU/browser không portable-frozen; voice cache theo filename phải invalid khi đổi input. Contact samples không phải full collision proof. [R2 history](history-r2/INDEX.md) chỉ historical snapshot, không thay r3 evidence.
 
 ## 9. Phase 02 readiness recommendation
 
-[Recommendations](phase-02-recommendations.md): **chưa đủ để tuyên bố cinematic workflow đã được chứng minh hoặc triển khai runtime sản xuất hàng loạt**. Tái dùng tương lai nên bắt đầu ở cue/frame binding, world evaluator/contact diagnostics và capture receipts sau khi quality/reuse có evidence. Không mở Phase 02 hoặc promote assets tự động.
+[Recommendations](phase-02-recommendations.md): **chưa đủ bằng chứng để tuyên bố cinematic workflow được chứng minh đầy đủ hoặc mở sản xuất hàng loạt**. Có ứng viên nhỏ: cue/source/frame contracts, absolute world evaluator, contact diagnostics, capture/post receipts và audio cache identity. Chưa promote assets/library, chưa xây runtime mới. Hoàn thành audiovisual review đúng hash trước quyết định tiếp.
 
-## 10. Commits và media
+## 10. Commit hashes và media
 
-[Commit log](commit-log.md), [delivery manifest](delivery-manifest.json), [hướng dẫn tái dựng](../../films/validation-retail/pilot/README.md).
+[Commit log](commit-log.md), [delivery manifest](delivery-manifest.json), [hướng dẫn tái dựng](../../films/validation-retail/pilot/README.md). Engineering fix: `9715b13e764a0744c82f19bf7ebad3496b27d391`.
 
-Media tuyệt đối trên máy hiện tại: `/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/media/pilot.mp4` (147.662.863 bytes). SHA-256 `32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777`.
+Media: `/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/media/pilot.mp4` — **125,400,713 bytes**. SHA-256 `a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47`.
 
-Reviewer/human tiếp theo cần dùng đúng hash này. [Contact sheet](../../films/validation-retail/pilot/contact-sheet.jpg), [handoff poses](../../films/validation-retail/pilot/handoff-poses.jpg), [cut boundaries](../../films/validation-retail/pilot/cut-boundaries.jpg). Không upload, push, merge hoặc commit media lớn.
+[Visual test](../../films/validation-retail/pilot/previews/visual-test.jpg), [character sheet](../../films/validation-retail/pilot/previews/character-sheet.jpg), [environment](../../films/validation-retail/pilot/previews/environment.jpg), [contact sheet](../../films/validation-retail/pilot/contact-sheet.jpg), [handoff poses](../../films/validation-retail/pilot/handoff-poses.jpg), [cut boundaries](../../films/validation-retail/pilot/cut-boundaries.jpg), [keyframes](../../films/validation-retail/pilot/keyframes/). Không commit MP4/WAV/AIFF/H264/cache, không upload lên storage, không push/merge.

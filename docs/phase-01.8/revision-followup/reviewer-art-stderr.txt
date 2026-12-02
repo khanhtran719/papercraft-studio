@@ -1,0 +1,35 @@
+2026-12-01T10:22:06.677463Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/plugins/cache/stitch-skills/stitch-utilities/1.0.0/.codex-plugin/plugin.json
+2026-12-01T10:22:06.680934Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:22:06.680969Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:22:06.709823Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.725887Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.769733Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.778411Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.788724Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.799627Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-01T10:22:06.812451Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-01T10:22:06.817167Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+2026-12-01T10:22:07.136493Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-01T10:22:07.137396Z  WARN codex_core::client: falling back to HTTP
+2026-12-01T10:22:07.460555Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: maximum of 3 prompts is supported path=file:///Users/trankhanh/.codex/.tmp/marketplaces/stitch-skills/plugins/stitch-utilities/.codex-plugin/plugin.json
+2026-12-01T10:22:07.662860Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:22:07.662895Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-01T10:22:07.677186Z  WARN codex_otel::auth_storage: credential storage file fallback completed credential_kind="mcp" store_mode="auto" selected_store="direct_keyring" actual_store="file" operation="load" secure_outcome="not_found" outcome="not_found" fallback_reason="secure_entry_missing" secure_error="none" storage_phase="policy" originator="codex_desktop"
+      249.20 real         4.39 user         3.54 sys
+           417234944  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              340210  page reclaims
+               10490  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                1248  messages sent
+               23487  messages received
+                 477  signals received
+                4246  voluntary context switches
+               68709  involuntary context switches
+         17063878444  instructions retired
+          8149059275  cycles elapsed
+           327173344  peak memory footprint

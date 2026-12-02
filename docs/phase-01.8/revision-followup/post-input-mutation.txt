@@ -1,0 +1,7 @@
+PASS negative probe: altered music stem hash rejected before decode; original manifest restored in finally.
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py", line 118, in <module>
+    verify()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py", line 51, in verify
+    assert sha(ROOT / path) == digest, f'Stale post input: {path}'
+AssertionError: Stale post input: films/validation-retail/pilot/media/music.wav

@@ -1,6 +1,6 @@
 """Frame-exact edit, mix, decode verification and encoded-frame review artifacts."""
 from pathlib import Path
-import subprocess,json,hashlib,time,wave,re
+import subprocess,json,hashlib,time,wave,re,datetime
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 P=Path(__file__).resolve().parent;M=P/'media';tl=json.loads((P/'timeline.json').read_text());fps=30;n=tl['total_frames'];duration=n/fps
@@ -18,6 +18,11 @@ for r,s in zip(receipts,tl['shots']):
 # Reject stale capture inputs before mux.
 root=P.parents[2]
 for path,digest in json.loads((P/'input-manifest.json').read_text())['files'].items():assert sha(root/path)==digest,path
+# Freeze the actual post-production inputs BEFORE mixing/encoding this delivery.
+post_inputs=[P/x for x in ['finish.py','timeline.json','subtitle.srt','input-manifest.json','segment-receipts.json','narration-script.json','sound-cues.json']]
+post_inputs += [M/x for x in ['voice.wav','music.wav','ambience.wav','sfx.wav']]
+post_inputs += [M/(s['id']+'.mp4') for s in tl['shots']]
+dump('post-input-manifest.json',dict(scope='validation-retail/r-open',frozen_before_mix_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),files={str(p.relative_to(root)):sha(p) for p in post_inputs}))
 concat=M/'segments.txt';concat.write_text(''.join(f"file '{s['id']}.mp4'\nduration {(s['end_frame']-s['start_frame'])/fps:.12f}\n" for s in tl['shots']))
 ff('-f','concat','-safe','0','-i',concat,'-c','copy','-an','-video_track_timescale','15360','-movie_timescale','3000',M/'picture.mp4')
 # Continuous stems, sparse original music kept behind the narrator. No voice time stretching.
@@ -62,5 +67,5 @@ for p in (P/'previews').glob('*.png'):Image.open(p).convert('RGB').save(p.with_s
 # Audio loudness after AAC, preserve actual measurement for QA rather than target claim.
 loud=run(['ffmpeg','-hide_banner','-i',str(final),'-af','loudnorm=I=-18:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
 actual=json.loads(re.findall(r'\{[^{}]+"input_i"[^{}]+\}',loud.stderr,re.S)[-1])
-report=dict(status='PASS',scope='mechanical technical QA only',media=str(final.relative_to(root)),sha256=sha(final),bytes=final.stat().st_size,fps=30,frames=n,duration_seconds=duration,dimensions=[1920,1080],video_codec=v['codec_name'],audio_codec=a['codec_name'],audio_sample_rate=a['sample_rate'],audio_channels=a['channels'],full_decode='PASS',pts_max_error_seconds=max(errors),audio_pcm_correlation=correlation,decoded_audio_samples=len(decoded),master_audio_samples=len(original),aac_tail_extra_samples=len(decoded)-len(original),loudness=actual,mix_gain_db=gain,subtitles=17,elapsed_seconds=time.monotonic()-start,limitations=['Not a real-time viewing/listening review','One synthetic narrator voice','System font dependency is macOS-specific','Independent reviewer unavailable'])
+report=dict(status='PASS',scope='mechanical technical QA only',media=str(final.relative_to(root)),sha256=sha(final),bytes=final.stat().st_size,fps=30,frames=n,duration_seconds=duration,dimensions=[1920,1080],video_codec=v['codec_name'],audio_codec=a['codec_name'],audio_sample_rate=a['sample_rate'],audio_channels=a['channels'],full_decode='PASS',pts_max_error_seconds=max(errors),audio_pcm_correlation=correlation,decoded_audio_samples=len(decoded),master_audio_samples=len(original),aac_tail_extra_samples=len(decoded)-len(original),loudness=actual,mix_gain_db=gain,subtitles=17,elapsed_seconds=time.monotonic()-start,limitations=['Not a real-time viewing/listening review','One synthetic narrator voice','System font dependency is macOS-specific','Independent audiovisual review requires separate evidence'])
 dump('technical-qa.json',report);print(json.dumps(report,ensure_ascii=False,indent=2))

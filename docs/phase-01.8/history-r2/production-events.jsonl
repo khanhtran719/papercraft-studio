@@ -1,0 +1,3 @@
+{"event": "instrumentation_started", "time_utc": "2026-12-01T09:08:31.725414+00:00", "monotonic_ns": 28977750, "stage": "pre-production", "note": "Opening tool discovery and initial instruction reads occurred before this measurement window; not retrospectively timed."}
+{"event": "voice_started", "utc": "2026-12-01T09:16:28.214706+00:00", "monotonic_ns": 161352250}
+{"event": "voice_completed", "utc": "2026-12-01T09:16:44.469374+00:00", "monotonic_ns": 16415708750, "elapsed_seconds": 16.254553667, "sentences": 17, "total_frames": 2356}

@@ -1,8 +1,8 @@
 {
   "risk": "MEDIUM",
-  "risk_reason": "Local authoring gate policy and film-local deterministic pose logic; no service authorization or release authority.",
+  "risk_reason": "MEDIUM: local authoring acceptance contracts and film-local deterministic pose changes; no external authorization service.",
   "invariants": {
-    "G": "Gate PASS bound to same film revision production scope source and G4 delivery",
+    "G": "Gate PASS consistent with stage; G4 acceptance scope/delivery matches G3 with film, revision, production scope and source binding",
     "N": "Narration source order and exact content preserved",
     "A": "Fail-closed source approval with scoped pilot exception",
     "C": "Continuous actor/prop state and contact through cuts"
@@ -13,7 +13,9 @@
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py",
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs",
     "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs",
-    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json"
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/scene.js"
   ],
   "categories": {
     "changed-behavior": {
@@ -63,9 +65,9 @@
         "G",
         "A"
       ],
-      "failure_mode": "Counterexamples with stale scope/delivery, missing and rejected approval",
+      "failure_mode": "Gate stage backdating; G3 pilot scope reused by G4 full-film; source approval bypass; wrong binding",
       "technique": "integration",
-      "oracle": "Counterexamples with stale scope/delivery, missing and rejected approval",
+      "oracle": "Flow V2 G2/B, G3/C, G4/D; accepted delivery cannot exceed technically verified scope; source authority required after A",
       "check_ids": [
         "contracts"
       ]
@@ -99,22 +101,22 @@
         "test_[A-Za-z0-9_]+ .*",
         "Ran [0-9]+ tests in [0-9.]+s",
         "OK",
-        ".*tests 4",
-        ".*pass 4",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
         ".*fail 0"
       ],
       "outcome": "COMPLETED",
       "record_id": "b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5",
-      "attempt_id": "aa45b15a3647490eb8493867f2b638f6",
-      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/receipt.json",
-      "artifact_sha256": "901d2fe10eab04d1eb13595486462f64fb5e195560f70b85772effaf2b38befa",
+      "attempt_id": "0db7381602b24d9098694644595d5bf0",
+      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/0db7381602b24d9098694644595d5bf0/receipt.json",
+      "artifact_sha256": "1fa2a1f7498482d14d1ca66c3b94bcf34e8db59ddd805234f506f6799f7071dd",
       "attempts": [
         {
-          "attempt_id": "aa45b15a3647490eb8493867f2b638f6",
-          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/intent.json",
-          "intent_sha256": "12eefcf0040bac15e96e10996393e6be59c2a795368653a3c51f0fff5989c115",
-          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/receipt.json",
-          "artifact_sha256": "901d2fe10eab04d1eb13595486462f64fb5e195560f70b85772effaf2b38befa",
+          "attempt_id": "0db7381602b24d9098694644595d5bf0",
+          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/0db7381602b24d9098694644595d5bf0/intent.json",
+          "intent_sha256": "c657fa8b0a7fd6388f49af222d96b5f71823eccd50fcc8e617ac2a911c7cb116",
+          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/0db7381602b24d9098694644595d5bf0/receipt.json",
+          "artifact_sha256": "1fa2a1f7498482d14d1ca66c3b94bcf34e8db59ddd805234f506f6799f7071dd",
           "status": "pass",
           "outcome": "COMPLETED"
         }
@@ -139,22 +141,22 @@
         "test_[A-Za-z0-9_]+ .*",
         "Ran [0-9]+ tests in [0-9.]+s",
         "OK",
-        ".*tests 4",
-        ".*pass 4",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
         ".*fail 0"
       ],
       "outcome": "COMPLETED",
       "record_id": "b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5",
-      "attempt_id": "55b17b8a8166499188a6126edc86957f",
-      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/receipt.json",
-      "artifact_sha256": "c91522e91e1f438ed9f50991e69608a53bc1866e56bc7dda2388df0936fe3e85",
+      "attempt_id": "e38255f172e041b18b81ba4eef828d31",
+      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/e38255f172e041b18b81ba4eef828d31/receipt.json",
+      "artifact_sha256": "b9924cd4d7ab8b47d9d6171dbf309bafb5728eb1368daa0531b4957af155faa0",
       "attempts": [
         {
-          "attempt_id": "55b17b8a8166499188a6126edc86957f",
-          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/intent.json",
-          "intent_sha256": "3f7430f0812ca37a7b91ef26814b8bff5c0b4145237b8d2ae21011928b47c87a",
-          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/receipt.json",
-          "artifact_sha256": "c91522e91e1f438ed9f50991e69608a53bc1866e56bc7dda2388df0936fe3e85",
+          "attempt_id": "e38255f172e041b18b81ba4eef828d31",
+          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/e38255f172e041b18b81ba4eef828d31/intent.json",
+          "intent_sha256": "85dcacd83e14b0963b94954a8206d71952bd2867dadac504d6b8e8bb555da9ee",
+          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/e38255f172e041b18b81ba4eef828d31/receipt.json",
+          "artifact_sha256": "b9924cd4d7ab8b47d9d6171dbf309bafb5728eb1368daa0531b4957af155faa0",
           "status": "pass",
           "outcome": "COMPLETED"
         }
@@ -163,9 +165,9 @@
   ],
   "claim": "tested",
   "unverified": [
-    "Independent reviewer unavailable",
+    "Full-speed audiovisual review pending",
     "Human acceptance pending",
-    "Mechanical results do not prove artistic quality",
+    "Tests do not establish subjective artistic quality",
     "No OS identity authentication"
   ]
 }

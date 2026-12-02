@@ -1,12 +1,12 @@
 {
   "stage": "pilot",
   "kind": "self-review",
-  "execution_identity": "primary coordinator /root; also producer",
-  "scope": "sequence:r-open, sampled encoded stills only",
+  "execution_identity": "coordinator /root reconciliation, informed by separate CLI raw reviews",
+  "scope": "sequence:r-open r3; sampled encoded stills + documented verification gaps",
   "targets": {
     "delivery": {
-      "version": 1,
-      "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777"
+      "version": 2,
+      "sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47"
     }
   },
   "categories": {
@@ -15,68 +15,68 @@
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "visual_storytelling": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "scene_continuity": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "cinematography": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "character_performance": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "art_direction": {
       "status": "VERIFIED",
-      "score": 3,
+      "score": 4,
       "assessment_type": "actual",
       "evidence": [
         {
           "artifact_id": "delivery",
-          "locator": "encoded frames 0, 849, 901, 1071, 1518, 1937, 2355; extracted contact/pose sheets"
+          "locator": "r3 encoded contact/pose/cut sheets; frames 0,849,901,1071,1518,1937,2355"
         }
       ],
-      "rationale": "Consistent paper identity and material; weak evening mood and stage depth in inspected stills"
+      "rationale": "Independent still review and coordinator inspection: consistent paper identity, readable warm shop/cool evening contrast; minor background tangency disclosed"
     },
     "narration_quality": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "editing_pacing": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     },
     "emotional_impact": {
       "status": "NOT_VERIFIED",
       "score": null,
       "assessment_type": "actual",
       "evidence": [],
-      "rationale": "Applicable to sequence, but sampled frames/metadata do not establish full actual category; see creative-review.md"
+      "rationale": "Full category not assessed through complete audiovisual playback; static sub-scores retained in independent raw review only"
     }
   },
   "findings": [
@@ -84,24 +84,24 @@
       "id": "C01",
       "severity": "MAJOR",
       "blocking": true,
-      "status": "OPEN",
-      "summary": "Evening shop mood not conveyed clearly by inspected frames",
+      "status": "RESOLVED",
+      "summary": "Evening mood resolved in encoded stills; dynamic/audio quality separate",
       "locator": "creative-review.md / C01"
     },
     {
       "id": "C02",
       "severity": "MAJOR",
       "blocking": true,
-      "status": "OPEN",
-      "summary": "Final pride-to-concern reaction insufficiently readable in sampled poses",
+      "status": "RESOLVED",
+      "summary": "Permanent-smile endpoint defect resolved; emotional transition in motion remains unverified under C05",
       "locator": "creative-review.md / C02"
     },
     {
       "id": "C03",
       "severity": "MINOR",
       "blocking": false,
-      "status": "OPEN",
-      "summary": "Background head overlap and strong texture/grid compete with foreground",
+      "status": "DISCLOSED",
+      "summary": "An/background head overlap removed; minor Huyen/clerk arm tangency remains, see R3-STILL-02",
       "locator": "creative-review.md / C03"
     },
     {
@@ -119,14 +119,33 @@
       "status": "OPEN",
       "summary": "Independent full-speed audiovisual verification unavailable",
       "locator": "creative-review.md / C05"
+    },
+    {
+      "id": "R3-STILL-01",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "DISCLOSED",
+      "summary": "Pride endpoint gaze points left rather than toward shop/Huyen",
+      "locator": "frame 1518 / 50.60s"
+    },
+    {
+      "id": "R3-STILL-02",
+      "severity": "MINOR",
+      "blocking": false,
+      "status": "DISCLOSED",
+      "summary": "Huyen/clerk arm silhouettes overlap locally",
+      "locator": "frames 1071 and 2355"
     }
   ],
   "verdict": "HOLD",
   "limitations": [
-    "Full-speed video not viewed",
-    "Audio not listened to",
-    "Independent review NOT_VERIFIED",
+    "Independent engineering and still reviews performed; independent full audiovisual review NOT_VERIFIED",
+    "Full-speed video not viewed; audio not listened to",
     "Human acceptance PENDING",
-    "Actual score only for art in inspected stills; 10/100 weight"
+    "Art score only 10/100 weight; raw static sub-scores are not full actual-motion/category scores"
+  ],
+  "independent_review_refs": [
+    "revision-followup/independent-art-review.md",
+    "agent-execution-evidence.json"
   ]
 }

@@ -1,71 +1,22 @@
 {
-  "snapshot_at": "2026-12-01T09:43:47.029134+00:00",
-  "stage": "after successful mix and QA",
-  "pre_mix_freeze": "NOT_RECORDED",
-  "files": [
-    {
-      "path": "films/validation-retail/pilot/prepare.py",
-      "sha256": "e8f10ae7216f444e7ca516630f42a9df14dc5687a67abe3beef7b7aa691dd351",
-      "bytes": 4215
-    },
-    {
-      "path": "films/validation-retail/pilot/sound.mjs",
-      "sha256": "2f0852703c786dcb75fbc6a97e107ff48e50749be708244ff9c9c93a1bca8a4b",
-      "bytes": 2745
-    },
-    {
-      "path": "films/validation-retail/pilot/finish.py",
-      "sha256": "e92ab54bb5229ff541dcbf726ed5822de0fdf0a98b611cfc521056cccb110723",
-      "bytes": 6800
-    },
-    {
-      "path": "films/validation-retail/pilot/timeline.json",
-      "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
-      "bytes": 8024
-    },
-    {
-      "path": "films/validation-retail/pilot/subtitle.srt",
-      "sha256": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
-      "bytes": 1896
-    },
-    {
-      "path": "films/validation-retail/pilot/narration-script.json",
-      "sha256": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
-      "bytes": 3508
-    },
-    {
-      "path": "films/validation-retail/pilot/sound-cues.json",
-      "sha256": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
-      "bytes": 6484
-    },
-    {
-      "path": "films/validation-retail/pilot/media/voice.wav",
-      "sha256": "07a22f733d36242ad8ebca6205220d07426437453c5f8fba133370e90ed828cb",
-      "bytes": 7539244
-    },
-    {
-      "path": "films/validation-retail/pilot/media/music.wav",
-      "sha256": "00cb90a0c7caeaf4f10ece09ede329a0db6162e8a461999cc1a9185f5173bcf1",
-      "bytes": 15078444
-    },
-    {
-      "path": "films/validation-retail/pilot/media/sfx.wav",
-      "sha256": "a788742f04c6748caa12a80c4d1fd414e01db6ec380d428ace9feeb9548cbe35",
-      "bytes": 15078444
-    },
-    {
-      "path": "films/validation-retail/pilot/media/ambience.wav",
-      "sha256": "ece9285e7037a00f61b881bb9fbaec3ea2b5fe4243f84a0242f377f810e41c14",
-      "bytes": 15078444
-    },
-    {
-      "path": "films/validation-retail/pilot/media/master.wav",
-      "sha256": "fe078cee611ac06d5982305d3b91ca7fb0a9a47c80acc5d4c8281cb5f2f81098",
-      "bytes": 15078478
-    }
-  ],
-  "limits": [
-    "Capture manifest was frozen before rendering; this audio/post snapshot is retrospective",
-    "System font/GPU dependencies not fully portable"
-  ]
+  "scope": "validation-retail/r-open",
+  "frozen_before_mix_at": "2026-12-01T10:18:39.606500+00:00",
+  "files": {
+    "films/validation-retail/pilot/finish.py": "2d6ef813c378e5ebfff8d36ed6e673e6b4ff2e92410b9259b68a0c19d75ff77c",
+    "films/validation-retail/pilot/timeline.json": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+    "films/validation-retail/pilot/subtitle.srt": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+    "films/validation-retail/pilot/input-manifest.json": "c9f732ab7210d98be19bee2931997ce25f2917b91d25ec981421eceeabb84161",
+    "films/validation-retail/pilot/segment-receipts.json": "a79e5ba5035264539e54d3e5b72101ccebdd52c9695c9e54071ad180d9a38a6b",
+    "films/validation-retail/pilot/narration-script.json": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
+    "films/validation-retail/pilot/sound-cues.json": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
+    "films/validation-retail/pilot/media/voice.wav": "07a22f733d36242ad8ebca6205220d07426437453c5f8fba133370e90ed828cb",
+    "films/validation-retail/pilot/media/music.wav": "00cb90a0c7caeaf4f10ece09ede329a0db6162e8a461999cc1a9185f5173bcf1",
+    "films/validation-retail/pilot/media/ambience.wav": "ece9285e7037a00f61b881bb9fbaec3ea2b5fe4243f84a0242f377f810e41c14",
+    "films/validation-retail/pilot/media/sfx.wav": "a788742f04c6748caa12a80c4d1fd414e01db6ec380d428ace9feeb9548cbe35",
+    "films/validation-retail/pilot/media/r-open-s01.mp4": "c0866f0ced1af9b067c6544eb85be3a6acd468b93c328059489053abbee146ab",
+    "films/validation-retail/pilot/media/r-open-s02.mp4": "b797d3f077d393adfb72de0cfb6e3f2ede017652fda3c265613320a311360686",
+    "films/validation-retail/pilot/media/r-open-s03.mp4": "6411b6f56351ed1ba775f8e7e1169dd452411d9ef6466c29b1a0b80fe646f768",
+    "films/validation-retail/pilot/media/r-open-s04.mp4": "afb4e8cc896702c70a23096c1b1f3d03167ccfa881dba0f26a5396cb1c0fd306",
+    "films/validation-retail/pilot/media/r-open-s05.mp4": "92c7ad48235708cb858d21bb8124633265a3d5f7c3ecf5845a25028bc23e35cf"
+  }
 }

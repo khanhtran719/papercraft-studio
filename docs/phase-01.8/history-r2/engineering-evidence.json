@@ -1,0 +1,171 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local authoring gate policy and film-local deterministic pose logic; no service authorization or release authority.",
+  "invariants": {
+    "G": "Gate PASS bound to same film revision production scope source and G4 delivery",
+    "N": "Narration source order and exact content preserved",
+    "A": "Fail-closed source approval with scoped pilot exception",
+    "C": "Continuous actor/prop state and contact through cuts"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S0",
+      "category": "changed-behavior",
+      "invariants": [
+        "G",
+        "N",
+        "A"
+      ],
+      "failure_mode": "Valid contract fixtures and frozen source lines",
+      "technique": "integration",
+      "oracle": "Valid contract fixtures and frozen source lines",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "S1",
+      "category": "boundary",
+      "invariants": [
+        "C",
+        "N"
+      ],
+      "failure_mode": "Frame cut endpoints, one owner, exact text and audio samples",
+      "technique": "integration",
+      "oracle": "Frame cut endpoints, one owner, exact text and audio samples",
+      "check_ids": [
+        "motion"
+      ]
+    },
+    {
+      "id": "S2",
+      "category": "failure",
+      "invariants": [
+        "G",
+        "A"
+      ],
+      "failure_mode": "Counterexamples with stale scope/delivery, missing and rejected approval",
+      "technique": "integration",
+      "oracle": "Counterexamples with stale scope/delivery, missing and rejected approval",
+      "check_ids": [
+        "contracts"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "contracts",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "test_[A-Za-z0-9_]+ .*",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        ".*tests 4",
+        ".*pass 4",
+        ".*fail 0"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5",
+      "attempt_id": "aa45b15a3647490eb8493867f2b638f6",
+      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/receipt.json",
+      "artifact_sha256": "901d2fe10eab04d1eb13595486462f64fb5e195560f70b85772effaf2b38befa",
+      "attempts": [
+        {
+          "attempt_id": "aa45b15a3647490eb8493867f2b638f6",
+          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/intent.json",
+          "intent_sha256": "12eefcf0040bac15e96e10996393e6be59c2a795368653a3c51f0fff5989c115",
+          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/receipt.json",
+          "artifact_sha256": "901d2fe10eab04d1eb13595486462f64fb5e195560f70b85772effaf2b38befa",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "--test",
+        "films/validation-retail/pilot/motion.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "test_[A-Za-z0-9_]+ .*",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        ".*tests 4",
+        ".*pass 4",
+        ".*fail 0"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5",
+      "attempt_id": "55b17b8a8166499188a6126edc86957f",
+      "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/receipt.json",
+      "artifact_sha256": "c91522e91e1f438ed9f50991e69608a53bc1866e56bc7dda2388df0936fe3e85",
+      "attempts": [
+        {
+          "attempt_id": "55b17b8a8166499188a6126edc86957f",
+          "intent": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/intent.json",
+          "intent_sha256": "3f7430f0812ca37a7b91ef26814b8bff5c0b4145237b8d2ae21011928b47c87a",
+          "artifact": "check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/receipt.json",
+          "artifact_sha256": "c91522e91e1f438ed9f50991e69608a53bc1866e56bc7dda2388df0936fe3e85",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Independent reviewer unavailable",
+    "Human acceptance pending",
+    "Mechanical results do not prove artistic quality",
+    "No OS identity authentication"
+  ]
+}

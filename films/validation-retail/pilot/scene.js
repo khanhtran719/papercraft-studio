@@ -2,7 +2,8 @@ import {createHarness} from '/vendor/papercraft/skills/papercraft/assets/templat
 import {buildAssets} from './assets.js';
 import {evaluate} from './motion.mjs';
 const timeline=await (await fetch('./timeline.json')).json();
-const H=createHarness({ground:'#77858A',stock:'#F3ECDE',autoOpen:false,roam:true,heroHeight:3.8,bounds:{x0:-40,x1:30,z0:-30,z1:40},view:{pitch:22,dist:29,target:[-1,2,0],fov:32},light:{key:'#FFE0AE',keyIntensity:2.8,keyDir:[-.8,1,.8],fill:'#B4C9D5',fillIntensity:.85,sky:'#D1D8DF',skyIntensity:.40,ground:'#687978',leak:'#775D49',shadowExtent:22,mapSize:2048,softness:.22,maxPenumbra:.6},lens:{exposure:.88,contrast:1.08,saturation:.9,focusBand:.55,ramp:.45,maxBlur:4,depthWeight:.5,ao:.4,aoRadius:.6,aoBias:.035,hazeAmount:0,grain:.006,shadowTint:'#3D4952',edgeLine:.06,vignette:.09}});
+const EVENING={key:'#B5CAE4',ki:.95,fill:'#8FA9C5',fi:.35,sky:'#6684A5',skyG:'#29394B',si:.25,leak:'#294159',lamp:5.2,post:{tint:[1,1,1],exposure:1.0,shadowTint:'#243954'}};
+const H=createHarness({ground:'#465C71',stock:'#F3ECDE',autoOpen:false,roam:true,heroHeight:3.8,bounds:{x0:-40,x1:30,z0:-30,z1:40},view:{pitch:22,dist:29,target:[-1,2,0],fov:32},light:{key:'#B5CAE4',keyIntensity:.95,keyDir:[-.8,1,.8],fill:'#8FA9C5',fillIntensity:.35,sky:'#6684A5',skyIntensity:.25,ground:'#29394B',leak:'#294159',shadowExtent:22,mapSize:2048,softness:.22,maxPenumbra:.6},lens:{exposure:1.0,tint:[1,1,1],contrast:1.08,saturation:.9,focusBand:.55,ramp:.45,maxBlur:4,depthWeight:.5,ao:.3,aoRadius:.6,aoBias:.035,hazeAmount:0,grain:.004,shadowTint:'#243954',edgeLine:.035,vignette:.12}});
 H.camera.near=.1;H.camera.updateProjectionMatrix();
 const assets=buildAssets(H);
 const mode=new URLSearchParams(location.search).get('mode')||'film';
@@ -31,6 +32,7 @@ function poseAt(frame){
 if(mode==='film')H.onStep(t=>poseAt(Math.round(t*30)));
 if(mode==='environment'){for(const c of Object.values(assets.characters))c.g.visible=false;assets.bag.position.set(1,2.62,.35);assets.phone.visible=false;}
 H.setCameraController((t,dt,ctx)=>{
+ if(mode==='film'||mode==='environment')H.mixMood(EVENING);
  const c=mode==='film'?current.camera:(cams[mode]||cams.film);
  ctx.camera.position.set(...c.pos);ctx.target.set(...c.target);ctx.camera.fov=c.fov||32;ctx.camera.updateProjectionMatrix();ctx.camera.lookAt(ctx.target);ctx.setFocus(...c.target);ctx.fitShadow(ctx.lights,ctx.target);
 });

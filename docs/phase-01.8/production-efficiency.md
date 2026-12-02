@@ -1,29 +1,20 @@
-# Production efficiency — measurements and limits
+# Production efficiency — r3
 
-Chỉ số raw: [production-metrics.json](production-metrics.json). Không có đủ instrumentation để đo active pre-production, asset preparation hoặc animation authoring; cả ba là **NOT_MEASURED**. Khoảng giữa các timestamp, approvals, handoff và user pause không được đổi thành giờ công.
+[Raw metrics](production-metrics.json) ghi con số thực đo và phần chưa đo. Không lấy thời gian chat, handoff hoặc timestamp file làm active authoring time.
 
-| Job có đo bằng monotonic clock | Wall time |
+| Công việc | Đo thực |
 |---|---:|
-| Tạo 17 cue voice Linh local | 16,255 s |
-| Synth music/ambience/SFX | 2.667 s |
-| Capture năm segments, gồm browser checks/art boards | 105.561 s |
-| Concat/mix/mux/decode/audio QA/extract sheets | 113.534 s |
-| Kiểm lại delivery/subtitle/contact có receipt | 17.248 s |
+| Preview r3 (6 frames + 3 modes) | 19,587s |
+| Capture 5 segments | 100.043s |
+| Edit/mix/encode/full QA/extract | 107.728s |
+| Delivery verifier | 15.353s |
+| CLI engineering recheck | 307,36s |
+| CLI encoded still review | 249,20s |
 
-Không cộng những số này thành tổng production effort hoặc cam kết tốc độ dựng toàn phim. Render dùng ~334.073 CPU-seconds ở child processes; wall-time khác CPU-time. ru_maxrss self 253,149,184 bytes, children 815,251,456 bytes là high-water marks, **không phải tổng RAM đồng thời**. Không đo GPU memory/energy/cost.
+Voice 16,255s và stem synthesis 2,667s là jobs **r2 được tái dùng**, không cộng thành jobs r3. Pre-production/asset/animation active time NOT_MEASURED. CLI initial review không có stopwatch. CLI wall time gồm startup/inference/tools/I/O; orchestration overhead riêng NOT_MEASURED. Runtime token usage giữ nguyên trong execution receipts, không suy chi phí hoặc cache efficiency từ chúng.
 
-## Artifacts và reuse thực tế
+Production sử dụng 8 code files gốc, một preview utility và một delivery verifier; 17 cue WAV, 4 stems, 5 segments, 1 final MP4; 24 keyframes, 3 review sheets, 3 art boards. Reports/receipts phục vụ audit, không phải mọi file đều cần lúc render. Reuse 4 upstream code families; zero assets nhân vật/bối cảnh xưởng may; 4 nhân vật dùng một rig, một environment và ba hero props. Code line inventory trong JSON chỉ là physical lines, không đo complexity hay năng suất.
 
-8 file code production cục bộ (liệt kê raw JSON) cùng source/cinematic/timeline/subtitle là inputs điều khiển việc dựng. 17 cue WAV được dùng ghép voice; 4 stems vào mix; 5 segments vào final. Capture manifest khai 17 hashed input dependencies. Đây là số phụ thuộc được khóa, không nói mọi module upstream đều được gọi.
+Ba vòng creative: hai vòng gốc và một focused follow-up được user giao. Numeric continuity violations observed = 0 trong 2.356 evaluator frames / samples; chưa có total audiovisual continuity-error count. Hai notes mỹ thuật mới không blocking; C05 thiếu playback review còn blocking. Max RSS render self 237,699,072 bytes / child high-water 863,649,792 bytes, không phải peak RAM cộng tất cả processes.
 
-Bộ review cần 3 art boards, 3 sheets và 24 encoded keyframes. Reports/receipts là bằng chứng bàn giao, không được tính thành nội dung điện ảnh. Không dùng số lượng artifacts như proxy chất lượng. Inventory code author mới gồm 11 files/581 physical lines (kể cả test, verifier và demo wrapper); số dòng code không đo productivity và nhiều câu lệnh chung một dòng.
-
-Reuse thực tế: Papercraft harness, PaperKit/material/post primitives, Three.js r187 và upstream capture; music/sound synth từ kit. **0** nhân vật/bối cảnh xưởng may được copy. Một rig dùng cho 4 nhân vật, 1 environment, 3 hero props; quầy/kệ/cửa/outside là bộ phận cùng environment. Chưa promote library hoặc sửa shared production runtime.
-
-## Revisions, defects và orchestration
-
-2 vòng creative revision; 1 capture retry sau raster focus fail đã xác định outcome. [Revision log](revision-log.md). Numeric continuity hiện phát hiện 0 vi phạm trong phạm vi kiểm; đó không phải khẳng định không có lỗi continuity nghệ thuật. 5 creative/evidence findings còn mở, trong đó 3 blocking. Metadata anchor cũ được sửa trước closeout, không đổi hình.
-
-Không có dispatch: agent execution time và orchestration overhead **NOT_AVAILABLE**, không ghi 0 giây. Không có số đo lịch sử để so V1/V2. Đã có dấu hiệu capture không phải công đoạn duy nhất: final output 78,53s capture trong ~106s, nhưng art/acting vẫn cần review và authoring thủ công chưa đo. Không kết luận bottleneck định lượng khi thiếu stopwatch.
-
-Media local gồm final và working caches: 894,384,186 bytes tại lúc snapshot; final 147,662,863 bytes. Không xóa cache đang có, không đưa media lớn vào Git. [Phase 02 recommendations](phase-02-recommendations.md) tách những phần có bằng chứng reuse khỏi đề xuất chưa kiểm chứng.
+Bài học thực: capture+post chỉ khoảng vài phút cho pilot, nhưng không đại diện thời gian authoring, review hoặc dựng phim dài. Independent review đã bắt hai lỗi còn sót, có giá trị; không có evidence rằng chạy bảy agents cùng lúc sẽ nhanh hơn. Phase 02 chỉ cân nhắc contract nhỏ có use case lặp lại sau khi review audiovisual đủ.

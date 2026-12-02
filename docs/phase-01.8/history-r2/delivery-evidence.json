@@ -1,0 +1,89 @@
+{
+  "risk": "LOW",
+  "risk_reason": "Read-only verifier of an existing local MP4 and receipts; cannot grant film acceptance or modify production inputs. Pipeline failure/recovery is not claimed by this check.",
+  "invariants": {
+    "D": "Current delivery matches capture receipts and declared 1920x1080/30fps/2356 frames",
+    "S": "Encoded subtitle text/timing and cue WAV hashes match source and measured timeline",
+    "C": "Sampled rendered owning hand reaches bag anchor with declared paper-layer offset"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/finish.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/render.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/subtitle.srt",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/input-manifest.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/segment-receipts.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/browser-checks.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/technical-qa.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets/registry.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/media/pilot.mp4"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "DELIVERY-01",
+      "category": "changed-behavior",
+      "invariants": [
+        "D",
+        "S",
+        "C"
+      ],
+      "failure_mode": "Stale segment/input, wrong encoded frame count/subtitles or mismatched rendered contact",
+      "technique": "integration",
+      "oracle": "User frame/format contract, exact four source paragraphs, measured cue samples and independently read browser endpoints",
+      "check_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "films/validation-retail/pilot/verify_delivery.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62",
+      "attempt_id": "a1d1693bf71d4d26a6b0d9ecf40c2f48",
+      "artifact": "check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/a1d1693bf71d4d26a6b0d9ecf40c2f48/receipt.json",
+      "artifact_sha256": "18060b3b50bd9fa0b4156886bcbe7ed96fc67234f3053b3270a33c483105dc64",
+      "attempts": [
+        {
+          "attempt_id": "a1d1693bf71d4d26a6b0d9ecf40c2f48",
+          "intent": "check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/a1d1693bf71d4d26a6b0d9ecf40c2f48/intent.json",
+          "intent_sha256": "e6fd3baa62400b105c8e5d7ec01aef92d81473756181f498119d77a12f90c2bf",
+          "artifact": "check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/a1d1693bf71d4d26a6b0d9ecf40c2f48/receipt.json",
+          "artifact_sha256": "18060b3b50bd9fa0b4156886bcbe7ed96fc67234f3053b3270a33c483105dc64",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "integration-verified",
+  "unverified": [
+    "Independent review unavailable",
+    "Full-speed viewing/listening not performed",
+    "Not full collision coverage",
+    "Not portable across fonts/GPU/browser versions"
+  ]
+}

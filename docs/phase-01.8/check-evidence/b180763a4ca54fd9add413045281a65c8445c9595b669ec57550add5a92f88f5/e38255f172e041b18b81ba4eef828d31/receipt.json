@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "record_id": "b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5",
+  "check_id": "motion",
+  "attempt_id": "e38255f172e041b18b81ba4eef828d31",
+  "command": [
+    "node",
+    "--test",
+    "films/validation-retail/pilot/motion.test.mjs"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-01T10:18:16.734579+00:00",
+  "finished": "2026-12-01T10:18:16.865992+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py": "e87e7fd6d205392adc855bafec9bc12ca9db182ee304063a1d9a5c062a733e06",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_phase018.py": "b884750e1d25144dcd898bdd0b61a828727ccb6846adc0eaafe8304902bf9a2e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio.py": "b2ef402f5a61aa4bdc010fd7263cae02eef06b614ed4440eb358170e431a151e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs": "986db28f1c08d2757fea330a367eb4754ae914b078a599bb8754a709c6a9d653",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs": "7f98ab99e529b74206cf7faf7822be30c39a89f5b001ddb079e2398811e6c2a1",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets.js": "77d7eab105c8df7d89cdaf065e3abe2ea6bfc48e5e0afbe5dd322d56f7747f2d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/scene.js": "87755e5172070404c729c32d3087c63259d5cb2f2752b5d85c91e336e2f1c904"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "\u2139 tests 5\n\u2139 pass 5\n\u2139 fail 0",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 10,
+  "stderr_omitted_lines": 0
+}

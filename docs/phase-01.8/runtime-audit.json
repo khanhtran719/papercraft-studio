@@ -14,5 +14,16 @@
     "evidence": "Narrative Lab state checkpoint human_acceptance, no G5 human acceptance evidence",
     "upstream_state_sha256": "07bfa8ace133cbc5fff502c6a12f21d10e52e7f57582672fafb049dab7557bac"
   },
-  "storage_decision": "User explicitly requested all assets/documents/media inside repository; media ignored by Git. No cloud actions."
+  "storage_decision": "User explicitly requested all assets/documents/media inside repository; media ignored by Git. No cloud actions.",
+  "r3_followup": {
+    "native_custom_role_dispatch_available": false,
+    "generic_codex_cli_available": true,
+    "successful_review_contexts": [
+      "01a2310c-55a0-7f71-ba7a-5077ba4ef508",
+      "01a2311b-bf6a-73b3-aac3-cb5f2b35a83f",
+      "01a23120-3f46-7ab0-b6ab-f8f86e72c40d"
+    ],
+    "media_perception": "static images available; no full-speed audiovisual perception exposed",
+    "execution_evidence": "agent-execution-evidence.json"
+  }
 }

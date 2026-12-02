@@ -5,11 +5,11 @@ export const C={cream:'#E6D2AE',ink:'#3B3630',an:'#A65A3F',huyen:'#63816C',blue:
 const rect=(w,h)=>[[-w/2,0],[w/2,0],[w/2,h],[-w/2,h]];
 const ellipse=(rx,ry,cy=0,n=32)=>Array.from({length:n},(_,i)=>[rx*Math.cos(i/n*Math.PI*2),cy+ry*Math.sin(i/n*Math.PI*2)]);
 export function buildAssets(H){
- Object.assign(H.paper,paperTextures(H.renderer,{color:'#F7F1E6',seed:1807,unitsPerTile:4,normalStrength:.45,fibres:.35,mottle:.012}));
+ Object.assign(H.paper,paperTextures(H.renderer,{color:'#F7F1E6',seed:1807,unitsPerTile:4,normalStrength:.25,fibres:.18,mottle:.006}));
  const root=new THREE.Group();H.scene.add(root);let serial=1807;const mats=new Map();
  const mat=(c)=>{if(!mats.has(c))mats.set(c,paperMaterial({color:c,map:H.paper.map,normalMap:H.paper.normalMap,normalScale:.22}));return mats.get(c)};
  function card(parent,pts,color,x=0,y=0,z=0,paint=null,holes=null){
-  const o=makeCard(pts,{paper:H.paper,thickness:.045,edgeWidth:.009,pxPerUnit:90,seed:serial++,folds:[],contact:null,back:'mirror',holes,paint:P=>{P.fill(color);if(paint)paint(P);},tone:.014});
+  const o=makeCard(pts,{paper:H.paper,thickness:.045,edgeWidth:.007,pxPerUnit:90,seed:serial++,folds:[],contact:null,back:'mirror',holes,paint:P=>{P.fill(color);if(paint)paint(P);},tone:.007});
   for(const m of o.material)m.normalScale?.setScalar(.08);
   o.position.set(x,y,z);parent.add(o);return o;
  }
@@ -70,6 +70,8 @@ export function buildAssets(H){
   }
   card(head,[[.01,.06],[.09,-.09],[.0,-.115]],shade(skin,-.18),0,0,.14);
   const mouth=card(head,[[-.13,0],[0,-.042],[.12,.015],[.09,-.035],[0,-.08],[-.1,-.047]],'#774B3C',.03,-.25,.115);
+  // Two authored mouth silhouettes, exchanged as paper replacement poses (no scale morph).
+  const questioningMouth=card(head,[[-.12,-.035],[-.03,.018],[.08,.025],[.13,.0],[.08,-.012],[-.025,-.015]],'#774B3C',.03,-.25,.117);
   const arms={};
   for(const s of [-1,1]){
    const shoulder=new THREE.Vector3(s*.47,2.42,.035), upper=new THREE.Group(),fore=new THREE.Group();g.add(upper,fore);
@@ -87,24 +89,39 @@ export function buildAssets(H){
    for(const [node,from,to] of [[a.upper,A,E],[a.fore,E,B]]){node.position.copy(from);node.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),to.clone().sub(from).normalize());}
    a.hand.position.copy(B);a.hand.position.z+=.06;return B;
   }
-  function pose({left=[-.6,1.22,.15],right=[.62,1.23,.15],headYaw=0,headTilt=0,gaze=0,concern=0,stride=0}={}){
+  function pose({left=[-.6,1.22,.15],right=[.62,1.23,.15],headYaw=0,headTilt=0,gaze=0,concern=0,smile=1,stride=0}={}){
    arm(-1,left);arm(1,right);head.rotation.set(0,headYaw,headTilt);
    eyes.forEach(e=>e.position.x=gaze*.035);brows[0].rotation.z=-concern*.24;brows[1].rotation.z=concern*.24;
-   mouth.rotation.z=concern*.15;legs[0].rotation.x=stride;legs[1].rotation.x=-stride;
+   mouth.visible=smile>=.5;questioningMouth.visible=smile<.5;
+   mouth.rotation.z=0;questioningMouth.rotation.z=concern*.08;legs[0].rotation.x=stride;legs[1].rotation.x=-stride;
   }
-  pose();return {id,g,head,torso,arms,pose,arm,eyes,brows,mouth};
+  pose();return {id,g,head,torso,arms,pose,arm,eyes,brows,mouth,questioningMouth};
  }
  const characters={an:character('an',C.an,'short',C.skin),customer:character('customer',C.blue,'tied',C.pale),huyen:character('huyen',C.huyen,'bob',C.pale),clerk:character('clerk','#B4A77E','short',C.skin)};
  const environment=new THREE.Group();environment.name='shop4';root.add(environment);
  // Continuous floor and folded shop walls, doorway physically open at left.
- const floor=panel(environment,120,100,'#D6C6A9',0,.015,40);floor.rotation.x=-Math.PI/2;
- for(let x=-9;x<=9;x+=1.5){const line=panel(environment,.017,15,'#B7A98E',x,.045,6);line.rotation.x=-Math.PI/2;}
- for(let z=-6;z<=7;z+=1.5){const line=panel(environment,19,.017,'#B7A98E',0,.045,z);line.rotation.x=-Math.PI/2;}
- panel(environment,70,22,C.wall,0,0,-5.3);
+ const floor=panel(environment,120,100,'#465C71',0,.015,40);floor.rotation.x=-Math.PI/2;
+ const shopFloor=panel(environment,17.6,10,'#CCBEA4',0,.045,3.6);shopFloor.rotation.x=-Math.PI/2;
+ for(let x=-7.5;x<=7.5;x+=1.5){const line=panel(environment,.008,9,'#C0B49E',x,.074,3);line.rotation.x=-Math.PI/2;}
+ for(let z=-6;z<=3;z+=1.5){const line=panel(environment,17.6,.008,'#C0B49E',0,.074,z);line.rotation.x=-Math.PI/2;}
+ panel(environment,80,24,'#273D58',0,0,-15);
+ panel(environment,17.6,7,'#C0B49C',0,0,-5.3);
+ // Quiet neighboring facades and warm fixtures make the evening visible in the wide.
+ for(const x of [-12.5,12.5]){
+  box(environment,6,8,1.6,'#435C72',x,0,-4.4);
+  panel(environment,2.7,3.8,'#32485D',x,0,-3.52);
+  label(environment,'',1.1,1.4,x-1.5,5.1,-3.5,'#BDAB7C');
+  label(environment,'',1.1,1.4,x+1.5,5.1,-3.5,'#586B7D');
+ }
  panel(environment,20,.28,C.teal,0,4.8,-5.18);panel(environment,20,.18,C.gold,0,4.56,-5.1);
  for(const x of [-8.8,8.8])box(environment,.24,5.6,.4,C.teal,x,0,1.5);
  label(environment,'HÀNG NHÀ',5.7,.85,0,4.96,-5.03,C.teal,C.cream);
  label(environment,'ĐỒ DÙNG QUEN · NGAY GẦN NHÀ',6,.32,0,4.5,-5.01,C.wall,C.ink);
+ for(const x of [-4.7,0,4.7]){
+  box(environment,1.25,.10,.35,'#E6D3A6',x,5.0,-1.0);
+  H.lamp(x,4.7,.2,1.1,10);
+ }
+ H.lamp(-5.1,4.2,3.5,1.0,8);
  const shelves=[];
  for(let k=0;k<3;k++){
   const x=-4.6+k*4.5,g=new THREE.Group();g.position.set(x,0,-4.25);environment.add(g);shelves.push(g);

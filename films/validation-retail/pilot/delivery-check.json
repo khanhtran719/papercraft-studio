@@ -1,8 +1,9 @@
 {
   "status": "PASS",
   "scope": "encoded delivery and sampled rendered contacts",
-  "delivery_sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
-  "capture_manifest_sha256": "104cc9a782c2e299623792e1207a20eaea2eb961780648265b5ef95da61add24",
+  "delivery_sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
+  "capture_manifest_sha256": "c9f732ab7210d98be19bee2931997ce25f2917b91d25ec981421eceeabb84161",
+  "post_manifest_sha256": "8a2619f346f50c060f40a7a127b2c54da9a8f5a61a0df39866cf8a61f5ef8f7f",
   "frames": 2356,
   "subtitle_cues_verified": 17,
   "rendered_contacts": [
@@ -63,7 +64,7 @@
     }
   ],
   "max_contact_error_units": 2.482534153247273e-16,
-  "elapsed_seconds": 17.247968500000002,
+  "elapsed_seconds": 15.353435458,
   "limitations": [
     "Self-check, not independent review",
     "No full-speed audiovisual viewing",
