@@ -1,3 +1,5 @@
+> **Lịch sử r3 — đã bị người dùng từ chối.** Tài liệu dưới đây không nghiệm thu source r4. Theo dõi sửa tại [r4](revision-r4/report.md).
+
 # Creative review & reconciliation — phase-01.8-r3
 
 Target MP4 `a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47`. Review engineering độc lập PASS; [review hình độc lập](revision-followup/independent-art-review.md) **PASS_WITH_NOTES cho STILL/POSE SAMPLES**. Overall pilot **HOLD**, vì chưa xem/nghe trọn video ở tốc độ thật. Không có human acceptance.

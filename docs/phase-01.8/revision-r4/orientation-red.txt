@@ -1,0 +1,90 @@
+✖ customer faces the shelf while collecting detergent, not the viewer (6.910625ms)
+✖ An outside looks into shop toward Huyen; staff face stocked shelves (0.395833ms)
+✖ absolute orientation is finite, continuous and seek independent (0.153042ms)
+✖ rotated shoulders can reach every authored hand target (12.044166ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.253666
+
+✖ failing tests:
+
+test at films/validation-retail/pilot/orientation.test.mjs:11:1
+✖ customer faces the shelf while collecting detergent, not the viewer (6.910625ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(alignment(s,'customer',[-3.45,2.7,-3.56])>.8)
+  
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs:13:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at films/validation-retail/pilot/orientation.test.mjs:16:1
+✖ An outside looks into shop toward Huyen; staff face stocked shelves (0.395833ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(alignment(s,'an',s.huyen)>.9)
+  
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs:18:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at films/validation-retail/pilot/orientation.test.mjs:23:1
+✖ absolute orientation is finite, continuous and seek independent (0.153042ms)
+  AssertionError [ERR_ASSERTION]: an missing yaw
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs:28:11)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at films/validation-retail/pilot/orientation.test.mjs:37:1
+✖ rotated shoulders can reach every authored hand target (12.044166ms)
+  AssertionError [ERR_ASSERTION]: an left cannot reach at f1088: 1.4216177545133304
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs:44:11)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

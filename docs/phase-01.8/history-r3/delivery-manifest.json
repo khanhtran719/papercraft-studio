@@ -1,0 +1,1442 @@
+{
+  "scope": "validation-retail/r-open",
+  "revision": "phase-01.8-r3",
+  "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "delivery_sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
+  "production_commit": "95592357bd60b11577d088f92be803408a1561ab",
+  "recorded_at": "2026-12-02T01:47:48.264955+00:00",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "7fe5fd71d43c7f24948f5639b14551eeeb8ed5c001ad84f37be305138773fc9b",
+      "bytes": 6879,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/README.md",
+      "sha256": "5cb5b8f6140dcdcba151dd9d65624e2d87b9c6010b4ac82666778f85c122a832",
+      "bytes": 8037,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/agent-execution-evidence.json",
+      "sha256": "8f5b230eec03a0529733e5d9bf321e51a72e289983cc19d9c125e6e6f03d4224",
+      "bytes": 10528,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/agent-execution.md",
+      "sha256": "6c99d7ce48dc124a618611058b30e3d1faec03b18fdce94125059c92db236981",
+      "bytes": 1989,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/0db7381602b24d9098694644595d5bf0/intent.json",
+      "sha256": "c657fa8b0a7fd6388f49af222d96b5f71823eccd50fcc8e617ac2a911c7cb116",
+      "bytes": 1944,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/0db7381602b24d9098694644595d5bf0/receipt.json",
+      "sha256": "1fa2a1f7498482d14d1ca66c3b94bcf34e8db59ddd805234f506f6799f7071dd",
+      "bytes": 6440,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/intent.json",
+      "sha256": "3f7430f0812ca37a7b91ef26814b8bff5c0b4145237b8d2ae21011928b47c87a",
+      "bytes": 1601,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/55b17b8a8166499188a6126edc86957f/receipt.json",
+      "sha256": "c91522e91e1f438ed9f50991e69608a53bc1866e56bc7dda2388df0936fe3e85",
+      "bytes": 1732,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/intent.json",
+      "sha256": "12eefcf0040bac15e96e10996393e6be59c2a795368653a3c51f0fff5989c115",
+      "bytes": 1615,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/aa45b15a3647490eb8493867f2b638f6/receipt.json",
+      "sha256": "901d2fe10eab04d1eb13595486462f64fb5e195560f70b85772effaf2b38befa",
+      "bytes": 5933,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/e38255f172e041b18b81ba4eef828d31/intent.json",
+      "sha256": "85dcacd83e14b0963b94954a8206d71952bd2867dadac504d6b8e8bb555da9ee",
+      "bytes": 1930,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/b180763a4ca54fd9add413045281a65c8445c9595b669ec57550add5a92f88f5/e38255f172e041b18b81ba4eef828d31/receipt.json",
+      "sha256": "b9924cd4d7ab8b47d9d6171dbf309bafb5728eb1368daa0531b4957af155faa0",
+      "bytes": 2062,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/a1d1693bf71d4d26a6b0d9ecf40c2f48/intent.json",
+      "sha256": "e6fd3baa62400b105c8e5d7ec01aef92d81473756181f498119d77a12f90c2bf",
+      "bytes": 3024,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/a1d1693bf71d4d26a6b0d9ecf40c2f48/receipt.json",
+      "sha256": "18060b3b50bd9fa0b4156886bcbe7ed96fc67234f3053b3270a33c483105dc64",
+      "bytes": 3192,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/ecf56634830c470ea3f5c38a97ce455e/intent.json",
+      "sha256": "40234f12e811fc253c41ce3ca87713303a42a9bd9abe65b1267b785a73eb1f0f",
+      "bytes": 3204,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/check-evidence/d423306e99727447db6816cb5be9452361fed2e7ea0e5a8b9d6eaec099a21d62/ecf56634830c470ea3f5c38a97ce455e/receipt.json",
+      "sha256": "af4f472f7d5d8754331832810ace6e3150e8cdd06df5ba1c289f637c1611f03e",
+      "bytes": 3372,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/closeout-motion.txt",
+      "sha256": "0122eaa092ff5791dd8c5490f79c53f7d8413839fd4c3750a31efdf9e3be5a42",
+      "bytes": 491,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/closeout-package.txt",
+      "sha256": "8085b5f0f678290704552e9caede35c8764ef7c7b3c119141ce5d5a194cba2c8",
+      "bytes": 70,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/closeout-python.txt",
+      "sha256": "96edff54e2b28e6d780d0d75867e4f116c72f64043f89ead6c421cff3e4dc46d",
+      "bytes": 4425,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/commit-log.md",
+      "sha256": "d8bfbee33abbca1ac6d3d0098b90610d6533db1926b9c2e68786ab59de75c156",
+      "bytes": 1347,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/creative-check.json",
+      "sha256": "c7e2166e15bcacab98ef9f085d106fecbff5b9592df1eb2bfeee29f6eaf71bfd",
+      "bytes": 193,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/creative-review.md",
+      "sha256": "cdbace5d7c34d3a56ce37631d384a8a1a40dca24b6ad3aee1c97c31931f5cb7f",
+      "bytes": 3426,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/delivery-evidence.json",
+      "sha256": "277b8452740507943fda627d8ec5cf7014065fbe1fdccde649c2f47f6bd9b94c",
+      "bytes": 4495,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/engineering-evidence.json",
+      "sha256": "69ab93216c82dd1bde987df6b9af1bb9e4b73fe5f985c8a7aa189e4b37532308",
+      "bytes": 6240,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/findings.md",
+      "sha256": "794b36232062d0dd7558701a8bc54c9dd7960f22ec8a798139549e15fa46b872",
+      "bytes": 3811,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/handoff.json",
+      "sha256": "7552e8c87f8b79a90dccbe9a2fb398820671f30bfde76ce782025a048c6183c7",
+      "bytes": 1382,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/historical-node.txt",
+      "sha256": "03274ac7128683316000cff186c0c49053d7aaebb9db8fb40e116deeed14515b",
+      "bytes": 1647,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/INDEX.md",
+      "sha256": "25eb169d96a48b984381a1652e75632129e68873fdd84c072900a1e190c317b9",
+      "bytes": 665,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/README.md",
+      "sha256": "257a08c89e38134bb8d4b189f92f6c27ffb437fd38e922d02890fa0e3d6c8806",
+      "bytes": 6572,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/agent-execution-evidence.json",
+      "sha256": "678aadc40dcc4a4ef91fc0c1e6f604d20f4c5a98f4c8b22705233bec466cd237",
+      "bytes": 13551,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/agent-execution.md",
+      "sha256": "9569579a123a3815d9740898d050b6ca29442ec71f2a23ce476f03e9d7fc9fb1",
+      "bytes": 2650,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/closeout-motion.txt",
+      "sha256": "414bf352e96b86c0187944d4f330ea5de02a75218407dc50303cb1cd2d01d6c2",
+      "bytes": 405,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/closeout-package.txt",
+      "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903",
+      "bytes": 70,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/closeout-python.txt",
+      "sha256": "155c1e70d834c63316cabc744cf9ef7cb5365f32e6dbc5b08c755456d3247891",
+      "bytes": 4249,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/commit-log.md",
+      "sha256": "eef460407ba98961ad19b35be5d074c8e60ca518c866e6ef6936038b1fe97a31",
+      "bytes": 828,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/creative-check.json",
+      "sha256": "727387417714acf84f0aaeb7028fda91a62e65b1a83f5f02af7b40bcafac414d",
+      "bytes": 193,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/creative-review.md",
+      "sha256": "bb50a44a41bf0d13a0c6734935d597b7d966e1174b5c1c364407dc104c09722d",
+      "bytes": 5391,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/delivery-evidence.json",
+      "sha256": "41863afb3bd2c68c7d264562a33653cb0eb6498b5d140d3842313ed2901b6355",
+      "bytes": 4347,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/delivery-manifest.json",
+      "sha256": "7698fd9db1b87bba26ef08790fba8ad5d8529e41596ccc6c8983c4f7144ef2a7",
+      "bytes": 15409,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/engineering-evidence.json",
+      "sha256": "32e134e89d83e4a0a6d905c0f03bbb306a2435d00562ffcf2f8bdaa0be353869",
+      "bytes": 5887,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/findings.md",
+      "sha256": "4f60b0f8de9a7c2719a680d0b4bc5a8e03a7cfc1938d0bca582d623fb5637a00",
+      "bytes": 2357,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/handoff.json",
+      "sha256": "f57a215704febf5219937c810f8634dc4b06f8b37b889eb14b721b3fe1e0b8a3",
+      "bytes": 936,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/historical-node.txt",
+      "sha256": "03274ac7128683316000cff186c0c49053d7aaebb9db8fb40e116deeed14515b",
+      "bytes": 1647,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/package.txt",
+      "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903",
+      "bytes": 70,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/phase-02-recommendations.md",
+      "sha256": "fdec7d9e19bfc4cc09ca88a3f8856cd3271251a03da7e56c7428e714566ec1e4",
+      "bytes": 2374,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/production-efficiency.md",
+      "sha256": "4d44348ce1f01bc44863035ed4b75de8c02e2a5cde7eb79377aaaffa94267640",
+      "bytes": 3484,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/production-events.jsonl",
+      "sha256": "ccd0c7297b6b4d0613c54f2e8724e367f11cdd4da4bda6554e959925fc2e8910",
+      "bytes": 540,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/production-metrics.json",
+      "sha256": "94b59343e3d45e216ecbed53dc789db1ed7d7830934b0d333f24fb81d0227ae9",
+      "bytes": 3753,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/regression-green.txt",
+      "sha256": "7f0e6cf18d9f4a172736c74a5d2bafc988409c88a5853ed0f82310fdbba8c13d",
+      "bytes": 4249,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/regression-red.txt",
+      "sha256": "c86fe1808edc4a869d5ddf5bba69f01138d8433ca9c6ec9f48923b4d296a53b2",
+      "bytes": 9411,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/review-artifacts.json",
+      "sha256": "d60575219a6944b76a08401ba2188101d96c3151f05ec29147369fd41d040da9",
+      "bytes": 242,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/review-verdict.json",
+      "sha256": "655d2e31c2f414ee8b3a60c325616c2c66d4500d6202affd1c7ee4822491fa06",
+      "bytes": 4438,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/revision-log.md",
+      "sha256": "c380d133b1f8766be174422b5b2f5a6a4567dd2b9bd51ed6a97e04056784e797",
+      "bytes": 2154,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/runtime-audit.json",
+      "sha256": "e4133b471424986a7a6b8f5a241eab3630a17a70c3149cb8729f9ddb4226ca13",
+      "bytes": 915,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/history-r2/technical-verification.md",
+      "sha256": "a9405a29fe5389c8ade74a40bf0d65c267d10da158eaa117010a6655df0aeeb9",
+      "bytes": 5056,
+      "in_git": true,
+      "scope": "historical evidence"
+    },
+    {
+      "path": "docs/phase-01.8/package.txt",
+      "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903",
+      "bytes": 70,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/phase-02-recommendations.md",
+      "sha256": "3c31a94180eda4798bde6e38500b68e6f184054716144c60effaabb5db77a431",
+      "bytes": 2516,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/production-efficiency.md",
+      "sha256": "f1a43db139bf4b00ffdc65e5af8ff2933c4dd73fdb7f9182fb7423422cadf95d",
+      "bytes": 2253,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/production-events.jsonl",
+      "sha256": "de2efda3e94b9ef84ea4d593eaa30521b12b77580fb77e97d935b9a3f797ef21",
+      "bytes": 1594,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/production-metrics.json",
+      "sha256": "10f48b5d3d1ffdb0054ab452938fea837d1604f3ca8e53995f1a8befe7bfa2fe",
+      "bytes": 4485,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/regression-green.txt",
+      "sha256": "7f0e6cf18d9f4a172736c74a5d2bafc988409c88a5853ed0f82310fdbba8c13d",
+      "bytes": 4249,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/regression-red.txt",
+      "sha256": "c86fe1808edc4a869d5ddf5bba69f01138d8433ca9c6ec9f48923b4d296a53b2",
+      "bytes": 9411,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/review-artifacts.json",
+      "sha256": "e2544badc57f729b2f36ab4e384c134194dae9bac17238a566991f6152c60b97",
+      "bytes": 242,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/review-request.md",
+      "sha256": "f029b6d99c420ea43968b5d9118b8ec4323db11e2376036b5603feacc5c41a63",
+      "bytes": 1752,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/review-verdict.json",
+      "sha256": "157c08309422a23376cbb063c0e252b55f25b9b69e687f7d71a2d46841c92ce8",
+      "bytes": 5395,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/authorization.json",
+      "sha256": "6ed4023e86cd350d2c34fcedfd080772cc0b57b2b080b7803d1c7bef3357f27b",
+      "bytes": 498,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/engineering-green.txt",
+      "sha256": "96edff54e2b28e6d780d0d75867e4f116c72f64043f89ead6c421cff3e4dc46d",
+      "bytes": 4425,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/engineering-red.txt",
+      "sha256": "71df4413ab2b4f259e62c31d32aaff40a6302a6b6f96b1f4fdc07b62babe605c",
+      "bytes": 3416,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/finish-r3.txt",
+      "sha256": "51560a7c401674dd8e159fff6cc04a8aea6b66dacb838ccf4652f97d70aaac14",
+      "bytes": 1289,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/independent-art-review.md",
+      "sha256": "bb317eede9a58ba6a7b6106214c79467a6496ac6552650a02a18ff0c1f9e488b",
+      "bytes": 4431,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/independent-engineering-recheck.md",
+      "sha256": "585f287169052ecb64ffeabe8eeeed573b3ed4c0519512d518f94d09bff96c3f",
+      "bytes": 2936,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/independent-engineering.md",
+      "sha256": "74f443f988209a6debd9bf63369f436008f85c68a481a51a85e8a700b10a2d3b",
+      "bytes": 3453,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/motion-green.txt",
+      "sha256": "0122eaa092ff5791dd8c5490f79c53f7d8413839fd4c3750a31efdf9e3be5a42",
+      "bytes": 491,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/motion-red.txt",
+      "sha256": "3459e1fdd17e3a52ecec50a62ec759081b4d046a1311f57c417eb1c06d4468ec",
+      "bytes": 1445,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/package-r3.txt",
+      "sha256": "120f898140e34c5b0158095272cf391fe6a424ad048c11666e7916387d137903",
+      "bytes": 70,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/post-input-mutation.txt",
+      "sha256": "76238e2c2c745c913a52107bcc736ae4fc096a2a297ca7e1786e3ee42254cf8f",
+      "bytes": 562,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/render-r3.txt",
+      "sha256": "c54f711176bc7bac98b37d18a3d5de5f27f0a608783e14a436d6d8670cd81894",
+      "bytes": 299,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-art-events.jsonl",
+      "sha256": "d9eddf969ba40305aea1dd9e1fff85617d8b37ca4e48dd967a179b9ac4ffc124",
+      "bytes": 85550,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-art-input.txt",
+      "sha256": "585556e7fcbdbae9ad0340b3d197af02224327ab3191e1fa72730476bec35260",
+      "bytes": 1972,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-art-inputs.json",
+      "sha256": "7f643c9ec1b66f8d92494a41198f87f55baa32e21aabef4e97638e7bf472d6f3",
+      "bytes": 1054,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-art-stderr.txt",
+      "sha256": "b71e1f8bf76326f146fac836b1f06e12a18fc6c4c8fa861d5148022dc64b5f83",
+      "bytes": 3963,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-engineering-events-retry.jsonl",
+      "sha256": "466df56e90517228742efc503fec560f8c12d17cd33caf08a33fc1f2a4c78fb5",
+      "bytes": 242797,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-engineering-events.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-engineering-input.txt",
+      "sha256": "b443698644a97fe9d782e3981b1d122a1c0a26e5742f9afdedc1d70e28d77b71",
+      "bytes": 1104,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-engineering-stderr-retry.txt",
+      "sha256": "a8540a37c1779ab8245d5da0f13b2e0a84042319c5cd601d72025930d920b182",
+      "bytes": 2954,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-engineering-stderr.txt",
+      "sha256": "4ae915d403702f8ab6960be5a47075d699221ea7f19ae42f3cb19b0d5d6279e5",
+      "bytes": 572,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-recheck-events.jsonl",
+      "sha256": "bf65cd7334d740ff9560ce4864b16f8f8915e547238addb0b4198fb28caba008",
+      "bytes": 273812,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-recheck-input.txt",
+      "sha256": "2ce3eab4ea0e1ae64fc140a046fabcf7f0cee996f51c171efd46ef6244194375",
+      "bytes": 1443,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-recheck-inputs.json",
+      "sha256": "5acde5249cb597d34dc66050695d3049506c7b36c1422f4a8705e6ff15134580",
+      "bytes": 402,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-followup/reviewer-recheck-stderr.txt",
+      "sha256": "89725de5bba975b2c2260d3d60a1b28269ed596d3dd5e9703e6045b9bb42f939",
+      "bytes": 4758,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/revision-log.md",
+      "sha256": "e0567b3782c711bc427643958a314e8e8c96c05cbb87a6ba72a872666f05683c",
+      "bytes": 3185,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/runtime-audit.json",
+      "sha256": "3d88641dcb54e3cf0267d3597fc5f50e147a18db015a5fb928036d6b6a2f2131",
+      "bytes": 1367,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "docs/phase-01.8/technical-verification.md",
+      "sha256": "bf0021c0e4f1cf04e36fe6da6b005484b892e07ba6b4d0bb2b09cde7ca279ab9",
+      "bytes": 2851,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "bytes": 1474799,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "bytes": 658900,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/cinematic.json",
+      "sha256": "199b03c147be6afafb4bb88f9939df5656e312b6b76646206e17aff5892b16e2",
+      "bytes": 178958,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/.gitignore",
+      "sha256": "deb8907490d8726fd0b10ed309394e63d2ca9390f883c607b04cb1bc309b9f3e",
+      "bytes": 126,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/README.md",
+      "sha256": "9f2b39b3663e93c9cdf4c903ba998856e9d80d2d2e4f660b9b91dd5309ce473c",
+      "bytes": 5371,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/assets.js",
+      "sha256": "77d7eab105c8df7d89cdaf065e3abe2ea6bfc48e5e0afbe5dd322d56f7747f2d",
+      "bytes": 11995,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/assets/registry.json",
+      "sha256": "4d89a70385a546b2313f33580f3fb2eb90db886649accc295258034d1a59aa6a",
+      "bytes": 1138,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/authorization.json",
+      "sha256": "f7aa561a4e53a1ebb109960f435cd595ff67333aa244105b1bd44f23ec6b187a",
+      "bytes": 526,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/browser-checks.json",
+      "sha256": "5a1a0d4a3e066c46a5e779b07f625b94f36b8bcc7a2b98bb7675b25ad8bd8334",
+      "bytes": 4347,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/camera-timeline.json",
+      "sha256": "a24491688779e5ffd5ccc5fd78947fddfd1049b4a924d3188c9ac1112b7c4f37",
+      "bytes": 2609,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/contact-sheet.jpg",
+      "sha256": "bebbca764b566040fc0b508d2e6d8c399a3cb49561823adfb1b28a096d035881",
+      "bytes": 1105512,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/cut-boundaries.jpg",
+      "sha256": "2a4b986c4c93cf39d26402bf3499c31a3b053706186c0098fd4e9f77011fe928",
+      "bytes": 361944,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/cut-boundaries.json",
+      "sha256": "6133edf6e53a40c199749b6f14f01b2e9358cf2643c6d73eb1498645b8c4788b",
+      "bytes": 17701,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/delivery-check.json",
+      "sha256": "132e8e758a29b15f187f983944b4d1cbd90276168c34e56986c89781214886bb",
+      "bytes": 1735,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/finish.py",
+      "sha256": "2d6ef813c378e5ebfff8d36ed6e673e6b4ff2e92410b9259b68a0c19d75ff77c",
+      "bytes": 7424,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/handoff-poses.jpg",
+      "sha256": "4b31ad50cf381515cfbcf46d9975b7e4f4a3fcb595a5421e4dcac281e0527890",
+      "bytes": 540412,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/index.html",
+      "sha256": "1d6b17de496af639c56b3c72804ae78ba6ac59b6f6a1f5c39ce93a364f0d781f",
+      "bytes": 476,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/input-manifest.json",
+      "sha256": "c9f732ab7210d98be19bee2931997ce25f2917b91d25ec981421eceeabb84161",
+      "bytes": 2464,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00000.jpg",
+      "sha256": "57ac553be6f186b375ae8fdd153c5e7f5d4bbec2ca2689331435e51e452acbed",
+      "bytes": 346685,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00277.jpg",
+      "sha256": "48a301627d14f8b37fa0560db1188a8c2d72675caeaa0d0188f001364f47227b",
+      "bytes": 351677,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00553.jpg",
+      "sha256": "d4eb09da278a12b15667936352c17c0ca6a4328c6ee8dabf10f8f8925d324034",
+      "bytes": 366754,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00554.jpg",
+      "sha256": "8ce9bd63f3fe3c4b1fd280fc79b428340008577fd7ed281b14ca7d5ba3d96677",
+      "bytes": 460488,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00673.jpg",
+      "sha256": "8d7e3b602d7b30cd43bb619c599e240ad4fbb95744eb0158b2b903e10eeafd75",
+      "bytes": 470143,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00791.jpg",
+      "sha256": "2181072f93a0549c8c8b437c351e1b861e03afeb776bdb2f311723a616e191eb",
+      "bytes": 468380,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00792.jpg",
+      "sha256": "86ddfa18ce07dc4fd6ce338dfc8a6d7d26f41120f6b7b9c9e67a080a4c530cd1",
+      "bytes": 398388,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00846.jpg",
+      "sha256": "88dcf8dd603192646b856cccad7730dbbc63938940a5be837d291c969e5d12e8",
+      "bytes": 394535,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00848.jpg",
+      "sha256": "d2309d616806a6db1d8737642fd8ca415750024ac3347aed11b1f4469be5075f",
+      "bytes": 385516,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00849.jpg",
+      "sha256": "c50431188673f164d93ee6b1e1d292b5fb018907744ff6b346ef5594726ff6a8",
+      "bytes": 391577,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00875.jpg",
+      "sha256": "d47ba2fc9534593a437b65d8ed4a0438b1f9031b624720802108a1ecee4d792a",
+      "bytes": 387959,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00900.jpg",
+      "sha256": "775eeb16a581e40aadc7341407619620823646fa41086bac0764d4b51af7993c",
+      "bytes": 395117,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00901.jpg",
+      "sha256": "3901842ccec35fb933315cbf1f9e48b36c0f81552fc699336abcba372db8291c",
+      "bytes": 455296,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/00927.jpg",
+      "sha256": "4076a050b6ef8203901341da044f20f711aa284ff3c73ca68db0244a626410c2",
+      "bytes": 463305,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01026.jpg",
+      "sha256": "0b45ba9fa51c570f63361563c067b0bc852b701bf428492e8cc593effd80c4e6",
+      "bytes": 469143,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01070.jpg",
+      "sha256": "f8e0fecf4e35efc25e2407023362cbbf52b9c297a427bb778b389f3ee2ce9961",
+      "bytes": 469123,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01071.jpg",
+      "sha256": "aaadd1fc61e511f26a856510c8742e82e8a97ba7d6be541b35f1bbbb193cdcfd",
+      "bytes": 468874,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01081.jpg",
+      "sha256": "111364e2954473afcb192849705122490ee3fef8ead54c9ed8804dec1e801f6f",
+      "bytes": 468713,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01122.jpg",
+      "sha256": "9d119a78de369f8842837bc144105e2231b2f0f47ac5ddabeee8f1ab3e453a72",
+      "bytes": 429698,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01209.jpg",
+      "sha256": "4fde74da37c1dcec499587beeb46cd7f28cfab71deb2e695c9801ca80f1f59ac",
+      "bytes": 402927,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01517.jpg",
+      "sha256": "bb5e5caceb3e0a6514d0a27474dc3bcc787f6395e9a3725e91d30b0df2412d0b",
+      "bytes": 320010,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01518.jpg",
+      "sha256": "269f0f515ee24258c5115f6aa24357db3955c0e56df5dad42fe0e6c2dc3400b8",
+      "bytes": 368040,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/01937.jpg",
+      "sha256": "25cb4b4f950a79e376d81f3d564b00745b43b458a6070edcfb5c42a3a39764fa",
+      "bytes": 346638,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/keyframes/02355.jpg",
+      "sha256": "2c4c2f32db160ed73cd373d9a3fe1d2d2d68aa74c07442ed091bdb78c151d5b7",
+      "bytes": 387591,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/ambience.wav",
+      "sha256": "ece9285e7037a00f61b881bb9fbaec3ea2b5fe4243f84a0242f377f810e41c14",
+      "bytes": 15078444,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/master.wav",
+      "sha256": "fe078cee611ac06d5982305d3b91ca7fb0a9a47c80acc5d4c8281cb5f2f81098",
+      "bytes": 15078478,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/music.wav",
+      "sha256": "00cb90a0c7caeaf4f10ece09ede329a0db6162e8a461999cc1a9185f5173bcf1",
+      "bytes": 15078444,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/pilot.mp4",
+      "sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
+      "bytes": 125400713,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/r-open-s01.mp4",
+      "sha256": "c0866f0ced1af9b067c6544eb85be3a6acd468b93c328059489053abbee146ab",
+      "bytes": 28665780,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/r-open-s02.mp4",
+      "sha256": "b797d3f077d393adfb72de0cfb6e3f2ede017652fda3c265613320a311360686",
+      "bytes": 8929463,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/r-open-s03.mp4",
+      "sha256": "6411b6f56351ed1ba775f8e7e1169dd452411d9ef6466c29b1a0b80fe646f768",
+      "bytes": 6183661,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/r-open-s04.mp4",
+      "sha256": "afb4e8cc896702c70a23096c1b1f3d03167ccfa881dba0f26a5396cb1c0fd306",
+      "bytes": 32448806,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/r-open-s05.mp4",
+      "sha256": "92c7ad48235708cb858d21bb8124633265a3d5f7c3ecf5845a25028bc23e35cf",
+      "bytes": 47226949,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/sfx.wav",
+      "sha256": "a788742f04c6748caa12a80c4d1fd414e01db6ec380d428ace9feeb9548cbe35",
+      "bytes": 15078444,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v01.wav",
+      "sha256": "0a4b3b59283d1c376cfaf155cf281a019de85b5a43883214a874363dfd3c5243",
+      "bytes": 551524,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v02.wav",
+      "sha256": "dbf41163f0a295151df1ac4ccf91542e58f4e5979bf6ad568abc514d586c7527",
+      "bytes": 367574,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v03.wav",
+      "sha256": "a67facc90e234a51dbddd0c4e0889ee24e515b1fa1627dc41e22947be259dcf9",
+      "bytes": 610130,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v04.wav",
+      "sha256": "975dc74f3cee916e3101196a3230dd8def7256e7af08f6ef42edf4e5e79ad22e",
+      "bytes": 311738,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v05.wav",
+      "sha256": "bffc9856276e00c346940c8fa6ecf897b521fd6064d63dc9c00653a6798ceb2d",
+      "bytes": 162326,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v06.wav",
+      "sha256": "ed4132f78a36df4336b57839d6d2baea9e3eed935345f4691e99f0209859df2a",
+      "bytes": 111570,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v07.wav",
+      "sha256": "d373833035765278c7ab635db8b0e28464fd7a3f346a0302fc58a4590d55bf9b",
+      "bytes": 404376,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v08.wav",
+      "sha256": "72879500d7fd21449f90dc19b1498dc7a245de82de259685eecf2f77d394fe8c",
+      "bytes": 228258,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v09.wav",
+      "sha256": "8c63da93e919f37bde093fee55af699d3fce4e0c691acfb7f51f9e3a2de56a20",
+      "bytes": 340872,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v10.wav",
+      "sha256": "90239ccee3548f38bb20e5ebd7488415c5d135975aa22940a495413d53a34523",
+      "bytes": 398612,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v11.wav",
+      "sha256": "14ed0a19f2619872290baaa47751145d086e16d9743907b5e2d28dc620ee3129",
+      "bytes": 701942,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v12.wav",
+      "sha256": "94bd75bc0eeed548071f57dc4b42ee63a015ef0eade4e955ab2306168c87a11a",
+      "bytes": 309896,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v13.wav",
+      "sha256": "8505dde163f15f025e6bd8fe69354f86c852889e630b5aa0191cb17cef0c7a30",
+      "bytes": 320044,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v14.wav",
+      "sha256": "35384891783625df090a4c59063c0e7121a6bdf6f4ddb8c5b81027be1a571163",
+      "bytes": 358474,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v15.wav",
+      "sha256": "fdb412948c906878db9981c243fb02b83abdad845fdab2f357fc722e179b4ee9",
+      "bytes": 237192,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v16.wav",
+      "sha256": "9a49950d1b6606f536be2e04c131dcc8a186ae67d059bf246bd408ed75a1a98b",
+      "bytes": 371862,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/v17.wav",
+      "sha256": "939b1a57299d2055ddcd52d3ac0d658414797996bb9b92c6973fb3aff93b0de7",
+      "bytes": 644916,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/media/voice.wav",
+      "sha256": "07a22f733d36242ad8ebca6205220d07426437453c5f8fba133370e90ed828cb",
+      "bytes": 7539244,
+      "in_git": false,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/motion.mjs",
+      "sha256": "986db28f1c08d2757fea330a367eb4754ae914b078a599bb8754a709c6a9d653",
+      "bytes": 4960,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/motion.test.mjs",
+      "sha256": "7f98ab99e529b74206cf7faf7822be30c39a89f5b001ddb079e2398811e6c2a1",
+      "bytes": 2870,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/narration-script.json",
+      "sha256": "500cad97b718686e31e3ec94ae0e7273e940ffc04d7d550e1c05ba7549d7691b",
+      "bytes": 3508,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/pose-sequence.json",
+      "sha256": "837e6622b3630356888e8e2145cef9bfb6de3f26ab108503e64ac1b935de0f36",
+      "bytes": 23711,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/post-input-manifest.json",
+      "sha256": "8a2619f346f50c060f40a7a127b2c54da9a8f5a61a0df39866cf8a61f5ef8f7f",
+      "bytes": 2088,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/prepare.py",
+      "sha256": "e8f10ae7216f444e7ca516630f42a9df14dc5687a67abe3beef7b7aa691dd351",
+      "bytes": 4215,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/preview.py",
+      "sha256": "2ae7372b4a8443a520c65a0de34a99ca4622f7571e6a6bd55ef92501ec880a92",
+      "bytes": 2163,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/character-sheet.jpg",
+      "sha256": "ef8f4e70152a7c4635d63790780400a9caa2d05a1a14c9bc2f4c76257f8654cb",
+      "bytes": 217119,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/environment.jpg",
+      "sha256": "90ce0ffecd8530e83afa21504c72764bf6f173c796e8e4468b37e4ccb0b8ef60",
+      "bytes": 367743,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/r3/preview.jpg",
+      "sha256": "fd21833c12bb90dfaaa51ba4be674dd5ff6d268b568e16253fa5e6144c67d0a8",
+      "bytes": 279986,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s01.jpg",
+      "sha256": "48a301627d14f8b37fa0560db1188a8c2d72675caeaa0d0188f001364f47227b",
+      "bytes": 351677,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s02.jpg",
+      "sha256": "8d7e3b602d7b30cd43bb619c599e240ad4fbb95744eb0158b2b903e10eeafd75",
+      "bytes": 470143,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s03.jpg",
+      "sha256": "88dcf8dd603192646b856cccad7730dbbc63938940a5be837d291c969e5d12e8",
+      "bytes": 394535,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s04.jpg",
+      "sha256": "4fde74da37c1dcec499587beeb46cd7f28cfab71deb2e695c9801ca80f1f59ac",
+      "bytes": 402927,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/s05.jpg",
+      "sha256": "25cb4b4f950a79e376d81f3d564b00745b43b458a6070edcfb5c42a3a39764fa",
+      "bytes": 346638,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/upstream-demo.jpg",
+      "sha256": "cf398d4fc60c25278d38b81ea7f32bc061b316202bac25a8b82a38bea712ae47",
+      "bytes": 252459,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/previews/visual-test.jpg",
+      "sha256": "3c17c00de920f341ff2e6c732bc71a7e4eb2e4e491e38b051738958c1a36955e",
+      "bytes": 202565,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/render-metrics.json",
+      "sha256": "5434dc9a0774a08f2f39b9c372876ce34ecbc7665c37f51275c7ffdc12df78d1",
+      "bytes": 316,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/render.py",
+      "sha256": "592e4e5b5436d64155e44da372e19a4dbab7228baa6c191f6a30033eedc72fe5",
+      "bytes": 5028,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/revision-matrix.md",
+      "sha256": "02e2f1faea24e7ab25c337671c71f43471a03eda65349db6d4791139623b7c36",
+      "bytes": 1879,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/scene.js",
+      "sha256": "87755e5172070404c729c32d3087c63259d5cb2f2752b5d85c91e336e2f1c904",
+      "bytes": 4089,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/segment-receipts.json",
+      "sha256": "a79e5ba5035264539e54d3e5b72101ccebdd52c9695c9e54071ad180d9a38a6b",
+      "bytes": 3086,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/sound-cues.json",
+      "sha256": "04e156ce93ebda5ed6c13593eebd5c0c0cadaf0f3118a8fcd6d2a6f2dec43a4c",
+      "bytes": 6484,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "2f0852703c786dcb75fbc6a97e107ff48e50749be708244ff9c9c93a1bca8a4b",
+      "bytes": 2745,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/source-excerpt.txt",
+      "sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+      "bytes": 1331,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/storyboard.md",
+      "sha256": "05d54dce537298374106c96e1cb7e29cc4a4f6402cde2d87d5e5bd62130a121e",
+      "bytes": 2947,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/subtitle.srt",
+      "sha256": "a640298fa3454d08d32429df64fa909fa57ab28a0488242bfcc334264b8f7938",
+      "bytes": 1896,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/technical-qa.json",
+      "sha256": "51560a7c401674dd8e159fff6cc04a8aea6b66dacb838ccf4652f97d70aaac14",
+      "bytes": 1289,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/timeline.json",
+      "sha256": "178f8b156e389ccf530827e840a555824928bb85ee16a1f6bdc8ad1455862cfc",
+      "bytes": 8024,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/upstream-demo.html",
+      "sha256": "15a5f15d3b59c7a7dcb766bbe36bf49702afd7298eef03fa18aa5d3c705f6807",
+      "bytes": 483,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/pilot/verify_delivery.py",
+      "sha256": "7f1c18c690b4643c13dbf4d573b4a79a2ac1c2c97f4f74579f0f7911c7a6eb0c",
+      "bytes": 5469,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "films/validation-retail/source.txt",
+      "sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+      "bytes": 40001,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-life.js",
+      "sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+      "bytes": 32627,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+      "bytes": 22402,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-music.js",
+      "sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+      "bytes": 21413,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+      "bytes": 28834,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+      "bytes": 70970,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+      "bytes": 88161,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+      "bytes": 87227,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    },
+    {
+      "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+      "sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+      "bytes": 46120,
+      "in_git": true,
+      "scope": "delivery/dependency/evidence inventory; individual reports define verification scope"
+    }
+  ],
+  "historical_r2_delivery": {
+    "path": "films/validation-retail/pilot/media/revisions/r2/pilot.mp4",
+    "sha256": "32ee0da30330efbbf60a0c096243381fbcfdcbd8142d5236d4e8fe5333f21777",
+    "in_git": false
+  },
+  "exclusions": [
+    "This manifest itself (no recursive self-hash)",
+    "Working PNG/H264 caches and unrelated media",
+    "R2 historical evidence paths are based on original revision; see history-r2/INDEX.md"
+  ],
+  "acceptance": "Full-speed audiovisual review NOT_VERIFIED; human acceptance PENDING; no Phase 02"
+}

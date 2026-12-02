@@ -16,25 +16,41 @@
   "source_approval": "PENDING",
   "pilot_authority": "explicit user Phase 01.8 mission",
   "whole_film_authorization": false,
-  "phase_disposition": "DELIVERED_PENDING_FULL_AV_REVIEW_AND_HUMAN_ACCEPTANCE",
+  "phase_disposition": "R3_REJECTED_R4_IN_PROGRESS",
   "G2": "HOLD",
   "G3": "NOT_PROMOTED",
   "G3_raw_technical_checks": "PASS",
-  "G4": "PENDING",
+  "G4": "REJECTED",
   "independent_review": "ENGINEERING_PASS_AND_STILLS_PASS_WITH_NOTES; FULL_AV_NOT_VERIFIED",
   "human_acceptance_evidence": null,
   "open_findings": [
     "C04",
-    "C05"
+    "C05",
+    "R4-VOICE",
+    "R4-FACING"
   ],
-  "note": "Report snapshot only; historical whole-film state not relabelled. Does not grant gate acceptance.",
+  "note": "G3 raw PASS and independent review refer only to immutable r3; r4 has no final delivery.",
   "disclosed_minor_findings": [
     "C03",
     "R3-STILL-01",
     "R3-STILL-02"
   ],
-  "next_owner": "Human / reviewer with actual full-speed audiovisual perception",
-  "next_action": "Review full 78.53s r3 file with audio; bind response to this delivery hash; no Phase 02",
+  "next_owner": "coordinator",
+  "next_action": "Select legitimate new voice source/audition; retime and full render after audio measurement. Facing preview available, not final acceptance.",
   "engineering_commit": "9715b13e764a0744c82f19bf7ebad3496b27d391",
-  "production_commit": "95592357bd60b11577d088f92be803408a1561ab"
+  "production_commit": "95592357bd60b11577d088f92be803408a1561ab",
+  "human_feedback": "revision-r4/user-feedback.json",
+  "current_work_revision": "phase-01.8-r4-work",
+  "current_inputs_match_delivery": false,
+  "r4_preview": {
+    "path": "films/validation-retail/pilot/media/revisions/r4/orientation-preview.mp4",
+    "sha256": "12093eb71bd36002cfa9a3ede99ce7c1408549e16158b18cf0bf82e9c0e31f06",
+    "frames": 450,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "audio": false,
+    "full_decode": "PASS"
+  },
+  "r4_report": "revision-r4/report.md"
 }

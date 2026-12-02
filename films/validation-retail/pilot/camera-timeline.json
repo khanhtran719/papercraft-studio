@@ -114,42 +114,29 @@
       "start_frame": 1518,
       "end_frame": 2356,
       "from": [
-        -2.3,
-        6.3,
-        18.5
+        5,
+        7.2,
+        0
       ],
       "to": [
-        -0.4,
-        6.1,
-        18
+        4.3,
+        6.8,
+        0.5
       ],
       "targetFrom": [
-        -2.7,
+        -4.2,
         2.1,
-        0.3
+        4.5
       ],
       "targetTo": [
-        -1.4,
-        2.45,
-        -0.8
+        -4.2,
+        2.35,
+        4.5
       ],
       "fov": 32,
-      "purpose": "Phone foreground, empty shelf background; lateral reframe on gaze"
+      "purpose": "Shop-side three-quarter reaction after exterior rear view; same side of An-Huyen axis, body continues facing shop"
     }
   ],
-  "axis": {
-    "from": [
-      1.65,
-      0,
-      -0.4
-    ],
-    "to": [
-      -0.4,
-      0,
-      1.4
-    ],
-    "camera_side": "negative signed cross in xz plane"
-  },
   "actions": {
     "pickup": 28.3,
     "lift": 29,
@@ -159,5 +146,35 @@
     "release": 36.05,
     "settle": 37.4,
     "productPickup": 29.7
+  },
+  "revision": "phase-01.8-r4-work",
+  "timing_status": "Provisional clock from measured r3 voice; voice rejected, final retiming pending",
+  "axes": {
+    "counter": {
+      "from": [
+        1.65,
+        0,
+        -0.4
+      ],
+      "to": [
+        -0.4,
+        0,
+        1.4
+      ],
+      "camera_side": "negative signed cross in xz plane"
+    },
+    "exterior_observation": {
+      "from": [
+        -4.2,
+        0,
+        4.5
+      ],
+      "to": [
+        4.8,
+        0,
+        -2.8
+      ],
+      "camera_side": "positive signed cross in xz; maintained across s04 to s05"
+    }
   }
 }

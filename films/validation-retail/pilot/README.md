@@ -1,3 +1,5 @@
+> **Cập nhật sau phản hồi người dùng:** r3 bị từ chối vì giọng đọc và hướng quay nhân vật. Source đang sửa r4; MP4 và các checks r3 bên dưới là lịch sử, không xác minh source mới. Xem [tiến độ r4](../../../docs/phase-01.8/revision-r4/report.md) và [phản hồi](../../../docs/phase-01.8/revision-r4/user-feedback.json).
+
 # r-open — experimental production pilot
 
 Pilot Phase 01.8 của **Cửa hàng ở bên kia đường**, FLAGSHIP-010. Năm shot dùng chung một thế giới, một registry và một action clock. Source u004–u007 giữ nguyên; đây không phải phê duyệt canonical toàn phim.

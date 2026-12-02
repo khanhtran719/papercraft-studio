@@ -1,0 +1,40 @@
+{
+  "local_vietnamese_unique_display_names": 1,
+  "raw_inventory_rows": [
+    "Linh (Vietnamese (Vietnam)) vi_VN    # Xin chào! Tên tôi là Linh.",
+    "Linh (Vietnamese (Vietnam)) vi_VN    # Xin chào! Tên tôi là Linh."
+  ],
+  "voice": "Linh",
+  "current_rate": 185,
+  "user_verdict": "DISLIKED",
+  "sample": "films/validation-retail/pilot/media/auditions/linh-current-dry.mp3",
+  "sample_sha256": "61cb318e00a795289c7450ca5ba8912ed5502b3ec7614faf0dc035f5dee53737",
+  "sample_duration_seconds": 16,
+  "sample_source": "Existing r3 voice.wav, start 1s, no music/SFX; not a new voice audition",
+  "new_provider_selected": false,
+  "external_tts_calls": 0,
+  "public_demo_references": [
+    {
+      "provider": "FPT.AI",
+      "voices": [
+        "Lê Minh",
+        "Linh San"
+      ],
+      "url": "https://www.youtube.com/watch?v=8UnC2NCgrZE"
+    },
+    {
+      "provider": "FPT.AI",
+      "voices": [
+        "Thu Minh",
+        "Gia Huy"
+      ],
+      "url": "https://www.youtube.com/watch?v=h891fuZsHYw"
+    },
+    {
+      "provider": "Viettel AI",
+      "url": "https://viettelai.vn/chuyen-giong-noi"
+    }
+  ],
+  "reference_source": "https://fpt.ai/vi/bai-viet/huong-dan-chuy-van-ban-thanh-giong-doc-bang-fptai-voicemaker/",
+  "limits": "Official page demo links located; YouTube fetch throttled; no actual listening or voice quality claim. External providers not yet authorized for production use."
+}

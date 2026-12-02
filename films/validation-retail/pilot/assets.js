@@ -8,12 +8,22 @@ export function buildAssets(H){
  Object.assign(H.paper,paperTextures(H.renderer,{color:'#F7F1E6',seed:1807,unitsPerTile:4,normalStrength:.25,fibres:.18,mottle:.006}));
  const root=new THREE.Group();H.scene.add(root);let serial=1807;const mats=new Map();
  const mat=(c)=>{if(!mats.has(c))mats.set(c,paperMaterial({color:c,map:H.paper.map,normalMap:H.paper.normalMap,normalScale:.22}));return mats.get(c)};
- function card(parent,pts,color,x=0,y=0,z=0,paint=null,holes=null){
-  const o=makeCard(pts,{paper:H.paper,thickness:.045,edgeWidth:.007,pxPerUnit:90,seed:serial++,folds:[],contact:null,back:'mirror',holes,paint:P=>{P.fill(color);if(paint)paint(P);},tone:.007});
+ function card(parent,pts,color,x=0,y=0,z=0,paint=null,holes=null,back='mirror'){
+  const o=makeCard(pts,{paper:H.paper,thickness:.045,edgeWidth:.007,pxPerUnit:90,seed:serial++,folds:[],contact:null,back,backRes:1,holes,paint:P=>{P.fill(color);if(paint)paint(P);},tone:.007});
   for(const m of o.material)m.normalScale?.setScalar(.08);
   o.position.set(x,y,z);parent.add(o);return o;
  }
  function panel(parent,w,h,c,x,y,z){return card(parent,rect(w,h),c,x,y,z)}
+ // Film-local folded side strips connect front/rear sheets instead of leaving a hollow profile.
+ function foldedSides(parent,outline,front,back,color){
+  for(let i=0;i<outline.length;i++){
+   const a=outline[i],b=outline[(i+1)%outline.length];
+   const up=new THREE.Vector3(b[0]-a[0],b[1]-a[1],0),length=up.length();up.normalize();
+   const right=new THREE.Vector3(0,0,1),normal=right.clone().cross(up);
+   const strip=card(parent,rect(front-back,length),color,a[0],a[1],(front+back)/2);
+   strip.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right,up,normal));
+  }
+ }
  function box(parent,w,h,d,c,x,y,z){
   // Six thin paper panels; open interior construction, no solid plastic bevel.
   const g=new THREE.Group();g.position.set(x,y,z);parent.add(g);
@@ -33,34 +43,53 @@ export function buildAssets(H){
  function character(id,color,hair,skin){
   const g=new THREE.Group();g.name=id;root.add(g);
   const torso=new THREE.Group();g.add(torso);
-  card(torso,[[-.48,1.42],[.48,1.42],[.52,2.46],[.32,2.69],[-.28,2.69],[-.53,2.42]],color,0,0,0,P=>{
+  const coat=[[-.48,1.42],[.48,1.42],[.52,2.46],[.32,2.69],[-.28,2.69],[-.53,2.42]];
+  const coatBack=P=>{
+   P.fill(color);
+   P.layer([[-.47,2.42],[.47,2.42],[.3,2.62],[-.28,2.62]],shade(color,-.12),{depth:.18});
+   P.layer([[-.06,1.48],[.035,1.48],[.035,2.38],[-.03,2.38]],shade(color,.13),{depth:.12});
+   P.layer([[-.43,1.45],[.43,1.45],[.43,1.52],[-.43,1.52]],shade(color,-.16),{depth:.1});
+  };
+  const coatFront=card(torso,coat,color,0,0,0,P=>{
    P.layer([[-.45,1.48],[-.18,1.48],[-.22,2.56],[-.4,2.45]],shade(color,-.19),{depth:.25});
    P.layer([[.03,1.46],[.12,1.46],[.10,2.54],[.03,2.54]],shade(color,.18),{depth:.15});
    P.layer([[.15,2.05],[.36,2.05],[.36,2.28],[.15,2.28]],shade(color,.12),{depth:.16});
    P.layer([[-.27,2.64],[0,2.42],[.03,2.64]],C.cream,{depth:.2});
    P.layer([[.04,2.64],[.25,2.62],[.12,2.4]],shade(C.cream,-.1),{depth:.2});
    P.draw(ctx=>{ctx.fillStyle=C.cream;for(let i=0;i<4;i++){ctx.beginPath();ctx.arc(.07,1.7+i*.2,.022,0,7);ctx.fill()}});
-  });
+  },null,coatBack);
+  coatFront.name=id+'-coat-front';
+  const rearCoat=card(torso,coat,color,0,0,-.22,coatBack,null,coatBack);rearCoat.name=id+'-coat-back';
+  foldedSides(torso,coat,-.026,-.194,shade(color,-.08));
   // separated layers keep silhouette legible; every character uses this one rig.
   const legs=[];
   for(const s of [-1,1]){
    const leg=new THREE.Group();leg.position.set(s*.22,1.48,-.035);g.add(leg);
    card(leg,[[-.18,0],[.17,0],[.14,-1.32],[-.16,-1.32]],id==='customer'?'#565C70':'#485351');
+   const legSide=card(leg,[[.055,-.06],[.23,-.06],[.21,-1.31],[.055,-1.31]],id==='customer'?'#565C70':'#485351');legSide.rotation.y=Math.PI/2;
    card(leg,[[-.19,-1.3],[.17,-1.3],[.26,-1.43],[-.23,-1.43]],id==='customer'?'#A9815B':C.ink,0,0,.06);
    if(id==='customer')panel(leg,.34,.07,'#E0C196',0,-1.34,.10);
    legs.push(leg);
   }
   const neck=panel(torso,.28,.36,skin,0,2.51,.02);
   const head=new THREE.Group();head.position.set(0,2.88,.08);torso.add(head);
-  if(hair!=='short')card(head,ellipse(.56,.66,.02),C.ink,0,0,-.11);
+  const backHair=P=>{
+   P.fill(C.ink);
+   P.layer([[-.33,.22],[-.25,.44],[.04,.53],[.30,.38],[.36,.13],[.2,.28],[-.06,.36]],'#59514A',{depth:.12});
+   if(hair==='short')P.layer([[-.2,-.39],[.2,-.39],[.14,-.55],[-.15,-.55]],skin,{depth:.1});
+   else P.layer([[-.32,-.34],[-.24,.12],[-.17,-.27],[.24,-.32],[.32,-.46],[-.33,-.47]],'#4C443D',{depth:.1});
+  };
+  const headOutline=ellipse(hair==='short'?.49:.54,hair==='short'?.57:.61,.02,20);
+  const rearHead=card(head,headOutline,C.ink,0,0,-.26,backHair,null,backHair);rearHead.name=id+'-head-back';
+  foldedSides(head,headOutline,-.026,-.234,C.ink);
   card(head,ellipse(.49,.57,.02),skin,0,0,0,P=>{
    P.layer([[-.45,-.12],[-.3,-.38],[.05,-.5],[-.2,-.5],[-.43,-.35]],shade(skin,-.14),{depth:.15});
    P.layer(ellipse(.13,.055,-.13),'#C88873',{depth:.04,alpha:.5});
-  });
+  },null,backHair);
   for(const s of [-1,1])card(head,ellipse(.11,.16),skin,s*.47,-.01,-.01);
   if(hair==='short')card(head,[[-.5,.1],[-.5,.46],[-.25,.64],[.22,.62],[.48,.4],[.46,.14],[.22,.32],[-.08,.25],[-.32,.35]],C.ink,0,0,.075,P=>P.layer([[-.4,.42],[-.2,.53],[.21,.52],[.35,.4],[-.05,.43]],'#59514A',{depth:.1}));
   else card(head,[[-.52,-.1],[-.52,.44],[-.32,.62],[.2,.63],[.52,.4],[.5,-.16],[.34,.12],[.24,.38],[-.08,.22],[-.34,.28],[-.39,-.12]],C.ink,0,0,.075);
-  if(hair==='tied')card(head,ellipse(.25,.24),C.ink,.48,.35,-.16);
+  if(hair==='tied')card(head,ellipse(.25,.24),C.ink,.48,.35,-.31);
   const eyes=[],brows=[];
   for(const s of [-1,1]){
    const eye=new THREE.Group();eye.position.set(s*.19,.055,.105);head.add(eye);
@@ -95,7 +124,7 @@ export function buildAssets(H){
    mouth.visible=smile>=.5;questioningMouth.visible=smile<.5;
    mouth.rotation.z=0;questioningMouth.rotation.z=concern*.08;legs[0].rotation.x=stride;legs[1].rotation.x=-stride;
   }
-  pose();return {id,g,head,torso,arms,pose,arm,eyes,brows,mouth,questioningMouth};
+  pose();return {id,g,head,torso,arms,pose,arm,eyes,brows,mouth,questioningMouth,rearHead,rearCoat};
  }
  const characters={an:character('an',C.an,'short',C.skin),customer:character('customer',C.blue,'tied',C.pale),huyen:character('huyen',C.huyen,'bob',C.pale),clerk:character('clerk','#B4A77E','short',C.skin)};
  const environment=new THREE.Group();environment.name='shop4';root.add(environment);

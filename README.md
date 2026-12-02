@@ -56,7 +56,7 @@ Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bả
 
 ## Production pilot Phase 01.8
 
-[Pilot cửa hàng — r3](films/validation-retail/pilot/README.md) đã có MP4 78,53 giây, 1080p/30 FPS và âm thanh. [Báo cáo Phase 01.8](docs/phase-01.8/README.md) ghi mechanical QA PASS, engineering review PASS và independent still/pose review PASS_WITH_NOTES qua fresh Codex CLI contexts. Chưa xác minh full-speed audiovisual review/human acceptance; Phase 01.8 chưa nghiệm thu đầy đủ và Phase 02 chưa bắt đầu. Source/assets/docs ở repo; MP4/WAV/cache chỉ tồn tại local, không có trong Git clone.
+**Cập nhật:** Người dùng từ chối r3 vì giọng đọc và hướng quay nhân vật; [r4 đang sửa](docs/phase-01.8/revision-r4/report.md), chưa nghiệm thu. [Pilot cửa hàng — r3 lịch sử](films/validation-retail/pilot/README.md) đã có MP4 78,53 giây, 1080p/30 FPS và âm thanh. [Báo cáo Phase 01.8](docs/phase-01.8/README.md) ghi mechanical QA PASS, engineering review PASS và independent still/pose review PASS_WITH_NOTES qua fresh Codex CLI contexts. Chưa xác minh full-speed audiovisual review/human acceptance; Phase 01.8 chưa nghiệm thu đầy đủ và Phase 02 chưa bắt đầu. Source/assets/docs ở repo; MP4/WAV/cache chỉ tồn tại local, không có trong Git clone.
 
 Validator V2 cục bộ (sau `new_film.py`):
 

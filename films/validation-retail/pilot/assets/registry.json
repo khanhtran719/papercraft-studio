@@ -1,7 +1,95 @@
 {
- "version":1,"units":"paper stage units; human height 3.8","seed":1807,
- "characters":[{"id":"an","name":"An","coat":"#A65A3F","hair":"short","source":"38 tuổi; ngoại hình là design assumption"},{"id":"customer","name":"Khách quen","coat":"#8DAFBD","hair":"tied","source":"áo chống nắng, dép đi trong nhà"},{"id":"huyen","name":"Huyền","coat":"#63816C","hair":"bob","source":"hướng dẫn nhân viên xếp hàng"},{"id":"clerk","name":"Nhân viên","coat":"#B4A77E","hair":"short","source":"nhân viên được Huyền hướng dẫn; không gán tên mới"}],
- "environment":{"id":"shop4","back_wall_z":-5,"counter":[0,1.65,0.3],"door":[-6,0,2.8],"shelf_gap":[3.8,2.5,-3.8],"time":"evening","outside":"Bình Tân, TP.HCM; fictional street"},
- "props":[{"id":"bag","initial_owner":"counter","handle_anchor":[1,2.62,0.35],"rendered_hand_layer_offset":[0,0,0.06]},{"id":"detergent","initial_owner":"shelf"},{"id":"phone","initial_owner":"an"}],
- "reuse":["Papercraft 0.7.0 unchanged harness","PaperKit paperTextures/makeCard/paperMaterial/PaperPost","Three.js pinned r187","upstream capture_webcodecs/encode_mp4"]
+  "version": 2,
+  "units": "paper stage units; human height 3.8",
+  "seed": 1807,
+  "characters": [
+    {
+      "id": "an",
+      "name": "An",
+      "coat": "#A65A3F",
+      "hair": "short",
+      "source": "38 tuổi; ngoại hình là design assumption"
+    },
+    {
+      "id": "customer",
+      "name": "Khách quen",
+      "coat": "#8DAFBD",
+      "hair": "tied",
+      "source": "áo chống nắng, dép đi trong nhà"
+    },
+    {
+      "id": "huyen",
+      "name": "Huyền",
+      "coat": "#63816C",
+      "hair": "bob",
+      "source": "hướng dẫn nhân viên xếp hàng"
+    },
+    {
+      "id": "clerk",
+      "name": "Nhân viên",
+      "coat": "#B4A77E",
+      "hair": "short",
+      "source": "nhân viên được Huyền hướng dẫn; không gán tên mới"
+    }
+  ],
+  "environment": {
+    "id": "shop4",
+    "back_wall_z": -5,
+    "counter": [
+      0,
+      1.65,
+      0.3
+    ],
+    "door": [
+      -6,
+      0,
+      2.8
+    ],
+    "shelf_gap": [
+      3.8,
+      2.5,
+      -3.8
+    ],
+    "time": "evening",
+    "outside": "Bình Tân, TP.HCM; fictional street"
+  },
+  "props": [
+    {
+      "id": "bag",
+      "initial_owner": "counter",
+      "handle_anchor": [
+        1,
+        2.62,
+        0.35
+      ],
+      "rendered_hand_layer_offset": [
+        0,
+        0,
+        0.06
+      ]
+    },
+    {
+      "id": "detergent",
+      "initial_owner": "shelf"
+    },
+    {
+      "id": "phone",
+      "initial_owner": "an"
+    }
+  ],
+  "reuse": [
+    "Papercraft 0.7.0 unchanged harness",
+    "PaperKit paperTextures/makeCard/paperMaterial/PaperPost",
+    "Three.js pinned r187",
+    "upstream capture_webcodecs/encode_mp4"
+  ],
+  "orientation": {
+    "forward_axis": "+Z",
+    "yaw_axis": "+Y",
+    "clock": "absolute sequence frame / 30; independent of camera",
+    "surfaces": "Authored front/rear head and coat, thin folded side strips; no mirrored face on rear",
+    "hand_target_space": "world; convert after root position/yaw matrix update",
+    "hand_layer_offset_space": "local to character; rotates with root",
+    "timing_status": "r3 measured clock provisional while voice replacement unresolved"
+  }
 }

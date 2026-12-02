@@ -1,3 +1,5 @@
+> **Lịch sử r3 — đã bị người dùng từ chối.** Tài liệu dưới đây không nghiệm thu source r4. Theo dõi sửa tại [r4](revision-r4/report.md).
+
 # Bước xem/nghe và nghiệm thu còn lại
 
 Bản cần xem: [pilot.mp4](../../films/validation-retail/pilot/media/pilot.mp4), **r3 / 78,533333s / 1920×1080 / 30 FPS**.

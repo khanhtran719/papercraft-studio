@@ -1,0 +1,21 @@
+{
+  "revision": "phase-01.8-r3",
+  "delivery_sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
+  "decision": "REJECTED",
+  "provenance": "Explicit user feedback in current chat; no exact feedback timestamp supplied",
+  "text": "Tôi không thích giọng lồng tiếng này. Và nhân vật có cảnh quay lưng về phía người xem nhưng đây thì đang không như vậy. Vẫn chưa đạt lắm.",
+  "findings": [
+    {
+      "id": "R4-VOICE",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "issue": "User dislikes current Linh voice; new voice source unresolved"
+    },
+    {
+      "id": "R4-FACING",
+      "severity": "MAJOR",
+      "status": "CONFIRMED",
+      "issue": "Body yaw never applied; mirrored front artwork used on rear"
+    }
+  ]
+}

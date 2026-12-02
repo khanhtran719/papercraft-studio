@@ -1,3 +1,5 @@
+> **Cập nhật sau phản hồi người dùng:** r3 bị từ chối vì giọng đọc và hướng quay nhân vật. Source đang sửa r4; MP4 và các checks r3 bên dưới là lịch sử, không xác minh source mới. Xem [tiến độ r4](revision-r4/report.md) và [phản hồi](revision-r4/user-feedback.json).
+
 # Phase 01.8 — Production pilot & independent verification
 
 Chốt báo cáo **02/12/2026, giờ Việt Nam**; các jobs/reviews đo thực ngày 01/12/2026. Baseline `96fd716549a73a6997bf3a227e3d9be0c879cd59`. Current delivery **phase-01.8-r3**.

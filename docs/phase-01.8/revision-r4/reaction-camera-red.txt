@@ -1,0 +1,33 @@
+✔ customer faces the shelf while collecting detergent, not the viewer (1.270583ms)
+✔ An outside looks into shop toward Huyen; staff face stocked shelves (0.175959ms)
+✖ reaction camera sees An face without rotating him away from the shop or crossing the axis (0.7495ms)
+✔ absolute orientation is finite, continuous and seek independent (23.492542ms)
+✔ rotated shoulders can reach every authored hand target (18.584208ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.012375
+
+✖ failing tests:
+
+test at films/validation-retail/pilot/orientation.test.mjs:23:1
+✖ reaction camera sees An face without rotating him away from the shop or crossing the axis (0.7495ms)
+  AssertionError [ERR_ASSERTION]: reaction must be visible to camera
+      at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs:26:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -20,13 +20,13 @@ let current=null;
 function poseAt(frame){
  current=evaluate(Math.min(timeline.total_frames-1,Math.max(0,frame)),timeline);
  for(const [id,c] of Object.entries(assets.characters)){
-  c.g.position.set(...current[id]);c.g.updateMatrixWorld(true);
+  c.g.position.set(...current[id]);c.g.rotation.y=current.poses[id].bodyYaw;c.g.updateMatrixWorld(true);
   const p={...current.poses[id]};
   for(const hand of ['left','right'])p[hand]=c.g.worldToLocal(new H.THREE.Vector3(...p[hand])).toArray();
   c.pose(p);
  }
  assets.bag.position.set(...current.bag);assets.detergent.position.set(...current.detergent);assets.phone.position.set(...current.phone);
- assets.phone.rotation.z=-.12;
+ assets.phone.rotation.set(0,current.poses.an.bodyYaw,-.12);
  return current;
 }
 if(mode==='film')H.onStep(t=>poseAt(Math.round(t*30)));
