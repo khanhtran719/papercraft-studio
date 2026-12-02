@@ -12,7 +12,7 @@ Chốt báo cáo **02/12/2026, giờ Việt Nam**; các jobs/reviews đo thực 
 
 [Findings F01–F05 và follow-up](findings.md). F01–F03 đã tái hiện và sửa ở lượt trước. Independent review phát hiện thêm **F03-R1** (backdate Stage A để bypass authority) và **F01-R1** (G4 full-film dựa vào G3 pilot). Hai negative reproductions fail trước sửa, **57 Python tests PASS** sau sửa. [Raw review](revision-followup/independent-engineering.md), [raw recheck PASS](revision-followup/independent-engineering-recheck.md).
 
-**5 pilot Node tests PASS**, package 167 pinned files/42 links PASS. 17 historical Node tests là evidence r2 cho code lịch sử không đổi, không ghi thành lần chạy mới. [Engineering receipts](engineering-evidence.json) đã executable-validate. Reviewer riêng chạy 11 test bodies + 428 probes trong RAM; coordinator suite dùng filesystem thật. Validator là contract cục bộ, không xác thực OS identity.
+**5 pilot Node tests PASS**, package 167 pinned files/44 links PASS. 17 historical Node tests là evidence r2 cho code lịch sử không đổi, không ghi thành lần chạy mới. [Engineering receipts](engineering-evidence.json) đã executable-validate. Reviewer riêng chạy 11 test bodies + 428 probes trong RAM; coordinator suite dùng filesystem thật. Validator là contract cục bộ, không xác thực OS identity.
 
 ## 3. Actual agent execution results
 

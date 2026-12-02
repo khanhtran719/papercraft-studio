@@ -17,9 +17,9 @@
 test at films/validation-retail/pilot/motion.test.mjs:32:1
 ✖ final call has a settled questioning pose distinct from opening pride (5.188333ms)
   AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
-  
+
     assert.ok(opening.smile>.8)
-  
+
       at TestContext.<anonymous> (file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs:34:9)
       at Test.runInAsyncScope (node:async_hooks:227:14)
       at Test.run (node:internal/test_runner/test:1306:25)

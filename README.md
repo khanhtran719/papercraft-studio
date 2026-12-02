@@ -34,7 +34,7 @@ Mặc định kỹ thuật khởi đầu là 1920×1080, 30 FPS, MP4; sửa brie
 | [Hợp đồng dữ liệu](.agents/skills/script-to-papercraft-film/references/assets-and-timeline.md) | Registry, continuity, cues và timeline theo frame |
 | [Kiểm tra bộ đóng gói](docs/verification.md) | Phạm vi đã kiểm tra và giới hạn |
 
-Video/audio hoàn chỉnh và cache cũ vẫn ở `~/Movies/Papercraft`. Project này không sao chép chúng. Trước mỗi phim mới, chọn rõ thư mục media cục bộ và kiểm tra quyền ghi; không tự tải lên cloud. `.gitignore` ngăn đưa media vào Git, không điều khiển đồng bộ iCloud hay dịch vụ khác.
+Video/audio và cache của phim xưởng may cũ vẫn ở `~/Movies/Papercraft`; project không sao chép chúng. Pilot mới Phase 01.8 lưu media trong `films/validation-retail/pilot/media/` theo yêu cầu người dùng, Git-ignored. Trước mỗi phim mới, chọn rõ thư mục media cục bộ và kiểm tra quyền ghi; không tự tải lên cloud. `.gitignore` ngăn đưa media vào Git, không điều khiển đồng bộ iCloud hay dịch vụ khác.
 
 ## Kiểm tra nhanh
 
@@ -53,6 +53,10 @@ Xem [nguồn và giấy phép](THIRD_PARTY_NOTICES.md). Quy trình này là bả
 [Tổ chức](studio/organization.md), [role matrix](studio/role-matrix.md), [skill registry](studio/skill-registry.md) và [modes/resume](studio/workflows/modes-and-resume.md) hỗ trợ adaptation/storyboard/continuity trước production. Có bảy cấu hình cho chín logical roles; invocation chưa được kiểm chứng trong phiên hiện tại. Source Narrative Lab được tiếp nhận read-only.
 
 `studio/` chứa contracts/workflows/gates/rubrics/templates; `runtime/validation` kiểm dữ liệu cục bộ. Các module runtime khác chưa triển khai. `library/` là catalog/promotion contract; `vendor/` và `examples/` giữ nguyên. Phase 01 được bàn giao ở mức COMPLETE_WITH_LIMITATIONS; đọc [tổng kết và bằng chứng](docs/phase-01/executive-summary.md) và [nghiệm thu](docs/phase-01/acceptance-report.md). Chưa có independent review hoặc phim mới được render trong phase này.
+
+## Production pilot Phase 01.8
+
+[Pilot cửa hàng — r3](films/validation-retail/pilot/README.md) đã có MP4 78,53 giây, 1080p/30 FPS và âm thanh. [Báo cáo Phase 01.8](docs/phase-01.8/README.md) ghi mechanical QA PASS, engineering review PASS và independent still/pose review PASS_WITH_NOTES qua fresh Codex CLI contexts. Chưa xác minh full-speed audiovisual review/human acceptance; Phase 01.8 chưa nghiệm thu đầy đủ và Phase 02 chưa bắt đầu. Source/assets/docs ở repo; MP4/WAV/cache chỉ tồn tại local, không có trong Git clone.
 
 Validator V2 cục bộ (sau `new_film.py`):
 

@@ -15,7 +15,7 @@ Target: `sequence:r-open`, source u004–u007; MP4 SHA-256 `a6faaebb663ff305efb9
 | Contact | PASS — 11 owning-hand samples, max error 2.48e-16; paper-layer offset [0,0,0.06] |
 | Pre-mix inputs | Frozen trước mix trong post-input-manifest.json; hashes recheck PASS. Negative stale music hash bị reject và manifest được phục hồi byte-identical |
 | Engineering | 57 Python tests / 5 pilot Node tests PASS. Independent recheck 11 test bodies + 428 probes RAM; scope khác coordinator filesystem tests |
-| Packaging | 167 pinned files / 42 links PASS; media lớn ignored, không upload/push |
+| Packaging | 167 pinned files / 44 links PASS; media lớn ignored, không upload/push |
 
 [Technical JSON](../../films/validation-retail/pilot/technical-qa.json), [delivery JSON](../../films/validation-retail/pilot/delivery-check.json), [engineering receipts](engineering-evidence.json), [delivery receipts](delivery-evidence.json), [negative probe](revision-followup/post-input-mutation.txt). Cả hai evidence records đã được executable validator kiểm tra trên inputs hiện tại.
 
