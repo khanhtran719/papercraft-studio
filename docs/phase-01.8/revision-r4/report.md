@@ -22,7 +22,7 @@ Preview gồm khách f780–990 (7s, camera chẩn đoán riêng để thấy qu
 
 ## Giọng đọc
 
-R4-VOICE OPEN: máy chỉ expose một tên giọng vi_VN Linh (hai dòng trùng tên). [Mẫu mộc 16s](../../../films/validation-retail/pilot/media/auditions/linh-current-dry.mp3) trích từ r3, không phải giọng mới. [Inventory và demo công khai](voice-options.json): FPT Lê Minh/Linh San, Thu Minh/Gia Huy; trang thử Viettel. Chỉ tra nguồn công khai, không gọi TTS bên ngoài/trả phí, không tải video bên ngoài, không giả đã nghe. Chưa chọn provider hay quyền dùng production.
+R4-VOICE BLOCKED_PROVIDER_ACCESS: người dùng đã chọn Lê Minh; chưa lấy được audio vì browser origin permission bị từ chối và không có API key trong cấu hình project/process. [Yêu cầu và phản hồi hình](leminh-request.json), [lời đọc sẵn](../../../films/validation-retail/pilot/narration-leminh.txt). Máy chỉ expose một tên giọng vi_VN Linh (hai dòng trùng tên). [Mẫu mộc 16s](../../../films/validation-retail/pilot/media/auditions/linh-current-dry.mp3) trích từ r3, không phải giọng mới. [Inventory và demo công khai](voice-options.json): FPT Lê Minh/Linh San, Thu Minh/Gia Huy; trang thử Viettel. Chỉ tra nguồn công khai, không gọi TTS bên ngoài/trả phí, không tải video bên ngoài, không giả đã nghe. Provider FPT và giọng Lê Minh đã được người dùng chọn để thử; chưa có audio, chưa gọi TTS hay phát sinh phí. Quyền truy cập origin hiện bị từ chối.
 
 Sau khi chọn nguồn giọng: tạo audition bằng đúng source, sửa cache identity text+voice+settings trước tạo cue, đo audio mới, retime motion/camera/cues, rồi render/review đầy đủ. Không tái dùng nguyên clock 78.53s cho giọng khác hoặc time-stretch.
 
@@ -32,4 +32,4 @@ Một focused r4 theo yêu cầu mới; 5 preview runs đo thực (bao gồm pas
 
 Current preview SHA-256: `12093eb71bd36002cfa9a3ede99ce7c1408549e16158b18cf0bf82e9c0e31f06`. Media ở `films/validation-retail/pilot/media/revisions/r4/`, Git-ignored; r3 giữ tại `media/revisions/r3/` và source tại commit `a847fca`. [Immutable r3 reports](../history-r3/INDEX.md); r3 manifest không áp vào current worktree. Commit r4 xác định bằng `git log -1 -- films/validation-retail/pilot/orientation_preview.py`, tránh tự ghi hash của commit chưa tồn tại.
 
-Next owner: user chọn chất giọng/nguồn voice; coordinator hoàn thiện audition, retime và review có tiếng. Không coi preview này là hoàn thành Phase 01.8.
+Next owner: user cung cấp audio Lê Minh hợp lệ hoặc khôi phục quyền truy cập FPT; coordinator hoàn thiện audition, retime và review có tiếng. Người dùng phản hồi đồ họa ổn, chưa nghiệm thu toàn phim. Không coi preview này là hoàn thành Phase 01.8.

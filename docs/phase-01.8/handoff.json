@@ -16,7 +16,7 @@
   "source_approval": "PENDING",
   "pilot_authority": "explicit user Phase 01.8 mission",
   "whole_film_authorization": false,
-  "phase_disposition": "R3_REJECTED_R4_IN_PROGRESS",
+  "phase_disposition": "R4_VISUAL_FEEDBACK_POSITIVE_LEMINH_AUDIO_BLOCKED",
   "G2": "HOLD",
   "G3": "NOT_PROMOTED",
   "G3_raw_technical_checks": "PASS",
@@ -35,8 +35,8 @@
     "R3-STILL-01",
     "R3-STILL-02"
   ],
-  "next_owner": "coordinator",
-  "next_action": "Select legitimate new voice source/audition; retime and full render after audio measurement. Facing preview available, not final acceptance.",
+  "next_owner": "user/provider access",
+  "next_action": "Provide legitimate Lê Minh narration audio or restore authorized FPT access; then measure, retime and render with existing approved-direction graphics",
   "engineering_commit": "9715b13e764a0744c82f19bf7ebad3496b27d391",
   "production_commit": "95592357bd60b11577d088f92be803408a1561ab",
   "human_feedback": "revision-r4/user-feedback.json",
@@ -52,5 +52,6 @@
     "audio": false,
     "full_decode": "PASS"
   },
-  "r4_report": "revision-r4/report.md"
+  "r4_report": "revision-r4/report.md",
+  "voice_selection": "revision-r4/leminh-request.json"
 }

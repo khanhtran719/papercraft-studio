@@ -1,0 +1,123 @@
+{
+  "scope": "validation-retail/r-open experimental pilot",
+  "status": "BLOCKED_PROVIDER_ACCESS",
+  "requested_voice": {
+    "provider": "FPT.AI",
+    "display_name": "Lê Minh",
+    "voice_id": "leminh",
+    "language": "vi-VN",
+    "speed": 0,
+    "speed_basis": "Provider neutral setting; audition not yet generated"
+  },
+  "user_instruction": "Thử dụng giọng Lê Minh lồng vào thử. Chất lượng đồ hoạ thấy oke rồi đáy",
+  "graphics_feedback": {
+    "verbatim": "Chất lượng đồ hoạ thấy oke rồi đáy",
+    "scope": "Positive feedback on graphics; preserve current art",
+    "context_preview_sha256": "12093eb71bd36002cfa9a3ede99ce7c1408549e16158b18cf0bf82e9c0e31f06",
+    "association_basis": "Latest preview supplied in preceding assistant answer; user did not explicitly quote a hash",
+    "full_film_acceptance": false
+  },
+  "source_text": "films/validation-retail/pilot/narration-leminh.txt",
+  "source_text_sha256": "ab2e71ec4ee2ade72cb0944b560f200b0b82e0b93adb62a0e3e33a4bf78c4e41",
+  "cue_count": 17,
+  "characters": 985,
+  "cue_texts": [
+    {
+      "id": "v01",
+      "source_unit_id": "u004",
+      "text": "Người phụ nữ đứng trước quầy hỏi có loại nước giặt túi xanh như ở cửa hàng bên kia không."
+    },
+    {
+      "id": "v02",
+      "source_unit_id": "u004",
+      "text": "Bạn nhận ra chiếc áo chống nắng của chị trước khi nhớ tên."
+    },
+    {
+      "id": "v03",
+      "source_unit_id": "u004",
+      "text": "Suốt mấy năm, mỗi lần mua túi lớn, chị đều nhờ nhân viên buộc thêm một quai để treo lên xe."
+    },
+    {
+      "id": "v04",
+      "source_unit_id": "u004",
+      "text": "Hôm nay chị tới đây bằng đôi dép đi trong nhà."
+    },
+    {
+      "id": "v05",
+      "source_unit_id": "u005",
+      "text": "“Gần thế này thì khỏe."
+    },
+    {
+      "id": "v06",
+      "source_unit_id": "u005",
+      "text": "Khỏi qua đường.”"
+    },
+    {
+      "id": "v07",
+      "source_unit_id": "u006",
+      "text": "Bạn chỉ chị đến đúng kệ, lấy thêm một chiếc túi có quai chắc."
+    },
+    {
+      "id": "v08",
+      "source_unit_id": "u006",
+      "text": "Cửa hàng thứ tư mở được ba tuần."
+    },
+    {
+      "id": "v09",
+      "source_unit_id": "u006",
+      "text": "Người quen tìm tới, người chưa từng mua cũng ghé vào."
+    },
+    {
+      "id": "v10",
+      "source_unit_id": "u006",
+      "text": "Buổi tối, cửa kính sáng giữa dãy nhà vừa có thêm người ở."
+    },
+    {
+      "id": "v11",
+      "source_unit_id": "u006",
+      "text": "Bạn đứng ngoài nhìn Huyền hướng dẫn nhân viên xếp hàng, thấy biển tên mình chọn sáu năm trước đã đi xa thêm một đoạn."
+    },
+    {
+      "id": "v12",
+      "source_unit_id": "u007",
+      "text": "Khi chị khách bước ra, Thu gọi từ điểm cũ."
+    },
+    {
+      "id": "v13",
+      "source_unit_id": "u007",
+      "text": "Chị hỏi có thể chuyển bớt túi xanh sang đây không."
+    },
+    {
+      "id": "v14",
+      "source_unit_id": "u007",
+      "text": "Bên chị bán chậm hơn dự kiến, còn hàng nằm trên kệ."
+    },
+    {
+      "id": "v15",
+      "source_unit_id": "u007",
+      "text": "Bạn bảo cứ chuyển, đỡ đặt thêm."
+    },
+    {
+      "id": "v16",
+      "source_unit_id": "u007",
+      "text": "Vừa nói, bạn vừa nhìn khoảng trống Huyền đang định bổ sung."
+    },
+    {
+      "id": "v17",
+      "source_unit_id": "u007",
+      "text": "Một nơi hết hàng, một nơi còn hàng: có vẻ đây chính là lợi thế của việc có nhiều cửa hàng."
+    }
+  ],
+  "source_policy": "Exact pilot excerpt, no summarizing or speed-up to fit old duration",
+  "blocker": {
+    "local_api_configuration": "No project .env file; FPT_API_KEY / FPT_AI_API_KEY / FPT_TTS_API_KEY not configured in current process",
+    "browser_attempt": "https://fpt.ai/vi/san-pham/fpt-voice-maker-vi/",
+    "tool_result": "Browser policy rejected origin access; reported user declined approval",
+    "retry": "No workaround or alternate network execution attempted"
+  },
+  "external_tts_requests": 0,
+  "audio_generated": false,
+  "timeline_status": "Keep existing timeline untouched until measured new audio exists",
+  "next_input": "Legitimate Lê Minh recording of narration-leminh.txt, or user re-enables authorized FPT access",
+  "provider_reference": "https://docs.fpt.ai/docs/vi/speech/api/text-to-speech/"
+}
