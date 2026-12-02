@@ -1,0 +1,4 @@
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/voice_reference.test.py", line 12
+    with tempfile.TemporaryDirectory() as d:\n   p=pathlib.Path(d)/'cue.wav';r=p.with_suffix('.json')
+                                             ^
+SyntaxError: unexpected character after line continuation character

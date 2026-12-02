@@ -1,15 +1,12 @@
-# Khuyến nghị sau pilot — chưa triển khai Phase 02
+# Khuyến nghị Phase 02 — chưa triển khai
 
-**Chưa đủ bằng chứng để tuyên bố workflow V2 đã được chứng minh về chất lượng điện ảnh.** Pilot chứng minh việc nối source, measured voice, continuous world state và capture hiện hữu thành một MP4; mood/biểu cảm endpoint đã được recheck trên ảnh, còn thiếu independent real-time review và narration listening. Không dùng encode speed để suy thời gian sản xuất toàn phim.
+R5 hoàn thiện delivery bằng art r4 và nguồn giọng được người dùng chọn từ bản xưởng may. Chưa có full-speed audiovisual perception hoặc human acceptance đúng r5; chưa đủ để khẳng định workflow có chất lượng điện ảnh đã được kiểm chứng toàn diện.
 
-Chỉ xem xét promote sau khi một pilot tiếp theo chứng minh nhu cầu lặp lại:
+Ứng viên thực tế cho Phase 02, chỉ khi có use case khác:
 
-1. **Frame/cue/source binding và delivery receipts:** hữu ích thực tế, đã bắt stale scope, đảo cue và sai delivery. Ưu tiên tái dùng contract nhỏ; tránh xây scheduler.
-2. **World evaluator + camera theo frame tuyệt đối:** giữ actor/prop qua cuts và seek; interface nhỏ có thể dùng lại. Không promote timing 28.3/35.7s hoặc địa lý cửa hàng thành runtime chung.
-3. **Layered character rig và contact diagnostics:** tận dụng PaperKit; cần cải thiện performance/readability qua review thật trước khi đóng API. Pose intention không thay rendered hand/contact checks.
-4. **Measured narration cache và mix receipts:** cần cache identity theo text/voice/settings/version; pilot hiện tái dùng WAV theo filename. R3 đã gắn stem hashes trước mix; còn cần cache identity và freeze font hoặc khai portability trước khi nhân rộng.
-5. **Capture adapter frame interval và encoded QA:** giữ upstream harness/capture, đóng gói tối thiểu nếu nhiều phim thật dùng; cần xử lý recovery theo manifest. Không viết renderer mới.
+1. Cache voice theo text/provider/settings/version và output hash: r5 đã giải quyết việc dùng nhầm WAV theo tên; endpoint trial chưa là provider production ổn định.
+2. Ánh xạ cue/frame và absolute action clock: giữ hành động qua cut khi thay giọng. Pilot-local mapping chưa là API dùng chung.
+3. World contact diagnostics, authored front/rear paper rig: kiểm được rear-facing và hand/bag; locomotion/collision toàn cảnh cần review thực.
+4. Capture/post manifests, receipts, full decode và audio endpoint checks: tái dùng harness/vendor hiện có; không cần renderer mới.
 
-Không promote assets cửa hàng/nhân vật vào `library/` lúc này, theo yêu cầu lưu trong repo và tính reuse sau. Không thêm agent/skill, registry platform, generic animation graph, cloud render hoặc service TTS. Có ba fresh CLI reviews, hai lượt có end-to-end process wall-time; orchestration overhead riêng chưa tách được. Không có dữ liệu cho quyết định “nhiều agents sẽ nhanh hơn”.
-
-Điều kiện cho quyết định Phase 02: reviewer độc lập xem/nghe đúng delivery, findings creative được xử lý trong phạm vi user cho phép, có đo thời gian authoring từng công đoạn và ít nhất một use case khác xác nhận phần nào lặp. Đây là recommendations, không tự động khởi động Phase 02.
+Giữ source/assets trong film theo quyết định người dùng; chưa promote library. Số đo hiện tại chỉ mô tả jobs chạy thật. Chưa có active-authoring telemetry hoặc orchestration-only overhead, không suy nhiều agents sẽ nhanh hơn. Không tự bắt đầu Phase 02 hay sản xuất toàn phim từ quyền dựng pilot.

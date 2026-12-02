@@ -1,0 +1,32 @@
+{
+  "evidence": {
+    "command": [
+      "python3",
+      "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py",
+      "check",
+      "docs/phase-01.8/revision-r5/evidence.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"status\": \"pass\",\n  \"errors\": [],\n  \"scope\": \"mechanical evidence contract; not semantic correctness or release approval\"\n}\n",
+    "stderr": ""
+  },
+  "package": {
+    "command": [
+      "python3",
+      "scripts/check_package.py"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS package: 167 pinned files, 44 local links; no copied large media\n",
+    "stderr": ""
+  },
+  "diff": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

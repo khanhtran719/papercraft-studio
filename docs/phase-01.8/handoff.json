@@ -1,6 +1,6 @@
 {
   "film_id": "validation-retail",
-  "revision": "phase-01.8-r3",
+  "revision": "phase-01.8-r5",
   "production_scope": "pilot-only",
   "scope": [
     "sequence:r-open"
@@ -10,48 +10,38 @@
     "sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873"
   },
   "delivery": {
-    "version": 2,
-    "sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47"
+    "version": 3,
+    "sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+    "path": "films/validation-retail/pilot/media/pilot.mp4",
+    "frames": 1422,
+    "seconds": 47.4
   },
   "source_approval": "PENDING",
-  "pilot_authority": "explicit user Phase 01.8 mission",
+  "pilot_authority": "explicit user Phase 01.8 mission and r5 audio instruction",
   "whole_film_authorization": false,
-  "phase_disposition": "R4_VISUAL_FEEDBACK_POSITIVE_LEMINH_AUDIO_BLOCKED",
+  "phase_disposition": "DELIVERED_PENDING_FULL_AV_REVIEW_AND_HUMAN_ACCEPTANCE",
+  "production_and_technical_delivery": "COMPLETE",
   "G2": "HOLD",
   "G3": "NOT_PROMOTED",
   "G3_raw_technical_checks": "PASS",
-  "G4": "REJECTED",
-  "independent_review": "ENGINEERING_PASS_AND_STILLS_PASS_WITH_NOTES; FULL_AV_NOT_VERIFIED",
+  "G4": "PENDING",
+  "independent_review": "PASS_WITH_NOTES_SOURCE_CODE_RECEIPTS_STILLS; FULL_AV_NOT_VERIFIED",
   "human_acceptance_evidence": null,
+  "human_visual_feedback": "r4 art provisionally acceptable; not acceptance of current r5 audiovisual delivery",
   "open_findings": [
     "C04",
-    "C05",
-    "R4-VOICE",
-    "R4-FACING"
+    "C05"
   ],
-  "note": "G3 raw PASS and independent review refer only to immutable r3; r4 has no final delivery.",
   "disclosed_minor_findings": [
-    "C03",
-    "R3-STILL-01",
-    "R3-STILL-02"
+    "R5-01"
   ],
-  "next_owner": "user/provider access",
-  "next_action": "Provide legitimate Lê Minh narration audio or restore authorized FPT access; then measure, retime and render with existing approved-direction graphics",
+  "next_owner": "reviewer with continuous audiovisual perception; user for human acceptance",
+  "next_action": "Review current 47.4s r5 at 1x with sound, attach scope/findings to delivery hash; record human decision only when actually provided",
   "engineering_commit": "9715b13e764a0744c82f19bf7ebad3496b27d391",
-  "production_commit": "95592357bd60b11577d088f92be803408a1561ab",
-  "human_feedback": "revision-r4/user-feedback.json",
-  "current_work_revision": "phase-01.8-r4-work",
-  "current_inputs_match_delivery": false,
-  "r4_preview": {
-    "path": "films/validation-retail/pilot/media/revisions/r4/orientation-preview.mp4",
-    "sha256": "12093eb71bd36002cfa9a3ede99ce7c1408549e16158b18cf0bf82e9c0e31f06",
-    "frames": 450,
-    "fps": 30,
-    "width": 1920,
-    "height": 1080,
-    "audio": false,
-    "full_decode": "PASS"
-  },
-  "r4_report": "revision-r4/report.md",
-  "voice_selection": "revision-r4/leminh-request.json"
+  "production_commit": "3db2dde79ca5f6017a4feddda56fe3b9b90960e3",
+  "current_inputs_match_delivery": true,
+  "review_receipt": "docs/phase-01.8/revision-r5/execution-receipt.json",
+  "voice_request": "docs/phase-01.8/revision-r5/request.json",
+  "superseded_voice_request": "docs/phase-01.8/revision-r4/leminh-request.json",
+  "phase02_started": false
 }

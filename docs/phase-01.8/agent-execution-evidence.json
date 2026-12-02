@@ -1,9 +1,9 @@
 {
-  "revision": "phase-01.8-r3",
-  "observed_at": "2026-12-01T10:29:07.056815+00:00",
+  "revision": "phase-01.8-r5",
+  "observed_at": "2026-12-02T02:47:57.358475+00:00",
   "production_mode": "coordinator-direct",
   "native_custom_role_dispatch_count": 0,
-  "successful_generic_cli_review_count": 3,
+  "successful_generic_cli_review_count": 4,
   "failed_initializations": [
     {
       "outcome": "initialization failed; no review generated",
@@ -18,6 +18,23 @@
         "bytes": 572
       },
       "exit_code": null
+    },
+    {
+      "revision": "phase-01.8-r5",
+      "outcome": "initialization failed; no review generated",
+      "events": {
+        "path": "docs/phase-01.8/revision-r5/reviewer-events.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "stderr": {
+        "path": "docs/phase-01.8/revision-r5/reviewer-stderr.txt",
+        "sha256": "0b7f59156f1571ca9a590c9a3d69ae0b766621e5a62b342dbdc1b99ae2621c67",
+        "bytes": 990
+      },
+      "exit_code": null,
+      "exit_code_note": "Not retained in launcher handoff; stderr explicitly reports initialization failure",
+      "measured_wall_seconds": 0.22
     }
   ],
   "roles": [
@@ -257,12 +274,78 @@
         "sha256": "7f643c9ec1b66f8d92494a41198f87f55baa32e21aabef4e97638e7bf472d6f3",
         "bytes": 1054
       }
+    },
+    {
+      "task": "r5-current-delivery-review",
+      "revision": "phase-01.8-r5",
+      "actor": "Codex CLI generic independent reviewer",
+      "context_id": "01a234a0-8ed3-7220-b26a-5508af2043e6",
+      "invocation": "codex exec --ephemeral --sandbox read-only --json; three encoded sheet attachments; --output-last-message",
+      "native_custom_role_invoked": false,
+      "role_remit": "papercraft_reviewer",
+      "model_identity": null,
+      "model_limitation": "No runtime model/effort identity exposed; no override used",
+      "scope": "source/code/current receipts and encoded still/pose samples; no continuous audiovisual perception",
+      "delivery_sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+      "production_commit": "3db2dde79ca5f6017a4feddda56fe3b9b90960e3",
+      "exit_code": 0,
+      "outcome": "turn.completed",
+      "completion_observation": "Launcher exec session 60614 returned exit_code 0 after polling; raw final matches last agent_message",
+      "input_prompt": {
+        "path": "docs/phase-01.8/revision-r5/review-task.txt",
+        "sha256": "dd57bf0c3849b6e6636d3d4ea26d58641cbb8d5086b1ae83c244eb8654194b43",
+        "bytes": 2597
+      },
+      "input_snapshot": {
+        "path": "docs/phase-01.8/revision-r5/reviewer-inputs.json",
+        "sha256": "a27c8330d0f7f92799c8694ff18db9cdbf3f7c0f89616fcf8342f1dc26cbd682",
+        "bytes": 2885
+      },
+      "output": {
+        "path": "docs/phase-01.8/revision-r5/independent-review.md",
+        "sha256": "1089c0b448b206828b8fded0f60de4439c5a1f734063a16ba046123c868639ae",
+        "bytes": 4815
+      },
+      "raw_events": {
+        "path": "docs/phase-01.8/revision-r5/reviewer-events-retry.jsonl",
+        "sha256": "38c903b7832ca7c47440f9f84bc655ae1c41d512cc9a71703dc3742ea66e02cf",
+        "bytes": 302908
+      },
+      "stderr_and_time": {
+        "path": "docs/phase-01.8/revision-r5/reviewer-stderr-retry.txt",
+        "sha256": "9b74fa05710817fd8ddc9545f0f627b7f367b6d46aed6d6e8102e1c297b206e9",
+        "bytes": 4289
+      },
+      "usage_reported_by_runtime": {
+        "input_tokens": 865182,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19752,
+        "reasoning_output_tokens": 0
+      },
+      "measured_wall_seconds": 248.06,
+      "measured_user_cpu_seconds": 75.42,
+      "measured_system_cpu_seconds": 7.36,
+      "maxrss_bytes": 381616128,
+      "timing_method": "/usr/bin/time -l; complete process including startup/model/tool/I/O, not orchestration-only overhead",
+      "observed_at": "2026-12-02T02:47:57.358475+00:00",
+      "independence_evidence": "Fresh ephemeral CLI context, distinct thread.started ID; producer did not author or modify raw report",
+      "verdict": "PASS_WITH_NOTES",
+      "limitations": [
+        "No native named-role dispatch",
+        "No continuous audiovisual perception",
+        "No human acceptance",
+        "R5-01 MINOR receipt binding gap disclosed"
+      ]
     }
   ],
   "scope_limits": [
     "Distinct CLI context identity observed by launcher; not a named native-role invocation",
     "Reviewer recheck itself could not see launcher receipt; raw statement retained unchanged",
     "No video/audio perceptual tool exposed; still images are not playback",
-    "Orchestration-only overhead not separable from measured process duration"
-  ]
+    "Orchestration-only overhead not separable from measured process duration",
+    "Three prior successful reviews target historical engineering/r3; only r5-current-delivery-review assesses current pilot",
+    "Current reviewer ran 13 Node tests and independent decode/PTS/cache/source/audio/still checks; read 4 voice test receipts without rerunning them"
+  ],
+  "current_delivery_review_count": 1
 }

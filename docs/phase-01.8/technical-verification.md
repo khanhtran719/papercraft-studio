@@ -1,24 +1,28 @@
-# Technical verification — phase-01.8-r3
+# Technical verification — phase-01.8-r5
 
-Target: `sequence:r-open`, source u004–u007; MP4 SHA-256 `a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47`. Đây là kiểm định cơ học do coordinator chạy; không chứng nhận chất lượng nghe/xem hoặc human acceptance.
+Target `r-open`, source u004–u007. MP4 SHA-256 `c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070`. Kết quả dưới đây là checks chạy cho r5, không sao chép PASS r3.
 
-| Check | Kết quả / bằng chứng |
+| Kiểm tra | Kết quả |
 |---|---|
-| Delivery format | PASS — H.264 1920×1080, 30/1 FPS, 2.356 frame, 78,533333s; 125,400,713 bytes |
-| Capture | PASS — 5 receipts gắn current input manifest, interval [start,end) và SHA-256 từng segment |
-| Frame PTS / decode | PASS — toàn bộ 2.356 PTS, sai số lớn nhất 0.000000333s; ffmpeg -xerror full decode |
-| Audio endpoint | PASS — master/decoded cùng 3.769.600 samples, 48 kHz stereo; không tail extra |
-| Audio alignment | PASS — PCM/AAC correlation 0.999959419; không time-stretch voice |
-| Loudness | Đo sau AAC: −18,01 LUFS / −5,10 dBTP; chưa listening review |
-| Source/subtitle | PASS — 17 cues đúng text/time/audio hashes; bốn đoạn nguồn nguyên văn, full source hash khớp authority |
-| Determinism | PASS — browser pixel reverse-seek repeat, fixed frame clock/seed 1807; không portable GPU/font proof |
-| Contact | PASS — 11 owning-hand samples, max error 2.48e-16; paper-layer offset [0,0,0.06] |
-| Pre-mix inputs | Frozen trước mix trong post-input-manifest.json; hashes recheck PASS. Negative stale music hash bị reject và manifest được phục hồi byte-identical |
-| Engineering | 57 Python tests / 5 pilot Node tests PASS. Independent recheck 11 test bodies + 428 probes RAM; scope khác coordinator filesystem tests |
-| Packaging | 167 pinned files / 44 links PASS; media lớn ignored, không upload/push |
+| Format / frames | PASS — 1920×1080, 30 FPS, 1422 frames / 47.4s, H.264/AAC stereo 48 kHz |
+| Segments | PASS — 5 intervals liên tiếp, input snapshot và SHA-256 hiện hành |
+| PTS / full decode | PASS — toàn bộ frames; max error 0.000000333333s; FFmpeg -xerror decode toàn file |
+| Audio endpoint | PASS — PCM và decoded AAC đều 2,275,200 samples; không hụt/extra tail |
+| Audio correlation | PASS — 0.999987348; đồng bộ nội dung PCM/AAC, không phải đánh giá giọng |
+| Loudness sau AAC | Đo -18.01 LUFS / -5.49 dBTP |
+| Source / subtitle | PASS — 17 câu đúng thứ tự và nguyên văn bốn đoạn; PCM cue hashes và timestamps khớp |
+| Determinism | PASS — pixel reverse seek equality, zero page errors; fixed seed/frame |
+| Rendered contact | PASS — 253 owning samples / 259 samples tổng; sai số khoảng cách layer .06 tối đa 2.44e-15 world units |
+| Tests | PASS — 13 Node tests (10 authoring + 3 measured-retime), 4 voice-cache tests, 57 studio Python tests |
+| Package | PASS ở lượt code checks; kiểm link lần cuối sau docs được lưu riêng |
 
-[Technical JSON](../../films/validation-retail/pilot/technical-qa.json), [delivery JSON](../../films/validation-retail/pilot/delivery-check.json), [engineering receipts](engineering-evidence.json), [delivery receipts](delivery-evidence.json), [negative probe](revision-followup/post-input-mutation.txt). Cả hai evidence records đã được executable validator kiểm tra trên inputs hiện tại.
+[Raw QA](../../films/validation-retail/pilot/technical-qa.json), [delivery](../../films/validation-retail/pilot/delivery-check.json), [evidence receipts](revision-r5/evidence.json). 28 encoded keyframes, contact/handoff/cut sheets và art boards hiện hành. Source và assets hình r4 giữ; timing thay đổi theo measured reference voice.
 
-24 keyframes lấy từ **MP4 đã encode**, ba sheets (contact/trao túi/cut), art boards. Không dùng screenshot trước render thay evidence encoded. Source/narration timeline giữ nguyên r2; sửa lighting/biểu cảm/nhân vật nền, không reset hành động qua cut.
+Cache mới bind text + provider/settings/version + WAV hash; các thử nghiệm đổi text/language/tempo và sửa bytes cache đều reject. Source/camera/voice/post inputs khóa bằng manifests. Tempo được xử lý theo bản xưởng may người dùng chọn trước khi đo samples; không time-stretch để khớp video cũ.
 
-Raw technical PASS chưa là G3 gate PASS vì G2 còn thiếu full-speed audiovisual review. Không đánh đồng sampling contact với kiểm mọi collision/locomotion, correlation với narration clarity, hay metadata với xem phim. Font sans-serif hệ thống và browser/GPU không được freeze portable. Voice cache vẫn theo filename; khi đổi voice/text/settings phải invalidate trước prepare.
+Giới hạn: không full-speed video/audio perception, không full collision proof; font hệ thống và GPU/browser không portable-frozen. Raw technical PASS không tự cấp G2/G3/G4.
+
+
+## Independent recheck và caveat
+
+Reviewer r5 chạy lại full decode/PTS/subtitle/cache/hash/audio length/correlation và 13 Node tests; tám keyframes byte-exact với MP4. 259 anchors đối chiếu với current evaluator khớp (~2×10⁻¹⁵ units). R5-01 MINOR: browser receipt chưa tự bind manifest/expected frame set; không thấy stale data ở delivery này, nhưng verifier không ngăn đầy đủ việc dùng receipt cũ ở revision sau. [Raw review](revision-r5/independent-review.md), [resolution](revision-r5/resolution.md).

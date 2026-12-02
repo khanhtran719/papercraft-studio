@@ -1,33 +1,29 @@
-> **Lịch sử r3 — đã bị người dùng từ chối.** Tài liệu dưới đây không nghiệm thu source r4. Theo dõi sửa tại [r4](revision-r4/report.md).
+# Creative review & reconciliation — phase-01.8-r5
 
-# Creative review & reconciliation — phase-01.8-r3
+Target MP4 `c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070`. [Independent raw report](revision-r5/independent-review.md) **PASS_WITH_NOTES** cho source/code/receipts và encoded still/pose samples; [execution receipt](revision-r5/execution-receipt.json) chứng minh context riêng, exit 0 và hashes. Producer chỉ ghi reconciliation này, không sửa raw report.
 
-Target MP4 `a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47`. Review engineering độc lập PASS; [review hình độc lập](revision-followup/independent-art-review.md) **PASS_WITH_NOTES cho STILL/POSE SAMPLES**. Overall pilot **HOLD**, vì chưa xem/nghe trọn video ở tốc độ thật. Không có human acceptance.
+## Scope thực sự đã kiểm
 
-## Evidence quan sát
+Reviewer xem ba sheets và ảnh lớn f529/643/649/843/1268/1421; đối chiếu tám keyframes byte-exact với MP4. Coordinator đã xem contact/pose/cut sheets, final frame và art boards. Không bên nào tuyên bố continuous audiovisual perception. Source/order/cache/PTS/decode/audio sample integrity được kiểm riêng; chúng không chứng minh giọng dễ nghe hoặc nhịp diễn xuất tốt.
 
-Coordinator xem preview sáu mốc, character/environment boards, 24 encoded keyframes trên contact sheet, handoff pose sheet và cut boundaries; ảnh lớn f1071/1937. Reviewer riêng xem ba ảnh đính kèm và ảnh lớn 0/849/901/1071/1518/1937. Raw review đối chiếu target hash với metadata; coordinator delivery verifier tự hash MP4 và receipts. Phạm vi hai việc khác nhau.
+Stills đọc được mặt sau khách, cùng identity/props qua cuts, hành động túi, ô kệ trống và nét băn khoăn của An ở góc cuối. Art r4 giữ nguyên; không mở vòng sửa hình ngoài yêu cầu hiện tại.
 
-Cửa hàng sáng ấm giữa phố tối đọc được; paper identity/trang phục giữ qua shot, An tách khỏi nền. Ảnh contact thể hiện cùng túi từ quầy tới An và khách, không thấy duplicate tại samples. Hai endpoint có miệng/brow/hand khác nhau. Những nhận xét này không khẳng định animation mượt, narration tự nhiên hoặc tác động cảm xúc khi xem trọn phim.
+## Findings và resolution
 
-## Findings và disposition
-
-| ID | Trạng thái r3 | Evidence / giới hạn |
+| ID | Disposition | Evidence và phần còn lại |
 |---|---|---|
-| C01 MAJOR | RESOLVED trong still scope | Phố xanh tối / practical warm shop; encoded f0/901/2355 |
-| C02 MAJOR | RESOLVED lỗi endpoint giữ nụ cười | f1518 smile, f1937/2355 questioning mouth/hand-on-chest; diễn tiến emotion chưa kiểm ở C05 |
-| C03 MINOR | DISCLOSED phần còn lại | Nhân viên không che An; tangency tay Huyền/nhân viên còn ở R3-STILL-02 |
-| C04 MINOR | OPEN | Locomotion/continuity toàn đoạn chưa xem real-time |
-| C05 MAJOR | OPEN — verification blocker | Full-speed audiovisual review chưa có; independent still review chỉ đóng phần independence cho ảnh |
-| R3-STILL-01 MINOR | DISCLOSED | f1518: gaze pride nhìn trái thay vì cửa hàng/Huyền; sắc thái pride chưa đặc hiệu |
-| R3-STILL-02 MINOR | DISCLOSED | f1071/2355: tay hai nhân vật nền chồng; không che chủ thể An |
+| R4-FACING | RESOLVED trong tests/encoded-still scope | Root yaw, rear layer và reaction camera r4 giữ trong r5; f529 thấy lưng, f1268/1421 thấy mặt An. Chuyển động liên tục vẫn thuộc C05. |
+| R4-VOICE | SUPERSEDED về lựa chọn provider | R5 dùng profile xưởng may theo yêu cầu mới; không gọi FPT. Chất lượng nghe của bản mới chưa nghiệm thu. |
+| R5-01 MINOR | DISCLOSED, chưa sửa code | render.py:28 / verify_delivery.py:89 chưa bind browser receipt tới manifest hoặc kiểm tập frame đầy đủ. Reviewer đối chiếu 259 samples với evaluator hiện tại, max delta ~2×10⁻¹⁵; không thấy stale data. Cần sửa trước reuse pipeline ở revision khác; không ảnh hưởng file r5 đã xác minh riêng. |
+| C04 MINOR | OPEN | Locomotion/full continuity chưa xem real-time; không coi chưa kiểm là lỗi đã nhìn thấy. |
+| C05 MAJOR | OPEN — verification gap | Chưa xem/nghe toàn r5 1×; không có human acceptance. |
 
-Không mở thêm vòng mỹ thuật ngoài focused follow-up được giao. Hai notes mới không blocking theo reviewer; giữ chúng công khai cho playback review. Nếu playback cho thấy lỗi có tác động lớn hơn, sửa có phạm vi trên revision mới, không sửa lén bản đang được review.
+C01/C02 về mood/endpoint ở r3 và các MINOR cũ giữ trong history-r3; không tự chuyển dấu PASS lịch sử thành review r5. Independent reviewer r5 không phát hiện CRITICAL/MAJOR trong scope đã quan sát. C05 là thiếu verification ngoài scope đó, không mâu thuẫn verdict hạn chế của reviewer.
 
 ## Rubric
 
-Raw reviewer chấm **Art 4/5**, **Composition 4/5**, **Static poses/contact/endpoints 3/5**, và giới hạn ba tiểu mục tĩnh, 30/100 weight chưa phải ba category được kiểm hoàn chỉnh. Báo cáo gate bảo thủ chỉ ghi **Art Direction 4/5, observed weight 10/100**, 90/100 chưa kiểm đủ; không đưa overall film score. Actual animation, narration, pacing và emotional impact không chấm. [Machine-readable reconciliation](review-verdict.json).
+Raw reviewer chấm Narrative Fidelity 15, Visual Storytelling 15, Scene Continuity 15, Cinematography 10, Art Direction 10: đều **4/5 trên source và actual still samples**, tổng 65% trọng số. 35% không chấm: Character Performance, Narration Quality, Editing & Pacing, Emotional Impact. Đây không phải tổng điểm toàn video.
 
-## Bước còn lại
+[Gate reconciliation](review-verdict.json) chỉ ghi category Art Direction đủ evidence actual stills **4/5 trên 10%**; 90% chưa đánh giá đầy đủ toàn category. Giữ nguyên các subscores có ích trong raw report; không nâng chúng thành chứng minh continuity/camera/telling trong continuous playback. [Creative check](creative-check.json) chỉ kiểm schema/hash, không chấm nghệ thuật hoặc chứng minh independence.
 
-[Review request](review-request.md) có đúng file/hash, intervals và nội dung cần nghe/xem. Runtime hiện chỉ cung cấp static-image perception, không có continuous audiovisual perception. G2 HOLD, G3 NOT_PROMOTED dù raw mechanical PASS, G4 PENDING. Đây là giới hạn chưa hoàn thành nghiệm thu Phase 01.8, không có nghĩa được bắt đầu Phase 02.
+G2 HOLD; G3 NOT_PROMOTED dù raw technical PASS; G4 PENDING. [Bước nghe/xem còn lại](review-request.md) dùng đúng delivery hash. Feedback hình r4 được tôn trọng nhưng không dùng làm acceptance r5 có tiếng/timing mới.

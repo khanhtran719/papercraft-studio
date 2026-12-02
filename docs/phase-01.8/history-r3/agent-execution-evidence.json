@@ -1,0 +1,268 @@
+{
+  "revision": "phase-01.8-r3",
+  "observed_at": "2026-12-01T10:29:07.056815+00:00",
+  "production_mode": "coordinator-direct",
+  "native_custom_role_dispatch_count": 0,
+  "successful_generic_cli_review_count": 3,
+  "failed_initializations": [
+    {
+      "outcome": "initialization failed; no review generated",
+      "events": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-engineering-events.jsonl",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "stderr": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-engineering-stderr.txt",
+        "sha256": "4ae915d403702f8ab6960be5a47075d699221ea7f19ae42f3cb19b0d5d6279e5",
+        "bytes": 572
+      },
+      "exit_code": null
+    }
+  ],
+  "roles": [
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_adaptation.toml",
+        "sha256": "a73d5ee6211b3a3d99aea01f06c30cb45f2036d5ef6575a0f26ee4697430b756",
+        "bytes": 1003
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_art_performance.toml",
+        "sha256": "70b5c5638c3ea657aaffd0b24152563a9e88e720150195c49682bb6ed5db88e8",
+        "bytes": 1323
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_film_director.toml",
+        "sha256": "dd522f862967cf6ce8488532209900fc69d44c8873871dab290bd98d65fbd219",
+        "bytes": 914
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_pipeline.toml",
+        "sha256": "803919bc176025c8a6049c984d974e18843b14cc5f1993897757af17d6e4e1ec",
+        "bytes": 935
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_reviewer.toml",
+        "sha256": "391496a8795448aa4a8eb529eac386dded51b0c5372a0e0d8ee4167a57e98293",
+        "bytes": 926
+      },
+      "custom_role_invoked": false,
+      "execution": "generic independent CLI review",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_sound.toml",
+        "sha256": "7a1817fc8db8077d7f421b6c945def7e446334ed64cb627edd4fc9afcc694f69",
+        "bytes": 975
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    },
+    {
+      "config": {
+        "path": ".codex/agents/papercraft_storyboard_editor.toml",
+        "sha256": "ebb46a45bc3f642f1a50bfcffe9755dbded1365d229971071eaf7b23ee42ad0a",
+        "bytes": 1203
+      },
+      "custom_role_invoked": false,
+      "execution": "coordinator-direct",
+      "model_identity": null
+    }
+  ],
+  "executions": [
+    {
+      "task": "initial-engineering",
+      "actor": "Codex CLI generic reviewer",
+      "context_id": "01a2310c-55a0-7f71-ba7a-5077ba4ef508",
+      "invocation": "codex exec --ephemeral --sandbox read-only --json",
+      "native_custom_role_invoked": false,
+      "role_remit": "papercraft_reviewer",
+      "model_identity": null,
+      "model_limitation": "CLI stream exposes no model ID/effort; no model override used",
+      "scope": "engineering only",
+      "exit_code": 0,
+      "outcome": "turn.completed",
+      "input_prompt": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-engineering-input.txt",
+        "sha256": "b443698644a97fe9d782e3981b1d122a1c0a26e5742f9afdedc1d70e28d77b71",
+        "bytes": 1104
+      },
+      "output": {
+        "path": "docs/phase-01.8/revision-followup/independent-engineering.md",
+        "sha256": "74f443f988209a6debd9bf63369f436008f85c68a481a51a85e8a700b10a2d3b",
+        "bytes": 3453
+      },
+      "raw_events": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-engineering-events-retry.jsonl",
+        "sha256": "466df56e90517228742efc503fec560f8c12d17cd33caf08a33fc1f2a4c78fb5",
+        "bytes": 242797
+      },
+      "stderr_and_time": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-engineering-stderr-retry.txt",
+        "sha256": "a8540a37c1779ab8245d5da0f13b2e0a84042319c5cd601d72025930d920b182",
+        "bytes": 2954
+      },
+      "usage_reported_by_runtime": {
+        "input_tokens": 555803,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19887,
+        "reasoning_output_tokens": 0
+      },
+      "measured_wall_seconds": null,
+      "measured_user_cpu_seconds": null,
+      "measured_system_cpu_seconds": null,
+      "timing_method": "NOT_MEASURED",
+      "independence_evidence": "Separate fresh ephemeral CLI process and distinct thread.started ID; producer did not author raw result",
+      "limitations": [
+        "No OS identity authentication",
+        "No full-speed audiovisual perception"
+      ],
+      "input_git_range": [
+        "96fd716549a73a6997bf3a227e3d9be0c879cd59",
+        "91be878b70c45337d1b65c73cd930c2fc5f67271"
+      ],
+      "input_git_files": {
+        "runtime/validation/studio.py": "89cd9629c1e1f59f6adef72537ca9a4d2374672deda7bbfca4e9fd2ba9ecc6c8",
+        "tests/test_phase018.py": "a927f74988ddfb2e925f110f0d70439213d20ec6f66e2d4bbc505f5c6310d73b"
+      }
+    },
+    {
+      "task": "engineering-recheck",
+      "actor": "Codex CLI generic reviewer",
+      "context_id": "01a2311b-bf6a-73b3-aac3-cb5f2b35a83f",
+      "invocation": "codex exec --ephemeral --sandbox read-only --json",
+      "native_custom_role_invoked": false,
+      "role_remit": "papercraft_reviewer",
+      "model_identity": null,
+      "model_limitation": "CLI stream exposes no model ID/effort; no model override used",
+      "scope": "engineering only",
+      "exit_code": 0,
+      "outcome": "turn.completed",
+      "input_prompt": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-recheck-input.txt",
+        "sha256": "2ce3eab4ea0e1ae64fc140a046fabcf7f0cee996f51c171efd46ef6244194375",
+        "bytes": 1443
+      },
+      "output": {
+        "path": "docs/phase-01.8/revision-followup/independent-engineering-recheck.md",
+        "sha256": "585f287169052ecb64ffeabe8eeeed573b3ed4c0519512d518f94d09bff96c3f",
+        "bytes": 2936
+      },
+      "raw_events": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-recheck-events.jsonl",
+        "sha256": "bf65cd7334d740ff9560ce4864b16f8f8915e547238addb0b4198fb28caba008",
+        "bytes": 273812
+      },
+      "stderr_and_time": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-recheck-stderr.txt",
+        "sha256": "89725de5bba975b2c2260d3d60a1b28269ed596d3dd5e9703e6045b9bb42f939",
+        "bytes": 4758
+      },
+      "usage_reported_by_runtime": {
+        "input_tokens": 576519,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20193,
+        "reasoning_output_tokens": 0
+      },
+      "measured_wall_seconds": 307.36,
+      "measured_user_cpu_seconds": 6.06,
+      "measured_system_cpu_seconds": 4.42,
+      "timing_method": "/usr/bin/time -l, end-to-end process including startup/model/I/O",
+      "independence_evidence": "Separate fresh ephemeral CLI process and distinct thread.started ID; producer did not author raw result",
+      "limitations": [
+        "No OS identity authentication",
+        "No full-speed audiovisual perception"
+      ],
+      "input_snapshot": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-recheck-inputs.json",
+        "sha256": "5acde5249cb597d34dc66050695d3049506c7b36c1422f4a8705e6ff15134580",
+        "bytes": 402
+      }
+    },
+    {
+      "task": "encoded-stills-review",
+      "actor": "Codex CLI generic reviewer",
+      "context_id": "01a23120-3f46-7ab0-b6ab-f8f86e72c40d",
+      "invocation": "codex exec --ephemeral --sandbox read-only --json",
+      "native_custom_role_invoked": false,
+      "role_remit": "papercraft_reviewer",
+      "model_identity": null,
+      "model_limitation": "CLI stream exposes no model ID/effort; no model override used",
+      "scope": "encoded still/pose samples only",
+      "exit_code": 0,
+      "outcome": "turn.completed",
+      "input_prompt": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-art-input.txt",
+        "sha256": "585556e7fcbdbae9ad0340b3d197af02224327ab3191e1fa72730476bec35260",
+        "bytes": 1972
+      },
+      "output": {
+        "path": "docs/phase-01.8/revision-followup/independent-art-review.md",
+        "sha256": "bb317eede9a58ba6a7b6106214c79467a6496ac6552650a02a18ff0c1f9e488b",
+        "bytes": 4431
+      },
+      "raw_events": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-art-events.jsonl",
+        "sha256": "d9eddf969ba40305aea1dd9e1fff85617d8b37ca4e48dd967a179b9ac4ffc124",
+        "bytes": 85550
+      },
+      "stderr_and_time": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-art-stderr.txt",
+        "sha256": "b71e1f8bf76326f146fac836b1f06e12a18fc6c4c8fa861d5148022dc64b5f83",
+        "bytes": 3963
+      },
+      "usage_reported_by_runtime": {
+        "input_tokens": 336204,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10257,
+        "reasoning_output_tokens": 0
+      },
+      "measured_wall_seconds": 249.2,
+      "measured_user_cpu_seconds": 4.39,
+      "measured_system_cpu_seconds": 3.54,
+      "timing_method": "/usr/bin/time -l, end-to-end process including startup/model/I/O",
+      "independence_evidence": "Separate fresh ephemeral CLI process and distinct thread.started ID; producer did not author raw result",
+      "limitations": [
+        "No OS identity authentication",
+        "No full-speed audiovisual perception"
+      ],
+      "input_snapshot": {
+        "path": "docs/phase-01.8/revision-followup/reviewer-art-inputs.json",
+        "sha256": "7f643c9ec1b66f8d92494a41198f87f55baa32e21aabef4e97638e7bf472d6f3",
+        "bytes": 1054
+      }
+    }
+  ],
+  "scope_limits": [
+    "Distinct CLI context identity observed by launcher; not a named native-role invocation",
+    "Reviewer recheck itself could not see launcher receipt; raw statement retained unchanged",
+    "No video/audio perceptual tool exposed; still images are not playback",
+    "Orchestration-only overhead not separable from measured process duration"
+  ]
+}

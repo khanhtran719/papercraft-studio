@@ -1,0 +1,409 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Replacing measured speech retimes every visual and sound event; stale caches, contact transforms and mux metadata must fail closed. Reversible pilot-only work.",
+  "invariants": {
+    "A": "Exact source/order and cache identity bind the selected voice",
+    "C": "One monotone world clock and prop owner across cuts",
+    "D": "Current input hashes and measured frame/audio delivery agree",
+    "S": "Pinned reference source and studio regressions remain intact"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/voice_reference.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/voice_reference.test.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/prepare.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/retiming.test.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/sound.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/render.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/finish.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/animation-clock.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/scene.js"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "voice",
+      "invariants": [
+        "A"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Exact frozen paragraphs; provider/text/settings mutations and WAV hash tampering",
+      "technique": "unit",
+      "oracle": "Exact frozen paragraphs; provider/text/settings mutations and WAV hash tampering",
+      "check_ids": [
+        "audio"
+      ]
+    },
+    {
+      "id": "retime",
+      "invariants": [
+        "C"
+      ],
+      "category": "failure",
+      "failure_mode": "Monotone cue anchors; same world contacts and facing before/after mapping; exact one owner",
+      "technique": "property",
+      "oracle": "Monotone cue anchors; same world contacts and facing before/after mapping; exact one owner",
+      "check_ids": [
+        "motion"
+      ]
+    },
+    {
+      "id": "capture",
+      "invariants": [
+        "C",
+        "D"
+      ],
+      "category": "boundary",
+      "failure_mode": "Rendered mesh contacts, reverse-seek pixels, segment frame counts and current hashes",
+      "technique": "integration",
+      "oracle": "Rendered mesh contacts, reverse-seek pixels, segment frame counts and current hashes",
+      "check_ids": [
+        "render",
+        "finish",
+        "delivery"
+      ]
+    },
+    {
+      "id": "studio",
+      "invariants": [
+        "S"
+      ],
+      "category": "boundary",
+      "failure_mode": "Existing regression suite and immutable vendor manifest",
+      "technique": "integration",
+      "oracle": "Existing regression suite and immutable vendor manifest",
+      "check_ids": [
+        "contracts",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "audio",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/voice_reference.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "9709ba1699fe465bb8c0775cc1ef583e",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/9709ba1699fe465bb8c0775cc1ef583e/receipt.json",
+      "artifact_sha256": "ddcc88604db4f8cd5c1f154dd8d41ae1267f831c098c81f343e8f7b14c15183b",
+      "attempts": [
+        {
+          "attempt_id": "9709ba1699fe465bb8c0775cc1ef583e",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/9709ba1699fe465bb8c0775cc1ef583e/intent.json",
+          "intent_sha256": "39cbb6ffd8356ec6550e20e48af42da039e5c8c0a98244d13c2a7bacfc8cdc49",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/9709ba1699fe465bb8c0775cc1ef583e/receipt.json",
+          "artifact_sha256": "ddcc88604db4f8cd5c1f154dd8d41ae1267f831c098c81f343e8f7b14c15183b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "--test",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/motion.test.mjs",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/orientation.test.mjs",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/retiming.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "12aaa65b719649ec9536e83d9e0cbb5f",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/12aaa65b719649ec9536e83d9e0cbb5f/receipt.json",
+      "artifact_sha256": "b58a58d1f3ac2ca772708b2dcc3f258e4c2689a8e79605b318c2023a3327c519",
+      "attempts": [
+        {
+          "attempt_id": "12aaa65b719649ec9536e83d9e0cbb5f",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/12aaa65b719649ec9536e83d9e0cbb5f/intent.json",
+          "intent_sha256": "6fb952720028f67736c4071cbb197959a87e66a5f403be86b2800fd21b84e19f",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/12aaa65b719649ec9536e83d9e0cbb5f/receipt.json",
+          "artifact_sha256": "b58a58d1f3ac2ca772708b2dcc3f258e4c2689a8e79605b318c2023a3327c519",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "5405123f4e0848f990fcd70ed8a57bd9",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/5405123f4e0848f990fcd70ed8a57bd9/receipt.json",
+      "artifact_sha256": "80f04006c8b0a5cf2faeb46d37b56787b9de75f331e9c0edcb3dee95933db350",
+      "attempts": [
+        {
+          "attempt_id": "5405123f4e0848f990fcd70ed8a57bd9",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/5405123f4e0848f990fcd70ed8a57bd9/intent.json",
+          "intent_sha256": "bce6fbb245b8f27da7c362720f41b3484e341b4e79fb7c3e75e17dcf3f55ede5",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/5405123f4e0848f990fcd70ed8a57bd9/receipt.json",
+          "artifact_sha256": "80f04006c8b0a5cf2faeb46d37b56787b9de75f331e9c0edcb3dee95933db350",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "73a7af31f62e42bf9ff4eac0cf603c75",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/73a7af31f62e42bf9ff4eac0cf603c75/receipt.json",
+      "artifact_sha256": "7c2151c005388da5abe484f95ad1263eb09e9e0114888e52a8b2dd059f0f4cc8",
+      "attempts": [
+        {
+          "attempt_id": "73a7af31f62e42bf9ff4eac0cf603c75",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/73a7af31f62e42bf9ff4eac0cf603c75/intent.json",
+          "intent_sha256": "edfc4906f2e18ca29717210a3664c9b8f00245bf4d977c0223dbb9b831e602ba",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/73a7af31f62e42bf9ff4eac0cf603c75/receipt.json",
+          "artifact_sha256": "7c2151c005388da5abe484f95ad1263eb09e9e0114888e52a8b2dd059f0f4cc8",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/render.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 300,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "1621f4d0ea6946ef8744aec17f8e2638",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/1621f4d0ea6946ef8744aec17f8e2638/receipt.json",
+      "artifact_sha256": "c3fde0162db62bacd9671a264e860074e121076e3bac8fae1e444860045033e9",
+      "attempts": [
+        {
+          "attempt_id": "65fc04b28caa4b73850802d087dd9553",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/65fc04b28caa4b73850802d087dd9553/intent.json",
+          "intent_sha256": "35379955543a2c3aa85641d0244f066129a9124a1c8963dae2bf9d3712ba9890",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/65fc04b28caa4b73850802d087dd9553/receipt.json",
+          "artifact_sha256": "f1baed865018535c2034bb746e991114270c3775eb48ecd8f9d37dd2de4ca7ca",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "1621f4d0ea6946ef8744aec17f8e2638",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/1621f4d0ea6946ef8744aec17f8e2638/intent.json",
+          "intent_sha256": "53f9a236c9cf14d3952d068bc11d59ca38f43c7cffeec1813fb758fd537a48af",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/1621f4d0ea6946ef8744aec17f8e2638/receipt.json",
+          "artifact_sha256": "c3fde0162db62bacd9671a264e860074e121076e3bac8fae1e444860045033e9",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/finish.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 300,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "ce1eb832352440a59a45ace3ea4bf1f4",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/ce1eb832352440a59a45ace3ea4bf1f4/receipt.json",
+      "artifact_sha256": "7a3d67d9284eb02421fd178ec8fa6fcbfab5941abf230d54ac6297b5928d130d",
+      "attempts": [
+        {
+          "attempt_id": "ce1eb832352440a59a45ace3ea4bf1f4",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/ce1eb832352440a59a45ace3ea4bf1f4/intent.json",
+          "intent_sha256": "f74ec22e424e997df8bc41912744a479a8f9e93616d3eab102c93769240a34b8",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/ce1eb832352440a59a45ace3ea4bf1f4/receipt.json",
+          "artifact_sha256": "7a3d67d9284eb02421fd178ec8fa6fcbfab5941abf230d54ac6297b5928d130d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/pilot/verify_delivery.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK",
+        "RENDER .*",
+        "COMPLETE .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e",
+      "attempt_id": "27caca77c37f4a69a624728065ab59bb",
+      "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/27caca77c37f4a69a624728065ab59bb/receipt.json",
+      "artifact_sha256": "62afbaa87ae57f1575304786df4323eb9e90b336eefbfb4f99961dca0a90309b",
+      "attempts": [
+        {
+          "attempt_id": "27caca77c37f4a69a624728065ab59bb",
+          "intent": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/27caca77c37f4a69a624728065ab59bb/intent.json",
+          "intent_sha256": "3a7b0146ed3fbd17c50c13951615aa1c67909cd0651c3368cf39a2f69fa7015e",
+          "artifact": "check-evidence/0323b08ad8e02931facd57e04d8e104bf05be28da4f0a5cd9a0ef64cb7872a2e/27caca77c37f4a69a624728065ab59bb/receipt.json",
+          "artifact_sha256": "62afbaa87ae57f1575304786df4323eb9e90b336eefbfb4f99961dca0a90309b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No continuous audiovisual perception in coordinator/reviewer runtime",
+    "No human acceptance of r5",
+    "R5-01: browser receipt binding gap, no stale contacts found in current independent cross-check"
+  ]
+}

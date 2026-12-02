@@ -28,3 +28,8 @@ Risk MEDIUM: validator là contract tác giả local, không phải cơ chế x�
 | F01-R1 | CONFIRMED → CLOSED trong recheck | G3 scope pilot + G4 full-film cùng delivery vẫn pass. Buộc G4 scope bằng G3. Regression negative fail trước sửa, pass sau sửa. |
 
 [Raw independent review](revision-followup/independent-engineering.md), [recheck](revision-followup/independent-engineering-recheck.md), [red](revision-followup/engineering-red.txt), [green](revision-followup/engineering-green.txt). Coordinator chạy **57 Python tests trên filesystem thật**; reviewer chạy riêng 11 test bodies và 428 probes với fixture RAM do sandbox read-only. Hai phạm vi này không được trộn thành một lần chạy. Không phát hiện regression có tác động trong phạm vi recheck. Reviewer không thấy launcher receipt; identity của fresh process được ghi riêng trong agent-execution-evidence.json, không sửa raw report.
+
+
+## R5 current-delivery independent review
+
+R5-01 MINOR — **CONFIRMED bằng code inspection**, chưa mutation-reproduce: render.py ghi browser checks thiếu input-manifest hash, verify_delivery.py không reject stale anchor receipt theo hash/frame set. Reviewer tự đối chiếu 259 current samples với evaluator, không thấy stale data. **DISCLOSED**, không sửa helper trong lượt đóng gói; không gọi đây là regression/mutation proof hoặc lỗi picture hiện tại. [Raw review](revision-r5/independent-review.md), [resolution](revision-r5/resolution.md). Full-AV C05 vẫn là evidence gap. F05 có thêm process telemetry r5, orchestration-only overhead chưa đo được.

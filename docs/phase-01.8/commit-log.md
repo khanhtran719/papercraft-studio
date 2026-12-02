@@ -11,3 +11,13 @@
 Snapshot production r3 là commit trên; commit tiếp theo chỉ cập nhật manifest/handoff/index cho chính snapshot này. Tài liệu không tự nhúng hash commit chứa chính nó; tra `git log -- docs/phase-01.8/commit-log.md`.
 
 Không push/merge. Không commit MP4/WAV/AIFF/H264/cache. Media nằm tại `films/validation-retail/pilot/media/` trong repo theo yêu cầu người dùng. R2 giữ riêng ở `media/revisions/r2/`. Bản motion-red.txt được bỏ trailing whitespace ở dòng trống khi đóng gói; original raw text còn trong production commit r3, nội dung assertions không đổi.
+
+
+## Các revision sau phản hồi người dùng
+
+- `a847fca30d8b91f58dfb776acce0f56dca0cdd91` — manifest/handoff r3 lịch sử.
+- `7bd1808cc9a33df872f644f1e4ed973f0d9a8a66` — r4 rear-facing/root yaw/reaction camera và silent preview.
+- `46e2185eaa9cf56a17557f7233a6321cf8353e7a` — Lê Minh selection/access blocker; đã supersede bởi yêu cầu r5.
+- `3db2dde79ca5f6017a4feddda56fe3b9b90960e3` — r5 Google Vietnamese reference voice, measured clock, r4 picture retiming, five-shot delivery và current QA.
+
+Commit tài liệu closeout r5 theo sau production commit; lấy hash chính xác bằng `git log -1 -- docs/phase-01.8/README.md`. Không tự nhúng hash commit chứa file này. Không thay media sau independent r5 review; giữ r3 video ở media/revisions/r3/.

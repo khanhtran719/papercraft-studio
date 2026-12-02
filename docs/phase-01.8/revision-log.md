@@ -22,3 +22,14 @@ User yêu cầu hoàn thành các phần còn lại; [authorization](revision-fo
 - F03-R1/F01-R1 tái hiện trước sửa; independent engineering recheck đóng cả hai. Raw reviews được giữ nguyên.
 
 Kết quả creative cuối và phần chưa kiểm chứng xem creative-review.md. Chưa có full-speed audiovisual review/human acceptance; không tự coi follow-up request là acceptance. Không mở revision mỹ thuật thứ tư hoặc Phase 02.
+
+## R4 và R5 theo phản hồi mới
+
+R4 (7bd1808): sửa root yaw, mặt sau và cạnh giấy, reach sau transfer, camera phản ứng; preview silent 15s. Người dùng tạm chốt hình. R5: người dùng bỏ hướng FPT và chọn âm thanh theo Chỗ trống trên chuyền; tạo 17 câu Google Vietnamese trial, measured 47,4s, retime chung actors/camera/SFX và render đủ 5 shots. Source canonical giữ nguyên; không lấy feedback hình làm human acceptance toàn phim.
+
+Cache identity được sửa; prepare không tự dùng lại Linh cũ. R5 có 13 Node / 4 voice-cache / 57 studio checks, current manifests/QA, reviewer context và findings riêng. Log drafting/invocation failures trong revision-r5/implementation-notes.md; không coi lỗi soạn test là bug reproduction. Full audiovisual review còn giới hạn runtime được công khai.
+
+
+## R5 closeout
+
+Independent reviewer exit 0, PASS_WITH_NOTES trong code/receipts/still scope; R5-01 MINOR disclosed, không rerender hoặc sửa source sau review. Updated current handoff/manifests/reports supersede r3/r4/FPT blocker. Full-AV C05 và human acceptance vẫn pending. Production commit 3db2dde; docs commit xem commit-log.md.

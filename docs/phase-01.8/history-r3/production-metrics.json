@@ -1,0 +1,109 @@
+{
+  "scope": "Phase 01.8 validation-retail/r-open only",
+  "collected_at": "2026-12-01T10:29:07.056815+00:00",
+  "preproduction_active_seconds": null,
+  "asset_preparation_active_seconds": null,
+  "animation_active_seconds": null,
+  "authoring_time_status": "NOT_MEASURED: instrumentation incomplete, context pauses not active time",
+  "measured_jobs_seconds": {
+    "r2_voice_generation_reused": 16.254553667,
+    "r2_sound_synthesis_reused": 2.6667001249999998,
+    "r3_preview": 19.586841042,
+    "r3_render": 100.04251879200001,
+    "r3_edit_mix_encode_qa_extract": 107.72815912499999,
+    "r3_delivery_verifier": 15.353435458
+  },
+  "resource_usage": {
+    "elapsed_seconds": 100.04251879200001,
+    "self_cpu_seconds": 0.9571259999999999,
+    "children_cpu_seconds": 312.913114,
+    "maxrss_self_bytes": 237699072,
+    "maxrss_children_bytes": 863649792,
+    "platform": "macOS",
+    "note": "ru_maxrss is high-water mark, not aggregate concurrent process RAM",
+    "segments": 5
+  },
+  "artifacts_used": {
+    "film_local_production_code_files": 8,
+    "source_files": [
+      "films/validation-retail/pilot/index.html",
+      "films/validation-retail/pilot/scene.js",
+      "films/validation-retail/pilot/motion.mjs",
+      "films/validation-retail/pilot/render.py",
+      "films/validation-retail/pilot/prepare.py",
+      "films/validation-retail/pilot/sound.mjs",
+      "films/validation-retail/pilot/finish.py",
+      "films/validation-retail/pilot/assets.js"
+    ],
+    "data_inputs": [
+      "films/validation-retail/source.txt",
+      "films/validation-retail/cinematic.json",
+      "films/validation-retail/pilot/timeline.json",
+      "films/validation-retail/pilot/subtitle.srt"
+    ],
+    "cue_wavs": 17,
+    "continuous_stems": 4,
+    "video_segments": 5,
+    "final_mp4": 1,
+    "encoded_keyframes": 24,
+    "review_sheets": 3,
+    "art_boards": 3,
+    "capture_hashed_dependencies": 17,
+    "preview_utility_files": 1,
+    "delivery_verifier_files": 1,
+    "post_hashed_inputs": 16
+  },
+  "new_code_physical_lines": {
+    "films/validation-retail/pilot/assets.js": 167,
+    "films/validation-retail/pilot/finish.py": 71,
+    "films/validation-retail/pilot/index.html": 2,
+    "films/validation-retail/pilot/motion.mjs": 55,
+    "films/validation-retail/pilot/motion.test.mjs": 38,
+    "films/validation-retail/pilot/prepare.py": 56,
+    "films/validation-retail/pilot/preview.py": 42,
+    "films/validation-retail/pilot/render.py": 48,
+    "films/validation-retail/pilot/scene.js": 45,
+    "films/validation-retail/pilot/sound.mjs": 20,
+    "films/validation-retail/pilot/upstream-demo.html": 1,
+    "films/validation-retail/pilot/verify_delivery.py": 118
+  },
+  "creative_revision_rounds": 3,
+  "capture_retry_after_known_failure": 1,
+  "continuity_numeric_violations_observed": 0,
+  "continuity_scope": "2,356 evaluator frames + four cut samples; 11 rendered owning-hand contact samples; no full video/collision review",
+  "review_open_findings": 2,
+  "review_open_blocking_findings": 1,
+  "reused_upstream_families": [
+    "Papercraft 0.7.0 unchanged harness",
+    "PaperKit paperTextures/makeCard/paperMaterial/PaperPost",
+    "Three.js pinned r187",
+    "upstream capture_webcodecs/encode_mp4"
+  ],
+  "reused_historical_character_or_environment_assets": 0,
+  "new_character_instances": 4,
+  "shared_character_rig_definitions": 1,
+  "new_environment_instances": 1,
+  "new_named_hero_props": 3,
+  "agent_dispatch_count": 0,
+  "agent_execution_seconds": {
+    "initial_engineering": null,
+    "engineering_recheck": 307.36,
+    "encoded_stills_review": 249.2
+  },
+  "orchestration_overhead_seconds": null,
+  "orchestration_status": "NOT_SEPARATELY_MEASURED: CLI process duration includes model/tool execution and startup",
+  "final_bytes": 125400713,
+  "media_directory_bytes": 914357260,
+  "limits": [
+    "No overall active production duration or speed-up claim",
+    "ru_maxrss is high-water mark, not aggregate RAM",
+    "Physical code lines are inventory, not complexity or productivity metric",
+    "Known numeric continuity violations=0 does not mean all artistic continuity passed"
+  ],
+  "revision": "phase-01.8-r3",
+  "creative_revision_note": "Two original rounds plus one user-authorized focused follow-up",
+  "review_disclosed_minor_findings": 3,
+  "generic_cli_review_count": 3,
+  "reused_upstream_family_count": 4,
+  "reused_asset_count_note": "Four upstream code families; not four scene assets. No garment character/environment assets copied."
+}

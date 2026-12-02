@@ -1,0 +1,81 @@
+{
+  "revision": "phase-01.8-r5",
+  "scope": "r-open only",
+  "delivery_sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+  "jobs_measured_seconds": {
+    "voice_first_generation": 6.973659041,
+    "sound_synthesis": 2.432106333,
+    "render_and_browser_checks": 70.867541625,
+    "edit_mix_encode_qa_extract": 70.97588270899999,
+    "delivery_verifier": 8.361291083
+  },
+  "preproduction_active_seconds": null,
+  "asset_preparation_active_seconds": null,
+  "animation_active_seconds": null,
+  "authoring_status": "NOT_MEASURED; timestamps/waits not treated as active work",
+  "orchestration_overhead_seconds": null,
+  "orchestration_status": "NOT_SEPARATELY_MEASURED",
+  "resource_usage": {
+    "elapsed_seconds": 70.867541625,
+    "self_cpu_seconds": 0.8753230000000001,
+    "children_cpu_seconds": 189.30317,
+    "maxrss_self_bytes": 242843648,
+    "maxrss_children_bytes": 850214912,
+    "platform": "macOS",
+    "note": "ru_maxrss is high-water mark, not aggregate concurrent process RAM",
+    "segments": 5
+  },
+  "revision_rounds_this_request": 1,
+  "continuity_errors_in_numeric_checks": 0,
+  "continuity_error_count_full_av": null,
+  "reused_scene_assets": {
+    "character_instances": 4,
+    "character_rig_definitions": 1,
+    "environment_instances": 1,
+    "hero_props": 3,
+    "source": "existing r4 retail pilot, not garment scene"
+  },
+  "reused_reference_techniques": [
+    "Google Vietnamese trial provider",
+    "cut2 per-cue tempo/punctuation pauses",
+    "quiet felt-piano and voice-first mix approach"
+  ],
+  "new_code_files": [
+    "voice_reference.py",
+    "voice_reference.test.py",
+    "retiming.test.mjs"
+  ],
+  "artifacts_used": {
+    "cue_wavs": 17,
+    "stems": 4,
+    "segments": 5,
+    "final_mp4": 1,
+    "encoded_keyframes": 28,
+    "review_sheets": 3,
+    "art_boards": 3
+  },
+  "agent_review_seconds": 248.06,
+  "limits": [
+    "No whole-film speed-up claim",
+    "Resource high-water is not aggregate RAM",
+    "No actual narration/emotional score without playback perception"
+  ],
+  "production_commit": "3db2dde79ca5f6017a4feddda56fe3b9b90960e3",
+  "agent_review_user_cpu_seconds": 75.42,
+  "agent_review_system_cpu_seconds": 7.36,
+  "agent_review_maxrss_bytes": 381616128,
+  "agent_review_usage": {
+    "input_tokens": 865182,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 19752,
+    "reasoning_output_tokens": 0
+  },
+  "reviewer_initialization_failure_seconds": 0.22,
+  "new_independent_findings": {
+    "critical": 0,
+    "major": 0,
+    "minor": 1,
+    "scope": "source/code/receipts and sampled encoded stills only"
+  }
+}
