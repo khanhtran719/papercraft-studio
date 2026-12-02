@@ -1,0 +1,240 @@
+{
+  "risk": "HIGH",
+  "risk_reason": "A profile leak can alter identity/source constraints or invalidate production evidence.",
+  "invariants": {
+    "P1": "Deterministic closed schema and explicit channel hierarchy",
+    "P2": "Locked identity, series canon and age constraints",
+    "P3": "Frozen profile hash and dependency proof",
+    "P4": "Existing toolkit remains compatible"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/__init__.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/schemas/creative-profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_profiles.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "not-applicable",
+      "reason": "Pure resolver has no shared state; exclusive freeze refuses an existing file, no multi-process production orchestrator introduced."
+    },
+    "recovery": {
+      "status": "not-applicable",
+      "reason": "No retry or partial-run recovery; invalid/truncated snapshots fail JSON/integrity and overwrite is refused."
+    }
+  },
+  "scenarios": [
+    {
+      "id": "P01",
+      "invariants": [
+        "P1"
+      ],
+      "category": "changed-behavior",
+      "technique": "contract",
+      "failure_mode": "Channel leakage or implicit precedence",
+      "oracle": "Explicit Vietnamese/English fixtures and independent expected values",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P02",
+      "invariants": [
+        "P2"
+      ],
+      "category": "authorization",
+      "technique": "contract",
+      "failure_mode": "Lower layer overrides canonical identity/safety",
+      "oracle": "Forbidden mutations from Phase 02 brief",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P03",
+      "invariants": [
+        "P1",
+        "P2"
+      ],
+      "category": "failure",
+      "technique": "mutation",
+      "failure_mode": "Unknown schema/value/age/lock accepted",
+      "oracle": "Malformed and conflicting fixture rejection",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P04",
+      "invariants": [
+        "P3"
+      ],
+      "category": "boundary",
+      "technique": "integration",
+      "failure_mode": "Overwrite or stale hash/dependency reused",
+      "oracle": "Actual temporary file mutation/exclusive freeze and declared-path impact",
+      "check_ids": [
+        "profiles"
+      ]
+    },
+    {
+      "id": "P05",
+      "invariants": [
+        "P4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Existing contracts regress",
+      "oracle": "Existing 57 studio tests and pinned provenance",
+      "check_ids": [
+        "studio"
+      ]
+    },
+    {
+      "id": "P06",
+      "invariants": [
+        "P4"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "Vendor/source package changes",
+      "oracle": "167 pinned file checks",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "profiles",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-p",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e",
+      "attempt_id": "3ea7ba2b1c4341a7a82654a547c43e10",
+      "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/3ea7ba2b1c4341a7a82654a547c43e10/receipt.json",
+      "artifact_sha256": "1b73e362a67e461f25e149fb5ed564675853373ad60d44da7b686193093ce3d4",
+      "attempts": [
+        {
+          "attempt_id": "3ea7ba2b1c4341a7a82654a547c43e10",
+          "intent": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/3ea7ba2b1c4341a7a82654a547c43e10/intent.json",
+          "intent_sha256": "cbd8bda7a1584eb3fec53f880a310d5d264bea6c77379c34abe5a9b85bda061f",
+          "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/3ea7ba2b1c4341a7a82654a547c43e10/receipt.json",
+          "artifact_sha256": "1b73e362a67e461f25e149fb5ed564675853373ad60d44da7b686193093ce3d4",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "studio",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e",
+      "attempt_id": "a8f3f7cfbdeb43c58fab2f06868d9cb1",
+      "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/a8f3f7cfbdeb43c58fab2f06868d9cb1/receipt.json",
+      "artifact_sha256": "effa51dc20c31852cc26047e5adc0879d997cdc09ea19bdff1453dbf999babed",
+      "attempts": [
+        {
+          "attempt_id": "a8f3f7cfbdeb43c58fab2f06868d9cb1",
+          "intent": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/a8f3f7cfbdeb43c58fab2f06868d9cb1/intent.json",
+          "intent_sha256": "90762d4a663e26adcf4d9cf60b5f5e3d7b204840af5a81e46bf59a6ab4482169",
+          "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/a8f3f7cfbdeb43c58fab2f06868d9cb1/receipt.json",
+          "artifact_sha256": "effa51dc20c31852cc26047e5adc0879d997cdc09ea19bdff1453dbf999babed",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: \\d+ pinned files, \\d+ local links; no copied large media"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e",
+      "attempt_id": "442dabdec7dd4463927a9bb7d7bd20a3",
+      "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/442dabdec7dd4463927a9bb7d7bd20a3/receipt.json",
+      "artifact_sha256": "044c266c018ce88663774d4e116334908b84131642ce6b13a25678af6df828ec",
+      "attempts": [
+        {
+          "attempt_id": "442dabdec7dd4463927a9bb7d7bd20a3",
+          "intent": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/442dabdec7dd4463927a9bb7d7bd20a3/intent.json",
+          "intent_sha256": "8f797ca149ce4bb523fc3320753c4ee12067ab9474916a78573c265f05c21059",
+          "artifact": "check-evidence/e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e/442dabdec7dd4463927a9bb7d7bd20a3/receipt.json",
+          "artifact_sha256": "044c266c018ce88663774d4e116334908b84131642ce6b13a25678af6df828ec",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Renderer/profile consumer integration belongs to subsequent subphases; no creative or human acceptance claim."
+  ]
+}

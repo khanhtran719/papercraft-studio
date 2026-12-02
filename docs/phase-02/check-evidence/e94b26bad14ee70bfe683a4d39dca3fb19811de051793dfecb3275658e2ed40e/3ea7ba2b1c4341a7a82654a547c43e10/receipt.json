@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "record_id": "e94b26bad14ee70bfe683a4d39dca3fb19811de051793dfecb3275658e2ed40e",
+  "check_id": "profiles",
+  "attempt_id": "3ea7ba2b1c4341a7a82654a547c43e10",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]",
+    "-s",
+    "[REDACTED ARG]",
+    "-p",
+    "[REDACTED ARG]",
+    "-v"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T04:48:38.564405+00:00",
+  "finished": "2026-12-02T04:48:38.634617+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/__init__.py": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/schemas/creative-profile.json": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py": "6c583305161845a22294989127edb930f50f818d8e4229eb755a34e659b07bc4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_profiles.py": "b27c5e9a793eec08795c21f5058f32c46b3c47962b60b5bf77b64b5f876b211f"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 11 tests in 0.015s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 14
+}

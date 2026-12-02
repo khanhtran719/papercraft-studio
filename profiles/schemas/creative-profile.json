@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "description": "Closed leaf-path schema. Objects are patches; lists replace atomically. No external validator required.",
+  "fields": {
+    "technical.width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "technical.height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "technical.fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "technical.sample_rate": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "technical.deterministic": {
+      "type": "boolean",
+      "const": true
+    },
+    "technical.source_fidelity": {
+      "type": "boolean",
+      "const": true
+    },
+    "identity.channel_id": {
+      "type": "string"
+    },
+    "identity.format_id": {
+      "type": "string"
+    },
+    "identity.series_id": {
+      "type": "string"
+    },
+    "identity.film_id": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "storytelling": {
+      "type": "string"
+    },
+    "visual.style": {
+      "type": "string"
+    },
+    "character.design": {
+      "type": "string"
+    },
+    "environment.design": {
+      "type": "string"
+    },
+    "materials.style": {
+      "type": "string"
+    },
+    "lighting.style": {
+      "type": "string"
+    },
+    "animation.style": {
+      "type": "string"
+    },
+    "camera.style": {
+      "type": "string"
+    },
+    "sound.identity": {
+      "type": "string"
+    },
+    "typography.family": {
+      "type": "string"
+    },
+    "series.design_version": {
+      "type": "string"
+    },
+    "creative.theme": {
+      "type": "string"
+    },
+    "creative.mood": {
+      "type": "string"
+    },
+    "audience.age_band": {
+      "type": "string",
+      "enum": [
+        "adult",
+        "2-3",
+        "4-6",
+        "7-10"
+      ]
+    },
+    "audience.min_age": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "audience.max_age": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "animation.intensity": {
+      "type": "number",
+      "minimum": 0
+    },
+    "camera.max_speed": {
+      "type": "number",
+      "minimum": 0
+    },
+    "color.palette": {
+      "type": "array",
+      "items": "color",
+      "nonempty": true
+    },
+    "editing.principles": {
+      "type": "array",
+      "items": "string",
+      "nonempty": true
+    },
+    "safety.constraints": {
+      "type": "array",
+      "items": "string",
+      "nonempty": true
+    },
+    "quality.checks": {
+      "type": "array",
+      "items": "string",
+      "nonempty": true
+    },
+    "references": {
+      "type": "array",
+      "items": "string",
+      "nonempty": true
+    },
+    "series.character_ids": {
+      "type": "array",
+      "items": "string",
+      "nonempty": true
+    },
+    "variations": {
+      "type": "array",
+      "items": "string"
+    },
+    "series.voice_ids": {
+      "type": "array",
+      "items": "string"
+    },
+    "narration.mode": {
+      "type": "string",
+      "enum": [
+        "narration-led",
+        "dialogue-led",
+        "non-verbal",
+        "optional"
+      ]
+    },
+    "narration.voice_id": {
+      "type": "nullable-string"
+    },
+    "series.canon_sha256": {
+      "type": "hash"
+    }
+  },
+  "optional_prefixes": [
+    "identity.series_id",
+    "series",
+    "creative"
+  ],
+  "scene_protected_prefixes": [
+    "identity",
+    "audience",
+    "safety",
+    "series",
+    "language",
+    "technical"
+  ],
+  "automatic_locks": [
+    "identity.channel_id",
+    "identity.format_id",
+    "identity.series_id",
+    "series",
+    "technical.source_fidelity",
+    "technical.deterministic"
+  ]
+}
