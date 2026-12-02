@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "sha256": "dcbcb6dd794c5ef69cedef6e44e2b1970cb9f71ee39a8c883147dd2811c5ee3b",
+  "frames": 1366,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "pts_max_error": 3.3333333604446125e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9997616779545566,
+        "rmse": 0.00191181650255052
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9997656556768562,
+        "rmse": 0.0018960038207192615
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "a5614b6203ce1ddd05f6ccaea0495155a5c6d3e0a95f46fba62ee4370aa7c185",
+  "master_samples": 2185600,
+  "decoded_samples": 2185600,
+  "aac_tail_samples": 0,
+  "subtitle_cues": 14,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "binding": {
+    "film_id": "FLAGSHIP-014",
+    "scope": "sequence:n014-mentor",
+    "revision": "narrative-r1",
+    "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+    "profile_sha256": "fba78dc37499d12e418ec48b44c2413c9f36d0a5702faa1c3d5bd6aa28e4d9dd"
+  },
+  "input_manifest_sha256": "18853f7d22d56318894b88212ea90d575bec8ec3a5c5fa12c198bf532f707002",
+  "post_input_manifest_sha256": "0b129bb834ef14d0417c7e57f7a944519cff11548de5684e02ee517d805c36fc",
+  "media": "films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/pilot.mp4",
+  "mix_gain_db": 0.8299999999999983,
+  "mix_measurement": {
+    "input_i": "-18.83",
+    "input_tp": "-4.99",
+    "input_lra": "3.20",
+    "input_thresh": "-29.52",
+    "output_i": "-18.12",
+    "output_tp": "-3.83",
+    "output_lra": "2.70",
+    "output_thresh": "-28.76",
+    "normalization_type": "dynamic",
+    "target_offset": "0.12"
+  },
+  "elapsed_seconds": 22.088531749999998
+}

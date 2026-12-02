@@ -1,0 +1,32 @@
+{
+  "preparation_seconds": 0.023930165999999996,
+  "sound_synthesis_seconds": 1.3120729159999998,
+  "preflight_seconds": 48.486111334,
+  "render_seconds": 59.694267958,
+  "post_and_technical_qa_seconds": 22.088531749999998,
+  "encoded_stills_seconds": 5.864300083,
+  "source_registry_assets_reused": [
+    "minh",
+    "an",
+    "environment",
+    "laptop"
+  ],
+  "new_art_assets": 0,
+  "creative_revision_rounds_after_preflight": 0,
+  "render_attempts": 1,
+  "rendered_shots": 8,
+  "reused_video_segments": 0,
+  "continuity_failures_in_numeric_checks": 0,
+  "external_voice_requests_this_resume": 0,
+  "previous_voice_acquisition": {
+    "reused_accepted_samples": 3,
+    "new_completed_samples": 11
+  },
+  "timed_stages_only": true,
+  "preproduction_time": "NOT_MEASURED",
+  "asset_preparation_time": "NOT_MEASURED",
+  "animation_authoring_time": "NOT_MEASURED",
+  "agent_time_and_overhead": "NOT_MEASURED; coordinator-direct",
+  "cpu_memory_usage": "NOT_MEASURED",
+  "end_to_end_wall_time": "NOT_MEASURED"
+}

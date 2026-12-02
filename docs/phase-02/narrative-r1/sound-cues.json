@@ -1,0 +1,104 @@
+{
+  "source": "Original office score/foley from Papercraft 0.7.0 MIT synth primitives",
+  "seed": 1414,
+  "sample_rate": 48000,
+  "events": [
+    {
+      "kind": "felt-piano",
+      "time": 0.5,
+      "midi": 52,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 1.15,
+      "midi": 59,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 1.8,
+      "midi": 64,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 14.3,
+      "midi": 50,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 14.950000000000001,
+      "midi": 57,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 21.533333333333335,
+      "midi": 53,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 22.183333333333334,
+      "midi": 60,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 22.833333333333336,
+      "midi": 65,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 36.233333333333334,
+      "midi": 55,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 36.88333333333333,
+      "midi": 62,
+      "gain": 0.034
+    },
+    {
+      "kind": "felt-piano",
+      "time": 37.53333333333333,
+      "midi": 67,
+      "gain": 0.034
+    },
+    {
+      "kind": "paper-desk-contact",
+      "action": "hold_start",
+      "time": 14.3,
+      "gain": 0.02
+    },
+    {
+      "kind": "paper-desk-contact",
+      "action": "withdraw_start",
+      "time": 20.5,
+      "gain": 0.009
+    },
+    {
+      "kind": "paper-desk-contact",
+      "action": "docs_start",
+      "time": 25,
+      "gain": 0.008
+    },
+    {
+      "kind": "keyboard-tap",
+      "time": 39.36666666666667
+    },
+    {
+      "kind": "keyboard-tap",
+      "time": 39.54666666666667
+    },
+    {
+      "kind": "keyboard-tap",
+      "time": 39.96666666666667
+    }
+  ],
+  "elapsed_seconds": 1.3120729159999998
+}

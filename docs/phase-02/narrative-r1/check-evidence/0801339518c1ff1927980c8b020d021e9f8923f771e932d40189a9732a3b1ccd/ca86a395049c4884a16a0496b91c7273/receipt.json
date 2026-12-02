@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "record_id": "0801339518c1ff1927980c8b020d021e9f8923f771e932d40189a9732a3b1ccd",
+  "check_id": "delivery",
+  "attempt_id": "ca86a395049c4884a16a0496b91c7273",
+  "command": [
+    "python3",
+    "docs/phase-02/narrative-r1/check_delivery.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-02T08:16:15.784874+00:00",
+  "finished": "2026-12-02T08:16:18.814923+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/voice.py": "908c2ab321f78dd29fef820bdc45bfdfe59a7ff34698c03f203aab49779707fd",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/production.py": "ca542f77b759a4720bb0dfdf3d8147ff12df1fa2b549cea94b73bcee28397d83",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/motion.mjs": "8795b83dfad70ed40c045c3c4468977d633a01e609ac7edd7f56a8e9fa9070af",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/scene.js": "6dcbda8d6e6b1e60eeea85522363f5bd86d99fbc01b6621353d117eadfb57feb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/sound.mjs": "fa465e8eae6914d16750087c9ea7c38d7bf5d30f51533aa7307ea78da1db6e89",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/review.py": "bfaa270c53a46fb2de42780705c947f6a9e96af68fc7e443c1c54d4be5dd12ad",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/check-motion.mjs": "8bb12b6553e85fb9dc5f8dc1bce1cfcb36b36f0d8ea604278de263b89ef0b94b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json": "569321d43d1ce50fe0a000951635a9cb1f5e38da505403ff214e52e439ed506d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/effective-profile.json": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/subtitle.srt": "e3fefad5e4e6a368dc2e0f0876e490873f247d863091e07d53547548677fcdd5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_pilot.py": "df774b423705901ec8ea3899b88a5e8717264c009fc978f2f6fe1ca0e968c9ea",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02/narrative-r1/check_delivery.py": "f3c07d16e749ce8e72dd35f17cee52b64e68aa3ce48aaa1578b0f4c7072ee2c7",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/pilot.mp4": "dcbcb6dd794c5ef69cedef6e44e2b1970cb9f71ee39a8c883147dd2811c5ee3b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/technical-qa.json": "ab65f57f71524fc4883a413649a17c3fedcaef0bc33bffc6b93e5589f243760b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/input-manifest.json": "18853f7d22d56318894b88212ea90d575bec8ec3a5c5fa12c198bf532f707002",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/post-input-manifest.json": "0b129bb834ef14d0417c7e57f7a944519cff11548de5684e02ee517d805c36fc",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/browser-checks.json": "04373cbe7e9fb57255df32ed1c2a9eb35bbf8f394be2d870bd1135000e3c0df0",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/voice/trial.json": "979e8ed7f98492ca53293f014f2bf0f9ae143dd62170dfc7e41892e86828a5fa",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/review/index.json": "da2e7c8a7d7d3196244d944b1b27bb1798f6be276f3410f0a94309ca90ff9eb7"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS delivery input binding, exact raw voice assembly, 35 encoded stills and measured AAC loudness",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

@@ -1,0 +1,91 @@
+{
+  "risk": "LOW",
+  "risk_reason": "Read-only verification of a concrete local delivery plus an exclusive report output; no render/provider mutation.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/production.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/sound.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/review.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/check-motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/effective-profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/narrative-pilot/subtitle.srt",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_narrative_pilot.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02/narrative-r1/check_delivery.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/pilot.mp4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/technical-qa.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/input-manifest.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/post-input-manifest.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/segments/browser-checks.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/voice/trial.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/media/narrative-r1/review/index.json"
+  ],
+  "invariants": {
+    "D1": "Delivery and encoded review match current frozen inputs and capture receipts",
+    "D2": "Every spoken sample is preserved, pauses are explicit and actual AAC meets level limits",
+    "D3": "Historical film and shared runtime remain unchanged"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "delivery",
+      "invariants": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Stale delivery, substituted/truncated voice, mismatched images, altered baseline or wrong loudness",
+      "technique": "integration",
+      "oracle": "Current hashes/manifests, exact original WAV bytes at frame positions, Git historical diff and actual AAC FFmpeg measurement",
+      "check_ids": [
+        "delivery"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS delivery input binding, exact raw voice assembly, 35 encoded stills and measured AAC loudness"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "docs/phase-02/narrative-r1/check_delivery.py"
+      ],
+      "record_id": "0801339518c1ff1927980c8b020d021e9f8923f771e932d40189a9732a3b1ccd",
+      "attempt_id": "ca86a395049c4884a16a0496b91c7273",
+      "artifact": "check-evidence/0801339518c1ff1927980c8b020d021e9f8923f771e932d40189a9732a3b1ccd/ca86a395049c4884a16a0496b91c7273/receipt.json",
+      "artifact_sha256": "8319800e7d1187cda7fa2d3b969b434439e31eb605b639ae8a677eee8773ebcd",
+      "attempts": [
+        {
+          "attempt_id": "ca86a395049c4884a16a0496b91c7273",
+          "intent": "check-evidence/0801339518c1ff1927980c8b020d021e9f8923f771e932d40189a9732a3b1ccd/ca86a395049c4884a16a0496b91c7273/intent.json",
+          "intent_sha256": "667632dfa84173d7c46e46c619b8be8112c65f88cef1a8f2e2a09560edf07a36",
+          "artifact": "check-evidence/0801339518c1ff1927980c8b020d021e9f8923f771e932d40189a9732a3b1ccd/ca86a395049c4884a16a0496b91c7273/receipt.json",
+          "artifact_sha256": "8319800e7d1187cda7fa2d3b969b434439e31eb605b639ae8a677eee8773ebcd",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "integration-verified",
+  "unverified": [
+    "Art/acting/voice/emotion require actual perception; this audit does not establish creative quality or human approval."
+  ]
+}
