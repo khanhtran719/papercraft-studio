@@ -1,3 +1,5 @@
 # assets
 
-Ranh giới: resolve stable asset IDs và instance state. Chưa triển khai ở Phase 01; không có renderer API giả. Xem runtime/README.md và Phase 02 backlog.
+`createPaperTools` giữ construction/seed order; `createRegistry` giữ definition/instance/anchor identity. Artwork và provenance do phim sở hữu; library promotion cần evidence riêng.
+
+API, cách chạy và giới hạn: [runtime](../README.md).
