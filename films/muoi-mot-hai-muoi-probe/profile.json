@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "kind": "film",
+  "id": "muoi-mot-hai-muoi-probe",
+  "version": "1.0.0",
+  "channel_id": "narrative",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "films/muoi-mot-hai-muoi-probe/brief.md",
+    "sha256": "c3e7c9c25d7a14b6259ab11acce90ce8103e5fb3935d0ae0c12d7840e8ec5616"
+  },
+  "values": {
+    "identity": {
+      "film_id": "muoi-mot-hai-muoi-probe"
+    },
+    "color": {
+      "palette": [
+        "#EDE1C8",
+        "#303E48",
+        "#557383",
+        "#47756F",
+        "#DCD4BC"
+      ]
+    },
+    "creative": {
+      "theme": "professional-growth",
+      "mood": "reflective"
+    }
+  },
+  "overrides": [
+    "color.palette"
+  ],
+  "locks": []
+}

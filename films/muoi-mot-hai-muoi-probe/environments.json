@@ -1,0 +1,56 @@
+{
+  "environments": [
+    {
+      "id": "office-january",
+      "assetVersion": "office-runtime-1",
+      "provenance": {
+        "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/assets.js",
+        "sha256": "a4f17ff272dd9d9527cb40c2b57d36e19896b16f628d92b8d7be957dc8d9318e",
+        "status": "FILM_OWNED_REUSE_NOT_LIBRARY_PROMOTION"
+      },
+      "layout": "same desk/window geometry; January story context",
+      "anchors": {
+        "laptop": [
+          -0.85,
+          1.66,
+          1.02
+        ],
+        "leftKeyboard": [
+          -1.12,
+          1.79,
+          0.93
+        ],
+        "rightKeyboard": [
+          -0.58,
+          1.79,
+          0.93
+        ]
+      },
+      "light": "warm daytime key; restrained cool fill",
+      "cameraBounds": {
+        "side": "x < -0.85 for both shots"
+      },
+      "instances": [
+        "minh",
+        "laptop"
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "laptop",
+      "assetId": "office-laptop",
+      "initialOwner": "minh",
+      "support": "desk",
+      "initialTransform": [
+        -0.85,
+        1.66,
+        1.02
+      ],
+      "states": [
+        "stationary-open"
+      ],
+      "new_artwork": "context-specific screen and time 11:20"
+    }
+  ]
+}

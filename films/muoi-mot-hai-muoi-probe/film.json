@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "slug": "muoi-mot-hai-muoi-probe",
+  "title": "11:20 — workflow probe",
+  "status": "preproduction-visual-probe-delivered",
+  "source": {
+    "file": "source.txt",
+    "originalName": "source.txt",
+    "bytes": 21416,
+    "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+  },
+  "preserveFullScript": true,
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "container": "mp4"
+  },
+  "targetDurationSeconds": null,
+  "mediaDirectory": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/muoi-mot-hai-muoi-probe/media",
+  "verificationStatus": "technical-tested-visual-self-review-limited",
+  "mode": "pre-production",
+  "currentPreview": "media/r3/preview.mp4"
+}

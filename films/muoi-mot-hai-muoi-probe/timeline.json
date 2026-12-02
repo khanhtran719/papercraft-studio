@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "ESTIMATED_VISUAL_ONLY",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 240,
+  "audio": null,
+  "action_frames": {
+    "typing_end": 48,
+    "release_start": 90,
+    "release_end": 130,
+    "look_start": 140,
+    "look_end": 190
+  },
+  "shots": [
+    {
+      "id": "p-s01",
+      "start_frame": 0,
+      "end_frame": 105,
+      "camera": {
+        "from": [
+          -3.8,
+          5.7,
+          -0.85
+        ],
+        "to": [
+          -3.8,
+          5.7,
+          -0.85
+        ],
+        "target": [
+          -0.8,
+          1.9,
+          0.75
+        ],
+        "fov": 42
+      }
+    },
+    {
+      "id": "p-s02",
+      "start_frame": 105,
+      "end_frame": 240,
+      "camera": {
+        "from": [
+          -3.6,
+          3.4,
+          6.5
+        ],
+        "to": [
+          -3.6,
+          3.4,
+          6.5
+        ],
+        "target": [
+          -0.7,
+          2.1,
+          0.35
+        ],
+        "fov": 34
+      }
+    }
+  ],
+  "pose_frames": [
+    0,
+    30,
+    48,
+    89,
+    90,
+    104,
+    105,
+    106,
+    120,
+    130,
+    170,
+    190,
+    239
+  ]
+}

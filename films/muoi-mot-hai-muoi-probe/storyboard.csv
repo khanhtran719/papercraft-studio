@@ -1,0 +1,3 @@
+shot_id,start_frame,end_frame,source_unit,purpose,action,entry_state,exit_state,transition
+p-s01,0,105,u004,Thời gian và công việc kết thúc,Gõ nốt rồi rút tay,hai tay ở bàn phím,rút tay 15 trên 40 frame,cắt giữa động tác để thấy phản ứng
+p-s02,105,240,u004,Khoảng trống sau khi ngừng làm,tiếp tục rút tay rồi ngẩng đầu,tiếp tục cùng run,rời bàn phím và nhìn phía trước,giữ cuối 50 frame để đọc phản ứng

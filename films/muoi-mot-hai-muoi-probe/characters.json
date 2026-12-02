@@ -1,0 +1,37 @@
+{
+  "characters": [
+    {
+      "id": "minh",
+      "displayName": "Minh",
+      "assetVersion": "office-runtime-1",
+      "provenance": {
+        "path": "films/nguoi-viet-phan-tiep-theo/runtime-pilot/assets.js",
+        "sha256": "a4f17ff272dd9d9527cb40c2b57d36e19896b16f628d92b8d7be957dc8d9318e",
+        "status": "FILM_OWNED_REUSE_NOT_LIBRARY_PROMOTION"
+      },
+      "scale": 1,
+      "palette": [
+        "#557383",
+        "#303E48"
+      ],
+      "rig": "runtime/characters/layered-rig.mjs",
+      "actions": [
+        "finish-typing",
+        "release",
+        "look-up"
+      ],
+      "initialState": {
+        "position": [
+          -0.85,
+          0,
+          0
+        ],
+        "bodyYaw": 0,
+        "costume": "blue-shirt-glasses"
+      }
+    }
+  ],
+  "unused": [
+    "an hidden by film adapter"
+  ]
+}

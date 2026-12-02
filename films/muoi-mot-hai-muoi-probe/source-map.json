@@ -1,0 +1,33 @@
+{
+  "source_project": "FLAGSHIP-014",
+  "source_file": "source.txt",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "copied_from": "films/nguoi-viet-phan-tiep-theo/source.txt",
+  "upstream_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-014",
+  "source_approval": "PENDING_HUMAN_ACCEPTANCE",
+  "production_authorization": {
+    "status": "AUTHORIZED_PREPRODUCTION_PROBE",
+    "provenance": "User: Oke, triển khai tiếp đi; handoff workflow check",
+    "full_film": false
+  },
+  "scope": [
+    "u004"
+  ],
+  "cues": [
+    {
+      "id": "p-c001",
+      "source_unit": "u004",
+      "line_start": 7,
+      "line_end": 7,
+      "role": "narration",
+      "speaker": "narrator",
+      "source_text": "Mười một giờ hai mươi, bạn hết việc để gõ.",
+      "spoken_text": "Mười một giờ hai mươi, bạn hết việc để gõ.",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "audio_ref": null,
+      "measured_duration_seconds": null
+    }
+  ],
+  "dialogue": [],
+  "outside_scope": "All other source units retained in source.txt; no whole-film coverage claim"
+}
