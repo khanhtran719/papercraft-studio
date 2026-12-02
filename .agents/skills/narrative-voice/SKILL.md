@@ -11,7 +11,7 @@ Giọng đã chốt cho **người kể của Narrative**: LucyLab `vobfq29MDccJ
 
 ## Chọn giọng theo vai
 
-Phân loại từng cue thành narration hoặc dialogue, ghi speaker trước khi gọi API. Giọng narrator trong profile không tự áp cho thoại nhân vật. [Danh sách giọng thoại](../../../profiles/channels/narrative/dialogue-voices.json) lưu mã `ijtrbdnpVgXpMzzpCKoHP6` do người dùng chọn để thử cho An và giữ cho vai nam về sau; trạng thái nghe chưa được chốt. Không suy ra tuổi/chất giọng hay tên từ mã. Khi thử một vai, chỉ tạo những cue của vai đó; tái dùng narration đã kiểm hash. Xem [cue map thử An](../../../films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json) để giữ ID nguồn khi trial đánh số lại từ đầu. Casting của phim mới vẫn phải phù hợp nhân vật, không mặc nhiên áp một giọng cho mọi vai nam.
+Phân loại từng cue thành narration hoặc dialogue, ghi speaker trước khi gọi API. Giọng narrator trong profile không tự áp cho thoại nhân vật. [Danh sách giọng thoại](../../../profiles/channels/narrative/dialogue-voices.json) lưu mã `ijtrbdnpVgXpMzzpCKoHP6` do người dùng chọn để thử cho An và giữ cho vai nam về sau; hai mẫu đã được người dùng chấp nhận tạm trong [quyết định mẫu](../../../profiles/channels/narrative/dialogue-sample-decision.json). Người dùng đã hoãn ghép vào pilot; không tự tiếp tục bước ghép. Chấp nhận mẫu không là nghiệm thu bản phim đã mix. Không suy ra tuổi/chất giọng hay tên từ mã. Khi thử một vai, chỉ tạo những cue của vai đó; tái dùng narration đã kiểm hash. Xem [cue map thử An](../../../films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json) để giữ ID nguồn khi trial đánh số lại từ đầu. Casting của phim mới vẫn phải phù hợp nhân vật, không mặc nhiên áp một giọng cho mọi vai nam.
 
 ## Danh sách giọng LucyLab
 

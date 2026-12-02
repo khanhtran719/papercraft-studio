@@ -16,4 +16,8 @@ Runtime-r4 đã render lại hai pilot bằng code sau F13/F14 và xác minh đ�
 
 Phần còn lại: review độc lập, nghe/xem video tốc độ thực và Kids production khi được đưa lại vào scope. Hai channel profiles vẫn CANDIDATE.
 
-Ngày 02/12/2026: người dùng đã chốt [giọng Narrative LucyLab](../../profiles/channels/narrative/voice-selection.md); có [skill vận hành](../../.agents/skills/narrative-voice/SKILL.md). Profile authoring Narrative lên 1.1.0; r4 vẫn thuộc frozen profile cũ. Bước tiếp theo là một revision pilot FLAGSHIP-014 dùng giọng mới: reuse ba mẫu hợp lệ, tạo phần lời còn lại, biên tập khoảng thở, khóa measured timeline, chỉnh diễn xuất/camera theo action clock rồi mix/render/review. Việc chọn giọng không tự đóng G2/G4 hoặc Phase 02.
+Ngày 02/12/2026: [Narrative r1](narrative-r1/README.md) đã hoàn thành render và technical QA: 14 cues, 8 shots, 1.366 frames / 45.533 giây. Đây là revision dùng giọng kể LucyLab, chưa là full creative/independent acceptance. Runtime-r4 là mốc migration lịch sử, không phải revision voice mới nhất của FLAGSHIP-014.
+
+[API danh sách giọng và trial thoại An](../voice-trial/voice-list-and-dialogue/README.md) đã triển khai/test ở commit 419ed81. Người dùng đã [tạm chấp nhận hai mẫu thoại nam](../../profiles/channels/narrative/dialogue-sample-decision.json), giữ giọng narrator; ghép thoại vào phim DEFERRED_BY_USER. Không gọi thêm TTS hoặc đổi delivery từ quyết định này.
+
+[Đợt kiểm workflow hiện hành](workflow-check/README.md) theo chỉ đạo tiếp tục: đồng bộ hồ sơ, review đúng phạm vi khả dụng, khởi tạo dossier và preview hình từ một đoạn nguồn khác bằng shared runtime. Kids vẫn hoãn; không tự đóng Phase 02 hoặc mở Phase 03.

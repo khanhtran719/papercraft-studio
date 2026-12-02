@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "channel_id": "narrative",
-  "purpose": "Candidate voice choices for character dialogue; explicit casting per film",
+  "purpose": "User-selected character dialogue voices; explicit casting per film",
   "narrator_profile": "profiles/channels/narrative/profile.json",
   "voices": [
     {
@@ -12,14 +12,17 @@
       "blockVersion": 0,
       "speed": 1,
       "role": "male-character-dialogue",
-      "selection_status": "USER_SELECTED_FOR_TRIAL",
-      "listening_status": "NOT_VERIFIED",
+      "selection_status": "TEMPORARILY_ACCEPTED_BY_USER",
+      "listening_status": "USER_SAMPLE_FEEDBACK_ACCEPTED",
       "provenance": {
         "kind": "user_instruction",
         "date": "2026-12-02",
         "text": "ijtrbdnpVgXpMzzpCKoHP6 thử này đi, và lưu lại nếu kịch bản sau cần giọng nam nói thoại"
       },
-      "trial": "films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json"
+      "trial": "films/nguoi-viet-phan-tiep-theo/dialogue-trial/cue-map.json",
+      "sample_decision": "profiles/channels/narrative/dialogue-sample-decision.json",
+      "sample_decision_sha256": "9a9a62a220e52a4082232ecb76fff5026cd44620d1b3d5ffc2ea7b14baf75355",
+      "pilot_integration": "DEFERRED_BY_USER"
     }
   ]
 }

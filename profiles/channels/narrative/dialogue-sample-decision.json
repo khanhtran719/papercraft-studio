@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "human_sample_decision",
+  "date": "2026-12-02",
+  "source": "current user conversation",
+  "quotes": [
+    "Oke, ổn ổn rồi đấy.",
+    "Tạm thời chốt là như vậy\nBỏ qua bước ghép đi. Giờ mình còn gì cần check nữa"
+  ],
+  "scope": "Two raw An dialogue WAV samples; temporary voice choice for An and future suitable male roles",
+  "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+  "status": "TEMPORARILY_ACCEPTED_BY_USER",
+  "samples": [
+    {
+      "cue_id": "c0001",
+      "sha256": "38b239f44b920b43b56f3fd3230b3f87a0224f2c519d547bd597b57ed68cd8d2"
+    },
+    {
+      "cue_id": "c0002",
+      "sha256": "fc75524a38db37cb9a3f0fd4d6b931ce22a5ed5451935b59446fc2c062645515"
+    }
+  ],
+  "integration": "DEFERRED_BY_USER",
+  "narrator_voice_id": "vobfq29MDccJJPpsVLHZxV",
+  "does_not_approve": [
+    "remixed pilot",
+    "full-film production",
+    "G2 creative pass",
+    "G4 delivery acceptance"
+  ],
+  "coordinator_listening": "NOT_PERFORMED"
+}

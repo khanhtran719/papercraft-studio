@@ -17,7 +17,7 @@ Kết quả live 02/12/2026: API trả trang 1 có `total=0`, `items=[]`, `hasNe
 
 ## Giọng theo vai
 
-Giọng profile Narrative dành cho narrator. [Registry thoại nam](../../profiles/channels/narrative/dialogue-voices.json) lưu lựa chọn để thử `ijtrbdnpVgXpMzzpCKoHP6`; chưa là nghe đạt. Dùng `--voice-id` khi tạo riêng cue thoại, giữ cue map về kịch bản. Không đổi narrator profile để thay giọng một nhân vật.
+Giọng profile Narrative dành cho narrator. [Registry thoại nam](../../profiles/channels/narrative/dialogue-voices.json) lưu giọng `ijtrbdnpVgXpMzzpCKoHP6`, được người dùng chấp nhận tạm hai mẫu; ghép vào pilot đã hoãn. Xem [quyết định mẫu](../../profiles/channels/narrative/dialogue-sample-decision.json). Dùng `--voice-id` khi tạo riêng cue thoại, giữ cue map về kịch bản. Không đổi narrator profile để thay giọng một nhân vật.
 
 ## Cách chạy TTS
 
