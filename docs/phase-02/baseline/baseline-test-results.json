@@ -1,0 +1,191 @@
+{
+  "baseline": "e33e4c9debf86d5f9364786a4b588db61d67293f",
+  "checks": {
+    "studio": {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 1.258659208,
+      "started_epoch": 1796185791.228839,
+      "log": "/private/tmp/papercraft-phase02-audit/studio.txt",
+      "log_sha256": "40a47c223e7c23427fc62d1f970906a6e5e100d74345c49d665454d713dbabeb",
+      "tail": [
+        "test_revision_cannot_erase_blocking_finding (test_studio.StudioTests) ... ok",
+        "test_strict_json_duplicate_and_nan_rejected (test_studio.StudioTests) ... ok",
+        "test_symlink_inside_film_is_rejected (test_studio.StudioTests) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 57 tests in 1.177s",
+        "",
+        "OK"
+      ]
+    },
+    "historical-node": {
+      "command": [
+        "node",
+        "--test",
+        "examples/cho-trong-tren-chuyen/source/tests/assets.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/feature.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/tests/opening.test.mjs",
+        "examples/cho-trong-tren-chuyen/source/cut2/acceptance.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.281202792,
+      "started_epoch": 1796185791.229153,
+      "log": "/private/tmp/papercraft-phase02-audit/historical-node.txt",
+      "log_sha256": "6c5d4b38f5e3ca0b6806445329bd6d6adf93e616fd113f8510c0d4babf54279e",
+      "tail": [
+        "\u2139 tests 17",
+        "\u2139 suites 0",
+        "\u2139 pass 17",
+        "\u2139 fail 0",
+        "\u2139 cancelled 0",
+        "\u2139 skipped 0",
+        "\u2139 todo 0",
+        "\u2139 duration_ms 231.22175"
+      ]
+    },
+    "retail-motion": {
+      "command": [
+        "node",
+        "--test",
+        "films/validation-retail/pilot/motion.test.mjs",
+        "films/validation-retail/pilot/orientation.test.mjs",
+        "films/validation-retail/pilot/retiming.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.241124083,
+      "started_epoch": 1796185791.230848,
+      "log": "/private/tmp/papercraft-phase02-audit/retail-motion.txt",
+      "log_sha256": "38fff5bd9f4d4e813c679a92aee98427b5ce76d0177ec2ff504997094c91f833",
+      "tail": [
+        "\u2139 tests 13",
+        "\u2139 suites 0",
+        "\u2139 pass 13",
+        "\u2139 fail 0",
+        "\u2139 cancelled 0",
+        "\u2139 skipped 0",
+        "\u2139 todo 0",
+        "\u2139 duration_ms 192.834416"
+      ]
+    },
+    "office-motion": {
+      "command": [
+        "node",
+        "--test",
+        "films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.219359417,
+      "started_epoch": 1796185791.2315829,
+      "log": "/private/tmp/papercraft-phase02-audit/office-motion.txt",
+      "log_sha256": "eea4b8bc296f3857eea44d583d0481b233ff4dbfff5d8b5df1d907e1c8e0b872",
+      "tail": [
+        "\u2139 tests 5",
+        "\u2139 suites 0",
+        "\u2139 pass 5",
+        "\u2139 fail 0",
+        "\u2139 cancelled 0",
+        "\u2139 skipped 0",
+        "\u2139 todo 0",
+        "\u2139 duration_ms 168.335458"
+      ]
+    },
+    "retail-voice": {
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "films/validation-retail/pilot/voice_reference.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.228120459,
+      "started_epoch": 1796185791.451222,
+      "log": "/private/tmp/papercraft-phase02-audit/retail-voice.txt",
+      "log_sha256": "56e03afda220e7ba78bbcecf9a2e53a0149cfc3e311fa10bbd01b25e8e5ba671",
+      "tail": [
+        "....",
+        "----------------------------------------------------------------------",
+        "Ran 4 tests in 0.003s",
+        "",
+        "OK"
+      ]
+    },
+    "office-voice": {
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "-B",
+        "films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.20772029199999997,
+      "started_epoch": 1796185791.472064,
+      "log": "/private/tmp/papercraft-phase02-audit/office-voice.txt",
+      "log_sha256": "56e03afda220e7ba78bbcecf9a2e53a0149cfc3e311fa10bbd01b25e8e5ba671",
+      "tail": [
+        "....",
+        "----------------------------------------------------------------------",
+        "Ran 4 tests in 0.003s",
+        "",
+        "OK"
+      ]
+    },
+    "office-receipts": {
+      "command": [
+        "python3",
+        "-B",
+        "films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.03330466700000001,
+      "started_epoch": 1796185791.510462,
+      "log": "/private/tmp/papercraft-phase02-audit/office-receipts.txt",
+      "log_sha256": "e6ec182765cd965f2837d8eeaef5a64af48a104f245cd1a0b7281559194c57c1",
+      "tail": [
+        "....",
+        "----------------------------------------------------------------------",
+        "Ran 4 tests in 0.000s",
+        "",
+        "OK"
+      ]
+    },
+    "package": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "exit_code": 0,
+      "status": "pass",
+      "wall_seconds": 0.16506875000000004,
+      "started_epoch": 1796185791.543861,
+      "log": "/private/tmp/papercraft-phase02-audit/package.txt",
+      "log_sha256": "8085b5f0f678290704552e9caede35c8764ef7c7b3c119141ce5d5a194cba2c8",
+      "tail": [
+        "PASS package: 167 pinned files, 44 local links; no copied large media"
+      ]
+    }
+  }
+}

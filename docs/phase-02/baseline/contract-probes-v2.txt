@@ -1,0 +1,28 @@
+test_F01_valid_control (__main__.NewContractCounterexamples) ... ok
+test_F01_wrong_binding (__main__.NewContractCounterexamples) ... ok
+test_F01_R1_acceptance_cannot_expand_technical_scope (__main__.NewContractCounterexamples) ... ok
+test_F03_pilot_authority_does_not_authorize_full_film (__main__.NewContractCounterexamples) ... ok
+test_F02_permuted_cues (__main__.NewContractCounterexamples) ... ok
+test_F13_pilot_gate_must_not_accept_unrelated_sequence (__main__.NewContractCounterexamples) ... FAIL
+test_F14_prose_cannot_silently_become_non_narrated_heading (__main__.NewContractCounterexamples) ... FAIL
+
+======================================================================
+FAIL: test_F13_pilot_gate_must_not_accept_unrelated_sequence (__main__.NewContractCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/contract_probes_v2.py", line 19, in test_F13_pilot_gate_must_not_accept_unrelated_sequence
+    with self.assertRaises(ContractError):validate(self.state,self.root)
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F14_prose_cannot_silently_become_non_narrated_heading (__main__.NewContractCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/contract_probes_v2.py", line 23, in test_F14_prose_cannot_silently_become_non_narrated_heading
+    with self.assertRaises(ContractError):validate_cinematic(c,self.root/'source.txt',{})
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.048s
+
+FAILED (failures=2)

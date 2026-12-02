@@ -1,0 +1,21 @@
+✔ continuous 2356-frame world, no reset at camera cuts (63.112417ms)
+✔ bag single owner, contact points match the absolute action run (35.923833ms)
+✔ reverse seek yields same poses and camera (0.557166ms)
+✔ cue text and order reproduce all four frozen source paragraphs (1.025208ms)
+✔ final call has a settled questioning pose distinct from opening pride (0.158292ms)
+✔ customer faces the shelf while collecting detergent, not the viewer (3.724209ms)
+✔ An outside looks into shop toward Huyen; staff face stocked shelves (0.32525ms)
+✔ reaction camera sees An face without rotating him away from the shop or crossing the axis (0.61975ms)
+✔ absolute orientation is finite, continuous and seek independent (51.781958ms)
+✔ rotated shoulders can reach every authored hand target (43.694416ms)
+✔ measured cues preserve source order and clock anchors (6.003791ms)
+✔ all delivery frames retain contacts, reachable hands and continuous state (50.326083ms)
+✔ r4 facing and visible final concern survive narration retime (0.436917ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 192.834416

@@ -1,0 +1,70 @@
+{
+  "validation-retail": {
+    "sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+    "matches_qa": true,
+    "bytes": 63947355,
+    "frames": 1422,
+    "fps": "30/1",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "cues": 17,
+    "shots": 5,
+    "audio_samples_from_existing_files": {
+      "master.wav": {
+        "samples": 2275200,
+        "channels": 2,
+        "sample_rate": 48000
+      },
+      "decoded.wav": {
+        "samples": 2275200,
+        "channels": 2,
+        "sample_rate": 48000
+      },
+      "voice.wav": {
+        "samples": 2275200,
+        "channels": 1,
+        "sample_rate": 48000
+      }
+    },
+    "existing_rendered_contact_samples": 259,
+    "browser_bound_to_manifest": false,
+    "checked_wall_seconds": 7.959928000000001,
+    "scope": "Fresh hash/probe/WAV-header checks and inspection of existing contact samples. No new render, full-decode or AV playback in this baseline probe."
+  },
+  "nguoi-viet-phan-tiep-theo": {
+    "sha256": "cb95b23a6e8f77934cffa15350c33b05214f5602b519fd64f6cfeee59ef1c9dc",
+    "matches_qa": true,
+    "bytes": 38766777,
+    "frames": 1057,
+    "fps": "30/1",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "cues": 14,
+    "shots": 8,
+    "audio_samples_from_existing_files": {
+      "master.wav": {
+        "samples": 1691200,
+        "channels": 2,
+        "sample_rate": 48000
+      },
+      "decoded.wav": {
+        "samples": 1691200,
+        "channels": 2,
+        "sample_rate": 48000
+      },
+      "voice.wav": {
+        "samples": 1691200,
+        "channels": 1,
+        "sample_rate": 48000
+      }
+    },
+    "existing_rendered_contact_samples": 280,
+    "browser_bound_to_manifest": true,
+    "checked_wall_seconds": 5.455415791,
+    "scope": "Fresh hash/probe/WAV-header checks and inspection of existing contact samples. No new render, full-decode or AV playback in this baseline probe."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "initial_run": {
+    "command": [
+      "python3",
+      "-B",
+      "/private/tmp/papercraft-phase02-audit/negative_probes.py"
+    ],
+    "exit_code": 1,
+    "tests": 12,
+    "failures": 5,
+    "wall_seconds_from_unittest": 41.196,
+    "log": "negative-probes.txt",
+    "excluded_control": "F13 stage C was invalid for pilot-only; its pass is not closure evidence"
+  },
+  "corrected_contract_run": {
+    "command": [
+      "python3",
+      "-B",
+      "/private/tmp/papercraft-phase02-audit/contract_probes_v2.py"
+    ],
+    "exit_code": 1,
+    "tests": 7,
+    "failures": 2,
+    "wall_seconds_from_unittest": 0.048,
+    "log": "contract-probes-v2.txt"
+  },
+  "interpretation": "Expected-rejection tests are RED on current baseline; six distinct substantive violations reproduced, zero fixes applied. Existing binding/order/authority controls pass.",
+  "self_review": true,
+  "independent_review": "NOT_RUN"
+}

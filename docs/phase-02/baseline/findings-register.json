@@ -1,0 +1,61 @@
+{
+  "baseline": "e33e4c9debf86d5f9364786a4b588db61d67293f",
+  "mode": "coordinator-direct",
+  "findings": [
+    {
+      "id": "F12",
+      "status": "CONFIRMED",
+      "disposition": "OPEN",
+      "severity": "MAJOR",
+      "scope": "Retail R5 browser receipt verification",
+      "locator": "films/validation-retail/pilot/verify_delivery.py:91",
+      "evidence": [
+        "negative_probes.py",
+        "negative-probes.txt"
+      ],
+      "result": "Unmodified full verifier accepts stale manifest, missing/duplicate/reordered samples; valid control passes. Four new rejection tests fail for AssertionError not raised.",
+      "repair": "Extract shared receipt binding and exact ordered expected frame validation, retaining film-local contact oracle."
+    },
+    {
+      "id": "F13",
+      "status": "CONFIRMED",
+      "disposition": "OPEN",
+      "severity": "MAJOR",
+      "scope": "pilot-only stage B, G1 authorized sequence vs unrelated G2 sequence",
+      "locator": "runtime/validation/studio.py:248",
+      "evidence": [
+        "contract_probes_v2.py",
+        "contract-probes-v2.txt"
+      ],
+      "result": "With production_scope and pilot authorization sequence:seq, G1 sequence:seq and G2 sequence:other plus internally matching bindings are accepted.",
+      "limitation": "Initial stage C fixture rejected for mode, not scope; excluded from proof. This does not establish every unequal G1–G4 scope is invalid.",
+      "repair": "Explicit scope coverage and authorized production relationship; preserve legitimate representative-pilot policy."
+    },
+    {
+      "id": "F14",
+      "status": "CONFIRMED",
+      "disposition": "OPEN",
+      "severity": "MAJOR",
+      "scope": "source unit classification / narration coverage",
+      "locator": "runtime/validation/studio.py:353",
+      "evidence": [
+        "contract_probes_v2.py",
+        "contract-probes-v2.txt"
+      ],
+      "result": "Change plain sentence unit u2 kind narration→heading and remove its cue/reference; validator accepts without source approval/disposition evidence.",
+      "limitation": "Counterexample of validation gap, not proof that current rendered pilots omit narration.",
+      "repair": "Bind explicit narration disposition/classification and provenance to raw source, reject silent prose exclusion."
+    },
+    {
+      "id": "CONTROL-SOURCE-REVISION",
+      "status": "REJECTED_IN_TESTED_SCOPE",
+      "disposition": "CLOSED",
+      "scope": "Existing wrong binding tests",
+      "evidence": [
+        "contract-probes-v2.txt"
+      ],
+      "result": "Wrong film/revision/source/production-scope binding, G4 expansion beyond G3, cue reorder and pilot→full authority violations still rejected. No blanket claim that all gates are correct."
+    }
+  ],
+  "no_fixes_applied": true
+}

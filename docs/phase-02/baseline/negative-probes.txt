@@ -1,0 +1,70 @@
+test_F01_valid_control (__main__.NewContractCounterexamples) ... ok
+test_F01_wrong_binding (__main__.NewContractCounterexamples) ... ok
+test_F01_R1_acceptance_cannot_expand_technical_scope (__main__.NewContractCounterexamples) ... ok
+test_F03_pilot_authority_does_not_authorize_full_film (__main__.NewContractCounterexamples) ... ok
+test_F02_permuted_cues (__main__.NewContractCounterexamples) ... ok
+test_F13_pilot_gate_must_not_accept_unrelated_sequence (__main__.NewContractCounterexamples) ... ok
+test_F14_prose_cannot_silently_become_non_narrated_heading (__main__.NewContractCounterexamples) ... FAIL
+test_F12_duplicate_frame_rejected (__main__.RetailReceiptCounterexamples) ... FAIL
+test_F12_missing_frame_rejected (__main__.RetailReceiptCounterexamples) ... FAIL
+test_F12_reordered_frames_rejected (__main__.RetailReceiptCounterexamples) ... FAIL
+test_F12_stale_manifest_rejected (__main__.RetailReceiptCounterexamples) ... FAIL
+test_control_existing_delivery_verifies (__main__.RetailReceiptCounterexamples) ... ok
+
+======================================================================
+FAIL: test_F14_prose_cannot_silently_become_non_narrated_heading (__main__.NewContractCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 23, in test_F14_prose_cannot_silently_become_non_narrated_heading
+    with self.assertRaises(ContractError):validate_cinematic(c,self.root/'source.txt',{})
+AssertionError: ContractError not raised
+
+======================================================================
+FAIL: test_F12_duplicate_frame_rejected (__main__.RetailReceiptCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 46, in test_F12_duplicate_frame_rejected
+    def test_F12_duplicate_frame_rejected(self):self.mutated(lambda x:x['anchors'].append(copy.deepcopy(x['anchors'][-1])))
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 42, in mutated
+    with self.assertRaises(AssertionError):self.v.verify()
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_F12_missing_frame_rejected (__main__.RetailReceiptCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 45, in test_F12_missing_frame_rejected
+    def test_F12_missing_frame_rejected(self):self.mutated(lambda x:x['anchors'].pop())
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 42, in mutated
+    with self.assertRaises(AssertionError):self.v.verify()
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_F12_reordered_frames_rejected (__main__.RetailReceiptCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 49, in test_F12_reordered_frames_rejected
+    self.mutated(mutate)
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 42, in mutated
+    with self.assertRaises(AssertionError):self.v.verify()
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_F12_stale_manifest_rejected (__main__.RetailReceiptCounterexamples)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 44, in test_F12_stale_manifest_rejected
+    def test_F12_stale_manifest_rejected(self):self.mutated(lambda x:x.update(input_manifest_sha256='0'*64))
+  File "/private/tmp/papercraft-phase02-audit/negative_probes.py", line 42, in mutated
+    with self.assertRaises(AssertionError):self.v.verify()
+AssertionError: AssertionError not raised
+
+----------------------------------------------------------------------
+Ran 12 tests in 41.196s
+
+FAILED (failures=5)
+PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples
+PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples
+PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples
+PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples
+PASS encoded delivery, source/subtitles/audio hashes and rendered contact samples
