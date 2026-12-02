@@ -1,0 +1,15 @@
+{
+  "mode": "coordinator-direct",
+  "actor": "primary /root",
+  "native_dispatch_tools_discovered": false,
+  "new_sidebar_threads": 0,
+  "subagents_invoked": [],
+  "independent_review": "NOT_VERIFIED",
+  "model_override": false,
+  "note": "Read role files and updated four configs; this does not claim custom role invocation. All review in this scope is self-review. Test/capture execution receipts are process evidence, not agent invocation receipts.",
+  "execution_records": [
+    "runtime-evidence.json",
+    "migration-verification.json",
+    "production-metrics.json"
+  ]
+}

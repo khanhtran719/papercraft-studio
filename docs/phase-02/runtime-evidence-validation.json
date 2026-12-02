@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "errors": [],
+  "scope": "mechanical evidence contract; not semantic correctness or release approval",
+  "record": "runtime-evidence.json",
+  "record_sha256": "eedea020290991122f3885395523873eeafa019db36301078da61df2bf8b7e60",
+  "command": [
+    "python3",
+    "-B",
+    "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py",
+    "check",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02/runtime-evidence.json"
+  ]
+}

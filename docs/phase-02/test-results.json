@@ -1,0 +1,117 @@
+{
+  "scope": "Shared runtime and two Narrative migrations, runtime-r3; not full Phase 02 acceptance",
+  "status": "PASS_WITH_LIMITATIONS",
+  "claim": "integration-verified",
+  "checks": [
+    {
+      "id": "python",
+      "status": "pass",
+      "exit_code": 0,
+      "started": "2026-12-02T05:33:02.566788+00:00",
+      "finished": "2026-12-02T05:33:05.887982+00:00",
+      "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/0e5c8adcc8cb4fefabec937c4bed9d14/receipt.json",
+      "artifact_sha256": "e744272f8c98f6ec3f68271404abd8102fba2eddedac3e7d56d424e93dbb54c9",
+      "safe_output": "Ran 97 tests in 3.210s\nOK",
+      "attempts": [
+        {
+          "attempt_id": "0e5c8adcc8cb4fefabec937c4bed9d14",
+          "intent": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/0e5c8adcc8cb4fefabec937c4bed9d14/intent.json",
+          "intent_sha256": "ed989265640b4f8c71512738b51cb61cbbfb23fd9ddd8f0c53a66e3ada53a288",
+          "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/0e5c8adcc8cb4fefabec937c4bed9d14/receipt.json",
+          "artifact_sha256": "e744272f8c98f6ec3f68271404abd8102fba2eddedac3e7d56d424e93dbb54c9",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "reconciliation": null
+    },
+    {
+      "id": "node",
+      "status": "pass",
+      "exit_code": 0,
+      "started": "2026-12-02T05:33:19.233464+00:00",
+      "finished": "2026-12-02T05:33:19.613888+00:00",
+      "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/893e9ed588b94fc982e55a85d19004f8/receipt.json",
+      "artifact_sha256": "6b969a74ecd29fbea1aa56283e7d66d11366d2ec2a0e26bf3894cc1179beda03",
+      "safe_output": "ℹ tests 42\nℹ pass 42\nℹ fail 0",
+      "attempts": [
+        {
+          "attempt_id": "893e9ed588b94fc982e55a85d19004f8",
+          "intent": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/893e9ed588b94fc982e55a85d19004f8/intent.json",
+          "intent_sha256": "4906a4120eceab6a4d0edcd74df301e4e3fa11fd47cad049aa2f0aa1fd415f7f",
+          "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/893e9ed588b94fc982e55a85d19004f8/receipt.json",
+          "artifact_sha256": "6b969a74ecd29fbea1aa56283e7d66d11366d2ec2a0e26bf3894cc1179beda03",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "reconciliation": null
+    },
+    {
+      "id": "package",
+      "status": "pass",
+      "exit_code": 0,
+      "started": "2026-12-02T05:33:22.788623+00:00",
+      "finished": "2026-12-02T05:33:22.950083+00:00",
+      "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/9d363eaba66f429c9eec99a7d96886f9/receipt.json",
+      "artifact_sha256": "d9a96c566da8d7c742356f0c8679f3ad24b56ff843000ea72fd8048a29106fb1",
+      "safe_output": "PASS package: 167 pinned files, 49 local links; no copied large media",
+      "attempts": [
+        {
+          "attempt_id": "9d363eaba66f429c9eec99a7d96886f9",
+          "intent": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/9d363eaba66f429c9eec99a7d96886f9/intent.json",
+          "intent_sha256": "3f1c138729e369db9a3dd78361a58643a5691a6d6c42f67c208215b4fe137ef5",
+          "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/9d363eaba66f429c9eec99a7d96886f9/receipt.json",
+          "artifact_sha256": "d9a96c566da8d7c742356f0c8679f3ad24b56ff843000ea72fd8048a29106fb1",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "reconciliation": null
+    },
+    {
+      "id": "media",
+      "status": "pass",
+      "exit_code": 0,
+      "started": "2026-12-02T05:40:05.354279+00:00",
+      "finished": "2026-12-02T05:41:08.549915+00:00",
+      "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/c4bc77bc7cdb4551bec8568c53f8820f/receipt.json",
+      "artifact_sha256": "5d847d4c91af5db911803bd6e2e69611f3b9a45a64adc8c8e312486952c3856a",
+      "safe_output": "PASS validation-retail 1422 frames; decoded pixel differences 0\nPASS nguoi-viet-phan-tiep-theo 1057 frames; decoded pixel differences 0",
+      "attempts": [
+        {
+          "attempt_id": "4d625a61579549df9df96768b2c9548d",
+          "intent": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/4d625a61579549df9df96768b2c9548d/intent.json",
+          "intent_sha256": "1412f605af2edab6fc08cdb89ee26a0ba298063399eb657dca43e75881101f00",
+          "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/4d625a61579549df9df96768b2c9548d/receipt.json",
+          "artifact_sha256": "bc47bf8712216c53e5913f7442c9693756e81a390122a4e1bb99fc13726359de",
+          "status": "blocked",
+          "outcome": "UNKNOWN"
+        },
+        {
+          "attempt_id": "c4bc77bc7cdb4551bec8568c53f8820f",
+          "intent": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/c4bc77bc7cdb4551bec8568c53f8820f/intent.json",
+          "intent_sha256": "227f22c6aa90a5d953cd6f9dbd7223e97753a601a7be21683117af2061dcd2e4",
+          "artifact": "check-evidence/9a7a3574234198ad90f250837fd7dbe96e218162406a3a72ef7ad199b4028e6b/c4bc77bc7cdb4551bec8568c53f8820f/receipt.json",
+          "artifact_sha256": "5d847d4c91af5db911803bd6e2e69611f3b9a45a64adc8c8e312486952c3856a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "reconciliation": {
+        "attempt_id": "4d625a61579549df9df96768b2c9548d",
+        "retry_safe": true,
+        "reason": "Runner stopped read-only verification after its default 60 seconds. Process inspection found no remaining verify_runtime_pilots or framemd5 process. No --report/output mutation in this attempt; runtime-r3 media remains unchanged. Prior full standalone verification completed; retry raises timeout only."
+      }
+    }
+  ],
+  "receipt_validation": "runtime-evidence-validation.json",
+  "freshness": "Validator rechecked current scope hashes. Original run times/attempts retained; no rerender or fabricated new test run.",
+  "unverified": [
+    "F13 and F14 remain OPEN; no studio authorization validator change",
+    "Kids production deferred; no cross-channel rendered validation",
+    "No independent review or full-speed audiovisual/human acceptance",
+    "OS fonts not portable; profile renderer consumes a subset",
+    "Bundled skill quick_validate blocked by missing PyYAML; frontmatter unchanged, link/package and TOML checks available"
+  ]
+}

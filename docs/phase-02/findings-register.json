@@ -1,0 +1,70 @@
+{
+  "scope": "Phase 02 runtime migration; original baseline findings preserved separately",
+  "findings": [
+    {
+      "id": "F12",
+      "verdict": "CONFIRMED",
+      "disposition": "MITIGATED_IN_NEW_PATH",
+      "evidence": [
+        "tests/test_runtime_receipts.py",
+        "scripts/verify_runtime_pilots.py",
+        "migration-verification.json"
+      ],
+      "limit": "Historical retail verifier untouched; new path binds exact ordered samples/current scope/profile/source/revision."
+    },
+    {
+      "id": "F13",
+      "verdict": "CONFIRMED",
+      "disposition": "OPEN",
+      "reason": "Specific validator patch was rejected earlier; not reapplied. Unrelated sequence gate scope gap persists.",
+      "evidence": [
+        "baseline/contract-probes-v2.txt"
+      ]
+    },
+    {
+      "id": "F14",
+      "verdict": "CONFIRMED",
+      "disposition": "OPEN",
+      "reason": "Specific source-classification patch was rejected earlier; compiler read flags do not close studio authorization gap. Current pilots source checked exactly.",
+      "evidence": [
+        "baseline/contract-probes-v2.txt"
+      ]
+    },
+    {
+      "id": "R-AUDIO-CONTENT",
+      "verdict": "CONFIRMED",
+      "disposition": "FIXED_TESTED",
+      "red": "Wrong-frequency and silent same-duration AAC both accepted before content comparison; two failing tests observed.",
+      "green": "tests/test_runtime_media.py rejects both, valid real AAC passes."
+    },
+    {
+      "id": "R-SPLIT-CUES",
+      "verdict": "CONFIRMED",
+      "disposition": "FIXED_TESTED",
+      "red": "Compiler rejected two cues reading one source unit with cue text/source mismatch.",
+      "green": "Grouped exact-source verification preserves split cues and rejects omission/order/text mutations."
+    },
+    {
+      "id": "R-PY39",
+      "verdict": "CONFIRMED",
+      "disposition": "FIXED_TESTED",
+      "red": "Office runtime-r1 failed Path.hardlink_to absent in Python 3.9.13.",
+      "green": "os.link exclusive publish exercised in tests and both full captures."
+    },
+    {
+      "id": "R-MIX-PCM",
+      "verdict": "CONFIRMED",
+      "disposition": "FIXED_TESTED",
+      "red": "Office runtime-r2 had 134 differing samples; 1 LSB mix / 2 LSB master; both actual mix regressions failed.",
+      "green": "Restore unity volume stages; exact PCM both reference pilots in runtime-r3."
+    },
+    {
+      "id": "R-REVIEW-FFMPEG",
+      "verdict": "CONFIRMED",
+      "disposition": "FIXED_EXECUTED",
+      "red": "FFmpeg rejects removed -vsync option.",
+      "green": "fps_mode vfr and quoted select expression; 31 office + 28 retail encoded frames extracted."
+    }
+  ],
+  "red_evidence_note": "New RED outcomes above were observed in actual tool runs; historical artifacts r1/r2 preserved locally. No invented pre-fix commit or independent reviewer."
+}

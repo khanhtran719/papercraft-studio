@@ -1,0 +1,74 @@
+{
+  "scope": "Post-documentation checks; existing behavior test/render receipts reused with current scope hashes",
+  "checks": [
+    {
+      "id": "package",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "output": "PASS package: 167 pinned files, 49 local links; no copied large media"
+    },
+    {
+      "id": "runtime_evidence",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "python3",
+        "-B",
+        "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py",
+        "check",
+        "docs/phase-02/runtime-evidence.json"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "output": "{\n  \"status\": \"pass\",\n  \"errors\": [],\n  \"scope\": \"mechanical evidence contract; not semantic correctness or release approval\"\n}"
+    },
+    {
+      "id": "whitespace",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "output": ""
+    },
+    {
+      "id": "agent_toml_syntax",
+      "status": "pass",
+      "exit_code": 0,
+      "command": [
+        "/opt/homebrew/bin/python3.13",
+        "-B",
+        "-c",
+        "import json,tomllib; from pathlib import Path; files=sorted(Path(\".codex\").rglob(\"*.toml\")); [tomllib.loads(p.read_text()) for p in files]; print(json.dumps({\"status\":\"pass\",\"files\":[str(p) for p in files],\"scope\":\"TOML syntax only; no agent invocation\"}))"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "output": "{\"status\": \"pass\", \"files\": [\".codex/agents/papercraft_adaptation.toml\", \".codex/agents/papercraft_art_performance.toml\", \".codex/agents/papercraft_film_director.toml\", \".codex/agents/papercraft_pipeline.toml\", \".codex/agents/papercraft_reviewer.toml\", \".codex/agents/papercraft_sound.toml\", \".codex/agents/papercraft_storyboard_editor.toml\", \".codex/config.toml\"], \"scope\": \"TOML syntax only; no agent invocation\"}"
+    },
+    {
+      "id": "current_document_links",
+      "status": "pass",
+      "documents": 37,
+      "local_links": 90,
+      "scope": "Existing local paths, not URL/anchor validation"
+    },
+    {
+      "id": "handover_manifest",
+      "status": "pass",
+      "source_reports": 174,
+      "local_media_artifacts": 47,
+      "manifest_sha256": "89c86a600d79f4aaf870ca0c1635c9f270f55c1325f0cf98ff27cdbd6eb460b5"
+    }
+  ],
+  "not_run": [
+    "No new full render/decode: code and media unchanged since verified runtime-r3",
+    "Bundled quick_validate.py remains blocked by missing PyYAML"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "status": "PASS",
+  "pilots": [
+    {
+      "slug": "validation-retail",
+      "revision": "runtime-r3",
+      "status": "PASS",
+      "binding": {
+        "film_id": "FLAGSHIP-010",
+        "scope": "sequence:r-open",
+        "revision": "runtime-r3",
+        "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+        "profile_sha256": "bc7994e91ecd458168d7b7ba4ad365607b10de9fad8f99345883625f3869cec9"
+      },
+      "technical": {
+        "status": "PASS",
+        "sha256": "eb1ccbc29e13f92095ef4ea158a7c7d3334ac3756f8f550c03ee09103747e70b",
+        "frames": 1422,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": 30,
+        "pts_max_error": 3.3333333604446125e-07,
+        "full_decode": "PASS",
+        "audio_content": {
+          "status": "PASS",
+          "channels": [
+            {
+              "channel": 0,
+              "correlation": 0.9999873482759017,
+              "rmse": 0.00046961088678617924
+            },
+            {
+              "channel": 1,
+              "correlation": 0.9999873461672745,
+              "rmse": 0.00046965335560172835
+            }
+          ],
+          "minimum_correlation": 0.97
+        },
+        "master_sha256": "7b565d615c09e11ff91d9aee1b12749fc8ad61f116c02f66c1fba508d94e655f",
+        "master_samples": 2275200,
+        "decoded_samples": 2275200,
+        "aac_tail_samples": 0,
+        "subtitle_cues": 17,
+        "limitations": [
+          "No full-speed viewing/listening",
+          "PCM endpoint check does not establish voice quality",
+          "No human acceptance"
+        ]
+      },
+      "contacts": {
+        "status": "PASS",
+        "samples": 218,
+        "contact_samples": 196,
+        "max_error_units": 8.396061623727746e-16
+      },
+      "source_timeline_voice_mix_master": "EXACT",
+      "decoded_video_frames": 1422,
+      "decoded_pixel_equal": true,
+      "differing_decoded_frames": [],
+      "historical_delivery_sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+      "elapsed_seconds": 38.795874625
+    },
+    {
+      "slug": "nguoi-viet-phan-tiep-theo",
+      "revision": "runtime-r3",
+      "status": "PASS",
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "scope": "sequence:n014-mentor",
+        "revision": "runtime-r3",
+        "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+        "profile_sha256": "02566d75935c5641d6080005c81e41e7409037db884b45eb36057e5c89dab0ff"
+      },
+      "technical": {
+        "status": "PASS",
+        "sha256": "b17d198aa6f77c5a8e851c32a915af4cf41cef8911834ffd8e8d3ea4fe204971",
+        "frames": 1057,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": 30,
+        "pts_max_error": 3.3333333604446125e-07,
+        "full_decode": "PASS",
+        "audio_content": {
+          "status": "PASS",
+          "channels": [
+            {
+              "channel": 0,
+              "correlation": 0.9999771244616836,
+              "rmse": 0.0006054506571815057
+            },
+            {
+              "channel": 1,
+              "correlation": 0.9999770343406217,
+              "rmse": 0.0006067021378670689
+            }
+          ],
+          "minimum_correlation": 0.97
+        },
+        "master_sha256": "824486b0434735d592a84cee3684c9833c27044198304f1cb03149f9b78dace3",
+        "master_samples": 1691200,
+        "decoded_samples": 1691200,
+        "aac_tail_samples": 0,
+        "subtitle_cues": 14,
+        "limitations": [
+          "No full-speed viewing/listening",
+          "PCM endpoint check does not establish voice quality",
+          "No human acceptance"
+        ]
+      },
+      "contacts": {
+        "status": "PASS",
+        "samples": 280,
+        "max_error_units": 2.1510571102112408e-16
+      },
+      "source_timeline_voice_mix_master": "EXACT",
+      "decoded_video_frames": 1057,
+      "decoded_pixel_equal": true,
+      "differing_decoded_frames": [],
+      "historical_delivery_sha256": "cb95b23a6e8f77934cffa15350c33b05214f5602b519fd64f6cfeee59ef1c9dc",
+      "elapsed_seconds": 27.179966292000003
+    }
+  ],
+  "limits": [
+    "No full-speed audiovisual review",
+    "No independent reviewer",
+    "No human acceptance"
+  ]
+}

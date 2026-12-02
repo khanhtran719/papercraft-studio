@@ -1,0 +1,113 @@
+{
+  "measurement_method": "monotonic process wall time from actual artifacts; file sizes are physical counts, not semantic duplication",
+  "pilots": [
+    {
+      "slug": "validation-retail",
+      "revision": "runtime-r3",
+      "frames": 1422,
+      "shots": 5,
+      "cues": 17,
+      "preparation_seconds": 0.020863916999999996,
+      "capture_seconds": 60.616296625000004,
+      "capture_throughput_frames_per_second": 23.459037901921644,
+      "post_seconds": 25.176807957999998,
+      "historical_capture_seconds": 70.867541625,
+      "verification_seconds": 38.795874625,
+      "voice_cues_reused": 17,
+      "external_voice_requests": 0,
+      "reused_runtime_modules": [
+        "assets/paper.mjs",
+        "assets/registry.mjs",
+        "characters/layered-rig.mjs",
+        "animation/math.mjs",
+        "camera/shot.mjs",
+        "timeline/compiler.py",
+        "audio/production.py",
+        "capture/session.py",
+        "capture/receipts.py",
+        "capture/driver.py",
+        "capture/finish.py",
+        "validation/media.py",
+        "profiles/resolver.py"
+      ],
+      "film_local_source": {
+        "historical": {
+          "files": 13,
+          "bytes": 65730,
+          "physical_lines": 871
+        },
+        "migration": {
+          "files": 5,
+          "bytes": 24529,
+          "physical_lines": 317
+        }
+      },
+      "rendered_contact_samples": 218,
+      "continuity_regression_failures": 0,
+      "media": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/validation-retail/runtime-pilot/media/runtime-r3/segments/pilot.mp4",
+      "sha256": "eb1ccbc29e13f92095ef4ea158a7c7d3334ac3756f8f550c03ee09103747e70b"
+    },
+    {
+      "slug": "nguoi-viet-phan-tiep-theo",
+      "revision": "runtime-r3",
+      "frames": 1057,
+      "shots": 8,
+      "cues": 14,
+      "preparation_seconds": 0.026962166999999995,
+      "capture_seconds": 47.371622541,
+      "capture_throughput_frames_per_second": 22.312936380533927,
+      "post_seconds": 17.582587916999998,
+      "historical_capture_seconds": 54.758408209,
+      "verification_seconds": 27.179966292000003,
+      "voice_cues_reused": 14,
+      "external_voice_requests": 0,
+      "reused_runtime_modules": [
+        "assets/paper.mjs",
+        "assets/registry.mjs",
+        "characters/layered-rig.mjs",
+        "animation/math.mjs",
+        "camera/shot.mjs",
+        "timeline/compiler.py",
+        "audio/production.py",
+        "capture/session.py",
+        "capture/receipts.py",
+        "capture/driver.py",
+        "capture/finish.py",
+        "validation/media.py",
+        "profiles/resolver.py"
+      ],
+      "film_local_source": {
+        "historical": {
+          "files": 11,
+          "bytes": 53187,
+          "physical_lines": 654
+        },
+        "migration": {
+          "files": 5,
+          "bytes": 21062,
+          "physical_lines": 257
+        }
+      },
+      "rendered_contact_samples": 280,
+      "continuity_regression_failures": 0,
+      "media": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/runtime-pilot/media/runtime-r3/segments/pilot.mp4",
+      "sha256": "b17d198aa6f77c5a8e851c32a915af4cf41cef8911834ffd8e8d3ea4fe204971"
+    }
+  ],
+  "authoring_time": "NOT_MEASURED",
+  "asset_preparation_active_time": "NOT_MEASURED",
+  "animation_authoring_time": "NOT_MEASURED",
+  "review_active_time": "NOT_MEASURED",
+  "cpu_ram": "NOT_MEASURED",
+  "agent_tokens_or_cost": "NOT_MEASURED",
+  "new_library_promotions": 0,
+  "orchestration_mode": "coordinator-direct",
+  "native_agent_invocations": 0,
+  "failed_render_attempts": 2,
+  "notes": [
+    "Office runtime-r1 failed publish on Python 3.9; runtime-r2 completed media but exact PCM regression rejected; both preserved.",
+    "Runtime-r3 is first accepted migration for retail, third office attempt; no creative revision.",
+    "Historical and current runs are not controlled speed experiments.",
+    "No claim of voice cache hit rate for a provider cache; all 31 existing measured cue files reused without requests."
+  ]
+}

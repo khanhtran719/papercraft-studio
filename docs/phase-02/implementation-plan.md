@@ -27,3 +27,9 @@ Profiles → asset design → action/camera → capture: freeze profile before a
 Ownership: coordinator integration/director; producer owns code/artifacts; independent reviewer only findings. No upstream/global edits, paid voices, dependency installs, AI video or commercial-compliance claim. Existing source/voice/assets and final media remain immutable baselines.
 
 Current work: implement the reviewed plan and tests directly on main; preserve historical artifacts. Kids actual sequence additionally requires an approved upstream package or explicit experimental-fixture authorization; the other engineering subphases do not depend on that choice.
+
+## Checkpoint runtime-r3 — 2026-12-02
+
+Đã triển khai shared helpers và hai migrations Narrative; 97 Python/42 Node tests, full decode, all 2.479 decoded pixels và PCM exact. Trạng thái chi tiết ở acceptance-report.md; evidence có current input hashes. Các mục trong bảng kế hoạch phía trên là mục tiêu gốc, không đồng nghĩa tất cả đã hoàn thành.
+
+F13/F14 không sửa do patch trước bị từ chối. F12 chỉ mitigated trong đường mới. Kids production/test card/motion DEFERRED_BY_USER; rig/profile consumers chỉ có phạm vi đã ghi trong runtime/README.md. No independent/full-speed AV/G4 claim. Toàn Phase 02 PARTIAL; mốc runtime/two-pilot migration đạt với giới hạn. Commit trực tiếp trên main, không push hoặc Phase 03.
