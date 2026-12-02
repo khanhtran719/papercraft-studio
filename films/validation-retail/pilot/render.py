@@ -18,12 +18,12 @@ with sync_playwright() as pw:
  errors=[];pg.on('pageerror',lambda e:errors.append(str(e)))
  pg.goto(f'http://127.0.0.1:{port}/films/validation-retail/pilot/index.html?capture&size=1920x1080');pg.wait_for_function('window.__pilotCapture?.ready')
  # Independent pixel and rendered-anchor checks, not only evaluator metadata.
- frames=[0,848,849,900,901,1070,1071,1081,1122,1517,1518,2050,2355]
+ frames=sorted(set(tl['review_frames']+list(range(tl['action_frames']['pickup'],tl['action_frames']['settle']+1))+list(range(tl['shots'][4]['start_frame'],tl['total_frames'],6))))
  checks=[]
  for frame in frames:
   row=pg.evaluate('''f=>{const s=pilotSeek(f);const a=pilotAssets;const result={frame:f,owner:s.bagOwner};for(const [id,side] of [['an',-1],['customer',1]]){const c=a.characters[id];c.g.updateMatrixWorld(true);const h=c.arms[side].hand.getWorldPosition(new pilotHarness.THREE.Vector3());result[id+'Hand']=h.toArray();}result.bag=a.bag.position.toArray();return result}''',frame)
   checks.append(row)
- pg.evaluate('pilotSeek(1071)');first=pg.screenshot();pg.evaluate('pilotSeek(2050)');pg.evaluate('pilotSeek(1071)');second=pg.screenshot()
+ pg.evaluate('pilotSeek',tl['action_frames']['transfer']);first=pg.screenshot();pg.evaluate('pilotSeek',tl['total_frames']-1);pg.evaluate('pilotSeek',tl['action_frames']['transfer']);second=pg.screenshot()
  assert hashlib.sha256(first).hexdigest()==hashlib.sha256(second).hexdigest(),'Raster seek nondeterministic'
  dump(P/'browser-checks.json',dict(pixel_seek_repeat='PASS',pixel_sha256=hashlib.sha256(first).hexdigest(),anchors=checks,errors=errors,browser=browser.version))
  # Refresh final visual sheets from same asset revision.

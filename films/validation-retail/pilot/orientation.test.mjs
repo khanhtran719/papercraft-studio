@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {evaluate} from './motion.mjs';
-const tl=JSON.parse(fs.readFileSync(new URL('./timeline.json',import.meta.url)));
+const tl=JSON.parse(fs.readFileSync(new URL('./animation-clock.json',import.meta.url)));
 const yaw=(s,id)=>s.poses[id].bodyYaw??0;
 const alignment=(s,id,target)=>{
  const dx=target[0]-s[id][0],dz=target[2]-s[id][2];

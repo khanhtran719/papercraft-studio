@@ -1,10 +1,11 @@
 {
   "fps": 30,
+  "status": "measured reference voice r5",
   "shots": [
     {
       "id": "r-open-s01",
       "start_frame": 0,
-      "end_frame": 554,
+      "end_frame": 338,
       "from": [
         7,
         9,
@@ -26,12 +27,38 @@
         0
       ],
       "fov": 32,
-      "purpose": "Establish door, shop, familiar customer; one slow lateral move"
+      "purpose": "Establish door, shop, familiar customer; one slow lateral move",
+      "entry": {
+        "pos": [
+          7,
+          9,
+          22
+        ],
+        "target": [
+          -1.5,
+          2,
+          0
+        ],
+        "fov": 32
+      },
+      "exit": {
+        "pos": [
+          5.800031449348834,
+          8.400015724674418,
+          21.000026207790697
+        ],
+        "target": [
+          -1.2000078623372086,
+          2,
+          0
+        ],
+        "fov": 32
+      }
     },
     {
       "id": "r-open-s02",
-      "start_frame": 554,
-      "end_frame": 792,
+      "start_frame": 338,
+      "end_frame": 481,
       "from": [
         3.8,
         5.2,
@@ -53,12 +80,38 @@
         0.5
       ],
       "fov": 32,
-      "purpose": "Locked two-shot, recognition and the customer pointing home"
+      "purpose": "Locked two-shot, recognition and the customer pointing home",
+      "entry": {
+        "pos": [
+          3.8,
+          5.2,
+          13
+        ],
+        "target": [
+          0.3,
+          2.05,
+          0.5
+        ],
+        "fov": 32
+      },
+      "exit": {
+        "pos": [
+          3.8,
+          5.2,
+          13
+        ],
+        "target": [
+          0.3,
+          2.05,
+          0.5
+        ],
+        "fov": 32
+      }
     },
     {
       "id": "r-open-s03",
-      "start_frame": 792,
-      "end_frame": 901,
+      "start_frame": 481,
+      "end_frame": 544,
       "from": [
         3.3,
         4.6,
@@ -80,12 +133,38 @@
         0.3
       ],
       "fov": 27,
-      "purpose": "Contact insert; bag pickup and lift"
+      "purpose": "Contact insert; bag pickup and lift",
+      "entry": {
+        "pos": [
+          3.3,
+          4.6,
+          7.3
+        ],
+        "target": [
+          1,
+          2.2,
+          0.3
+        ],
+        "fov": 27
+      },
+      "exit": {
+        "pos": [
+          3.1001495718804866,
+          4.6,
+          7.3
+        ],
+        "target": [
+          1,
+          2.2,
+          0.3
+        ],
+        "fov": 27
+      }
     },
     {
       "id": "r-open-s04",
-      "start_frame": 901,
-      "end_frame": 1518,
+      "start_frame": 544,
+      "end_frame": 921,
       "from": [
         3.8,
         5.3,
@@ -107,12 +186,38 @@
         -0.4
       ],
       "fov": 32,
-      "purpose": "Match on lift, transfer; pull back for shop staff and An at doorway"
+      "purpose": "Match on lift, transfer; pull back for shop staff and An at doorway",
+      "entry": {
+        "pos": [
+          3.8,
+          5.3,
+          13
+        ],
+        "target": [
+          0.4,
+          2.1,
+          0.4
+        ],
+        "fov": 32
+      },
+      "exit": {
+        "pos": [
+          0.6000000000000001,
+          8,
+          23
+        ],
+        "target": [
+          -1.4,
+          2,
+          -0.4
+        ],
+        "fov": 32
+      }
     },
     {
       "id": "r-open-s05",
-      "start_frame": 1518,
-      "end_frame": 2356,
+      "start_frame": 921,
+      "end_frame": 1422,
       "from": [
         5,
         7.2,
@@ -134,47 +239,33 @@
         4.5
       ],
       "fov": 32,
-      "purpose": "Shop-side three-quarter reaction after exterior rear view; same side of An-Huyen axis, body continues facing shop"
+      "purpose": "Shop-side three-quarter reaction after exterior rear view; same side of An-Huyen axis, body continues facing shop",
+      "entry": {
+        "pos": [
+          5,
+          7.2,
+          0
+        ],
+        "target": [
+          -4.2,
+          2.1,
+          4.5
+        ],
+        "fov": 32
+      },
+      "exit": {
+        "pos": [
+          4.3000083553674635,
+          6.800004774495694,
+          0.4999940318803829
+        ],
+        "target": [
+          -4.2,
+          2.3499970159401915,
+          4.5
+        ],
+        "fov": 32
+      }
     }
-  ],
-  "actions": {
-    "pickup": 28.3,
-    "lift": 29,
-    "cut": 30.033333333333335,
-    "offer": 34.2,
-    "transfer": 35.7,
-    "release": 36.05,
-    "settle": 37.4,
-    "productPickup": 29.7
-  },
-  "revision": "phase-01.8-r4-work",
-  "timing_status": "Provisional clock from measured r3 voice; voice rejected, final retiming pending",
-  "axes": {
-    "counter": {
-      "from": [
-        1.65,
-        0,
-        -0.4
-      ],
-      "to": [
-        -0.4,
-        0,
-        1.4
-      ],
-      "camera_side": "negative signed cross in xz plane"
-    },
-    "exterior_observation": {
-      "from": [
-        -4.2,
-        0,
-        4.5
-      ],
-      "to": [
-        4.8,
-        0,
-        -2.8
-      ],
-      "camera_side": "positive signed cross in xz; maintained across s04 to s05"
-    }
-  }
+  ]
 }

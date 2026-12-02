@@ -1,124 +1,135 @@
 {
   "source_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "profile": {
+    "provider": "Google Translate trial TTS",
+    "endpoint": "https://translate.google.com/translate_tts",
+    "client": "tw-ob",
+    "language": "vi",
+    "base_tempo": 0.96,
+    "narration_tempo": 1.75,
+    "dialogue_tempo": 1.67,
+    "numeric_tempo": 1.6,
+    "version": "garment-cut2-pilot-v1"
+  },
   "cues": [
     {
       "id": "v01",
       "source_unit_id": "u004",
       "text": "Người phụ nữ đứng trước quầy hỏi có loại nước giặt túi xanh như ở cửa hàng bên kia không.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "a67114e3750a2dab02325ef16d853c87138e3a772cef9f5bf16b111588dd6283"
     },
     {
       "id": "v02",
       "source_unit_id": "u004",
       "text": "Bạn nhận ra chiếc áo chống nắng của chị trước khi nhớ tên.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "c73b6dd83d29faa70ee99a2de5439351428891b7354857d8271ff6f21764e177"
     },
     {
       "id": "v03",
       "source_unit_id": "u004",
       "text": "Suốt mấy năm, mỗi lần mua túi lớn, chị đều nhờ nhân viên buộc thêm một quai để treo lên xe.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "2040f2dc1ab846be1d1fccc4b87fef390b56d062dbaf73ee935817a6577f775d"
     },
     {
       "id": "v04",
       "source_unit_id": "u004",
       "text": "Hôm nay chị tới đây bằng đôi dép đi trong nhà.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "e16e46d5fde02a45e819bb5987a344c55301209988828653d7ddd8bed1f9a159"
     },
     {
       "id": "v05",
       "source_unit_id": "u005",
       "text": "“Gần thế này thì khỏe.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "471e7e60d4805c9d90e15201aacf445700c57812a701530913a0dacfabb21d53"
     },
     {
       "id": "v06",
       "source_unit_id": "u005",
       "text": "Khỏi qua đường.”",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "d94c7b8d3383790c659b1f460022fe3ab871f2a338f8ff13674e68641523db7a"
     },
     {
       "id": "v07",
       "source_unit_id": "u006",
       "text": "Bạn chỉ chị đến đúng kệ, lấy thêm một chiếc túi có quai chắc.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "a038c51bd47d781fe18b8baf99764c58fe5bdb35b248f9ff68732419299e40d0"
     },
     {
       "id": "v08",
       "source_unit_id": "u006",
       "text": "Cửa hàng thứ tư mở được ba tuần.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "c9f143c30468e0acdf994424eb035c7abff6657b4926f659df8c55e3fa216855"
     },
     {
       "id": "v09",
       "source_unit_id": "u006",
       "text": "Người quen tìm tới, người chưa từng mua cũng ghé vào.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "ff40f74a8b3cdb4d74dcafaa5d452406d7b780ebb59c610393d7ebdd215fc5e7"
     },
     {
       "id": "v10",
       "source_unit_id": "u006",
       "text": "Buổi tối, cửa kính sáng giữa dãy nhà vừa có thêm người ở.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "fac5ddd31ab710cc1204e7532e4f5108a7c529aca95d470f28f98d5f7457f5d2"
     },
     {
       "id": "v11",
       "source_unit_id": "u006",
       "text": "Bạn đứng ngoài nhìn Huyền hướng dẫn nhân viên xếp hàng, thấy biển tên mình chọn sáu năm trước đã đi xa thêm một đoạn.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "724d8d03cd5f4f12acc319608bcdbe9ceeb9517db56373e068e3549f3c22469d"
     },
     {
       "id": "v12",
       "source_unit_id": "u007",
       "text": "Khi chị khách bước ra, Thu gọi từ điểm cũ.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "6ae5eb70c33e1e9587ee1936c4fe84045ddc09c11e8ffacd165ad90ed7f3c305"
     },
     {
       "id": "v13",
       "source_unit_id": "u007",
       "text": "Chị hỏi có thể chuyển bớt túi xanh sang đây không.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "bce5dee73cf8ae98c7a00e9a797dda876e75f230841e6c65f6712240e343cee2"
     },
     {
       "id": "v14",
       "source_unit_id": "u007",
       "text": "Bên chị bán chậm hơn dự kiến, còn hàng nằm trên kệ.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "f6bc1e4686da02386989a412bcc415b951b9fcb3f92b097917044a9d7dec7299"
     },
     {
       "id": "v15",
       "source_unit_id": "u007",
       "text": "Bạn bảo cứ chuyển, đỡ đặt thêm.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "59a0e7b21b41ff7109309534a3708abcfaf2cf38500edc2b644b0512d446c18b"
     },
     {
       "id": "v16",
       "source_unit_id": "u007",
       "text": "Vừa nói, bạn vừa nhìn khoảng trống Huyền đang định bổ sung.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "4a2829f1658ecef9af771cc16df76e6537d3eae81865f585baad5e82e0a17ff9"
     },
     {
       "id": "v17",
       "source_unit_id": "u007",
       "text": "Một nơi hết hàng, một nơi còn hàng: có vẻ đây chính là lợi thế của việc có nhiều cửa hàng.",
-      "voice": "Linh",
-      "rate": 185
+      "voice": "Google Translate trial TTS",
+      "cache_key": "00da37561d7cc5897cbb50bbb0443ca3b20727999f956ac614a12f05ce8d8d82"
     }
   ]
 }

@@ -19,7 +19,7 @@ for r,s in zip(receipts,tl['shots']):
 root=P.parents[2]
 for path,digest in json.loads((P/'input-manifest.json').read_text())['files'].items():assert sha(root/path)==digest,path
 # Freeze the actual post-production inputs BEFORE mixing/encoding this delivery.
-post_inputs=[P/x for x in ['finish.py','timeline.json','subtitle.srt','input-manifest.json','segment-receipts.json','narration-script.json','sound-cues.json']]
+post_inputs=[P/x for x in ['finish.py','timeline.json','subtitle.srt','input-manifest.json','segment-receipts.json','narration-script.json','sound-cues.json','voice-provenance.json','voice_reference.py','sound.mjs']]
 post_inputs += [M/x for x in ['voice.wav','music.wav','ambience.wav','sfx.wav']]
 post_inputs += [M/(s['id']+'.mp4') for s in tl['shots']]
 dump('post-input-manifest.json',dict(scope='validation-retail/r-open',frozen_before_mix_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),files={str(p.relative_to(root)):sha(p) for p in post_inputs}))
@@ -49,7 +49,7 @@ assert abs(float(a['duration'])-duration)<=1024/48000
 final=M/'pilot.mp4';partial.replace(final)
 # Extract actual encoded frames, including before/at every cut and each bag contact phase.
 keydir=P/'keyframes';keydir.mkdir(exist_ok=True)
-frames=set([0,n-1]);frames.update((s['start_frame']+s['end_frame'])//2 for s in tl['shots']);frames.update([848,849,875,900,901,927,1026,1070,1071,1081,1122])
+frames=set([0,n-1]);frames.update((s['start_frame']+s['end_frame'])//2 for s in tl['shots']);frames.update(tl['review_frames'])
 for s in tl['shots'][1:]:frames.update([s['start_frame']-1,s['start_frame']])
 for f in sorted(frames):ff('-i',final,'-vf',f'select=eq(n\\,{f})','-frames:v','1','-q:v','2',keydir/f'{f:05}.jpg')
 fontpath='/System/Library/Fonts/Supplemental/Arial.ttf'
@@ -61,7 +61,7 @@ def sheet(name,frame_list,cols=3):
   im=Image.open(keydir/f'{f:05}.jpg').resize((w,h));x=i%cols*w;y=i//cols*(h+32);out.paste(im,(x,y));d.text((x+10,y+h+5),f'Frame {f}  |  {f/30:.2f}s',font=font,fill=(232,216,184))
  out.save(P/name,quality=90)
 sheet('contact-sheet.jpg',sorted(frames))
-sheet('handoff-poses.jpg',[848,849,875,900,901,927,1026,1070,1071,1081,1122],cols=3)
+sheet('handoff-poses.jpg',tl['pose_frames'],cols=3)
 sheet('cut-boundaries.jpg',[f for s in tl['shots'][1:] for f in [s['start_frame']-1,s['start_frame']]],cols=2)
 for p in (P/'previews').glob('*.png'):Image.open(p).convert('RGB').save(p.with_suffix('.jpg'),quality=90)
 # Audio loudness after AAC, preserve actual measurement for QA rather than target claim.

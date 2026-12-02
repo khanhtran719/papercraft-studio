@@ -2,257 +2,383 @@
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "total_frames": 2356,
-  "duration_seconds": 78.53333333333333,
+  "total_frames": 1422,
+  "duration_seconds": 47.4,
   "cues": [
     {
       "id": "v01",
       "source_unit_id": "u004",
       "text": "Người phụ nữ đứng trước quầy hỏi có loại nước giặt túi xanh như ở cửa hàng bên kia không.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 275723,
-      "audio_sha256": "0a4b3b59283d1c376cfaf155cf281a019de85b5a43883214a874363dfd3c5243",
-      "audio": "media/v01.wav",
+      "samples": 151414,
+      "audio": "media/reference-voice/a67114e3750a2dab02325ef16d853c87138e3a772cef9f5bf16b111588dd6283.wav",
+      "audio_sha256": "75c81bd88d9f97c99bd4d160d8037a21abf0606c1376f03a0735d37c64d5dcc9",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "a67114e3750a2dab02325ef16d853c87138e3a772cef9f5bf16b111588dd6283",
       "start_frame": 30,
-      "end_frame": 203,
-      "pause_after_frames": 15
+      "end_frame": 125,
+      "pause_after_frames": 12
     },
     {
       "id": "v02",
       "source_unit_id": "u004",
       "text": "Bạn nhận ra chiếc áo chống nắng của chị trước khi nhớ tên.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 183748,
-      "audio_sha256": "dbf41163f0a295151df1ac4ccf91542e58f4e5979bf6ad568abc514d586c7527",
-      "audio": "media/v02.wav",
-      "start_frame": 218,
-      "end_frame": 333,
-      "pause_after_frames": 15
+      "samples": 98596,
+      "audio": "media/reference-voice/c73b6dd83d29faa70ee99a2de5439351428891b7354857d8271ff6f21764e177.wav",
+      "audio_sha256": "6aaa4b47a182b302ee70dadc511650d54203b1a20f5e1f94fc8349cfcf8979d8",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "c73b6dd83d29faa70ee99a2de5439351428891b7354857d8271ff6f21764e177",
+      "start_frame": 137,
+      "end_frame": 199,
+      "pause_after_frames": 12
     },
     {
       "id": "v03",
       "source_unit_id": "u004",
       "text": "Suốt mấy năm, mỗi lần mua túi lớn, chị đều nhờ nhân viên buộc thêm một quai để treo lên xe.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 305026,
-      "audio_sha256": "a67facc90e234a51dbddd0c4e0889ee24e515b1fa1627dc41e22947be259dcf9",
-      "audio": "media/v03.wav",
-      "start_frame": 348,
-      "end_frame": 539,
-      "pause_after_frames": 15
+      "samples": 182696,
+      "audio": "media/reference-voice/2040f2dc1ab846be1d1fccc4b87fef390b56d062dbaf73ee935817a6577f775d.wav",
+      "audio_sha256": "ef9bd0d66c3d47ef3fd050f6edcce7a5f7462138a9d2b05bf85e8156fd0e3576",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "2040f2dc1ab846be1d1fccc4b87fef390b56d062dbaf73ee935817a6577f775d",
+      "start_frame": 211,
+      "end_frame": 326,
+      "pause_after_frames": 12
     },
     {
       "id": "v04",
       "source_unit_id": "u004",
       "text": "Hôm nay chị tới đây bằng đôi dép đi trong nhà.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 155830,
-      "audio_sha256": "975dc74f3cee916e3101196a3230dd8def7256e7af08f6ef42edf4e5e79ad22e",
-      "audio": "media/v04.wav",
-      "start_frame": 554,
-      "end_frame": 652,
-      "pause_after_frames": 15
+      "samples": 79954,
+      "audio": "media/reference-voice/e16e46d5fde02a45e819bb5987a344c55301209988828653d7ddd8bed1f9a159.wav",
+      "audio_sha256": "cf33a94e4fa52780ea0bbce4549c8b882882a067476abd1e0dc7917d961af43e",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "e16e46d5fde02a45e819bb5987a344c55301209988828653d7ddd8bed1f9a159",
+      "start_frame": 338,
+      "end_frame": 388,
+      "pause_after_frames": 20
     },
     {
       "id": "v05",
       "source_unit_id": "u005",
       "text": "“Gần thế này thì khỏe.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 81124,
-      "audio_sha256": "bffc9856276e00c346940c8fa6ecf897b521fd6064d63dc9c00653a6798ceb2d",
-      "audio": "media/v05.wav",
-      "start_frame": 667,
-      "end_frame": 718,
-      "pause_after_frames": 15
+      "samples": 38252,
+      "audio": "media/reference-voice/471e7e60d4805c9d90e15201aacf445700c57812a701530913a0dacfabb21d53.wav",
+      "audio_sha256": "4758a00db6a6178defb7728863ebdab481e24131b6347eec296fb53c19e448a5",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "471e7e60d4805c9d90e15201aacf445700c57812a701530913a0dacfabb21d53",
+      "start_frame": 408,
+      "end_frame": 432,
+      "pause_after_frames": 12
     },
     {
       "id": "v06",
       "source_unit_id": "u005",
       "text": "Khỏi qua đường.”",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 55746,
-      "audio_sha256": "ed4132f78a36df4336b57839d6d2baea9e3eed935345f4691e99f0209859df2a",
-      "audio": "media/v06.wav",
-      "start_frame": 733,
-      "end_frame": 768,
-      "pause_after_frames": 24
+      "samples": 27084,
+      "audio": "media/reference-voice/d94c7b8d3383790c659b1f460022fe3ab871f2a338f8ff13674e68641523db7a.wav",
+      "audio_sha256": "f1d8b3307f2d1e905276f4ad1ca305c03457cf588120f7c57eac750b05d7520c",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "d94c7b8d3383790c659b1f460022fe3ab871f2a338f8ff13674e68641523db7a",
+      "start_frame": 444,
+      "end_frame": 461,
+      "pause_after_frames": 20
     },
     {
       "id": "v07",
       "source_unit_id": "u006",
       "text": "Bạn chỉ chị đến đúng kệ, lấy thêm một chiếc túi có quai chắc.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 202149,
-      "audio_sha256": "d373833035765278c7ab635db8b0e28464fd7a3f346a0302fc58a4590d55bf9b",
-      "audio": "media/v07.wav",
-      "start_frame": 792,
-      "end_frame": 919,
-      "pause_after_frames": 15
+      "samples": 111374,
+      "audio": "media/reference-voice/a038c51bd47d781fe18b8baf99764c58fe5bdb35b248f9ff68732419299e40d0.wav",
+      "audio_sha256": "ae25d646c7f0ea04e0f665b007303b6349e6fbca7a3c82a659335982c0883068",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "a038c51bd47d781fe18b8baf99764c58fe5bdb35b248f9ff68732419299e40d0",
+      "start_frame": 481,
+      "end_frame": 551,
+      "pause_after_frames": 12
     },
     {
       "id": "v08",
       "source_unit_id": "u006",
       "text": "Cửa hàng thứ tư mở được ba tuần.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 114090,
-      "audio_sha256": "72879500d7fd21449f90dc19b1498dc7a245de82de259685eecf2f77d394fe8c",
-      "audio": "media/v08.wav",
-      "start_frame": 934,
-      "end_frame": 1006,
-      "pause_after_frames": 15
+      "samples": 57638,
+      "audio": "media/reference-voice/c9f143c30468e0acdf994424eb035c7abff6657b4926f659df8c55e3fa216855.wav",
+      "audio_sha256": "14d048e252f1fafca472ec8614ebcc694744322d763783c1bcc7839de0481b5c",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "c9f143c30468e0acdf994424eb035c7abff6657b4926f659df8c55e3fa216855",
+      "start_frame": 563,
+      "end_frame": 600,
+      "pause_after_frames": 12
     },
     {
       "id": "v09",
       "source_unit_id": "u006",
       "text": "Người quen tìm tới, người chưa từng mua cũng ghé vào.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 170397,
-      "audio_sha256": "8c63da93e919f37bde093fee55af699d3fce4e0c691acfb7f51f9e3a2de56a20",
-      "audio": "media/v09.wav",
-      "start_frame": 1021,
-      "end_frame": 1128,
-      "pause_after_frames": 15
+      "samples": 101898,
+      "audio": "media/reference-voice/ff40f74a8b3cdb4d74dcafaa5d452406d7b780ebb59c610393d7ebdd215fc5e7.wav",
+      "audio_sha256": "83553e48ac3d11c5b343241990c80e0d141e84ca0dcaea094ca8860f1ed6d9e6",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "ff40f74a8b3cdb4d74dcafaa5d452406d7b780ebb59c610393d7ebdd215fc5e7",
+      "start_frame": 612,
+      "end_frame": 676,
+      "pause_after_frames": 12
     },
     {
       "id": "v10",
       "source_unit_id": "u006",
       "text": "Buổi tối, cửa kính sáng giữa dãy nhà vừa có thêm người ở.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 199267,
-      "audio_sha256": "90239ccee3548f38bb20e5ebd7488415c5d135975aa22940a495413d53a34523",
-      "audio": "media/v10.wav",
-      "start_frame": 1143,
-      "end_frame": 1268,
-      "pause_after_frames": 15
+      "samples": 114184,
+      "audio": "media/reference-voice/fac5ddd31ab710cc1204e7532e4f5108a7c529aca95d470f28f98d5f7457f5d2.wav",
+      "audio_sha256": "61ac2c6c59775e9bcb618b7c276ac20ea9da2abefe05c88ee5ef94a0fde7c6c6",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "fac5ddd31ab710cc1204e7532e4f5108a7c529aca95d470f28f98d5f7457f5d2",
+      "start_frame": 688,
+      "end_frame": 760,
+      "pause_after_frames": 12
     },
     {
       "id": "v11",
       "source_unit_id": "u006",
       "text": "Bạn đứng ngoài nhìn Huyền hướng dẫn nhân viên xếp hàng, thấy biển tên mình chọn sáu năm trước đã đi xa thêm một đoạn.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 350932,
-      "audio_sha256": "14ed0a19f2619872290baaa47751145d086e16d9743907b5e2d28dc620ee3129",
-      "audio": "media/v11.wav",
-      "start_frame": 1283,
-      "end_frame": 1503,
-      "pause_after_frames": 15
+      "samples": 206024,
+      "audio": "media/reference-voice/724d8d03cd5f4f12acc319608bcdbe9ceeb9517db56373e068e3549f3c22469d.wav",
+      "audio_sha256": "44c429b245fd002531accaa1996b2acb4e65d489362738ff939aec2ca4dfc57e",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "724d8d03cd5f4f12acc319608bcdbe9ceeb9517db56373e068e3549f3c22469d",
+      "start_frame": 772,
+      "end_frame": 901,
+      "pause_after_frames": 20
     },
     {
       "id": "v12",
       "source_unit_id": "u007",
       "text": "Khi chị khách bước ra, Thu gọi từ điểm cũ.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 154909,
-      "audio_sha256": "94bd75bc0eeed548071f57dc4b42ee63a015ef0eade4e955ab2306168c87a11a",
-      "audio": "media/v12.wav",
-      "start_frame": 1518,
-      "end_frame": 1615,
-      "pause_after_frames": 15
+      "samples": 85842,
+      "audio": "media/reference-voice/6ae5eb70c33e1e9587ee1936c4fe84045ddc09c11e8ffacd165ad90ed7f3c305.wav",
+      "audio_sha256": "c7e18af91e82300cf3e8a8e813bdf9331b128672e55e71773755d8743e74eab5",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "6ae5eb70c33e1e9587ee1936c4fe84045ddc09c11e8ffacd165ad90ed7f3c305",
+      "start_frame": 921,
+      "end_frame": 975,
+      "pause_after_frames": 12
     },
     {
       "id": "v13",
       "source_unit_id": "u007",
       "text": "Chị hỏi có thể chuyển bớt túi xanh sang đây không.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 159983,
-      "audio_sha256": "8505dde163f15f025e6bd8fe69354f86c852889e630b5aa0191cb17cef0c7a30",
-      "audio": "media/v13.wav",
-      "start_frame": 1630,
-      "end_frame": 1730,
-      "pause_after_frames": 15
+      "samples": 83768,
+      "audio": "media/reference-voice/bce5dee73cf8ae98c7a00e9a797dda876e75f230841e6c65f6712240e343cee2.wav",
+      "audio_sha256": "f25050afbb1d90fc05c65d20683de0d564fb1e976abe20d258acd2e84df911e9",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "bce5dee73cf8ae98c7a00e9a797dda876e75f230841e6c65f6712240e343cee2",
+      "start_frame": 987,
+      "end_frame": 1040,
+      "pause_after_frames": 12
     },
     {
       "id": "v14",
       "source_unit_id": "u007",
       "text": "Bên chị bán chậm hơn dự kiến, còn hàng nằm trên kệ.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 179198,
-      "audio_sha256": "35384891783625df090a4c59063c0e7121a6bdf6f4ddb8c5b81027be1a571163",
-      "audio": "media/v14.wav",
-      "start_frame": 1745,
-      "end_frame": 1857,
-      "pause_after_frames": 15
+      "samples": 106372,
+      "audio": "media/reference-voice/f6bc1e4686da02386989a412bcc415b951b9fcb3f92b097917044a9d7dec7299.wav",
+      "audio_sha256": "21ce13a926db3755a9c45fc45f2940cc4dcd569b59b8bc78fffe7db7e9cb8404",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "f6bc1e4686da02386989a412bcc415b951b9fcb3f92b097917044a9d7dec7299",
+      "start_frame": 1052,
+      "end_frame": 1119,
+      "pause_after_frames": 12
     },
     {
       "id": "v15",
       "source_unit_id": "u007",
       "text": "Bạn bảo cứ chuyển, đỡ đặt thêm.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 118557,
-      "audio_sha256": "fdb412948c906878db9981c243fb02b83abdad845fdab2f357fc722e179b4ee9",
-      "audio": "media/v15.wav",
-      "start_frame": 1872,
-      "end_frame": 1947,
-      "pause_after_frames": 15
+      "samples": 65190,
+      "audio": "media/reference-voice/59a0e7b21b41ff7109309534a3708abcfaf2cf38500edc2b644b0512d446c18b.wav",
+      "audio_sha256": "d54b726ad1a6ddde19d7e8d7965afcb86ef2d131216a08a48a4dac3d8884cc0b",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "59a0e7b21b41ff7109309534a3708abcfaf2cf38500edc2b644b0512d446c18b",
+      "start_frame": 1131,
+      "end_frame": 1172,
+      "pause_after_frames": 12
     },
     {
       "id": "v16",
       "source_unit_id": "u007",
       "text": "Vừa nói, bạn vừa nhìn khoảng trống Huyền đang định bổ sung.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 185892,
-      "audio_sha256": "9a49950d1b6606f536be2e04c131dcc8a186ae67d059bf246bd408ed75a1a98b",
-      "audio": "media/v16.wav",
-      "start_frame": 1962,
-      "end_frame": 2079,
-      "pause_after_frames": 15
+      "samples": 107338,
+      "audio": "media/reference-voice/4a2829f1658ecef9af771cc16df76e6537d3eae81865f585baad5e82e0a17ff9.wav",
+      "audio_sha256": "23074e0bc5fddb32ac74c4a901662afda928c4b1e90041adda02f75119ad8efe",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "4a2829f1658ecef9af771cc16df76e6537d3eae81865f585baad5e82e0a17ff9",
+      "start_frame": 1184,
+      "end_frame": 1252,
+      "pause_after_frames": 12
     },
     {
       "id": "v17",
       "source_unit_id": "u007",
       "text": "Một nơi hết hàng, một nơi còn hàng: có vẻ đây chính là lợi thế của việc có nhiều cửa hàng.",
-      "voice": "Linh",
-      "rate": 185,
-      "samples": 322419,
-      "audio_sha256": "939b1a57299d2055ddcd52d3ac0d658414797996bb9b92c6973fb3aff93b0de7",
-      "audio": "media/v17.wav",
-      "start_frame": 2094,
-      "end_frame": 2296,
-      "pause_after_frames": 15
+      "samples": 176150,
+      "audio": "media/reference-voice/00da37561d7cc5897cbb50bbb0443ca3b20727999f956ac614a12f05ce8d8d82.wav",
+      "audio_sha256": "f5ef3fa4dac9748bc8355d6cfdeff3469c3571188afb483bf5d5cabf1681b000",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "00da37561d7cc5897cbb50bbb0443ca3b20727999f956ac614a12f05ce8d8d82",
+      "start_frame": 1264,
+      "end_frame": 1375,
+      "pause_after_frames": 17
     }
+  ],
+  "animation_clock": [
+    [
+      0,
+      0
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      218,
+      137
+    ],
+    [
+      348,
+      211
+    ],
+    [
+      554,
+      338
+    ],
+    [
+      667,
+      408
+    ],
+    [
+      733,
+      444
+    ],
+    [
+      792,
+      481
+    ],
+    [
+      901,
+      544
+    ],
+    [
+      934,
+      563
+    ],
+    [
+      1021,
+      612
+    ],
+    [
+      1143,
+      688
+    ],
+    [
+      1283,
+      772
+    ],
+    [
+      1518,
+      921
+    ],
+    [
+      1630,
+      987
+    ],
+    [
+      1745,
+      1052
+    ],
+    [
+      1872,
+      1131
+    ],
+    [
+      1962,
+      1184
+    ],
+    [
+      2094,
+      1264
+    ],
+    [
+      2356,
+      1422
+    ]
   ],
   "shots": [
     {
       "id": "r-open-s01",
       "start_frame": 0,
-      "end_frame": 554
+      "end_frame": 338
     },
     {
       "id": "r-open-s02",
-      "start_frame": 554,
-      "end_frame": 792
+      "start_frame": 338,
+      "end_frame": 481
     },
     {
       "id": "r-open-s03",
-      "start_frame": 792,
-      "end_frame": 901
+      "start_frame": 481,
+      "end_frame": 544
     },
     {
       "id": "r-open-s04",
-      "start_frame": 901,
-      "end_frame": 1518
+      "start_frame": 544,
+      "end_frame": 921
     },
     {
       "id": "r-open-s05",
-      "start_frame": 1518,
-      "end_frame": 2356
+      "start_frame": 921,
+      "end_frame": 1422
     }
   ],
-  "rounding": "Each audio cue rounds up to next frame; 1600 samples/frame at 48kHz; explicit pauses, no time stretching."
+  "action_frames": {
+    "pickup": 514,
+    "cut": 544,
+    "transfer": 644,
+    "settle": 675,
+    "product_pickup": 539
+  },
+  "pose_frames": [
+    513,
+    514,
+    529,
+    543,
+    544,
+    559,
+    615,
+    643,
+    649,
+    675
+  ],
+  "review_frames": [
+    0,
+    337,
+    338,
+    480,
+    481,
+    513,
+    514,
+    529,
+    543,
+    544,
+    559,
+    615,
+    643,
+    649,
+    675,
+    843,
+    881,
+    910,
+    920,
+    921,
+    1169,
+    1268,
+    1421
+  ],
+  "rounding": "Measured PCM rounded up to 1600 samples/frame; reference punctuation pauses; animation mapped monotonically at cue starts. Tempo follows user-selected garment cut2, not a target duration."
 }

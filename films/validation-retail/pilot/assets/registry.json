@@ -86,10 +86,10 @@
   "orientation": {
     "forward_axis": "+Z",
     "yaw_axis": "+Y",
-    "clock": "absolute sequence frame / 30; independent of camera",
+    "clock": "absolute delivery frame mapped monotonically to authored time; never reset at camera cuts",
     "surfaces": "Authored front/rear head and coat, thin folded side strips; no mirrored face on rear",
     "hand_target_space": "world; convert after root position/yaw matrix update",
     "hand_layer_offset_space": "local to character; rotates with root",
-    "timing_status": "r3 measured clock provisional while voice replacement unresolved"
+    "timing_status": "r5 measured reference voice: 1422 frames at 30 FPS"
   }
 }

@@ -16,8 +16,20 @@ export const CAMERA=[
  {id:'r-open-s04',from:[3.8,5.3,13],to:[.6,8.0,23],targetFrom:[.4,2.1,.4],targetTo:[-1.4,2,-.4],fov:32,purpose:'Match on lift, transfer; pull back for shop staff and An at doorway'},
  {id:'r-open-s05',from:[5,7.2,0],to:[4.3,6.8,.5],targetFrom:[-4.2,2.1,4.5],targetTo:[-4.2,2.35,4.5],fov:32,purpose:'Shop-side three-quarter reaction after exterior rear view; same side of An-Huyen axis, body continues facing shop'}
 ];
+// One monotone bridge from measured narration frames to the authored performance.
+// No state is restarted at cuts; inverse is also used for sound/contact events.
+export function authoredFrame(frame,timeline){
+ const keys=timeline.animation_clock;if(!keys)return frame;
+ for(let i=1;i<keys.length;i++){const [a,x]=keys[i-1],[b,y]=keys[i];if(frame<=y)return a+(frame-x)/(y-x)*(b-a);}
+ return keys.at(-1)[0];
+}
+export function deliveryFrame(frame,timeline){
+ const keys=timeline.animation_clock;if(!keys)return frame;
+ for(let i=1;i<keys.length;i++){const [a,x]=keys[i-1],[b,y]=keys[i];if(frame<=b)return x+(frame-a)/(b-a)*(y-x);}
+ return keys.at(-1)[1];
+}
 export function evaluate(frame,timeline){
- const t=frame/30;
+ const t=authoredFrame(frame,timeline)/30;
  const an=path(t,[[0,[1.65,0,-.4]],[39,[1.65,0,-.4]],[41,[2.95,0,-.55]],[43,[2.95,0,2.1]],[47,[-4.2,0,4.5]]]);
  const customer=path(t,[[0,[-.4,0,1.4]],[26.4,[-.4,0,1.4]],[27.8,[-3.1,0,1.6]],[29.2,[-3.1,0,-2.9]],[30.2,[-3.1,0,-2.9]],[32.1,[-3.1,0,1.6]],[34,[-.4,0,1.4]],[51.4,[-.4,0,1.4]],[54,[-5.8,0,2.1]],[55.8,[-6.1,0,4.5]],[59,[-10.8,0,5.2]]]);
  const huyen=[4.8,0,-2.8],clerk=[6.5,0,-3.15];

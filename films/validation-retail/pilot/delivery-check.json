@@ -1,70 +1,1280 @@
 {
   "status": "PASS",
   "scope": "encoded delivery and sampled rendered contacts",
-  "delivery_sha256": "a6faaebb663ff305efb9840c6e8f78b7bb9f615c51a186c2403e855571e66f47",
-  "capture_manifest_sha256": "c9f732ab7210d98be19bee2931997ce25f2917b91d25ec981421eceeabb84161",
-  "post_manifest_sha256": "8a2619f346f50c060f40a7a127b2c54da9a8f5a61a0df39866cf8a61f5ef8f7f",
-  "frames": 2356,
+  "delivery_sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+  "capture_manifest_sha256": "0bef4ef8ff9946c16a11f3141e05e082273689cb140275dacb6aece7acfcd28e",
+  "post_manifest_sha256": "31500c5fae34e4c5939e5fafb26207ca00600c2f3a4f6b39b77cb606f238dc19",
+  "frames": 1422,
   "subtitle_cues_verified": 17,
   "rendered_contacts": [
     {
-      "frame": 849,
+      "frame": 514,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 515,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 516,
       "owner": "an",
       "error_units": 5.551115123125783e-17
     },
     {
-      "frame": 900,
+      "frame": 517,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 518,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 519,
+      "owner": "an",
+      "error_units": 1.0408340855860843e-16
+    },
+    {
+      "frame": 520,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 521,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 522,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 523,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 524,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 525,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 526,
       "owner": "an",
       "error_units": 5.551115123125783e-17
     },
     {
-      "frame": 901,
+      "frame": 527,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 528,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 529,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 530,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 531,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 532,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 533,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 534,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 535,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 536,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 537,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 538,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 539,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 540,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 541,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 542,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 543,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 544,
+      "owner": "an",
+      "error_units": 6.938893903907228e-17
+    },
+    {
+      "frame": 545,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 546,
+      "owner": "an",
+      "error_units": 3.469446951953614e-16
+    },
+    {
+      "frame": 547,
+      "owner": "an",
+      "error_units": 2.7755575615628914e-17
+    },
+    {
+      "frame": 548,
+      "owner": "an",
+      "error_units": 6.938893903907228e-17
+    },
+    {
+      "frame": 549,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 550,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 551,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 552,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 553,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 554,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 555,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 556,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 557,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 558,
+      "owner": "an",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 559,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 560,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 561,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 562,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 563,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 564,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 565,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 566,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 567,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 568,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 569,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 570,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 571,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 572,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 573,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 574,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 575,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 576,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 577,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 578,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 579,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 580,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 581,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 582,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 583,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 584,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 585,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 586,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 587,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 588,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 589,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 590,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 591,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 592,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 593,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 594,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 595,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 596,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 597,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 598,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 599,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 600,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 601,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 602,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 603,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 604,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 605,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 606,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 607,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 608,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 609,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 610,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 611,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 612,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 613,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 614,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 615,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 616,
+      "owner": "an",
+      "error_units": 1.1102230246251565e-16
+    },
+    {
+      "frame": 617,
       "owner": "an",
       "error_units": 5.551115123125783e-17
     },
     {
-      "frame": 1070,
+      "frame": 618,
       "owner": "an",
-      "error_units": 2.482534153247273e-16
+      "error_units": 2.1510571102112408e-16
+    },
+    {
+      "frame": 619,
+      "owner": "an",
+      "error_units": 3.3306690738754696e-16
+    },
+    {
+      "frame": 620,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 621,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 622,
+      "owner": "an",
+      "error_units": 3.3306690738754696e-16
+    },
+    {
+      "frame": 623,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 624,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 625,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 626,
+      "owner": "an",
+      "error_units": 2.1510571102112408e-16
+    },
+    {
+      "frame": 627,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 628,
+      "owner": "an",
+      "error_units": 4.163336342344337e-16
+    },
+    {
+      "frame": 629,
+      "owner": "an",
+      "error_units": 1.8735013540549517e-16
+    },
+    {
+      "frame": 630,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 631,
+      "owner": "an",
+      "error_units": 1.942890293094024e-16
+    },
+    {
+      "frame": 632,
+      "owner": "an",
+      "error_units": 4.163336342344337e-16
+    },
+    {
+      "frame": 633,
+      "owner": "an",
+      "error_units": 2.498001805406602e-16
+    },
+    {
+      "frame": 634,
+      "owner": "an",
+      "error_units": 4.926614671774132e-16
+    },
+    {
+      "frame": 635,
+      "owner": "an",
+      "error_units": 1.734723475976807e-16
+    },
+    {
+      "frame": 636,
+      "owner": "an",
+      "error_units": 2.706168622523819e-16
+    },
+    {
+      "frame": 637,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 638,
+      "owner": "an",
+      "error_units": 4.163336342344337e-16
+    },
+    {
+      "frame": 639,
+      "owner": "an",
+      "error_units": 4.163336342344337e-16
+    },
+    {
+      "frame": 640,
+      "owner": "an",
+      "error_units": 2.983724378680108e-16
+    },
+    {
+      "frame": 641,
+      "owner": "an",
+      "error_units": 4.163336342344337e-17
+    },
+    {
+      "frame": 642,
+      "owner": "an",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 643,
+      "owner": "an",
+      "error_units": 4.649058915617843e-16
+    },
+    {
+      "frame": 644,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 645,
+      "owner": "customer",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 646,
+      "owner": "customer",
+      "error_units": 6.938893903907228e-17
+    },
+    {
+      "frame": 647,
+      "owner": "customer",
+      "error_units": 9.020562075079397e-17
+    },
+    {
+      "frame": 648,
+      "owner": "customer",
+      "error_units": 3.469446951953614e-17
+    },
+    {
+      "frame": 649,
+      "owner": "customer",
+      "error_units": 2.0816681711721685e-17
+    },
+    {
+      "frame": 650,
+      "owner": "customer",
+      "error_units": 1.3183898417423734e-16
+    },
+    {
+      "frame": 651,
+      "owner": "customer",
+      "error_units": 1.249000902703301e-16
+    },
+    {
+      "frame": 652,
+      "owner": "customer",
+      "error_units": 2.636779683484747e-16
+    },
+    {
+      "frame": 653,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 654,
+      "owner": "customer",
+      "error_units": 1.5959455978986625e-16
+    },
+    {
+      "frame": 655,
+      "owner": "customer",
+      "error_units": 1.249000902703301e-16
+    },
+    {
+      "frame": 656,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 657,
+      "owner": "customer",
+      "error_units": 6.938893903907228e-18
+    },
+    {
+      "frame": 658,
+      "owner": "customer",
+      "error_units": 3.2612801348363973e-16
+    },
+    {
+      "frame": 659,
+      "owner": "customer",
+      "error_units": 2.0816681711721685e-17
+    },
+    {
+      "frame": 660,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 661,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 662,
+      "owner": "customer",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 663,
+      "owner": "customer",
+      "error_units": 1.5959455978986625e-16
+    },
+    {
+      "frame": 664,
+      "owner": "customer",
+      "error_units": 2.0816681711721685e-16
+    },
+    {
+      "frame": 665,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 666,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 667,
+      "owner": "customer",
+      "error_units": 3.885780586188048e-16
+    },
+    {
+      "frame": 668,
+      "owner": "customer",
+      "error_units": 2.0816681711721685e-16
+    },
+    {
+      "frame": 669,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 670,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 671,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 672,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 673,
+      "owner": "customer",
+      "error_units": 2.220446049250313e-16
+    },
+    {
+      "frame": 674,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 675,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 843,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 881,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 910,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 920,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 921,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 927,
+      "owner": "customer",
+      "error_units": 1.8041124150158794e-16
+    },
+    {
+      "frame": 933,
+      "owner": "customer",
+      "error_units": 5.551115123125783e-17
+    },
+    {
+      "frame": 939,
+      "owner": "customer",
+      "error_units": 3.122502256758253e-16
+    },
+    {
+      "frame": 945,
+      "owner": "customer",
+      "error_units": 1.1102230246251565e-16
+    },
+    {
+      "frame": 951,
+      "owner": "customer",
+      "error_units": 9.020562075079397e-17
+    },
+    {
+      "frame": 957,
+      "owner": "customer",
+      "error_units": 2.3592239273284576e-16
+    },
+    {
+      "frame": 963,
+      "owner": "customer",
+      "error_units": 6.730727086790012e-16
+    },
+    {
+      "frame": 969,
+      "owner": "customer",
+      "error_units": 3.2612801348363973e-16
+    },
+    {
+      "frame": 975,
+      "owner": "customer",
+      "error_units": 6.245004513516506e-16
+    },
+    {
+      "frame": 981,
+      "owner": "customer",
+      "error_units": 4.579669976578771e-16
+    },
+    {
+      "frame": 987,
+      "owner": "customer",
+      "error_units": 3.0531133177191805e-16
+    },
+    {
+      "frame": 993,
+      "owner": "customer",
+      "error_units": 8.118505867571457e-16
+    },
+    {
+      "frame": 999,
+      "owner": "customer",
+      "error_units": 1.8735013540549517e-16
+    },
+    {
+      "frame": 1005,
+      "owner": "customer",
+      "error_units": 8.326672684688674e-17
+    },
+    {
+      "frame": 1011,
+      "owner": "customer",
+      "error_units": 9.645062526431047e-16
+    },
+    {
+      "frame": 1017,
+      "owner": "customer",
+      "error_units": 1.249000902703301e-16
+    },
+    {
+      "frame": 1023,
+      "owner": "customer",
+      "error_units": 2.8449465006019636e-16
+    },
+    {
+      "frame": 1029,
+      "owner": "customer",
+      "error_units": 4.649058915617843e-16
+    },
+    {
+      "frame": 1035,
+      "owner": "customer",
+      "error_units": 1.0685896612017132e-15
+    },
+    {
+      "frame": 1041,
+      "owner": "customer",
+      "error_units": 6.730727086790012e-16
+    },
+    {
+      "frame": 1047,
+      "owner": "customer",
+      "error_units": 2.435551760271437e-15
+    },
+    {
+      "frame": 1053,
+      "owner": "customer",
+      "error_units": 6.730727086790012e-16
+    },
+    {
+      "frame": 1059,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1065,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
     },
     {
       "frame": 1071,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 1081,
+      "frame": 1077,
       "owner": "customer",
-      "error_units": 5.551115123125783e-17
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 1122,
+      "frame": 1083,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 1517,
+      "frame": 1089,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 1518,
+      "frame": 1095,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 2050,
+      "frame": 1101,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
     },
     {
-      "frame": 2355,
+      "frame": 1107,
       "owner": "customer",
-      "error_units": 0.0
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1113,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1119,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1125,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1131,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1137,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1143,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1149,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1155,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1161,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1167,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1169,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1173,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1179,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1185,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1191,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1197,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1203,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1209,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1215,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1221,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1227,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1233,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1239,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1245,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1251,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1257,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1263,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1268,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1269,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1275,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1281,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1287,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1293,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1299,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1305,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1311,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1317,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1323,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1329,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1335,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1341,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1347,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1353,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1359,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1365,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1371,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1377,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1383,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1389,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1395,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1401,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1407,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1413,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1419,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
+    },
+    {
+      "frame": 1421,
+      "owner": "customer",
+      "error_units": 5.412337245047638e-16
     }
   ],
-  "max_contact_error_units": 2.482534153247273e-16,
-  "elapsed_seconds": 15.353435458,
+  "max_contact_error_units": 2.435551760271437e-15,
+  "elapsed_seconds": 8.361291083,
   "limitations": [
     "Self-check, not independent review",
     "No full-speed audiovisual viewing",

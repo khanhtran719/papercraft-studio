@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {evaluate,ACTION} from './motion.mjs';
-const tl=JSON.parse(fs.readFileSync(new URL('./timeline.json',import.meta.url)));
+const tl=JSON.parse(fs.readFileSync(new URL('./animation-clock.json',import.meta.url)));
 const dist=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]));
 test('continuous 2356-frame world, no reset at camera cuts',()=>{
  assert.equal(tl.total_frames,2356);let last;

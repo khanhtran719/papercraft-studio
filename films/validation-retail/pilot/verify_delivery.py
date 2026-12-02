@@ -62,8 +62,8 @@ def verify():
     probe = json.loads(run('ffprobe', '-v', 'error', '-count_frames', '-show_streams',
                            '-of', 'json', str(movie)))
     video = next(s for s in probe['streams'] if s['codec_type'] == 'video')
-    assert (video['width'], video['height'], video['r_frame_rate'], int(video['nb_read_frames'])) == (1920, 1080, '30/1', 2356)
-    assert timeline['total_frames'] == 2356
+    assert (video['width'], video['height'], video['r_frame_rate'], int(video['nb_read_frames'])) == (1920, 1080, '30/1', timeline['total_frames'])
+    assert timeline['total_frames'] == report['frames']
     subtitles = run('ffmpeg', '-v', 'error', '-i', str(movie), '-map', '0:s:0', '-f', 'srt', '-')
     rows = [block.splitlines() for block in subtitles.strip().split('\n\n')]
     assert len(rows) == len(timeline['cues']) == 17
@@ -85,7 +85,7 @@ def verify():
     assert sha(P.parent / 'source.txt') == read('authorization.json')['source_sha256']
 
     # These positions come from browser-rendered rig endpoints, not only pose intent.
-    # Hands are separate paper layers 0.06 units in front of the target contact plane.
+    # Hands are separate paper layers 0.06 units along the rotated actor local front axis.
     checks = read('browser-checks.json')
     assert checks['pixel_seek_repeat'] == 'PASS' and not checks['errors']
     contact = []
@@ -93,8 +93,7 @@ def verify():
         if row['owner'] == 'counter':
             continue
         hand = row[row['owner'] + 'Hand']
-        expected = [row['bag'][0], row['bag'][1], row['bag'][2] + .06]
-        error = math.dist(hand, expected)
+        error = abs(math.dist(hand, row['bag']) - .06)
         assert error < 1e-6, (row['frame'], error)
         contact.append({'frame': row['frame'], 'owner': row['owner'], 'error_units': error})
     registry = read('assets/registry.json')
@@ -104,7 +103,7 @@ def verify():
         'status': 'PASS', 'scope': 'encoded delivery and sampled rendered contacts',
         'delivery_sha256': sha(movie), 'capture_manifest_sha256': sha(P / 'input-manifest.json'),
         'post_manifest_sha256': sha(P / 'post-input-manifest.json'),
-        'frames': 2356, 'subtitle_cues_verified': len(rows),
+        'frames': timeline['total_frames'], 'subtitle_cues_verified': len(rows),
         'rendered_contacts': contact, 'max_contact_error_units': max(x['error_units'] for x in contact),
         'elapsed_seconds': time.monotonic() - started,
         'limitations': ['Self-check, not independent review', 'No full-speed audiovisual viewing',
