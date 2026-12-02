@@ -326,7 +326,7 @@
     {
       "id": "render",
       "required": true,
-      "status": "not-run",
+      "status": "pass",
       "command": [
         "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
         "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/render.py"
@@ -346,12 +346,28 @@
         ".*fail [0-9]+",
         "Ran [0-9]+ tests in [0-9.]+s",
         "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "cf2c12ecae3f43caa644d78fbaa5049a",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/cf2c12ecae3f43caa644d78fbaa5049a/receipt.json",
+      "artifact_sha256": "d8c34c70cb6b77a99cf40625d654d365938b1dd1d1ced88003dc380221cf636d",
+      "attempts": [
+        {
+          "attempt_id": "cf2c12ecae3f43caa644d78fbaa5049a",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/cf2c12ecae3f43caa644d78fbaa5049a/intent.json",
+          "intent_sha256": "a03e2cc3dcebb289b31960e001b05ab1682b4ecd0495a513323b45ca59aa20cb",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/cf2c12ecae3f43caa644d78fbaa5049a/receipt.json",
+          "artifact_sha256": "d8c34c70cb6b77a99cf40625d654d365938b1dd1d1ced88003dc380221cf636d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
       ]
     },
     {
       "id": "finish",
       "required": true,
-      "status": "not-run",
+      "status": "pass",
       "command": [
         "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
         "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/finish.py"
@@ -371,12 +387,28 @@
         ".*fail [0-9]+",
         "Ran [0-9]+ tests in [0-9.]+s",
         "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "d11f40125b1540d89082d465ed64868c",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/d11f40125b1540d89082d465ed64868c/receipt.json",
+      "artifact_sha256": "243d12a8992c69428170ebd11147bc71d5ddd3e7df11a07cabb05757b2c8c70c",
+      "attempts": [
+        {
+          "attempt_id": "d11f40125b1540d89082d465ed64868c",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/d11f40125b1540d89082d465ed64868c/intent.json",
+          "intent_sha256": "6334b99bcb66ebaf5e620a3728f7cba12e4c81a025e85e878568f3c83efcbc09",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/d11f40125b1540d89082d465ed64868c/receipt.json",
+          "artifact_sha256": "243d12a8992c69428170ebd11147bc71d5ddd3e7df11a07cabb05757b2c8c70c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
       ]
     },
     {
       "id": "delivery",
       "required": true,
-      "status": "not-run",
+      "status": "pass",
       "command": [
         "python3",
         "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/verify_delivery.py"
@@ -396,6 +428,22 @@
         ".*fail [0-9]+",
         "Ran [0-9]+ tests in [0-9.]+s",
         "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "2b43dc2496014a739eec91e146601363",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2b43dc2496014a739eec91e146601363/receipt.json",
+      "artifact_sha256": "4dffc48e3dce8be09b68381f791fe9eaa1e6c2a3903f82d7493623806dcffcd8",
+      "attempts": [
+        {
+          "attempt_id": "2b43dc2496014a739eec91e146601363",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2b43dc2496014a739eec91e146601363/intent.json",
+          "intent_sha256": "9cd529241adf8c5d9a66f2ae94a25cf5bf04bc6f9ffc73aa13afa0877c2732dd",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2b43dc2496014a739eec91e146601363/receipt.json",
+          "artifact_sha256": "4dffc48e3dce8be09b68381f791fe9eaa1e6c2a3903f82d7493623806dcffcd8",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
       ]
     }
   ],
