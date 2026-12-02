@@ -1,0 +1,860 @@
+{
+  "schema_version": 2,
+  "film_id": "FLAGSHIP-014",
+  "revision": 1,
+  "mode": "full-production",
+  "stage": "C",
+  "production_scope": "full-film",
+  "source_id": "source",
+  "source_approval": "APPROVED",
+  "source_approval_provenance": {
+    "actor": "user",
+    "external_provenance": "Full-film production authority recorded in full-film/production-authorization.json; upstream canonical status retained separately.",
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    },
+    "scope": "full-film"
+  },
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "source-author",
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "authority",
+      "path": "full-film/production-authorization.json",
+      "kind": "authorization",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "3039d13b140dd2b1b129aaf322921f1faeef1d62e5b375b84acf1abfeee1faa3",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "full-voice",
+      "path": "media/full-r1/voice.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "cue-map",
+      "path": "full-film/source-map.json",
+      "kind": "cue_map",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "6a5b5d0ba83c0d8e51c728790f305ccc132bd1ac8772ce209049299149773d77",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "path": "full-film/timeline.json",
+      "kind": "timeline",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        },
+        {
+          "id": "cue-map",
+          "version": 1,
+          "sha256": "6a5b5d0ba83c0d8e51c728790f305ccc132bd1ac8772ce209049299149773d77"
+        }
+      ]
+    },
+    {
+      "id": "cinematic",
+      "path": "full-film/cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "857d6ca5209399b455fb9b77289a1277e15c1bacd74f371e26bf453b9dbf2c0a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "path": "full-film/source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "6f096e79146ed55c8a10ffd2e90feabd2a668406baf8da1bc666be767e45cb58",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "857d6ca5209399b455fb9b77289a1277e15c1bacd74f371e26bf453b9dbf2c0a"
+        }
+      ]
+    },
+    {
+      "id": "bible",
+      "path": "full-film/visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "c3bfdcf23910ae5d2e908a20ade08934cd082f3b83851af09150d899a6a50c09",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "path": "full-film/narration-plan.md",
+      "kind": "narration",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "8a3000777d04a9c0ca6d8d007c2e0687aada6434c347450998eb1323f33e72a4",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "path": "full-film/editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "608d1f6553c25a8fbaf520c406d17eec89212b09dcdcf6925a15afc98bf4d013",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "path": "full-film/technical-plan.md",
+      "kind": "technical",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "692da3b09119c093bd68fc71de7a28d82756447a3f4b858c7a250515306958ae",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "assets-js",
+      "path": "full-film/assets.js",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "ef9c073d86c1938f36e598761eaab9e21bcf6c77b77a1eb2a6450a318ede2055",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "motion-mjs",
+      "path": "full-film/motion.mjs",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "scene-js",
+      "path": "full-film/scene.js",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "production-py",
+      "path": "full-film/production.py",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "f902c11947c395c6ba9a0b4106d3d03f0e243d498e678e30684dad4213e42f33",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "sound-mjs",
+      "path": "full-film/sound.mjs",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "3385b352ecf236016b5fd115458a3690de0f44646b2dd2c8ec31b36554be2896",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "effective-profile-json",
+      "path": "full-film/effective-profile.json",
+      "kind": "implementation",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      ]
+    },
+    {
+      "id": "opening-manifest",
+      "path": "media/full-r1/r1-opening/segments/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "ff7511f95830091bd3a661009981c43abe1a010f048a6e05648ce020b3d94bb6",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "opening-audio",
+      "path": "media/full-r1/r1-opening/segments/master.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "7156b6682ea8284a4e786dc32eb895c4e44290bd3858d8012a206d69518c510e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        }
+      ]
+    },
+    {
+      "id": "opening-pilot",
+      "path": "media/full-r1/r1-opening/segments/pilot.mp4",
+      "kind": "pilot",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "2ecbfc5eb18e286e909dd350d00d1bf0ea28fccf3375c5d064199609d1385466",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "opening-manifest",
+          "version": 1,
+          "sha256": "ff7511f95830091bd3a661009981c43abe1a010f048a6e05648ce020b3d94bb6"
+        },
+        {
+          "id": "opening-audio",
+          "version": 1,
+          "sha256": "7156b6682ea8284a4e786dc32eb895c4e44290bd3858d8012a206d69518c510e"
+        }
+      ]
+    },
+    {
+      "id": "opening-qa",
+      "path": "media/full-r1/r1-opening/encoded-review/report.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "13abbe079a99bcd70fc81c48b6e77bc351f3901f582c0e817148d76c33ae7068",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "opening-pilot",
+          "version": 1,
+          "sha256": "2ecbfc5eb18e286e909dd350d00d1bf0ea28fccf3375c5d064199609d1385466"
+        }
+      ]
+    },
+    {
+      "id": "phone-manifest",
+      "path": "media/full-r1/r1-phone/segments/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "cc600a5305e55d3f00cf8e7c0be67292bc8c36cefe086ab15e62cb3fe2f45c95",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "phone-audio",
+      "path": "media/full-r1/r1-phone/segments/master.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "051850d83502c83ac4c14e8c96cc4c17c176a03c810c792c65091ede2c7dfdca",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        }
+      ]
+    },
+    {
+      "id": "phone-pilot",
+      "path": "media/full-r1/r1-phone/segments/pilot.mp4",
+      "kind": "pilot",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "6e62284e236770878aa9ada66c9c5783c18526227241ee78d7a3019f518f5914",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "phone-manifest",
+          "version": 1,
+          "sha256": "cc600a5305e55d3f00cf8e7c0be67292bc8c36cefe086ab15e62cb3fe2f45c95"
+        },
+        {
+          "id": "phone-audio",
+          "version": 1,
+          "sha256": "051850d83502c83ac4c14e8c96cc4c17c176a03c810c792c65091ede2c7dfdca"
+        }
+      ]
+    },
+    {
+      "id": "phone-qa",
+      "path": "media/full-r1/r1-phone/encoded-review/report.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "d654e10d2be5edd50cda6b19e332c61740efa3c107d83521a34608f2f9b08af0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "phone-pilot",
+          "version": 1,
+          "sha256": "6e62284e236770878aa9ada66c9c5783c18526227241ee78d7a3019f518f5914"
+        }
+      ]
+    },
+    {
+      "id": "mentor-manifest",
+      "path": "media/full-r1/r1-mentor/segments/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "mentor-audio",
+      "path": "media/full-r1/r1-mentor/segments/master.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        }
+      ]
+    },
+    {
+      "id": "mentor-pilot",
+      "path": "media/full-r1/r1-mentor/segments/pilot.mp4",
+      "kind": "pilot",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "mentor-manifest",
+          "version": 1,
+          "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e"
+        },
+        {
+          "id": "mentor-audio",
+          "version": 1,
+          "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc"
+        }
+      ]
+    },
+    {
+      "id": "mentor-qa",
+      "path": "media/full-r1/r1-mentor/encoded-review/report.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "c2544020614a0ab1a3fbdcaded6343e6fd2b9520bf3c884e0231caea544628d1",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "mentor-pilot",
+          "version": 1,
+          "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+        }
+      ]
+    },
+    {
+      "id": "finale-manifest",
+      "path": "media/full-r1/r1-finale/segments/input-manifest.json",
+      "kind": "input_manifest",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "9889dbf5537d09a606d3d01733072495e3a5db57f0d1462dbcde3154244b6d6e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        {
+          "id": "timeline",
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        }
+      ]
+    },
+    {
+      "id": "finale-audio",
+      "path": "media/full-r1/r1-finale/segments/master.wav",
+      "kind": "audio",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "05d35e17f264b477f8ac3a0b3d2e7551672b520ea040b8bdcfd54302e259145d",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "full-voice",
+          "version": 1,
+          "sha256": "685520e50ff13b0ec306631dfa25382f3d35e0d9512a49c5ef87483bde024100"
+        }
+      ]
+    },
+    {
+      "id": "finale-pilot",
+      "path": "media/full-r1/r1-finale/segments/pilot.mp4",
+      "kind": "pilot",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "54ded2f72caef77f3464ca38767695e1b5a5abe14eb0b926cd943bf080009508",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "finale-manifest",
+          "version": 1,
+          "sha256": "9889dbf5537d09a606d3d01733072495e3a5db57f0d1462dbcde3154244b6d6e"
+        },
+        {
+          "id": "finale-audio",
+          "version": 1,
+          "sha256": "05d35e17f264b477f8ac3a0b3d2e7551672b520ea040b8bdcfd54302e259145d"
+        }
+      ]
+    },
+    {
+      "id": "finale-qa",
+      "path": "media/full-r1/r1-finale/encoded-review/report.json",
+      "kind": "technical_report",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e9c18e43d56fdce0061391fbf8a582bdb9f777db32a5a9a1ddef762ef95fd558",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "finale-pilot",
+          "version": 1,
+          "sha256": "54ded2f72caef77f3464ca38767695e1b5a5abe14eb0b926cd943bf080009508"
+        }
+      ]
+    },
+    {
+      "id": "user-pilot-feedback",
+      "path": "full-film/user-pilot-feedback-r1.json",
+      "kind": "feedback",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "b824aefffb9172c55a8975d04ca18419614d99fd6bc2df088a0fa5c8ac97a7b8",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "opening-pilot",
+          "version": 1,
+          "sha256": "2ecbfc5eb18e286e909dd350d00d1bf0ea28fccf3375c5d064199609d1385466"
+        },
+        {
+          "id": "phone-pilot",
+          "version": 1,
+          "sha256": "6e62284e236770878aa9ada66c9c5783c18526227241ee78d7a3019f518f5914"
+        },
+        {
+          "id": "mentor-pilot",
+          "version": 1,
+          "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+        },
+        {
+          "id": "finale-pilot",
+          "version": 1,
+          "sha256": "54ded2f72caef77f3464ca38767695e1b5a5abe14eb0b926cd943bf080009508"
+        }
+      ]
+    }
+  ],
+  "tasks": [],
+  "evidence": [
+    {
+      "id": "G1-design",
+      "path": "full-film/design-review-r1.json",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "flagship014-full-resume-2026-12-02",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "authority": {
+          "version": 1,
+          "sha256": "3039d13b140dd2b1b129aaf322921f1faeef1d62e5b375b84acf1abfeee1faa3"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "857d6ca5209399b455fb9b77289a1277e15c1bacd74f371e26bf453b9dbf2c0a"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "6f096e79146ed55c8a10ffd2e90feabd2a668406baf8da1bc666be767e45cb58"
+        },
+        "bible": {
+          "version": 1,
+          "sha256": "c3bfdcf23910ae5d2e908a20ade08934cd082f3b83851af09150d899a6a50c09"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "8a3000777d04a9c0ca6d8d007c2e0687aada6434c347450998eb1323f33e72a4"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "608d1f6553c25a8fbaf520c406d17eec89212b09dcdcf6925a15afc98bf4d013"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "692da3b09119c093bd68fc71de7a28d82756447a3f4b858c7a250515306958ae"
+        },
+        "cue-map": {
+          "version": 1,
+          "sha256": "6a5b5d0ba83c0d8e51c728790f305ccc132bd1ac8772ce209049299149773d77"
+        },
+        "timeline": {
+          "version": 1,
+          "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+        },
+        "assets-js": {
+          "version": 1,
+          "sha256": "ef9c073d86c1938f36e598761eaab9e21bcf6c77b77a1eb2a6450a318ede2055"
+        },
+        "motion-mjs": {
+          "version": 1,
+          "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+        },
+        "scene-js": {
+          "version": 1,
+          "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+        },
+        "effective-profile-json": {
+          "version": 1,
+          "sha256": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Self-review; G1 design only, not full encoded audiovisual review.",
+        "Historical lookdev-r5 not claimed as frozen current render evidence."
+      ],
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "revision": 1,
+        "production_scope": "full-film",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      },
+      "sha256": "fe36ba798d70800638f2ef2b7aabdad210b12b556e0a9da2715283417fc45998"
+    },
+    {
+      "id": "G2-pilot",
+      "path": "full-film/pilot-review-r1.json",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "flagship014-full-resume-2026-12-02",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "mentor-pilot": {
+          "version": 1,
+          "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+        },
+        "mentor-audio": {
+          "version": 1,
+          "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc"
+        },
+        "mentor-manifest": {
+          "version": 1,
+          "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e"
+        },
+        "mentor-qa": {
+          "version": 1,
+          "sha256": "c2544020614a0ab1a3fbdcaded6343e6fd2b9520bf3c884e0231caea544628d1"
+        },
+        "user-pilot-feedback": {
+          "version": 1,
+          "sha256": "b824aefffb9172c55a8975d04ca18419614d99fd6bc2df088a0fa5c8ac97a7b8"
+        },
+        "motion-mjs": {
+          "version": 1,
+          "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+        },
+        "scene-js": {
+          "version": 1,
+          "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "actual_video",
+        "actual_audio",
+        "meaningful_action",
+        "representative_transition",
+        "continuity",
+        "voice_review",
+        "cinematic_review",
+        "input_manifest"
+      ],
+      "limitations": [
+        "Coordinator inspected encoded stills and numeric contact; user supplied actual 1x viewing/listening review.",
+        "Representative pilot only; other three preview hashes are in user feedback; full-film G3/G4 pending.",
+        "Independent reviewer NOT_VERIFIED."
+      ],
+      "binding": {
+        "film_id": "FLAGSHIP-014",
+        "revision": 1,
+        "production_scope": "full-film",
+        "scope": "sequence:mentor",
+        "source": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        }
+      },
+      "sha256": "25373a7e1dabbba10fb6ff78ffeb6f25927772dd71e43bbc5ac33c07fe54ca38"
+    }
+  ],
+  "findings": [],
+  "checkpoints": [
+    {
+      "id": "resume-pilots-r1",
+      "revision": 1,
+      "stage": "C",
+      "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "completed_scope": "Four previews: 5852 frames, encoded QA; user pilot review received.",
+      "next_action": "Prepare/capture/finish scope full r1; do not rerun completed preview revisions."
+    }
+  ],
+  "outstanding_decisions": [],
+  "gates": {
+    "G1": {
+      "status": "PASS",
+      "scope": "full-film",
+      "evidence_ids": [
+        "G1-design"
+      ]
+    },
+    "G2": {
+      "status": "PASS",
+      "scope": "sequence:mentor",
+      "evidence_ids": [
+        "G2-pilot"
+      ]
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "PENDING",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  },
+  "limitations": [
+    "Reconstructed current dossier after interrupted work; no retroactive claim of earlier gate evaluation.",
+    "No independent reviewer execution; G4 cannot pass without it and actual full-film acceptance."
+  ]
+}

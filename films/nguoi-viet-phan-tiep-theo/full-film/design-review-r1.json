@@ -1,0 +1,96 @@
+{
+  "id": "G1-design",
+  "kind": "assessment",
+  "actor": "coordinator",
+  "context": "flagship014-full-resume-2026-12-02",
+  "targets": {
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    },
+    "authority": {
+      "version": 1,
+      "sha256": "3039d13b140dd2b1b129aaf322921f1faeef1d62e5b375b84acf1abfeee1faa3"
+    },
+    "cinematic": {
+      "version": 1,
+      "sha256": "857d6ca5209399b455fb9b77289a1277e15c1bacd74f371e26bf453b9dbf2c0a"
+    },
+    "classification": {
+      "version": 1,
+      "sha256": "6f096e79146ed55c8a10ffd2e90feabd2a668406baf8da1bc666be767e45cb58"
+    },
+    "bible": {
+      "version": 1,
+      "sha256": "c3bfdcf23910ae5d2e908a20ade08934cd082f3b83851af09150d899a6a50c09"
+    },
+    "narration": {
+      "version": 1,
+      "sha256": "8a3000777d04a9c0ca6d8d007c2e0687aada6434c347450998eb1323f33e72a4"
+    },
+    "editing": {
+      "version": 1,
+      "sha256": "608d1f6553c25a8fbaf520c406d17eec89212b09dcdcf6925a15afc98bf4d013"
+    },
+    "technical": {
+      "version": 1,
+      "sha256": "692da3b09119c093bd68fc71de7a28d82756447a3f4b858c7a250515306958ae"
+    },
+    "cue-map": {
+      "version": 1,
+      "sha256": "6a5b5d0ba83c0d8e51c728790f305ccc132bd1ac8772ce209049299149773d77"
+    },
+    "timeline": {
+      "version": 1,
+      "sha256": "fddba2bdbf3f9277ae3052e9ec61736be55060afd2d1f3025dde7461fb1e4742"
+    },
+    "assets-js": {
+      "version": 1,
+      "sha256": "ef9c073d86c1938f36e598761eaab9e21bcf6c77b77a1eb2a6450a318ede2055"
+    },
+    "motion-mjs": {
+      "version": 1,
+      "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+    },
+    "scene-js": {
+      "version": 1,
+      "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+    },
+    "effective-profile-json": {
+      "version": 1,
+      "sha256": "645c4098e4d6f1318b953c140d0b5a661ba79e859e74f61035ce46c574f58e79"
+    }
+  },
+  "result": "PASS",
+  "checks": [
+    "source_fidelity",
+    "coverage",
+    "visual_treatment",
+    "visual_bible",
+    "storyboard",
+    "continuity",
+    "constraints",
+    "design_review"
+  ],
+  "limitations": [
+    "Self-review; G1 design only, not full encoded audiovisual review.",
+    "Historical lookdev-r5 not claimed as frozen current render evidence."
+  ],
+  "binding": {
+    "film_id": "FLAGSHIP-014",
+    "revision": 1,
+    "production_scope": "full-film",
+    "scope": "full-film",
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    }
+  },
+  "observations": [
+    "Đọc đủ sáu chương; phân biệt framing đọc và bảy heading hình. Source/voice không sửa.",
+    "34 sequence/135 shot có purpose, measured timing, cinematic source mapping, world state events; validate_cinematic PASS.",
+    "Mạch nhân-quả giữ sai lịch mẫu, đối chiếu sáu buổi, mất cơ hội, chi phí review/hướng dẫn, stale-preview, giới hạn rollout và quyền nhỏ hơn kỳ vọng.",
+    "Asset provenance/identity/remote vs in-person/giọng/giới hạn kỹ thuật đã ghi. Self-review, không reviewer độc lập.",
+    "Source-units lịch sử u102 tính dư dòng newline204: bundle mới map dòng203 thực; lịch sử và source byte không đổi."
+  ]
+}

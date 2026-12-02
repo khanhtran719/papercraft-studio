@@ -1,0 +1,72 @@
+{
+  "id": "G2-pilot",
+  "kind": "assessment",
+  "actor": "coordinator",
+  "context": "flagship014-full-resume-2026-12-02",
+  "targets": {
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    },
+    "mentor-pilot": {
+      "version": 1,
+      "sha256": "a266390451cf0ca65355de62e305679f11125842c54e719b5aee7af091297210"
+    },
+    "mentor-audio": {
+      "version": 1,
+      "sha256": "a61cc5c5973e1edcf4a719212dfe58d5a9770703a3f673bcb4918144f9a9cdfc"
+    },
+    "mentor-manifest": {
+      "version": 1,
+      "sha256": "cb748c0d5d71d4c9866927ee1d34b07891cb4fceab02c0207baee65d3c06367e"
+    },
+    "mentor-qa": {
+      "version": 1,
+      "sha256": "c2544020614a0ab1a3fbdcaded6343e6fd2b9520bf3c884e0231caea544628d1"
+    },
+    "user-pilot-feedback": {
+      "version": 1,
+      "sha256": "b824aefffb9172c55a8975d04ca18419614d99fd6bc2df088a0fa5c8ac97a7b8"
+    },
+    "motion-mjs": {
+      "version": 1,
+      "sha256": "cac13ffb150f6327ba5d3d32bb86f6a82ec50dfc7099eba38a647212766991df"
+    },
+    "scene-js": {
+      "version": 1,
+      "sha256": "1ea2f3a1d124a958ec03d572998241e2b8a80c5e8d29d5d35c9e3e22bf9d883d"
+    }
+  },
+  "result": "PASS",
+  "checks": [
+    "actual_video",
+    "actual_audio",
+    "meaningful_action",
+    "representative_transition",
+    "continuity",
+    "voice_review",
+    "cinematic_review",
+    "input_manifest"
+  ],
+  "limitations": [
+    "Coordinator inspected encoded stills and numeric contact; user supplied actual 1x viewing/listening review.",
+    "Representative pilot only; other three preview hashes are in user feedback; full-film G3/G4 pending.",
+    "Independent reviewer NOT_VERIFIED."
+  ],
+  "binding": {
+    "film_id": "FLAGSHIP-014",
+    "revision": 1,
+    "production_scope": "full-film",
+    "scope": "sequence:mentor",
+    "source": {
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+    }
+  },
+  "observations": [
+    "4 preview có tiếng đã encode và technical checks đúng hash; 33 encoded shot stills đã xem.",
+    "Mentor giữ laptop của An qua cut, rút tay theo global clock; actual anchors kiểm toàn 1257 frame, seek pixel repeat PASS.",
+    "User đã xem/nghe cả bốn ở 1× và xác nhận ổn để dựng tiếp, xem user-pilot-feedback-r1.json.",
+    "Source/audio/input manifest hiện hành đã được review_media.py kiểm freshness; toàn 5852 decoded frame khớp segment."
+  ]
+}

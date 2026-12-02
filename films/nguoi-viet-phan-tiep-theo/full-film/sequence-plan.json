@@ -1,0 +1,1677 @@
+{
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "timing": "ESTIMATED; no final frame ranges until measured audio",
+  "sequences": [
+    {
+      "id": "framing",
+      "chapter": 0,
+      "source_unit_ids": [
+        "u002"
+      ],
+      "environment": "office",
+      "story_time": "ngoài thời gian",
+      "performance": "read",
+      "emotion_in": "trung tính",
+      "emotion_out": "nhập vai",
+      "shots": [
+        {
+          "id": "framing-s01",
+          "trigger_cue": "f014-c0001",
+          "view": "wide",
+          "purpose": "Thế giới hư cấu và tên phim",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [],
+      "transition_in": "Film opening"
+    },
+    {
+      "id": "export",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u004",
+        "u005",
+        "u006"
+      ],
+      "environment": "office",
+      "story_time": "tháng một, 11:20",
+      "performance": "export",
+      "emotion_in": "tập trung",
+      "emotion_out": "nhẹ nhõm",
+      "shots": [
+        {
+          "id": "export-s01",
+          "trigger_cue": "f014-c0003",
+          "view": "hands",
+          "purpose": "Ngừng gõ ở 11:20",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "export-s02",
+          "trigger_cue": "f014-c0004",
+          "view": "screen",
+          "purpose": "Bản xuất lịch đầu tiên",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "export-s03",
+          "trigger_cue": "f014-c0007",
+          "view": "medium",
+          "purpose": "Minh phát hiện xếp sai thứ tự",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "export-s04",
+          "trigger_cue": "f014-c0009",
+          "view": "reaction",
+          "purpose": "Kết quả đúng sau lần sửa",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "XUẤT LỊCH DẠY",
+        "Cơ sở A · Cơ sở B",
+        "Thứ tự cần đối chiếu",
+        "11:20"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "identity",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u007"
+      ],
+      "environment": "office",
+      "story_time": "tháng một",
+      "performance": "read",
+      "emotion_in": "nhẹ nhõm",
+      "emotion_out": "xa cách",
+      "shots": [
+        {
+          "id": "identity-s01",
+          "trigger_cue": "f014-c0010",
+          "view": "medium",
+          "purpose": "Minh và kinh nghiệm làm nghề",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "identity-s02",
+          "trigger_cue": "f014-c0012",
+          "view": "board",
+          "purpose": "Công việc nhỏ trên bảng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "identity-s03",
+          "trigger_cue": "f014-c0014",
+          "view": "wide",
+          "purpose": "Khoảng cách với người dùng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐANG LÀM → CHỜ ĐỌC",
+        "Bộ lọc · Báo cáo · Thêm cột",
+        "Ai sẽ dùng kết quả?"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "lunch",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u008",
+        "u009"
+      ],
+      "environment": "lunch",
+      "story_time": "trưa tháng một",
+      "performance": "lunch",
+      "emotion_in": "dễ chịu",
+      "emotion_out": "mong đợi",
+      "shots": [
+        {
+          "id": "lunch-s01",
+          "trigger_cue": "f014-c0015",
+          "view": "wide",
+          "purpose": "Đi ăn đúng giờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "lunch-s02",
+          "trigger_cue": "f014-c0016",
+          "view": "meal",
+          "purpose": "Đĩa cơm còn món cá",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "lunch-s03",
+          "trigger_cue": "f014-c0017",
+          "view": "phone",
+          "purpose": "Tin nhắn tập đàn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "lunch-s04",
+          "trigger_cue": "f014-c0019",
+          "view": "medium",
+          "purpose": "Ký ức về những lần lỡ hẹn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "assistant",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u010",
+        "u011"
+      ],
+      "environment": "office",
+      "story_time": "tháng một",
+      "performance": "compare",
+      "emotion_in": "do dự",
+      "emotion_out": "có đà",
+      "shots": [
+        {
+          "id": "assistant-s01",
+          "trigger_cue": "f014-c0020",
+          "view": "over-shoulder",
+          "purpose": "Cửa sổ trợ lý bên cạnh việc thật",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "assistant-s02",
+          "trigger_cue": "f014-c0022",
+          "view": "screen",
+          "purpose": "Phạm vi công cụ có giới hạn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "assistant-s03",
+          "trigger_cue": "f014-c0025",
+          "view": "medium",
+          "purpose": "Minh đọc bản có sẵn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "TRỢ LÝ TRONG CÔNG VIỆC",
+        "Đề xuất → Đọc → Chạy thử",
+        "Phạm vi truy cập có giới hạn"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "delivered",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u012"
+      ],
+      "environment": "office",
+      "story_time": "hai ngày sau",
+      "performance": "message",
+      "emotion_in": "hy vọng",
+      "emotion_out": "tự tin",
+      "shots": [
+        {
+          "id": "delivered-s01",
+          "trigger_cue": "f014-c0027",
+          "view": "phone",
+          "purpose": "Người dùng đã nhận lịch",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "delivered-s02",
+          "trigger_cue": "f014-c0029",
+          "view": "medium",
+          "purpose": "Minh lưu phản hồi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "delivered-s03",
+          "trigger_cue": "f014-c0031",
+          "view": "wide",
+          "purpose": "Kết quả ra khỏi bản trình diễn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐÃ NHẬN ĐỦ LỊCH",
+        "Tệp mở được",
+        "Kịp chốt ca dạy"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "volunteer",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u013",
+        "u014",
+        "u015"
+      ],
+      "environment": "meeting",
+      "story_time": "chiều tháng một",
+      "performance": "volunteer",
+      "emotion_in": "tự tin",
+      "emotion_out": "tham vọng",
+      "shots": [
+        {
+          "id": "volunteer-s01",
+          "trigger_cue": "f014-c0032",
+          "view": "two",
+          "purpose": "Hương giao việc mới",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "volunteer-s02",
+          "trigger_cue": "f014-c0033",
+          "view": "reaction",
+          "purpose": "Minh giơ tay sớm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "volunteer-s03",
+          "trigger_cue": "f014-c0034",
+          "view": "medium",
+          "purpose": "Mong muốn sở hữu một phần sản phẩm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "volunteer-s04",
+          "trigger_cue": "f014-c0038",
+          "view": "board",
+          "purpose": "Việc khảo sát được giao",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐỔI LỊCH HÀNG LOẠT",
+        "Khảo sát luồng cũ",
+        "Người nhận: Minh"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "early-music",
+      "chapter": 1,
+      "source_unit_ids": [
+        "u016"
+      ],
+      "environment": "rehearsal",
+      "story_time": "tối thứ năm",
+      "performance": "phone",
+      "emotion_in": "hào hứng",
+      "emotion_out": "chủ động",
+      "shots": [
+        {
+          "id": "early-music-s01",
+          "trigger_cue": "f014-c0039",
+          "view": "wide",
+          "purpose": "Minh đến phòng tập sớm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "early-music-s02",
+          "trigger_cue": "f014-c0040",
+          "view": "phone",
+          "purpose": "Thẻ mới còn phần mô tả trống",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "early-music-s03",
+          "trigger_cue": "f014-c0041",
+          "view": "medium",
+          "purpose": "Cất điện thoại, nhìn đàn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "demo",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u018",
+        "u019",
+        "u020"
+      ],
+      "environment": "center",
+      "story_time": "tháng ba",
+      "performance": "demo",
+      "emotion_in": "chờ đợi",
+      "emotion_out": "tin tưởng",
+      "shots": [
+        {
+          "id": "demo-s01",
+          "trigger_cue": "f014-c0042",
+          "view": "wide",
+          "purpose": "Trung tâm dùng thử",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "demo-s02",
+          "trigger_cue": "f014-c0043",
+          "view": "calendar",
+          "purpose": "Đổi cả khóa sang phòng khác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "demo-s03",
+          "trigger_cue": "f014-c0045",
+          "view": "medium",
+          "purpose": "Thảo theo dõi thao tác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "demo-s04",
+          "trigger_cue": "f014-c0046",
+          "view": "reaction",
+          "purpose": "Phản hồi trực tiếp của Thảo",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐỔI PHÒNG",
+        "Chọn khóa → Phòng mới",
+        "Giữ các buổi đã hẹn"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "clean-data",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "environment": "office",
+      "story_time": "tháng ba",
+      "performance": "compare",
+      "emotion_in": "tin tưởng",
+      "emotion_out": "quá chắc",
+      "shots": [
+        {
+          "id": "clean-data-s01",
+          "trigger_cue": "f014-c0048",
+          "view": "over-shoulder",
+          "purpose": "Chuẩn bị dữ liệu không định danh",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "clean-data-s02",
+          "trigger_cue": "f014-c0051",
+          "view": "calendar",
+          "purpose": "Lịch mẫu thành đáp án",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "clean-data-s03",
+          "trigger_cue": "f014-c0055",
+          "view": "two",
+          "purpose": "Hương yêu cầu tách bản thay đổi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "clean-data-s04",
+          "trigger_cue": "f014-c0059",
+          "view": "screen",
+          "purpose": "Mẫu thử đều giống nhau",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "DỮ LIỆU THỬ",
+        "Mọi buổi = lịch mẫu",
+        "Kiểm tra: đúng phòng, đủ buổi"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "quick-help",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u024",
+        "u025",
+        "u026"
+      ],
+      "environment": "office",
+      "story_time": "tháng ba",
+      "performance": "quick-help",
+      "emotion_in": "bận rộn",
+      "emotion_out": "qua loa",
+      "shots": [
+        {
+          "id": "quick-help-s01",
+          "trigger_cue": "f014-c0061",
+          "view": "wide",
+          "purpose": "Hai đầu việc đang chạy",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "quick-help-s02",
+          "trigger_cue": "f014-c0062",
+          "view": "two",
+          "purpose": "An hỏi về ngày giờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "quick-help-s03",
+          "trigger_cue": "f014-c0064",
+          "view": "medium",
+          "purpose": "Minh gửi lời giải rồi quay lại",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "quick-help-s04",
+          "trigger_cue": "f014-c0066",
+          "view": "board",
+          "purpose": "Thẻ đổi màu; hiểu biết chưa đổi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "BẢN SỬA ĐƯỢC GỬI",
+        "Ngày giờ · Báo cáo",
+        "An chưa giải thích nguyên nhân"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "launch",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u027",
+        "u028"
+      ],
+      "environment": "center",
+      "story_time": "đầu tháng tư",
+      "performance": "demo",
+      "emotion_in": "vui",
+      "emotion_out": "bất an",
+      "shots": [
+        {
+          "id": "launch-s01",
+          "trigger_cue": "f014-c0068",
+          "view": "wide",
+          "purpose": "Một trung tâm được mở tính năng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "launch-s02",
+          "trigger_cue": "f014-c0070",
+          "view": "calendar",
+          "purpose": "Phòng mới hiện thành công",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "launch-s03",
+          "trigger_cue": "f014-c0073",
+          "view": "phone",
+          "purpose": "Cuộc gọi trở lại sau một giờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "PHÒNG MỚI",
+        "Cập nhật thành công",
+        "Một trung tâm dùng thử"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "wrong-hour",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033",
+        "u034"
+      ],
+      "environment": "office",
+      "story_time": "tháng tư, sau một giờ",
+      "performance": "phone",
+      "emotion_in": "ngờ vực",
+      "emotion_out": "sững lại",
+      "shots": [
+        {
+          "id": "wrong-hour-s01",
+          "trigger_cue": "f014-c0074",
+          "view": "medium",
+          "purpose": "Nghe Thảo hỏi về giờ học",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "wrong-hour-s02",
+          "trigger_cue": "f014-c0076",
+          "view": "calendar",
+          "purpose": "17:00 trong lịch hiện tại",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "wrong-hour-s03",
+          "trigger_cue": "f014-c0079",
+          "view": "reaction",
+          "purpose": "Minh trả lời theo mẫu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "wrong-hour-s04",
+          "trigger_cue": "f014-c0080",
+          "view": "phone",
+          "purpose": "Lời hẹn 19:00 với gia đình",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "wrong-hour-s05",
+          "trigger_cue": "f014-c0083",
+          "view": "screen",
+          "purpose": "Thông báo đã gửi sai",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "wrong-hour-s06",
+          "trigger_cue": "f014-c0086",
+          "view": "calendar",
+          "purpose": "Bản sao còn 19:00",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "THỨ TƯ TUẦN TỚI",
+        "Lịch hiện tại: 17:00",
+        "Bản sao trước cập nhật: 19:00"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "missing-promise",
+      "chapter": 2,
+      "source_unit_ids": [
+        "u035",
+        "u036",
+        "u037"
+      ],
+      "environment": "office",
+      "story_time": "cùng cuộc điều tra",
+      "performance": "compare",
+      "emotion_in": "sững lại",
+      "emotion_out": "nhận ra",
+      "shots": [
+        {
+          "id": "missing-promise-s01",
+          "trigger_cue": "f014-c0089",
+          "view": "screen",
+          "purpose": "Code và kiểm tra dùng chung lịch mẫu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "missing-promise-s02",
+          "trigger_cue": "f014-c0091",
+          "view": "over-shoulder",
+          "purpose": "Đọc lại đề bài",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "missing-promise-s03",
+          "trigger_cue": "f014-c0093",
+          "view": "reaction",
+          "purpose": "Không có ngoại lệ trong yêu cầu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "YÊU CẦU BAN ĐẦU",
+        "Đổi phòng các buổi sắp tới",
+        "Ngoại lệ riêng: chưa được mô tả"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "stop",
+      "chapter": 3,
+      "source_unit_ids": [
+        "u039",
+        "u040"
+      ],
+      "environment": "meeting",
+      "story_time": "chiều tháng tư",
+      "performance": "stop",
+      "emotion_in": "căng thẳng",
+      "emotion_out": "thận trọng",
+      "shots": [
+        {
+          "id": "stop-s01",
+          "trigger_cue": "f014-c0094",
+          "view": "two",
+          "purpose": "Hương dừng mở rộng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stop-s02",
+          "trigger_cue": "f014-c0096",
+          "view": "screen",
+          "purpose": "Giữ dữ liệu trước và sau",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stop-s03",
+          "trigger_cue": "f014-c0097",
+          "view": "medium",
+          "purpose": "Minh không áp dụng bản sửa ngay",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "TẠM DỪNG TÍNH NĂNG",
+        "Giữ dữ liệu trước / sau",
+        "Dừng luồng gửi thông báo"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "reconcile",
+      "chapter": 3,
+      "source_unit_ids": [
+        "u041",
+        "u042",
+        "u043",
+        "u044",
+        "u045",
+        "u046"
+      ],
+      "environment": "center",
+      "story_time": "chiều tới gần tối",
+      "performance": "reconcile",
+      "emotion_in": "gấp gáp",
+      "emotion_out": "chịu trách nhiệm",
+      "shots": [
+        {
+          "id": "reconcile-s01",
+          "trigger_cue": "f014-c0100",
+          "view": "calendar",
+          "purpose": "Sáu buổi khác giờ, chưa kết luận tất cả sai",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reconcile-s02",
+          "trigger_cue": "f014-c0104",
+          "view": "wide",
+          "purpose": "Thảo phải ra quầy đón học viên",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reconcile-s03",
+          "trigger_cue": "f014-c0107",
+          "view": "phone",
+          "purpose": "Theo dõi từng xác nhận",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reconcile-s04",
+          "trigger_cue": "f014-c0111",
+          "view": "two",
+          "purpose": "Minh đề xuất tin chung",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reconcile-s05",
+          "trigger_cue": "f014-c0112",
+          "view": "reaction",
+          "purpose": "Thảo cần biết người nhận đã đọc gì",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reconcile-s06",
+          "trigger_cue": "f014-c0114",
+          "view": "hands",
+          "purpose": "Ngừng soạn thông báo chung",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "6 BUỔI CẦN ĐỐI CHIẾU",
+        "Có thay đổi của người dùng",
+        "Xác nhận từng lời hẹn"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "visit",
+      "chapter": 3,
+      "source_unit_ids": [
+        "u047",
+        "u048"
+      ],
+      "environment": "center",
+      "story_time": "sáng hôm sau",
+      "performance": "calendar",
+      "emotion_in": "phòng thủ",
+      "emotion_out": "thấu hiểu",
+      "shots": [
+        {
+          "id": "visit-s01",
+          "trigger_cue": "f014-c0115",
+          "view": "wide",
+          "purpose": "Minh tới trung tâm thật",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "visit-s02",
+          "trigger_cue": "f014-c0116",
+          "view": "calendar",
+          "purpose": "Các nét gạch trên lịch",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "visit-s03",
+          "trigger_cue": "f014-c0118",
+          "view": "two",
+          "purpose": "Thảo chỉ những cuộc hẹn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "visit-s04",
+          "trigger_cue": "f014-c0120",
+          "view": "reaction",
+          "purpose": "Giữ lời hẹn khi đổi phòng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "LỊCH TẠI QUẦY",
+        "Giáo viên · Học viên · Gia đình",
+        "Mỗi ô là một lời hẹn"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "regression",
+      "chapter": 3,
+      "source_unit_ids": [
+        "u049",
+        "u050",
+        "u051",
+        "u052"
+      ],
+      "environment": "office",
+      "story_time": "sau chuyến thăm",
+      "performance": "regression",
+      "emotion_in": "quyết tâm",
+      "emotion_out": "kiên nhẫn",
+      "shots": [
+        {
+          "id": "regression-s01",
+          "trigger_cue": "f014-c0122",
+          "view": "over-shoulder",
+          "purpose": "Tạo khóa học giả có ngoại lệ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "regression-s02",
+          "trigger_cue": "f014-c0125",
+          "view": "calendar",
+          "purpose": "Giữ 19:00 khi đổi phòng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "regression-s03",
+          "trigger_cue": "f014-c0126",
+          "view": "screen",
+          "purpose": "Thấy lỗi trước khi sửa",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "regression-s04",
+          "trigger_cue": "f014-c0128",
+          "view": "hands",
+          "purpose": "Thử lại và bổ sung tình huống",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "regression-s05",
+          "trigger_cue": "f014-c0130",
+          "view": "two",
+          "purpose": "Đối chiếu khôi phục với Hương",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "regression-s06",
+          "trigger_cue": "f014-c0132",
+          "view": "wide",
+          "purpose": "Công việc còn ngoài phần code",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐỔI PHÒNG, GIỮ GIỜ",
+        "Ngoại lệ: 19:00",
+        "Sai trước sửa → Đúng sau sửa"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "cost",
+      "chapter": 3,
+      "source_unit_ids": [
+        "u053",
+        "u054",
+        "u055"
+      ],
+      "environment": "meeting",
+      "story_time": "tháng tư",
+      "performance": "meeting",
+      "emotion_in": "mệt",
+      "emotion_out": "tiếc nuối",
+      "shots": [
+        {
+          "id": "cost-s01",
+          "trigger_cue": "f014-c0133",
+          "view": "two",
+          "purpose": "Hương cùng nhận thiếu sót",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "cost-s02",
+          "trigger_cue": "f014-c0136",
+          "view": "board",
+          "purpose": "Mảng thông báo sang người khác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "cost-s03",
+          "trigger_cue": "f014-c0139",
+          "view": "reaction",
+          "purpose": "Minh mở thiết kế rồi dừng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "MẢNG THÔNG BÁO",
+        "Đã có người nhận",
+        "Minh hoàn tất phần đang giữ"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "reopen",
+      "chapter": 4,
+      "source_unit_ids": [
+        "u057",
+        "u058"
+      ],
+      "environment": "center",
+      "story_time": "tháng sáu",
+      "performance": "calendar",
+      "emotion_in": "dè dặt",
+      "emotion_out": "có cơ sở",
+      "shots": [
+        {
+          "id": "reopen-s01",
+          "trigger_cue": "f014-c0141",
+          "view": "wide",
+          "purpose": "Mở lại theo đợt nhỏ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reopen-s02",
+          "trigger_cue": "f014-c0142",
+          "view": "calendar",
+          "purpose": "Thảo kiểm ngoại lệ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "reopen-s03",
+          "trigger_cue": "f014-c0144",
+          "view": "medium",
+          "purpose": "Kết quả thật và phần phải làm lại",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "MỞ LẠI TỪNG ĐỢT",
+        "Đối chiếu các buổi đổi riêng",
+        "Thêm vài phút, bớt sửa từng dòng"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "review-queue",
+      "chapter": 4,
+      "source_unit_ids": [
+        "u059",
+        "u060"
+      ],
+      "environment": "office",
+      "story_time": "tháng sáu",
+      "performance": "review",
+      "emotion_in": "bận",
+      "emotion_out": "quá tải",
+      "shots": [
+        {
+          "id": "review-queue-s01",
+          "trigger_cue": "f014-c0146",
+          "view": "board",
+          "purpose": "Cột chờ đọc dài ra",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "review-queue-s02",
+          "trigger_cue": "f014-c0149",
+          "view": "medium",
+          "purpose": "Minh nhận đọc bản của người khác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "review-queue-s03",
+          "trigger_cue": "f014-c0151",
+          "view": "screen",
+          "purpose": "Phạm vi thừa và nhánh dữ liệu cũ bị xóa",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "CHỜ ĐỌC",
+        "Phạm vi thay đổi?",
+        "Nhánh dữ liệu cũ còn không?"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "priorities",
+      "chapter": 4,
+      "source_unit_ids": [
+        "u061",
+        "u062"
+      ],
+      "environment": "meeting",
+      "story_time": "cuộc họp tuần",
+      "performance": "meeting",
+      "emotion_in": "bức bối",
+      "emotion_out": "rõ hơn",
+      "shots": [
+        {
+          "id": "priorities-s01",
+          "trigger_cue": "f014-c0153",
+          "view": "two",
+          "purpose": "Nêu thời gian đọc chưa được tính",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "priorities-s02",
+          "trigger_cue": "f014-c0155",
+          "view": "board",
+          "purpose": "Giảm số việc mới",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "priorities-s03",
+          "trigger_cue": "f014-c0157",
+          "view": "wide",
+          "purpose": "Nhóm chọn ưu tiên thực",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "priorities-s04",
+          "trigger_cue": "f014-c0158",
+          "view": "over-shoulder",
+          "purpose": "Lịch sử code sửa lời giải nghe hợp lý",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "GIẢM VIỆC BẮT ĐẦU",
+        "Tính cả đọc · chờ · sửa",
+        "Lịch sử giải thích lý do cũ"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "mentor",
+      "chapter": 4,
+      "source_unit_ids": [
+        "u063",
+        "u064",
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "environment": "office",
+      "story_time": "chiều tháng sáu",
+      "performance": "mentor",
+      "emotion_in": "tự tin",
+      "emotion_out": "khiêm nhường",
+      "shots": [
+        {
+          "id": "mentor-s01",
+          "trigger_cue": "f014-c0164",
+          "view": "two",
+          "purpose": "An mang lỗi chưa hiểu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s02",
+          "trigger_cue": "f014-c0167",
+          "view": "hands",
+          "purpose": "Minh định làm hộ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s03",
+          "trigger_cue": "f014-c0168",
+          "view": "hands-tight",
+          "purpose": "An giữ laptop",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s04",
+          "trigger_cue": "f014-c0169",
+          "view": "reaction-an",
+          "purpose": "An yêu cầu được học",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s05",
+          "trigger_cue": "f014-c0171",
+          "view": "two",
+          "purpose": "Minh rút tay",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s06",
+          "trigger_cue": "f014-c0173",
+          "view": "screen",
+          "purpose": "Cùng mở tài liệu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s07",
+          "trigger_cue": "f014-c0174",
+          "view": "reaction",
+          "purpose": "Minh nhận phần chưa biết",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "mentor-s08",
+          "trigger_cue": "f014-c0176",
+          "view": "two",
+          "purpose": "An chỉ nơi cần kiểm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "ĐI TỪ ĐẦU VÀO",
+        "Dữ liệu → Xử lý → Kết quả",
+        "Việc vẫn chưa đóng"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "time-budget",
+      "chapter": 4,
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "environment": "meeting",
+      "story_time": "tuần sau",
+      "performance": "schedule",
+      "emotion_in": "phân vân",
+      "emotion_out": "chấp nhận giới hạn",
+      "shots": [
+        {
+          "id": "time-budget-s01",
+          "trigger_cue": "f014-c0178",
+          "view": "two",
+          "purpose": "Xin giờ hướng dẫn cố định",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "time-budget-s02",
+          "trigger_cue": "f014-c0180",
+          "view": "phone",
+          "purpose": "Lịch tập đàn đã bỏ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "time-budget-s03",
+          "trigger_cue": "f014-c0181",
+          "view": "board",
+          "purpose": "Bớt một cải tiến để dành thời gian",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "time-budget-s04",
+          "trigger_cue": "f014-c0184",
+          "view": "two",
+          "purpose": "An dần tự tìm lỗi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "time-budget-s05",
+          "trigger_cue": "f014-c0187",
+          "view": "reaction",
+          "purpose": "Minh nói chưa biết sớm hơn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "GIỜ ĐỌC CÙNG AN",
+        "Trong kế hoạch làm việc",
+        "Bớt một cải tiến ít người cần"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "new-expectations",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u073",
+        "u074",
+        "u075"
+      ],
+      "environment": "center",
+      "story_time": "tháng chín",
+      "performance": "demo",
+      "emotion_in": "tò mò",
+      "emotion_out": "được thách thức",
+      "shots": [
+        {
+          "id": "new-expectations-s01",
+          "trigger_cue": "f014-c0190",
+          "view": "phone",
+          "purpose": "Thảo gửi bản thử AI",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "new-expectations-s02",
+          "trigger_cue": "f014-c0192",
+          "view": "screen",
+          "purpose": "Cách chọn lớp tốt hơn",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "new-expectations-s03",
+          "trigger_cue": "f014-c0195",
+          "view": "two",
+          "purpose": "Kỳ vọng cụ thể từ người dùng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "new-expectations-s04",
+          "trigger_cue": "f014-c0198",
+          "view": "wide",
+          "purpose": "Tầng sửa chữa, phòng piano khác phòng ghế",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "XEM TRƯỚC THAY ĐỔI",
+        "Phòng piano ≠ phòng chỉ có ghế",
+        "Người dùng muốn một cách tốt hơn"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "co-build",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u076",
+        "u077"
+      ],
+      "environment": "office",
+      "story_time": "tháng chín",
+      "performance": "mentor",
+      "emotion_in": "tin cậy",
+      "emotion_out": "hợp tác",
+      "shots": [
+        {
+          "id": "co-build-s01",
+          "trigger_cue": "f014-c0201",
+          "view": "two",
+          "purpose": "An dựng bản đầu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "co-build-s02",
+          "trigger_cue": "f014-c0203",
+          "view": "hands",
+          "purpose": "Minh giữ phần đã đáp ứng yêu cầu",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "co-build-s03",
+          "trigger_cue": "f014-c0206",
+          "view": "phone",
+          "purpose": "Thảo thử giữa lúc bận",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "AN DỰNG BẢN ĐẦU",
+        "Giữ phần đáp ứng yêu cầu",
+        "Kiểm bằng tình huống đã biết"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "stale-preview",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u078",
+        "u079",
+        "u080",
+        "u081"
+      ],
+      "environment": "office",
+      "story_time": "buổi thử tháng chín",
+      "performance": "stale",
+      "emotion_in": "tập trung",
+      "emotion_out": "nhận ra",
+      "shots": [
+        {
+          "id": "stale-preview-s01",
+          "trigger_cue": "f014-c0207",
+          "view": "screen",
+          "purpose": "Giờ đổi trong lúc preview chờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stale-preview-s02",
+          "trigger_cue": "f014-c0208",
+          "view": "hands",
+          "purpose": "An xác nhận bản xem trước cũ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stale-preview-s03",
+          "trigger_cue": "f014-c0210",
+          "view": "reaction",
+          "purpose": "Minh nhận ra cảm giác quen",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stale-preview-s04",
+          "trigger_cue": "f014-c0211",
+          "view": "calendar",
+          "purpose": "Dữ liệu đúng lúc đọc, cũ lúc ghi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "stale-preview-s05",
+          "trigger_cue": "f014-c0214",
+          "view": "over-shoulder",
+          "purpose": "Hai cửa sổ tái hiện lỗi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "HAI CỬA SỔ",
+        "Mở preview → Giờ đổi nơi khác",
+        "Xác nhận cũ ghi ngược giờ"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "concurrency",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u082",
+        "u083",
+        "u084"
+      ],
+      "environment": "office",
+      "story_time": "cùng buổi thử",
+      "performance": "compare",
+      "emotion_in": "khó khăn",
+      "emotion_out": "cùng giải quyết",
+      "shots": [
+        {
+          "id": "concurrency-s01",
+          "trigger_cue": "f014-c0217",
+          "view": "screen",
+          "purpose": "Kiểm và ghi trong cùng thao tác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "concurrency-s02",
+          "trigger_cue": "f014-c0219",
+          "view": "calendar",
+          "purpose": "Chỉ báo phần vừa thay đổi",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "concurrency-s03",
+          "trigger_cue": "f014-c0221",
+          "view": "two",
+          "purpose": "An giữ lựa chọn không bị ảnh hưởng",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "concurrency-s04",
+          "trigger_cue": "f014-c0223",
+          "view": "screen",
+          "purpose": "So hai phương án trên môi trường thử",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "concurrency-s05",
+          "trigger_cue": "f014-c0225",
+          "view": "medium",
+          "purpose": "Chọn cách dễ giải thích",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "KIỂM VÀ GHI CÙNG THAO TÁC",
+        "Giữ lựa chọn còn nguyên",
+        "Đánh dấu phần vừa thay đổi"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "rollout",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u085",
+        "u086",
+        "u087"
+      ],
+      "environment": "meeting",
+      "story_time": "cuối tuần tháng chín",
+      "performance": "schedule",
+      "emotion_in": "mong kịp",
+      "emotion_out": "chịu đánh đổi",
+      "shots": [
+        {
+          "id": "rollout-s01",
+          "trigger_cue": "f014-c0227",
+          "view": "two",
+          "purpose": "Hương giới hạn đợt mở",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "rollout-s02",
+          "trigger_cue": "f014-c0229",
+          "view": "board",
+          "purpose": "Một nhóm lớp chờ thêm tuần",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "rollout-s03",
+          "trigger_cue": "f014-c0230",
+          "view": "phone",
+          "purpose": "Thảo yêu cầu danh sách bàn giao",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "rollout-s04",
+          "trigger_cue": "f014-c0232",
+          "view": "wide",
+          "purpose": "Thêm công việc, không có lời khen",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "MỞ THEO NHÓM LỚP",
+        "Nhóm đã đối chiếu: mở",
+        "Nhóm còn lại: thêm một tuần"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "an-leads",
+      "chapter": 5,
+      "source_unit_ids": [
+        "u088",
+        "u089"
+      ],
+      "environment": "office",
+      "story_time": "một tuần sau",
+      "performance": "an-leads",
+      "emotion_in": "tự chủ",
+      "emotion_out": "tin cậy",
+      "shots": [
+        {
+          "id": "an-leads-s01",
+          "trigger_cue": "f014-c0234",
+          "view": "two",
+          "purpose": "An chủ trì thử tiếp",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "an-leads-s02",
+          "trigger_cue": "f014-c0236",
+          "view": "screen",
+          "purpose": "Hệ thống chỉ đúng buổi cần xem lại",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "an-leads-s03",
+          "trigger_cue": "f014-c0237",
+          "view": "reaction-an",
+          "purpose": "An ghi câu hỏi chưa trả lời",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "an-leads-s04",
+          "trigger_cue": "f014-c0238",
+          "view": "reaction",
+          "purpose": "Minh không trả lời thay",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "CẦN XEM LẠI BUỔI NÀY",
+        "Các lựa chọn khác được giữ",
+        "An ghi lại câu hỏi mới"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "assessment",
+      "chapter": 6,
+      "source_unit_ids": [
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "environment": "office",
+      "story_time": "cuối tháng mười một",
+      "performance": "review",
+      "emotion_in": "suy ngẫm",
+      "emotion_out": "thành thật",
+      "shots": [
+        {
+          "id": "assessment-s01",
+          "trigger_cue": "f014-c0239",
+          "view": "wide",
+          "purpose": "Bản tự đánh giá cuối năm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "assessment-s02",
+          "trigger_cue": "f014-c0240",
+          "view": "screen",
+          "purpose": "Liệt kê trách nhiệm đã làm",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "assessment-s03",
+          "trigger_cue": "f014-c0242",
+          "view": "hands",
+          "purpose": "Bỏ số dòng tự gõ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "assessment-s04",
+          "trigger_cue": "f014-c0244",
+          "view": "reaction",
+          "purpose": "Dừng ở việc chưa thể giao lại",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "TỰ ĐÁNH GIÁ",
+        "Điều đã quyết định · Điều làm sai",
+        "Điều người khác tiếp quản được"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "responsibility",
+      "chapter": 6,
+      "source_unit_ids": [
+        "u094",
+        "u095",
+        "u096"
+      ],
+      "environment": "meeting",
+      "story_time": "buổi đánh giá",
+      "performance": "meeting",
+      "emotion_in": "mong đợi",
+      "emotion_out": "thực tế",
+      "shots": [
+        {
+          "id": "responsibility-s01",
+          "trigger_cue": "f014-c0246",
+          "view": "two",
+          "purpose": "Quyền nhỏ hơn điều từng hình dung",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "responsibility-s02",
+          "trigger_cue": "f014-c0249",
+          "view": "medium",
+          "purpose": "Hiểu phần việc ngoài code",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "responsibility-s03",
+          "trigger_cue": "f014-c0251",
+          "view": "board",
+          "purpose": "Bảo vệ giờ hướng dẫn và thêm người hiểu lịch",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "GIỮ LUỒNG THAY ĐỔI LỊCH",
+        "Đọc cùng An",
+        "Thêm một người hiểu phần lịch"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "close-day",
+      "chapter": 6,
+      "source_unit_ids": [
+        "u097",
+        "u098",
+        "u099"
+      ],
+      "environment": "office",
+      "story_time": "chiều cùng ngày",
+      "performance": "close",
+      "emotion_in": "bình tĩnh",
+      "emotion_out": "còn lựa chọn",
+      "shots": [
+        {
+          "id": "close-day-s01",
+          "trigger_cue": "f014-c0255",
+          "view": "two",
+          "purpose": "An nhận góp ý, không nhờ sửa hộ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "close-day-s02",
+          "trigger_cue": "f014-c0259",
+          "view": "hands",
+          "purpose": "Minh đóng việc đọc đúng giờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "close-day-s03",
+          "trigger_cue": "f014-c0261",
+          "view": "phone",
+          "purpose": "Tin công cụ mới vẫn tiếp tục",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "close-day-s04",
+          "trigger_cue": "f014-c0263",
+          "view": "wide",
+          "purpose": "Minh rời bàn, chưa bỏ nghề",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [
+        "HẸN XEM KẾT QUẢ SÁNG MAI",
+        "Bản sửa có chỗ chưa chắc",
+        "Góp ý để An tự sửa"
+      ],
+      "transition_in": "Explicit story time/location change"
+    },
+    {
+      "id": "play-together",
+      "chapter": 6,
+      "source_unit_ids": [
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "environment": "rehearsal",
+      "story_time": "tối cuối tháng mười một",
+      "performance": "play",
+      "emotion_in": "lúng túng",
+      "emotion_out": "cùng nhịp",
+      "shots": [
+        {
+          "id": "play-together-s01",
+          "trigger_cue": "f014-c0264",
+          "view": "wide",
+          "purpose": "Phòng tập cùng những người khác",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "play-together-s02",
+          "trigger_cue": "f014-c0266",
+          "view": "guitar",
+          "purpose": "Tay trái chậm một nhịp",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "play-together-s03",
+          "trigger_cue": "f014-c0268",
+          "view": "two",
+          "purpose": "Xin chơi lại; người chơi trống nhìn giờ",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "play-together-s04",
+          "trigger_cue": "f014-c0270",
+          "view": "guitar",
+          "purpose": "Chỉnh dây đeo",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        },
+        {
+          "id": "play-together-s05",
+          "trigger_cue": "f014-c0272",
+          "view": "wide",
+          "purpose": "Chơi được cùng nhau, kết mở",
+          "transition": "cut on new information or reaction; preserve absolute action clock"
+        }
+      ],
+      "screen_text": [],
+      "transition_in": "Explicit story time/location change"
+    }
+  ]
+}

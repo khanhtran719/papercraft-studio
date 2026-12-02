@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "film_id": "FLAGSHIP-014",
+  "scope": "full-film",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "actor": "user",
+  "production_authorized": true,
+  "external_provenance": "Codex session 01a22cc1-d6a9-7662-84fe-49604b98de5a; 75-turn recovery documented in docs/flagship-014-full/session-recovery.md and supplied conversation handoff; current user asks continue.",
+  "decision": "Dựng toàn bộ sáu chương, giữ nguyên nguồn và giọng đã chọn.",
+  "upstream_canonical_approval": "PENDING_IN_HISTORICAL_PROVENANCE",
+  "historical_pilot_provenance_unchanged": true,
+  "limitations": [
+    "Production scope authorization is not upstream canonical sign-off or final film acceptance."
+  ]
+}

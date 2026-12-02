@@ -1,0 +1,4983 @@
+{
+  "schema_version": 1,
+  "film_id": "FLAGSHIP-014",
+  "scope": "full-film",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "source_units_sha256": "1262d91215d808e1da8d861fb82d7d5dd99e1b5e1fa10a90ca8baf8b8e947260",
+  "source_path": "../source.txt",
+  "cues": [
+    {
+      "id": "f014-c0001",
+      "source_unit_ids": [
+        "u002"
+      ],
+      "source_start": 30,
+      "source_end": 96,
+      "text": "Câu chuyện hư cấu về một lập trình viên tại TP.HCM trong năm 2026.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "729a19f27f41b4aa8563be42c4b814f8359e5241934d980795a538f53a2f38bf"
+    },
+    {
+      "id": "f014-c0002",
+      "source_unit_ids": [
+        "u002"
+      ],
+      "source_start": 97,
+      "source_end": 192,
+      "text": "Nhân vật, công ty và các tình huống được mô phỏng; đây không phải dự báo về tương lai việc làm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3dc2babb21ea541dc428041f32a55dc38143e9ac5e6dd035b079d1822baa74a8"
+    },
+    {
+      "id": "f014-c0003",
+      "source_unit_ids": [
+        "u004"
+      ],
+      "source_start": 227,
+      "source_end": 269,
+      "text": "Mười một giờ hai mươi, bạn hết việc để gõ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "529dc52de2f422211f8814b9413e13f1370bf4c8bdaaccb760b27ddeba8fc797"
+    },
+    {
+      "id": "f014-c0004",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "source_start": 271,
+      "source_end": 345,
+      "text": "Trên màn hình là phần xuất lịch dạy mà bạn định dành cả buổi chiều để làm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "97446b39e7bb26e173eb7400e68872d57a0a22fc4db1c275daa047445b33345e"
+    },
+    {
+      "id": "f014-c0005",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "source_start": 346,
+      "source_end": 440,
+      "text": "Trợ lý AI đã viết những đoạn xử lý lặp lại, thêm các trường còn thiếu và tạo vài bài kiểm tra.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "41bc693086f79b226455e5d13c8a457a6f3e5299e41e562bcb0abd4356bdc543"
+    },
+    {
+      "id": "f014-c0006",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "source_start": 441,
+      "source_end": 504,
+      "text": "Bạn chạy thử, mở tệp kết quả, đối chiếu với lịch trên màn hình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "edc8b14cdf94bed551aeb9c46e5f494b43a180efa7ad17fa67349b9efb9da1e6"
+    },
+    {
+      "id": "f014-c0007",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "source_start": 505,
+      "source_end": 553,
+      "text": "Một giáo viên dạy ở hai cơ sở bị xếp sai thứ tự.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "364cf0661f3b2f0f43c7aae192b8739d1c5c7254f65fae4d95d392d97f613f11"
+    },
+    {
+      "id": "f014-c0008",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "source_start": 554,
+      "source_end": 606,
+      "text": "Bạn chỉ ra trường hợp ấy, sửa cách sắp xếp, thử lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "cdbe8d81c15e7772ec6da3185bf540f0d177b526a8cfb05dcf7282edf47f27f5"
+    },
+    {
+      "id": "f014-c0009",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "source_start": 608,
+      "source_end": 621,
+      "text": "Lần này đúng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "5d9301b35fb740bf98b87922093de772a4321725b188cca51ce230de33fbdc5f"
+    },
+    {
+      "id": "f014-c0010",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "source_start": 623,
+      "source_end": 683,
+      "text": "Bạn tên Minh, hai mươi tám tuổi, làm lập trình được bốn năm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4cb933d420aa5815e99a3ff26954af4448247f7358f73e7ea9bcdc4559f4f525"
+    },
+    {
+      "id": "f014-c0011",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "source_start": 684,
+      "source_end": 740,
+      "text": "Công ty bán phần mềm quản lý cho các trung tâm dạy nhạc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "3ff377adecda8476ef710992ce2cdf6bef18658179e91fbdb33175ba6a99c0db"
+    },
+    {
+      "id": "f014-c0012",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "source_start": 741,
+      "source_end": 852,
+      "text": "Công việc của bạn thường bắt đầu bằng một tấm thẻ trên bảng: sửa bộ lọc, thêm cột, tìm vì sao một báo cáo lệch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "2c02d7b2dd362fb81fa3a804686af8b41a4c50dd5f9168c952abb43a6eaeb2d9"
+    },
+    {
+      "id": "f014-c0013",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "source_start": 853,
+      "source_end": 896,
+      "text": "Làm xong thì kéo thẻ sang cột chờ kiểm tra.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ebe410339ec7b6ad0884cb8e7ef0f00d37a3c6b26b3189ef7a93cec1c5bcce3b"
+    },
+    {
+      "id": "f014-c0014",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "source_start": 897,
+      "source_end": 976,
+      "text": "Có những tuần, bạn không biết người ngoài kia đã dùng thứ mình sửa vào việc gì.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "150cbaef2c991cc9b579f0fa35264b17a26d91b47403c0a5738450da60e79581"
+    },
+    {
+      "id": "f014-c0015",
+      "source_unit_ids": [
+        "u008"
+      ],
+      "source_start": 978,
+      "source_end": 1066,
+      "text": "Buổi sáng tháng một ấy, bạn gửi bản thay đổi cho Hương, trưởng nhóm, rồi đi ăn đúng giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "65fad7d4f5fbb64f1082e309dcf5b6f2344774a647dea8480138a9df6da56489"
+    },
+    {
+      "id": "f014-c0016",
+      "source_unit_ids": [
+        "u008"
+      ],
+      "source_start": 1067,
+      "source_end": 1143,
+      "text": "Quán cơm vẫn còn món cá mà những hôm xuống muộn bạn chỉ thấy trong thực đơn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "65376dc933cfcf94fe20f1942756d160480daaf623dae407f5ed20dd20875307"
+    },
+    {
+      "id": "f014-c0017",
+      "source_unit_ids": [
+        "u009"
+      ],
+      "source_start": 1145,
+      "source_end": 1217,
+      "text": "Điện thoại có tin nhắn từ nhóm bạn chơi đàn: tối thứ năm tập được không?",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "b912c62727a76c79d147dd106832b026f7aa262d512a2652b0c63fecc747ab26"
+    },
+    {
+      "id": "f014-c0018",
+      "source_unit_ids": [
+        "u009"
+      ],
+      "source_start": 1218,
+      "source_end": 1235,
+      "text": "Bạn trả lời được.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "319a6a7f7cbdbac4330d56aaceef0aa9d0fe8663951f5f1de63b46b9629b1bd3"
+    },
+    {
+      "id": "f014-c0019",
+      "source_unit_ids": [
+        "u009"
+      ],
+      "source_start": 1236,
+      "source_end": 1349,
+      "text": "Đã hai lần bạn mang cây đàn tới văn phòng rồi lại chở nguyên về nhà, vì một việc tưởng sửa nửa tiếng kéo đến tối.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "c5bfb426e4d896f2f1e9503f36b7d1926cc9b72ba0db620d03a6134d3a2cdad4"
+    },
+    {
+      "id": "f014-c0020",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "source_start": 1351,
+      "source_end": 1373,
+      "text": "Bạn không mới dùng AI.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9ab2a5ad31457a7220c610076ac2130b835cd7ac83bd716f2266f90e4c7f592f"
+    },
+    {
+      "id": "f014-c0021",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "source_start": 1374,
+      "source_end": 1454,
+      "text": "Trước đây, nó thường nằm ở cửa sổ bên cạnh: hỏi một lỗi, nhờ giải thích một hàm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "738f9abae2ea19c7cf3d99e8f9d195a158bb29df585cb6e7cee0e4f746fe3feb"
+    },
+    {
+      "id": "f014-c0022",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "source_start": 1455,
+      "source_end": 1550,
+      "text": "Bây giờ công ty cho dùng trợ lý ngay trong môi trường làm việc, với quyền truy cập đã giới hạn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "dba54a7804fae92ad69f7ee8b13aa7c7c3e80ce593ff3ff49742f5d778c31611"
+    },
+    {
+      "id": "f014-c0023",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "source_start": 1551,
+      "source_end": 1609,
+      "text": "Nó có thể đi qua nhiều tệp, đề xuất thay đổi rồi chạy thử.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9fcd5bdd05c0063d495c299697cce440423bd24bab8bf1ed03eefa23d75641ea"
+    },
+    {
+      "id": "f014-c0024",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "source_start": 1610,
+      "source_end": 1678,
+      "text": "Những việc bạn biết cách làm nhưng ngại bắt đầu bỗng ngắn đi rõ rệt.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "d37fc8e3f81487f48b86b24d122275b917032f07636a101534de53feb42f40f1"
+    },
+    {
+      "id": "f014-c0025",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "source_start": 1680,
+      "source_end": 1697,
+      "text": "Bạn vẫn phải đọc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9ed3840335fc7012b3677e3e1dd648c59ea8b532a9a8378b884ff1c26a2b472e"
+    },
+    {
+      "id": "f014-c0026",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "source_start": 1698,
+      "source_end": 1756,
+      "text": "Nhưng đọc một bản đã có hình dễ chịu hơn nhìn trang trống.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "e47faec5426093d6e69de62cb6df83862d926b5b2251037ce9b5bd5f7e4c211f"
+    },
+    {
+      "id": "f014-c0027",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "source_start": 1758,
+      "source_end": 1867,
+      "text": "Hai ngày sau, người hỗ trợ chuyển tới lời nhắn của một trung tâm: tệp mới mở được, giáo viên đã nhận đủ lịch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d8a06f765ec86626c3e7347a594f7b192e10898bf20017142627f0401e8d73fe"
+    },
+    {
+      "id": "f014-c0028",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "source_start": 1868,
+      "source_end": 1887,
+      "text": "Bạn lưu lại tin ấy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "bf9f047dbdd91f6f4516c122733680de654f058b9c74667e4f286f6a2b1a1a72"
+    },
+    {
+      "id": "f014-c0029",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "source_start": 1888,
+      "source_end": 1963,
+      "text": "Phần mềm không biết bạn đã tự gõ bao nhiêu dòng; người dùng cũng chẳng hỏi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "5549390b29e9c012407df255e6527aa38755e392a20e3ee2f5ab1ec61328ceaa"
+    },
+    {
+      "id": "f014-c0030",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "source_start": 1964,
+      "source_end": 2001,
+      "text": "Họ cần tờ lịch trước khi chốt ca dạy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "375429266b695439f940f41c421a1e9142c39934862300f9fa87ab0350fa4972"
+    },
+    {
+      "id": "f014-c0031",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "source_start": 2002,
+      "source_end": 2102,
+      "text": "Lần này, thứ bạn làm nhanh hơn đã đến được tay người cần nó, không chỉ nằm trong một bản trình diễn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "8a0071b8e2dcc5fe8644778b2db41117185124753b1028ec36ed29a4fd1febbd"
+    },
+    {
+      "id": "f014-c0032",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "source_start": 2104,
+      "source_end": 2178,
+      "text": "Chiều đó, Hương hỏi ai muốn nhận phần đổi lịch hàng loạt cho khóa học mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d7d2afcd4301cf310ac85ec77e07364b892da74894abc5620ab6abbbe843fcfd"
+    },
+    {
+      "id": "f014-c0033",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "source_start": 2179,
+      "source_end": 2213,
+      "text": "Bạn giơ tay trước khi chị nói hết.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "4cfa080dd0482d5c83db504ec3466452acd9c08323d7fda72cd4fe909a271680"
+    },
+    {
+      "id": "f014-c0034",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "source_start": 2215,
+      "source_end": 2256,
+      "text": "Bạn muốn làm nhiều hơn những đầu việc lẻ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9731562bfb0ef0adafecbf4fe108550e3c5e9ae67746671a91f2f16ed2ffe7fa"
+    },
+    {
+      "id": "f014-c0035",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "source_start": 2257,
+      "source_end": 2336,
+      "text": "Muốn có một phần sản phẩm mà khi người dùng nhắc tới, cả nhóm biết nên hỏi bạn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fb2dfb01a4f28efb9634f1dc8b16dfe5b7dbaf7299ea2006f596c5f23948e51c"
+    },
+    {
+      "id": "f014-c0036",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "source_start": 2337,
+      "source_end": 2390,
+      "text": "Bạn đã hiểu dữ liệu lịch, từng sửa không ít lỗi ở đó.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "f025393a009d3293b6fbf6909aa0efd89bfdddc9c28a7cd924d78e2d9312baaf"
+    },
+    {
+      "id": "f014-c0037",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "source_start": 2391,
+      "source_end": 2467,
+      "text": "Có thêm công cụ này, lần đầu tiên bạn nghĩ mình đủ sức nhận từ đầu tới cuối.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "c6100109662f6ccd618675161b5f75cc874494ce99cfae48db07e85f2357c93e"
+    },
+    {
+      "id": "f014-c0038",
+      "source_unit_ids": [
+        "u015"
+      ],
+      "source_start": 2469,
+      "source_end": 2517,
+      "text": "Hương giao bạn khảo sát luồng cũ và làm bản thử.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "32397ac3863549589eb8309dd21d08cff049185035ba72b31aabcdcca54124c6"
+    },
+    {
+      "id": "f014-c0039",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "source_start": 2519,
+      "source_end": 2556,
+      "text": "Tối thứ năm, bạn đến chỗ tập đàn sớm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "bb02bf981b5a00f56daf05bd0ba565dbcd8c38376200fb055745ee3e667cb702"
+    },
+    {
+      "id": "f014-c0040",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "source_start": 2557,
+      "source_end": 2630,
+      "text": "Trong lúc chờ mọi người, bạn mở điện thoại xem lại tấm thẻ vừa được giao.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a7bb733d2944e6e62827c212506f212fe85b96a887af91b6f44f96cad31a580c"
+    },
+    {
+      "id": "f014-c0041",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "source_start": 2631,
+      "source_end": 2677,
+      "text": "Lần này, phần mô tả còn có chỗ để bạn tự viết.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "beb2b0a568bceabcafb9be813ac6dbfe37d5ef34d73ac437ba7fc2046f13037c"
+    },
+    {
+      "id": "f014-c0042",
+      "source_unit_ids": [
+        "u018"
+      ],
+      "source_start": 2708,
+      "source_end": 2743,
+      "text": "Đến tháng ba, bản thử đã chạy được.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6f6b321c4991cffda818886a724751e805cfb18d9fe755214f7b86354ed23c06"
+    },
+    {
+      "id": "f014-c0043",
+      "source_unit_ids": [
+        "u019"
+      ],
+      "source_start": 2745,
+      "source_end": 2810,
+      "text": "Một trung tâm có thể chọn cả khóa học rồi chuyển sang phòng khác.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "942723ad43f305f612b47258989800e9551f26f08bc26a5fb75a89ae77da77a3"
+    },
+    {
+      "id": "f014-c0044",
+      "source_unit_ids": [
+        "u019"
+      ],
+      "source_start": 2811,
+      "source_end": 2851,
+      "text": "Trước đây, nhân viên phải sửa từng buổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "f944195842e05b87e5a748f9cd5871df51f0b6f4c8646f4d19c97b7949ce9a28"
+    },
+    {
+      "id": "f014-c0045",
+      "source_unit_ids": [
+        "u019"
+      ],
+      "source_start": 2852,
+      "source_end": 2947,
+      "text": "Thảo, người phụ trách lịch của trung tâm đang dùng thử, nhìn bạn thao tác qua cuộc gọi rồi nói:",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6ac1eeb64569caf1d6271a217d8e0d4e0502c2d2d8d753968bc9acabb24bef27"
+    },
+    {
+      "id": "f014-c0046",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "source_start": 2949,
+      "source_end": 2978,
+      "text": "“Được vậy thì đỡ cho chị quá.",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "28fea2cecbeeee8d5de916cd01e5cc033d5b376cc8540dac0534323b252ca00b"
+    },
+    {
+      "id": "f014-c0047",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "source_start": 2979,
+      "source_end": 3004,
+      "text": "Đầu khóa đổi phòng suốt.”",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "92b9cfd7a32fae1e10ae660928b98784294d649128d46107285ea3435034fb19"
+    },
+    {
+      "id": "f014-c0048",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "source_start": 3006,
+      "source_end": 3040,
+      "text": "Bạn xin chị một bộ tình huống mẫu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "3effde1574852fbb2f619c8a615f8d555c13c64a4efe388424f93ed0dfae90d5"
+    },
+    {
+      "id": "f014-c0049",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "source_start": 3041,
+      "source_end": 3112,
+      "text": "Công ty chuẩn bị dữ liệu thử không có thông tin định danh của học viên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e3ffe59b8d1ec5c2747f3ed2eed35660e0548c530b739d9e2ddbbd0bd25981a7"
+    },
+    {
+      "id": "f014-c0050",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "source_start": 3113,
+      "source_end": 3197,
+      "text": "Bạn đưa vào trợ lý, mô tả kết quả muốn có, yêu cầu giữ cách tổ chức của phần mềm cũ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "1f8e83c0f07771d754e420ea76e1ded598ed652ea0d278c26f690f40cb7fe922"
+    },
+    {
+      "id": "f014-c0051",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "source_start": 3199,
+      "source_end": 3296,
+      "text": "Nó đưa ra một cách làm khá gọn: lấy lịch mẫu của khóa, dựng lại những buổi sắp tới với phòng mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "8a4dfe6a64b8b005792bd2d956efea944e4e6b3abed17e6e3e0d5bf5d9b3228d"
+    },
+    {
+      "id": "f014-c0052",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "source_start": 3297,
+      "source_end": 3330,
+      "text": "Bạn đọc phần thay đổi, thấy quen.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7cecb46adcdcc5d5d2f0433cba32e6b64c116c6c0991c2d27d10a66329645318"
+    },
+    {
+      "id": "f014-c0053",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "source_start": 3331,
+      "source_end": 3381,
+      "text": "Những đoạn khó hiểu được giải thích ngay bên cạnh.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "26117cf1f8c332b2e31f847f18f3a23bad3d7cb4340fa5db82e97179979435a4"
+    },
+    {
+      "id": "f014-c0054",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "source_start": 3382,
+      "source_end": 3445,
+      "text": "Bộ kiểm tra tự động đi qua từng ngày, đúng phòng, đúng số buổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "f9184110907074deceb092526a732979254cbd137685ccbdad94727267ba6c64"
+    },
+    {
+      "id": "f014-c0055",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3447,
+      "source_end": 3467,
+      "text": "Bạn gửi Hương duyệt.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "65ca9c154ce4805e1a25e6c401ad87992cc395560dc9a06273171ad34d7d14d2"
+    },
+    {
+      "id": "f014-c0056",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3468,
+      "source_end": 3516,
+      "text": "Chị đề nghị tách một phần quá lớn ra cho dễ đọc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "26854a990c9a473d3f774bde3c53e8016b31a6b8c02fccbce30589a7eb83b8c1"
+    },
+    {
+      "id": "f014-c0057",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3517,
+      "source_end": 3540,
+      "text": "Bạn tách, sửa, gửi lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "196e794dc7e229f7ae46d58c11dce3183af044b4f7042f51e25e20dddd8ecd2a"
+    },
+    {
+      "id": "f014-c0058",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3541,
+      "source_end": 3584,
+      "text": "Đây không phải một lần nhắm mắt bấm đồng ý.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "acdf7caa213a4367a38d81c8b16b65784badd27d67cc274661d026e6d84e3477"
+    },
+    {
+      "id": "f014-c0059",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3585,
+      "source_end": 3599,
+      "text": "Cả hai đã đọc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9b967febfe2941649fcf6ef766d85ef1c3f537f7def9110288a316daf837296b"
+    },
+    {
+      "id": "f014-c0060",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "source_start": 3600,
+      "source_end": 3655,
+      "text": "Chỉ có điều, những buổi dùng để thử đều giống lịch mẫu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "0354c4f4d18cc54f236276fb646d339b1f6cba81bca233073144d7e84d25118d"
+    },
+    {
+      "id": "f014-c0061",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "source_start": 3657,
+      "source_end": 3749,
+      "text": "Trong lúc chờ đưa vào dùng, bạn nhận thêm việc xuất báo cáo và chỉnh màn hình nhập học viên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c2b57b884df466933b762cf0baa389e73aceaf389c68cbdfe9f2f0631e5b68dd"
+    },
+    {
+      "id": "f014-c0062",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "source_start": 3750,
+      "source_end": 3818,
+      "text": "An, cậu lập trình viên mới vào nhóm, hỏi về một đoạn xử lý ngày giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "cc88c862b661be638a0aa402688d737d4449cfd9c3c8057ed0c683159f4a1888"
+    },
+    {
+      "id": "f014-c0063",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "source_start": 3819,
+      "source_end": 3864,
+      "text": "Bạn nhìn qua, nhờ AI sửa rồi gửi lại cho cậu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "5f94c5d1ed79f54fb5204a821622073c52d2cf602390d088678e8978cbcefd60"
+    },
+    {
+      "id": "f014-c0064",
+      "source_unit_ids": [
+        "u025"
+      ],
+      "source_start": 3866,
+      "source_end": 3886,
+      "text": "“Em xem bản này nhé.",
+      "speaker": "minh",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4571becd5ffa4d41321be4b374b71d37c5e422784fea86243407de2c37192b8f"
+    },
+    {
+      "id": "f014-c0065",
+      "source_unit_ids": [
+        "u025"
+      ],
+      "source_start": 3887,
+      "source_end": 3914,
+      "text": "Anh đang chạy nốt cái kia.”",
+      "speaker": "minh",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6e8209248ab1b789a00603630d0d5db393ed7ce0198c2b6baef68e98f0f1853d"
+    },
+    {
+      "id": "f014-c0066",
+      "source_unit_ids": [
+        "u026"
+      ],
+      "source_start": 3916,
+      "source_end": 3927,
+      "text": "Cậu cảm ơn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fcda4cd2d05c786b2cf42e784529085a4a2d5669312e0648be80e7a7d18caa1a"
+    },
+    {
+      "id": "f014-c0067",
+      "source_unit_ids": [
+        "u026"
+      ],
+      "source_start": 3928,
+      "source_end": 3960,
+      "text": "Hai tấm thẻ nữa được chuyển màu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6c890efd98687dca96f55a82cb30e67e9fe5a81864537b0cf87f7f1652a6d66d"
+    },
+    {
+      "id": "f014-c0068",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "source_start": 3962,
+      "source_end": 4028,
+      "text": "Đầu tháng tư, tính năng đổi phòng mở cho một trung tâm dùng trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a4d3631a275d71da3f18878b8eb9b5ce9ddbe324da2f53c8952b173432e43ba3"
+    },
+    {
+      "id": "f014-c0069",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "source_start": 4029,
+      "source_end": 4047,
+      "text": "Bạn ngồi theo dõi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "dfb3db4e8040e759a8e3dbda80296a56b28eefec89dbf1c61f47f45d95217eab"
+    },
+    {
+      "id": "f014-c0070",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "source_start": 4048,
+      "source_end": 4095,
+      "text": "Thảo đổi thử một khóa; màn hình báo thành công.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "795e5b518417e34b5c16cb5e5aff57a976c176c32b0e2a3e7fba8e30d2fdd22f"
+    },
+    {
+      "id": "f014-c0071",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "source_start": 4096,
+      "source_end": 4133,
+      "text": "Những buổi tới chuyển sang phòng mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "2730f7742fd3e80284ce908dd0b295e116d910ae62ea528c1ef3d36713e74953"
+    },
+    {
+      "id": "f014-c0072",
+      "source_unit_ids": [
+        "u027"
+      ],
+      "source_start": 4134,
+      "source_end": 4173,
+      "text": "Bạn nhắn vào nhóm rằng bản thử đang ổn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3d3f4c2e83e2b70d5167bfc1b89af3fff4860c6c74e68bd161ddde5e8c2316da"
+    },
+    {
+      "id": "f014-c0073",
+      "source_unit_ids": [
+        "u028"
+      ],
+      "source_start": 4175,
+      "source_end": 4208,
+      "text": "Khoảng một giờ sau, Thảo gọi lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "cfdc6065121f0d3d6578270b6bfa5216490eede0ba4f6993617b812cbd54a069"
+    },
+    {
+      "id": "f014-c0074",
+      "source_unit_ids": [
+        "u029"
+      ],
+      "source_start": 4210,
+      "source_end": 4235,
+      "text": "“Minh, chị chỉ đổi phòng.",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ba3e5bba37c23faf9042ba8cfee4ca168883942a8a861a06362421a5e7960d5b"
+    },
+    {
+      "id": "f014-c0075",
+      "source_unit_ids": [
+        "u029"
+      ],
+      "source_start": 4236,
+      "source_end": 4269,
+      "text": "Sao giờ học của bé này đổi luôn?”",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "d2843f3778d87a6057f5602e8f8af377aa47f89793ae3236b3cf60d76c0e9960"
+    },
+    {
+      "id": "f014-c0076",
+      "source_unit_ids": [
+        "u030"
+      ],
+      "source_start": 4271,
+      "source_end": 4283,
+      "text": "Bạn mở lịch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "3af7293e1253426acc032f13265ba47c82a9723979d06ee13eb64ea217cf4193"
+    },
+    {
+      "id": "f014-c0077",
+      "source_unit_ids": [
+        "u030"
+      ],
+      "source_start": 4284,
+      "source_end": 4306,
+      "text": "Thứ tư, năm giờ chiều.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "59fc9139b8e30df2f81dafb1396bd37c5896da1173589c9cfc75892976c381ac"
+    },
+    {
+      "id": "f014-c0078",
+      "source_unit_ids": [
+        "u030"
+      ],
+      "source_start": 4307,
+      "source_end": 4329,
+      "text": "Đúng như mẫu của khóa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "03138f8a7450dc1aa54ceeb233fde8bb6e6259ac635de12dfd8ed3d215423e1e"
+    },
+    {
+      "id": "f014-c0079",
+      "source_unit_ids": [
+        "u031"
+      ],
+      "source_start": 4331,
+      "source_end": 4361,
+      "text": "“Buổi này vẫn năm giờ mà chị?”",
+      "speaker": "minh",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3deaa3548a94c31e4d8418d6f9996a6ecaf5bc9a614a1f062b52b18f001512b6"
+    },
+    {
+      "id": "f014-c0080",
+      "source_unit_ids": [
+        "u032"
+      ],
+      "source_start": 4363,
+      "source_end": 4370,
+      "text": "“Không.",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4f693ddf666c2193a8cb1ac9ed0abd0d33158975d41b5b7ad099c69f14ebcf61"
+    },
+    {
+      "id": "f014-c0081",
+      "source_unit_ids": [
+        "u032"
+      ],
+      "source_start": 4371,
+      "source_end": 4410,
+      "text": "Riêng thứ tư tuần tới, cô giáo đi diễn.",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ad5255b47e59ea42435bd565c14995000af497b1fc1dc74e6bbb4c6a0df8768e"
+    },
+    {
+      "id": "f014-c0082",
+      "source_unit_ids": [
+        "u032"
+      ],
+      "source_start": 4411,
+      "source_end": 4457,
+      "text": "Chị đã hẹn phụ huynh chuyển sang bảy giờ rồi.”",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "f80615e73124891e3f9d701a8053612f088944fd40b5d86049224d6f13015e83"
+    },
+    {
+      "id": "f014-c0083",
+      "source_unit_ids": [
+        "u033"
+      ],
+      "source_start": 4459,
+      "source_end": 4513,
+      "text": "Thảo gửi ảnh tin nhắn thông báo mà phụ huynh vừa nhận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a2d781611a4ce0f4a75af0d8481575365040c1865f6ee2a798f149969927f552"
+    },
+    {
+      "id": "f014-c0084",
+      "source_unit_ids": [
+        "u033"
+      ],
+      "source_start": 4514,
+      "source_end": 4532,
+      "text": "Phòng mới, giờ cũ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d7bb50c8abbe4d22a81d277eac78b66728901b6715153e8d004999daf06633f1"
+    },
+    {
+      "id": "f014-c0085",
+      "source_unit_ids": [
+        "u033"
+      ],
+      "source_start": 4533,
+      "source_end": 4594,
+      "text": "Người mẹ đã trả lời hỏi có phải trung tâm lại đổi lịch không.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "963786183019bd044969498dcacffd75d367253907d62b1102b9e45e3a53be3c"
+    },
+    {
+      "id": "f014-c0086",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "source_start": 4596,
+      "source_end": 4657,
+      "text": "Bạn tìm buổi học ấy trong bản sao dữ liệu trước lần cập nhật.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "13137a0518f608e5ab7a60be904daac59318ef2ddf8aca9f9276581c1d6d72f5"
+    },
+    {
+      "id": "f014-c0087",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "source_start": 4658,
+      "source_end": 4666,
+      "text": "Bảy giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "34a3d1c854cc496f4bf509ac71460af4fc687f7213118199c4f74c3055559eeb"
+    },
+    {
+      "id": "f014-c0088",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "source_start": 4667,
+      "source_end": 4698,
+      "text": "Cùng một buổi, đúng là bảy giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "1950363f4f48fb51d1655d9ff3fc9d5019523172e8c2c9240fec85f068f6d7e4"
+    },
+    {
+      "id": "f014-c0089",
+      "source_unit_ids": [
+        "u035"
+      ],
+      "source_start": 4700,
+      "source_end": 4752,
+      "text": "Cách làm gọn mà bạn chọn đã dựng nó lại từ lịch mẫu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e44ff59f2e48e43a2a9f60377edb210a222c603e3c4b77f74311377b8dc8b69a"
+    },
+    {
+      "id": "f014-c0090",
+      "source_unit_ids": [
+        "u035"
+      ],
+      "source_start": 4753,
+      "source_end": 4802,
+      "text": "Cả phần kiểm tra cũng lấy lịch mẫu ấy làm đáp án.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "240fe95569d2189a89e87d758b05859338f875712eed7f845334c429e66f229b"
+    },
+    {
+      "id": "f014-c0091",
+      "source_unit_ids": [
+        "u036"
+      ],
+      "source_start": 4804,
+      "source_end": 4844,
+      "text": "Bạn kéo cửa sổ trò chuyện với trợ lý ra.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "27a89819f63815bf31c5cead56b455ad643b420822c6b408817fe22037effd00"
+    },
+    {
+      "id": "f014-c0092",
+      "source_unit_ids": [
+        "u036"
+      ],
+      "source_start": 4845,
+      "source_end": 4911,
+      "text": "Câu mô tả vẫn còn đó: đổi phòng cho các buổi học sắp tới của khóa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "b28c82296d27389fe76000d957e472b21361aada89b644ced49f13a74efb6516"
+    },
+    {
+      "id": "f014-c0093",
+      "source_unit_ids": [
+        "u037"
+      ],
+      "source_start": 4913,
+      "source_end": 4972,
+      "text": "Không có câu nào nhắc tới những cuộc hẹn đã được đổi riêng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "a33e3978a43bb21385e063a378b9dd60608d3eb05533a10ac48a895c0c40d443"
+    },
+    {
+      "id": "f014-c0094",
+      "source_unit_ids": [
+        "u039"
+      ],
+      "source_start": 5013,
+      "source_end": 5038,
+      "text": "Hương dừng tính năng mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "2510ce7374a6c60a4e33a651e4ad614353c59289cabbe305c0c8b7c57fc2acae"
+    },
+    {
+      "id": "f014-c0095",
+      "source_unit_ids": [
+        "u039"
+      ],
+      "source_start": 5039,
+      "source_end": 5095,
+      "text": "Những trung tâm khác chưa được mở nên chưa bị ảnh hưởng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d708a4fb720ee3e88275a2a57d3980aa6021f1a5443a063cb84c1f279b592008"
+    },
+    {
+      "id": "f014-c0096",
+      "source_unit_ids": [
+        "u039"
+      ],
+      "source_start": 5096,
+      "source_end": 5185,
+      "text": "Bạn tắt luồng gửi thông báo từ phần đổi phòng, giữ lại dữ liệu trước và sau để đối chiếu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "a7e2d82650663c8c18311d78d154d91193fb1dc9ee5b43db3dfbcca98774255b"
+    },
+    {
+      "id": "f014-c0097",
+      "source_unit_ids": [
+        "u040"
+      ],
+      "source_start": 5187,
+      "source_end": 5224,
+      "text": "Trợ lý đề nghị một bản sửa khá nhanh.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "993855098a201db9333a22b24520998f6ed28ef8fe73281d76d4bfb8061780e9"
+    },
+    {
+      "id": "f014-c0098",
+      "source_unit_ids": [
+        "u040"
+      ],
+      "source_start": 5225,
+      "source_end": 5248,
+      "text": "Bạn không áp dụng ngay.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "519241235b16053f066697bfe4ee587b2c223b085c93a16003440e2eeb7db5e5"
+    },
+    {
+      "id": "f014-c0099",
+      "source_unit_ids": [
+        "u040"
+      ],
+      "source_start": 5249,
+      "source_end": 5312,
+      "text": "Lần này, điều bạn chưa biết là đã có bao nhiêu cuộc hẹn bị đổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3c8bfe8c545442ae2575437f84151f3560ef0d5e4401ff3d8d8d8fbf211d63d4"
+    },
+    {
+      "id": "f014-c0100",
+      "source_unit_ids": [
+        "u041"
+      ],
+      "source_start": 5314,
+      "source_end": 5350,
+      "text": "Bạn và Thảo đi qua các buổi sắp tới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ba99f9ddef92f60a77c6ebb3f2f043b65cbea44427dcc156c3cc830520b23edc"
+    },
+    {
+      "id": "f014-c0101",
+      "source_unit_ids": [
+        "u041"
+      ],
+      "source_start": 5351,
+      "source_end": 5383,
+      "text": "Có sáu buổi mang giờ khác trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "bea631839a628a47e3484213f0aa710eec240f333b5eb9f647ebfd99fdb5dd57"
+    },
+    {
+      "id": "f014-c0102",
+      "source_unit_ids": [
+        "u041"
+      ],
+      "source_start": 5384,
+      "source_end": 5457,
+      "text": "Không phải buổi nào cũng sai: một số đã được chị chủ động sửa trong ngày.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "aed524dea14de794d65aa57333f2c29012a7b10d3068631c9948f107713fc5be"
+    },
+    {
+      "id": "f014-c0103",
+      "source_unit_ids": [
+        "u041"
+      ],
+      "source_start": 5458,
+      "source_end": 5540,
+      "text": "Bạn cần biết thay đổi nào là của người dùng, thay đổi nào do chương trình vừa tạo.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "1e2b577a498ec35b689776db7c589c197b45bc77c68de753e0f195570f1b15ed"
+    },
+    {
+      "id": "f014-c0104",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "source_start": 5542,
+      "source_end": 5579,
+      "text": "Thảo không thể ngồi với bạn cả chiều.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "bedaabf53cb977a79c8da3c55f5f88fd99660bb6c5bc0e54b3c69a867415cfbd"
+    },
+    {
+      "id": "f014-c0105",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "source_start": 5580,
+      "source_end": 5619,
+      "text": "Học viên bắt đầu tới, chị phải ra quầy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d9978ddc078d4ffebbf7b1005db577d88e4607b841eb09209481a29131aebc72"
+    },
+    {
+      "id": "f014-c0106",
+      "source_unit_ids": [
+        "u042"
+      ],
+      "source_start": 5620,
+      "source_end": 5700,
+      "text": "Bạn đợi cuộc gọi của chị giữa những tin nhắn từ Hương và người phụ trách hỗ trợ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6df499f3cd1ca1ad6c69e7a821f79391768a35de283527b62554613c0bbaff9a"
+    },
+    {
+      "id": "f014-c0107",
+      "source_unit_ids": [
+        "u043"
+      ],
+      "source_start": 5702,
+      "source_end": 5739,
+      "text": "Đến gần tối, danh sách mới chốt được.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a4f57972f3fd8943272575c95285ce728274d69f0018dfa309e2b99340e121fb"
+    },
+    {
+      "id": "f014-c0108",
+      "source_unit_ids": [
+        "u043"
+      ],
+      "source_start": 5740,
+      "source_end": 5827,
+      "text": "Chưa ai tới nhầm giờ, nhưng chị phải liên hệ lại những phụ huynh đã nhận thông báo sai.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "8d69927fc923bae493ac666a8ac1ade02c382927f34fd9a2197d5713fbe46ec8"
+    },
+    {
+      "id": "f014-c0109",
+      "source_unit_ids": [
+        "u043"
+      ],
+      "source_start": 5828,
+      "source_end": 5850,
+      "text": "Có người trả lời ngay.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "13ad31ba8cb35d1313046a84c121c7efccaa1e8ba3551eeecb3a23c5bd6c76b1"
+    },
+    {
+      "id": "f014-c0110",
+      "source_unit_ids": [
+        "u043"
+      ],
+      "source_start": 5851,
+      "source_end": 5885,
+      "text": "Có người đến hôm sau mới xác nhận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "64b79be23e743f9691c22c82a675feec9dc7fa8988e932117dde35af79da67a4"
+    },
+    {
+      "id": "f014-c0111",
+      "source_unit_ids": [
+        "u044"
+      ],
+      "source_start": 5887,
+      "source_end": 5943,
+      "text": "Bạn hỏi có thể gửi một thông báo đính chính chung không.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "193f64c7bae89b686ae9dd392e9ca74f80f32e5681cc35013e7711fd40b6899e"
+    },
+    {
+      "id": "f014-c0112",
+      "source_unit_ids": [
+        "u045"
+      ],
+      "source_start": 5945,
+      "source_end": 5983,
+      "text": "“Chị còn phải biết họ đã đọc cái nào,”",
+      "speaker": "thao",
+      "kind": "dialogue",
+      "voice_id": "13XKAmoPoM6BFrdowEYaAC",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9d70921c9873cfc07c5ba1c605e730e009c18d48a98ed072182b0ae9bbc3348d"
+    },
+    {
+      "id": "f014-c0113",
+      "source_unit_ids": [
+        "u045"
+      ],
+      "source_start": 5984,
+      "source_end": 5993,
+      "text": "Thảo nói.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "7e9ff285e01151cf6f6de2b21f97f44363fb1014029c85e09b08dd0c3adeb0ee"
+    },
+    {
+      "id": "f014-c0114",
+      "source_unit_ids": [
+        "u046"
+      ],
+      "source_start": 5995,
+      "source_end": 6021,
+      "text": "Bạn thôi soạn tin nhắn ấy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "34c0861225c11cd056d48f93d3dad1a70c73345669d529029dd130d3678993d8"
+    },
+    {
+      "id": "f014-c0115",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "source_start": 6023,
+      "source_end": 6055,
+      "text": "Sáng hôm sau, bạn tới trung tâm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "93bc7527d497ffd95ca6fdfea1b3da3a8c8c159749716b19f228dd76d49839c3"
+    },
+    {
+      "id": "f014-c0116",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "source_start": 6056,
+      "source_end": 6107,
+      "text": "Sau lưng quầy là một tờ lịch có nhiều nét bút gạch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "da66022799d88f87430ff5eb7ca0f75b411a1e7de42a7bd5bef9a901f3e7a842"
+    },
+    {
+      "id": "f014-c0117",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "source_start": 6108,
+      "source_end": 6165,
+      "text": "Bạn từng coi những buổi khác mẫu là dữ liệu lẻ cần xử lý.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "254db3e6678ac398da0ec6441bf7b6e6ee926f2ef367f0050a4a38bcb37b003d"
+    },
+    {
+      "id": "f014-c0118",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "source_start": 6166,
+      "source_end": 6270,
+      "text": "Thảo chỉ từng chỗ: cô giáo đổi lịch biểu diễn, học viên có buổi kiểm tra ở trường, phụ huynh đổi ca làm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7e633e4317c351397de59b6418f97908e6d8a68c13f70448d2137ce9a08b5582"
+    },
+    {
+      "id": "f014-c0119",
+      "source_unit_ids": [
+        "u047"
+      ],
+      "source_start": 6271,
+      "source_end": 6333,
+      "text": "Mỗi ô khác đi là một lần có người đã gọi, đã hỏi, đã nhận lời.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3ddfad88645aae27f694cb68ffaf2e2b1a29f1ed55d1c5b989b6940b4d46ec05"
+    },
+    {
+      "id": "f014-c0120",
+      "source_unit_ids": [
+        "u048"
+      ],
+      "source_start": 6335,
+      "source_end": 6382,
+      "text": "Chị không cần bạn nhớ chuyện của từng gia đình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "41a0e9b8aa7b79912bb5aec8d6c25c760d5a9f9d650f586db92016f693c721ec"
+    },
+    {
+      "id": "f014-c0121",
+      "source_unit_ids": [
+        "u048"
+      ],
+      "source_start": 6383,
+      "source_end": 6432,
+      "text": "Chị cần đổi phòng mà những lời hẹn ấy còn nguyên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "53229a3c2b50a9adf3c33170beb132f7991d6bf38a31d6487380b2e5939f656c"
+    },
+    {
+      "id": "f014-c0122",
+      "source_unit_ids": [
+        "u049"
+      ],
+      "source_start": 6434,
+      "source_end": 6473,
+      "text": "Về văn phòng, bạn tạo một khóa học giả.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "160cdf8580317593051c1f3666afacd8392306f2ff79d36a76805878052233e7"
+    },
+    {
+      "id": "f014-c0123",
+      "source_unit_ids": [
+        "u049"
+      ],
+      "source_start": 6474,
+      "source_end": 6515,
+      "text": "Các buổi bình thường bắt đầu lúc năm giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "3ace4f9f84190907c87c1ac31db25b8ae76e7d34d18ca95c96a9d74cff026d17"
+    },
+    {
+      "id": "f014-c0124",
+      "source_unit_ids": [
+        "u049"
+      ],
+      "source_start": 6516,
+      "source_end": 6554,
+      "text": "Riêng một buổi đã chuyển sang bảy giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "49e567b09dd3ddba1b3ca4777b71d74e0cbeba0caf7a06436361c60a45412020"
+    },
+    {
+      "id": "f014-c0125",
+      "source_unit_ids": [
+        "u049"
+      ],
+      "source_start": 6555,
+      "source_end": 6649,
+      "text": "Bạn viết điều phải giữ trước khi nhờ trợ lý sửa: đổi phòng, không đổi bảy giờ trở lại năm giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "8b4af03545335f772b09ff6a3f08b38e1bbe26da9c67eb456b8faa52328e4717"
+    },
+    {
+      "id": "f014-c0126",
+      "source_unit_ids": [
+        "u050"
+      ],
+      "source_start": 6651,
+      "source_end": 6696,
+      "text": "Chạy trên bản hiện tại, bài kiểm tra báo lỗi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "16f3225427eecc410ce324ae428580d6721672b1998587bec641941b80824491"
+    },
+    {
+      "id": "f014-c0127",
+      "source_unit_ids": [
+        "u050"
+      ],
+      "source_start": 6697,
+      "source_end": 6769,
+      "text": "Bạn nhìn đúng buổi đó, đúng chỗ sai, rồi mới bắt đầu thay cách cập nhật.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "90d0a8bddc70285bf931c7c5df14e77394cb11ff0b7b04b88c6ea68059cb44b0"
+    },
+    {
+      "id": "f014-c0128",
+      "source_unit_ids": [
+        "u050"
+      ],
+      "source_start": 6770,
+      "source_end": 6799,
+      "text": "Lần thử sau giữ được bảy giờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1e2071b18903b2d352c2d2ef2b5286a9dd5a77cc661c30c40b43be598f93a1a6"
+    },
+    {
+      "id": "f014-c0129",
+      "source_unit_ids": [
+        "u050"
+      ],
+      "source_start": 6800,
+      "source_end": 6900,
+      "text": "Những trường hợp khác được bổ sung cùng Thảo và người kiểm thử, thay vì tự sinh từ một mẫu duy nhất.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "13ed82c55e0c2fdbe2dcc6f78b8b81c284acb14d53c00e26bd83dbd5c590bdaa"
+    },
+    {
+      "id": "f014-c0130",
+      "source_unit_ids": [
+        "u051"
+      ],
+      "source_start": 6902,
+      "source_end": 6929,
+      "text": "Bản sửa còn phải qua Hương.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7812b42632b2bbc448a9a669b9a87794cb7f005d972dc0988249d65e75782c86"
+    },
+    {
+      "id": "f014-c0131",
+      "source_unit_ids": [
+        "u051"
+      ],
+      "source_start": 6930,
+      "source_end": 7070,
+      "text": "Các buổi đã bị đổi được khôi phục theo danh sách đã đối chiếu, không đơn giản lấy toàn bộ dữ liệu cũ chép đè lên những thay đổi mới của chị.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "1435b3ec87dcd9cd2c31450a4b5595f06bdd472b29938dab3b2af3ee58d547a2"
+    },
+    {
+      "id": "f014-c0132",
+      "source_unit_ids": [
+        "u052"
+      ],
+      "source_start": 7072,
+      "source_end": 7116,
+      "text": "Công việc ấy kéo dài hơn phần viết lại code.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "acc6cdf0784a287d4e3f7b42a5a6ef97b50fb418fca23a91e6dd3a1931c48d65"
+    },
+    {
+      "id": "f014-c0133",
+      "source_unit_ids": [
+        "u053"
+      ],
+      "source_start": 7118,
+      "source_end": 7160,
+      "text": "Hương nhận phần thiếu sót trong lần duyệt.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "190358d27263f0ced963e7011aba9a7ed3b779d7849a84ac112fc07f31a4f50a"
+    },
+    {
+      "id": "f014-c0134",
+      "source_unit_ids": [
+        "u053"
+      ],
+      "source_start": 7161,
+      "source_end": 7216,
+      "text": "Chị cũng không chuyển trách nhiệm của bạn sang công cụ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "946dcdf06fe142c850849b8a894d6b7777308e1447c29a6def82c9248b3eb54c"
+    },
+    {
+      "id": "f014-c0135",
+      "source_unit_ids": [
+        "u053"
+      ],
+      "source_start": 7217,
+      "source_end": 7318,
+      "text": "Hai người đã chọn dữ liệu thử quá sạch, rồi dùng kết quả ấy để tin rằng mình hiểu cả luồng công việc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "b6a862fb936aba6eca228929b13defc375d1586e9c8c265de25c25fa2c5e8e2c"
+    },
+    {
+      "id": "f014-c0136",
+      "source_unit_ids": [
+        "u054"
+      ],
+      "source_start": 7320,
+      "source_end": 7406,
+      "text": "Trong thời gian bạn làm nốt việc này, mảng thông báo mới được giao cho một người khác.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c9051db7f5a731c7d956a7671c564ec37081c8309f49096c7906b79d3964a991"
+    },
+    {
+      "id": "f014-c0137",
+      "source_unit_ids": [
+        "u054"
+      ],
+      "source_start": 7407,
+      "source_end": 7449,
+      "text": "Đó là phần bạn đã xin nhận từ tháng trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "6380ce886e87ddfe25af38ab89ab9b8ea9193dd4d6edbb30c9d143c094b0a7a7"
+    },
+    {
+      "id": "f014-c0138",
+      "source_unit_ids": [
+        "u054"
+      ],
+      "source_start": 7450,
+      "source_end": 7539,
+      "text": "Hương không thu hồi để phạt; chị cần người bắt đầu ngay, còn bạn chưa xong phần đang giữ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "d6b711b24945d7b51eb1fde415d81591085efadf6ef56cd4c0e7a6ca381d5135"
+    },
+    {
+      "id": "f014-c0139",
+      "source_unit_ids": [
+        "u055"
+      ],
+      "source_start": 7541,
+      "source_end": 7554,
+      "text": "Bạn nói hiểu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "401867e0737d388fe22811f4af2e73b56811b5869548c390dd177fa75baa858a"
+    },
+    {
+      "id": "f014-c0140",
+      "source_unit_ids": [
+        "u055"
+      ],
+      "source_start": 7555,
+      "source_end": 7631,
+      "text": "Đến lúc thấy tên người khác trên bản thiết kế, bạn vẫn mở nó ra đọc một lần.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "dea2759a875b3e0b745760cd09f0484c7b16434060e86fa1cfc3eac8ec866e2e"
+    },
+    {
+      "id": "f014-c0141",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "source_start": 7666,
+      "source_end": 7722,
+      "text": "Tháng sáu, tính năng đổi phòng được mở lại từng đợt nhỏ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1b9367a316d9f013227040c3d8c01854848e4e07321ce9ed62780e5752e117f2"
+    },
+    {
+      "id": "f014-c0142",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "source_start": 7723,
+      "source_end": 7780,
+      "text": "Thảo vẫn kiểm những buổi đã đổi riêng trước khi xác nhận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "578e1ae3a39fc6800d217b873b675e10bf0f433e1a66ca2309d34dedeafad55f"
+    },
+    {
+      "id": "f014-c0143",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "source_start": 7781,
+      "source_end": 7845,
+      "text": "Mất thêm vài phút, nhưng chị không phải sửa từng dòng như trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "fe4266ca79c8696f70f8f0dc8f7f26cc145faa93a023222a56e20b712f136dbc"
+    },
+    {
+      "id": "f014-c0144",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "source_start": 7847,
+      "source_end": 7898,
+      "text": "Bạn có một kết quả thật để ghi vào bản tự đánh giá.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c4769f1318cf8b869572d42122540dca497c94d69536b1da711b2ee284f5340a"
+    },
+    {
+      "id": "f014-c0145",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "source_start": 7899,
+      "source_end": 7944,
+      "text": "Bên cạnh nó là những tuần đã dùng để làm lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "edc838013735f570da8787cd361182617ca24c7a6d4c76950bf282a2b4b37096"
+    },
+    {
+      "id": "f014-c0146",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "source_start": 7946,
+      "source_end": 8004,
+      "text": "Trong nhóm, ai cũng tạo được bản thay đổi nhanh hơn trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "8efb2d754274f482483bc83f831e756b8957eb9190e492d87f22bd6170fdae7d"
+    },
+    {
+      "id": "f014-c0147",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "source_start": 8005,
+      "source_end": 8026,
+      "text": "Cột chờ duyệt dài ra.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c7a3852429d27ec2237da6e36e390b9330002bf1b52c0de987d05ff0f62dab1f"
+    },
+    {
+      "id": "f014-c0148",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "source_start": 8027,
+      "source_end": 8153,
+      "text": "Mỗi người đều có lý do để đẩy thêm việc sang đó: phần mình đã xong, công cụ đã chạy kiểm tra, còn phải bắt đầu việc tiếp theo.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "c328931f2a7cc2f215512d5a013bdea0e059a201176510f0865e5a3d43f12466"
+    },
+    {
+      "id": "f014-c0149",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "source_start": 8155,
+      "source_end": 8194,
+      "text": "Hương hỏi bạn nhận đọc giúp một số bản.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1344b726b414a0e33c9c1e840bf11d7ddbf6636b9499fdb066626ede166004d1"
+    },
+    {
+      "id": "f014-c0150",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "source_start": 8195,
+      "source_end": 8261,
+      "text": "Buổi chiều đầu tiên trôi qua, bạn chưa gửi nổi phần code của mình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1f82b0ae5d45f751724dee9bbb2c41f52ae8b3509018625ab5f806e1341032f0"
+    },
+    {
+      "id": "f014-c0151",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "source_start": 8262,
+      "source_end": 8331,
+      "text": "Có bản giải quyết đúng vấn đề nhưng sửa cả những tệp không liên quan.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "329cadcdea311afe983244ba4fbd70c8c22278688ac1b321120c60fecdcc7d7f"
+    },
+    {
+      "id": "f014-c0152",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "source_start": 8332,
+      "source_end": 8401,
+      "text": "Có bản ngắn hơn, nhìn rất sạch, lại bỏ một nhánh dành cho dữ liệu cũ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "b0196d6928a6ddd2a4a55fa08a3c6ad67a7db635b019c1f5fc6fc773ad0e039f"
+    },
+    {
+      "id": "f014-c0153",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "source_start": 8403,
+      "source_end": 8487,
+      "text": "Trong cuộc họp tuần, bạn hỏi có tính thời gian đọc những bản này vào kế hoạch không.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c8ed86ec3de09975d7b7c25578cb4c978e15008477793e1ec11d0ba715563fb9"
+    },
+    {
+      "id": "f014-c0154",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "source_start": 8488,
+      "source_end": 8550,
+      "text": "Trên bảng, chúng mang tên người gửi, còn thẻ của bạn đứng yên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4cc3aac1d74a41c31088f395c88eb537f5b6821552ee598e4cfe5e6c8d399614"
+    },
+    {
+      "id": "f014-c0155",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "source_start": 8551,
+      "source_end": 8661,
+      "text": "Hương mở lịch ra đối chiếu: nhóm đã nhận thêm việc dựa trên tốc độ làm bản đầu, chưa trừ thời gian chờ và sửa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e9bfd7ef69972a425669cf961d93e4ae64e25b66ad061d705c7d451663851d45"
+    },
+    {
+      "id": "f014-c0156",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "source_start": 8662,
+      "source_end": 8696,
+      "text": "Chị giảm số việc mới được bắt đầu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d012fc72c3a61fa075b6a91c9b573289c65de695b1f67b12de57eee9c9295f0a"
+    },
+    {
+      "id": "f014-c0157",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "source_start": 8697,
+      "source_end": 8815,
+      "text": "Một người phản đối vì phần anh đang làm gần xong; cuối cùng cả nhóm phải chọn cái nào thực sự cần tới tay khách trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "78c660b38d3b4f8a18c74ff06fbd455993276e908416d594ee38e45892e569ed"
+    },
+    {
+      "id": "f014-c0158",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 8817,
+      "source_end": 8881,
+      "text": "Sau cuộc họp, bạn quay lại bản sửa đã bỏ nhánh xử lý dữ liệu cũ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4885313a1a543850af610ec60870ea8b8f7971359b5425d8b7153c1134f268e9"
+    },
+    {
+      "id": "f014-c0159",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 8882,
+      "source_end": 8924,
+      "text": "Bạn nhờ trợ lý giải thích phần vừa bị xóa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "071f87318a8cf54a0cb89f7cd61e73129a05f1474ed9c7862023665c40d1428c"
+    },
+    {
+      "id": "f014-c0160",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 8925,
+      "source_end": 8960,
+      "text": "Nó đưa ra một lời giải nghe hợp lý.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "5b2360dacf1ff4c395531046a77ef07d60a796097134695ac1521dd779e893fd"
+    },
+    {
+      "id": "f014-c0161",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 8961,
+      "source_end": 9014,
+      "text": "Mở lịch sử thay đổi, bạn thấy lý do ban đầu khác hẳn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "670a7395e3aa7a63f48e0fe47a9be5e26d4ba3b76eba92c15d5746e03a04f898"
+    },
+    {
+      "id": "f014-c0162",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 9015,
+      "source_end": 9052,
+      "text": "Bạn gửi cả đoạn lịch sử vào, hỏi lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "57aa6b9ded5e276a76d684b8e0d85be0e50a5b1000381d8b3e4117b737969321"
+    },
+    {
+      "id": "f014-c0163",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "source_start": 9053,
+      "source_end": 9084,
+      "text": "Lần này câu trả lời có ích hơn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "2f3d2686729c3e498a86fa0ab488fbd69ded7067f8653796eb766ed6fa49ab3d"
+    },
+    {
+      "id": "f014-c0164",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "source_start": 9086,
+      "source_end": 9124,
+      "text": "An đem tới một lỗi mà bạn từng sửa hộ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a68bf7bf1168fe109ad4278efb01fcbb9be0348c7e10e2cc239b558456ef446e"
+    },
+    {
+      "id": "f014-c0165",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "source_start": 9125,
+      "source_end": 9183,
+      "text": "Cậu đã thử hỏi AI vài lượt; mỗi lượt lại đổi thêm một chỗ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "5a68c3cd9b3d2ddeeb33b53b007773e1fceab4d87b57f6fd93817344805e7dc7"
+    },
+    {
+      "id": "f014-c0166",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "source_start": 9184,
+      "source_end": 9257,
+      "text": "Bây giờ bài kiểm tra chạy được, nhưng cậu không biết vì sao kết quả đúng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "16b39aee46dbc0012120dc05b67512c1bf51ec47523f54e2b5ab48f9b822059d"
+    },
+    {
+      "id": "f014-c0167",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "source_start": 9259,
+      "source_end": 9288,
+      "text": "Bạn đưa tay về phía bàn phím.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "b9a3e5e4dc03bd1c7ff064e2e2c979446a0a82255bc8ff68c9df74cffb446f5b"
+    },
+    {
+      "id": "f014-c0168",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "source_start": 9290,
+      "source_end": 9305,
+      "text": "An giữ máy lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "2dbdce517b6a41437f0aaadf46d514a88d0b5b309f3878c42e9843ed647a1c18"
+    },
+    {
+      "id": "f014-c0169",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "source_start": 9307,
+      "source_end": 9341,
+      "text": "“Anh chỉ em tìm từ đâu được không?",
+      "speaker": "an",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "151c6d6c2257b3e165d55a6b66db9d58a8ddef40d111d42a6f8200cb7dccf563"
+    },
+    {
+      "id": "f014-c0170",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "source_start": 9342,
+      "source_end": 9383,
+      "text": "Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”",
+      "speaker": "an",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "0c1dc05ae78ae54e490f6398c49ed6d3008b2be5379f0418edca39afdf0182c1"
+    },
+    {
+      "id": "f014-c0171",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "source_start": 9385,
+      "source_end": 9397,
+      "text": "Bạn rút tay.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7a9ec93b4f1d5028bdee70ea2e5841e80d77800a78f2099030dc137af7c99483"
+    },
+    {
+      "id": "f014-c0172",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "source_start": 9398,
+      "source_end": 9454,
+      "text": "Hai người đi từ dữ liệu đầu vào, xem từng bước biến đổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4cccd1e0669e180c415e2ac437439667ee75ef27220781cd2cdba2d5d6b610cf"
+    },
+    {
+      "id": "f014-c0173",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "source_start": 9455,
+      "source_end": 9494,
+      "text": "Có chỗ chính bạn cũng phải mở tài liệu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a71e8b60f26fc25d05cc6ba4dbccd40f9b61c2900062cc80ffb4dc4ad3a621e6"
+    },
+    {
+      "id": "f014-c0174",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "source_start": 9495,
+      "source_end": 9526,
+      "text": "Không khí hơi ngượng ở đoạn ấy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e5ba90e88e853f10a985673a5a04f75621476022850b602a3c7c7b9a1e12c0d8"
+    },
+    {
+      "id": "f014-c0175",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "source_start": 9527,
+      "source_end": 9579,
+      "text": "Bạn đã gửi cho cậu lời giải rất tự tin hồi tháng ba.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "f7cf0d14db0ca3c51748aff38327a14d939d6c3026d08620b046ff02e9c7a0c4"
+    },
+    {
+      "id": "f014-c0176",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "source_start": 9581,
+      "source_end": 9618,
+      "text": "Hết buổi, một việc nhỏ vẫn chưa đóng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fb9bd58027b887efd60971cbd01f838969f004fe1a6a1a74d55aed663a53fef0"
+    },
+    {
+      "id": "f014-c0177",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "source_start": 9619,
+      "source_end": 9751,
+      "text": "Nhưng An chỉ được nơi cần đặt bài kiểm tra, và giải thích vì sao bản sửa trước đã che mất triệu chứng mà chưa xử lý hết nguyên nhân.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "946bb644ad4255881a9b6804ecc32d0541b21b34cb9a333dc2b233a134c69ac0"
+    },
+    {
+      "id": "f014-c0178",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "source_start": 9753,
+      "source_end": 9804,
+      "text": "Tuần sau, bạn xin dành giờ cố định để đọc cùng cậu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a491f765aa7e820bf8481ded9b0e9ae0e3d69d334accd87c919cc47b925c7bad"
+    },
+    {
+      "id": "f014-c0179",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "source_start": 9805,
+      "source_end": 9831,
+      "text": "Hương hỏi phần nào sẽ lùi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c3dd4dad5c4106fa91fa87cca6e8e5fa467f02c78edee286c403c0f5be93d8a4"
+    },
+    {
+      "id": "f014-c0180",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "source_start": 9832,
+      "source_end": 9908,
+      "text": "Bạn định nói có thể làm thêm buổi tối, rồi nhìn lịch tập đàn đã bỏ mấy tuần.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "e1ea7988cd259f030addef2f7db1091c1e0b0ecb4fd94c48e3d5116509109889"
+    },
+    {
+      "id": "f014-c0181",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "source_start": 9910,
+      "source_end": 9968,
+      "text": "Hai người bỏ một cải tiến ít người cần khỏi đợt phát hành.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d032cc691840ed507d7ae73cfb5c27740031ba28e868aa1500448305efec7c40"
+    },
+    {
+      "id": "f014-c0182",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "source_start": 9969,
+      "source_end": 10043,
+      "text": "Hương đồng ý giữ giờ hướng dẫn, với điều kiện bạn báo rõ việc nào còn chờ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "873c95be7491261eeadc4d17243af3aa165b6813ece5aea7e8b2dbc1d22e0a34"
+    },
+    {
+      "id": "f014-c0183",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "source_start": 10044,
+      "source_end": 10127,
+      "text": "Thời gian ấy bắt đầu xuất hiện trên lịch làm việc, thay vì nằm sau bữa tối của bạn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "e841db4ddafbf81ea8186dcf9c8d717eb19887a0888f879cd4234fce24553fc3"
+    },
+    {
+      "id": "f014-c0184",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10129,
+      "source_end": 10162,
+      "text": "An không trở nên thành thạo ngay.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7c22b912742bb015f2424a60a59c194d1b7c0490eb19a6be47759e589dcee8f0"
+    },
+    {
+      "id": "f014-c0185",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10163,
+      "source_end": 10210,
+      "text": "Có hôm cậu vẫn mang tới một lời giải chưa hiểu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "b3ed2ffde1257a5cd94bfc1350e53a30bbd44d9eacd2bc4eefe5d2af9ab7b2d0"
+    },
+    {
+      "id": "f014-c0186",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10211,
+      "source_end": 10263,
+      "text": "Có hôm cậu tự tìm được lỗi trước khi bạn ngồi xuống.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d1264513e8eb4b2ae1ed041dde689e649304d0696286716bf3b21cfb2ef28b78"
+    },
+    {
+      "id": "f014-c0187",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10264,
+      "source_end": 10284,
+      "text": "Bạn cũng bắt đầu nói",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fe25643b0178b5d20e06f938cf3e2e58bab6fca3ba2a73d91d90c6c3fb38a9f0"
+    },
+    {
+      "id": "f014-c0188",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10285,
+      "source_end": 10300,
+      "text": "“anh chưa biết”",
+      "speaker": "minh",
+      "kind": "dialogue",
+      "voice_id": "ijtrbdnpVgXpMzzpCKoHP6",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "21256962cb8911948bc1839c1505b868f5a7c7ee537d3546a4b8652d03cb74bf"
+    },
+    {
+      "id": "f014-c0189",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "source_start": 10301,
+      "source_end": 10369,
+      "text": "sớm hơn, trước khi cả hai mất một buổi đi theo câu trả lời đầu tiên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "aa983809cd9f7f8bc09bd36942ca356a5767374f1b982c5638621439cc4e7210"
+    },
+    {
+      "id": "f014-c0190",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "source_start": 10411,
+      "source_end": 10450,
+      "text": "Tháng chín, Thảo gửi bạn một đường dẫn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "50271d071682e373c9707ae60ee5d92e856d1b048414bcafd067b22bccf2bde4"
+    },
+    {
+      "id": "f014-c0191",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "source_start": 10451,
+      "source_end": 10531,
+      "text": "Người quen của chị vừa dùng AI dựng thử một màn hình xếp lịch, kéo thả rất tiện.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c7e8af5295cfc907f2592e6549a00becbb84c8019b886e73393218dc4b869ee9"
+    },
+    {
+      "id": "f014-c0192",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "source_start": 10532,
+      "source_end": 10589,
+      "text": "Chị hỏi phần mềm đang trả tiền có làm được như vậy không.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a68178c887a28c2d267eed235acf4c8ed5dc8ac52e81d9bfaf43fbd0781077c0"
+    },
+    {
+      "id": "f014-c0193",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "source_start": 10590,
+      "source_end": 10654,
+      "text": "Bạn mở thử, thấy có một cách chọn lớp hay hơn bản của nhóm mình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "91e804634db24a2e917bf3ab719a211139076dbbd9335d418f061b4983d165e5"
+    },
+    {
+      "id": "f014-c0194",
+      "source_unit_ids": [
+        "u073"
+      ],
+      "source_start": 10655,
+      "source_end": 10708,
+      "text": "Bạn gửi cho Hương xem, xin dùng ý tưởng tương tác ấy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "f8112a7de56a7a38e46cf039a2ecd3c751aa92f4dc0790cf549c406dd60b2822"
+    },
+    {
+      "id": "f014-c0195",
+      "source_unit_ids": [
+        "u074"
+      ],
+      "source_start": 10710,
+      "source_end": 10809,
+      "text": "Bản thử kia chưa mang những lịch cũ của trung tâm, cũng chưa phải chịu các thay đổi từ nhiều người.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e133abab716049cbc81992c02a6435c6637884d864778ff908aaf5edfe3cadc2"
+    },
+    {
+      "id": "f014-c0196",
+      "source_unit_ids": [
+        "u074"
+      ],
+      "source_start": 10810,
+      "source_end": 10858,
+      "text": "Nhưng nó đã cho Thảo một điều cụ thể để đòi hỏi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "22cc7a1cd02e19180974b519733afd5b95b6fe0ca16920a054ecf3992ad67ec7"
+    },
+    {
+      "id": "f014-c0197",
+      "source_unit_ids": [
+        "u074"
+      ],
+      "source_start": 10859,
+      "source_end": 10938,
+      "text": "Bạn không thể trả lời rằng làm phần mềm vốn rất khó rồi giữ nguyên màn hình cũ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "1f9438d5f59a700881a586fe982ca6f972df1046f135743799fe69fb0fba49fd"
+    },
+    {
+      "id": "f014-c0198",
+      "source_unit_ids": [
+        "u075"
+      ],
+      "source_start": 10940,
+      "source_end": 10997,
+      "text": "Cũng trong tháng ấy, trung tâm của Thảo sửa lại một tầng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "3992ed4363a83f3558283d3f0cc99b99c0732134db93558fbb81cafa3a9ee0a0"
+    },
+    {
+      "id": "f014-c0199",
+      "source_unit_ids": [
+        "u075"
+      ],
+      "source_start": 10998,
+      "source_end": 11043,
+      "text": "Một nhóm lớp cần chuyển phòng trong vài tuần.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ed2e3adcb957b36790ade16d69df9129ae2ae876d39b6a8d6035d805fe82e346"
+    },
+    {
+      "id": "f014-c0200",
+      "source_unit_ids": [
+        "u075"
+      ],
+      "source_start": 11044,
+      "source_end": 11158,
+      "text": "Chị muốn nhìn toàn bộ thay đổi trước khi xác nhận, vì phòng có đàn piano không thể đổi ngang với phòng chỉ kê ghế.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "ea281b72291ad5085b9060887295620b657394d313bad9b28aca20898b90846f"
+    },
+    {
+      "id": "f014-c0201",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "source_start": 11160,
+      "source_end": 11186,
+      "text": "Bạn đã quen phần lịch hơn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "53e9c8e13ca9c0b9b776ec7112ba0f60cca052a0deb37f3d74f79896bab8d5f7"
+    },
+    {
+      "id": "f014-c0202",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "source_start": 11187,
+      "source_end": 11259,
+      "text": "Lần này, bạn và An làm màn hình xem trước bằng những tình huống đã biết.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4efcef22f62a25a240cc8daa886f68deb67025e118789d7f69eed69b17cc94e8"
+    },
+    {
+      "id": "f014-c0203",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "source_start": 11260,
+      "source_end": 11337,
+      "text": "Trợ lý giúp chuẩn bị các bộ lịch giả, chỉ ra những phần code có thể dùng lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "8431c125523f5bca0004bf70d568aed9dd237c9d083795a1691cddf0af2eff35"
+    },
+    {
+      "id": "f014-c0204",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "source_start": 11338,
+      "source_end": 11364,
+      "text": "An dựng được bản đầu tiên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "4b02c73841aa299a46a55e28f08ec5fda0997ac9c62fa4519788e16e4eeb818f"
+    },
+    {
+      "id": "f014-c0205",
+      "source_unit_ids": [
+        "u076"
+      ],
+      "source_start": 11365,
+      "source_end": 11467,
+      "text": "Bạn không viết lại theo cách mình thích; hai người kiểm phần nào đáp ứng được yêu cầu rồi giữ phần đó.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "2310f10dd8460dcc318897dba97f1dadaf1963e34420822d251bd63c1987b92c"
+    },
+    {
+      "id": "f014-c0206",
+      "source_unit_ids": [
+        "u077"
+      ],
+      "source_start": 11469,
+      "source_end": 11538,
+      "text": "Thảo tham gia buổi thử, bận đến mức cứ vài phút lại có người gọi tên.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "69ae73f6743c7d36fe3e52d82cc61efd00a9f0c6787ed07600d374ef1cc8c3e2"
+    },
+    {
+      "id": "f014-c0207",
+      "source_unit_ids": [
+        "u078"
+      ],
+      "source_start": 11540,
+      "source_end": 11632,
+      "text": "Trong lúc An mở màn hình xem trước, chị chuyển một buổi học sang giờ khác trên máy của mình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "5a83a392a3c5d1a3dbe8ef10bf2e1e6a22b9dbf8f8997a9d243b9a553634c986"
+    },
+    {
+      "id": "f014-c0208",
+      "source_unit_ids": [
+        "u078"
+      ],
+      "source_start": 11633,
+      "source_end": 11663,
+      "text": "Khi quay lại, An bấm xác nhận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "a1b4dfaaad538c33ad5a788c3ea18160175e474665887014cf1951eefc51b847"
+    },
+    {
+      "id": "f014-c0209",
+      "source_unit_ids": [
+        "u078"
+      ],
+      "source_start": 11664,
+      "source_end": 11718,
+      "text": "Bản xem trước cũ ghi ngược giờ vừa đổi về như ban đầu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "52019d4a82e7b8ff0bbc1b5c2dcd3c572ad106ec114a9dab1e973b7e1e19e58f"
+    },
+    {
+      "id": "f014-c0210",
+      "source_unit_ids": [
+        "u079"
+      ],
+      "source_start": 11720,
+      "source_end": 11778,
+      "text": "Bạn nhận ra cảm giác quen ấy trước khi tìm được dòng code.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "9b598409b6d697a47180566909c5405f3aa4e59d9f17bc136c41be7a5048a495"
+    },
+    {
+      "id": "f014-c0211",
+      "source_unit_ids": [
+        "u080"
+      ],
+      "source_start": 11780,
+      "source_end": 11806,
+      "text": "Vẫn là một lời hẹn bị mất.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "05a25d37326026c912320f8275f350939f4bfc58f4acae7b627d806a77770ca5"
+    },
+    {
+      "id": "f014-c0212",
+      "source_unit_ids": [
+        "u080"
+      ],
+      "source_start": 11807,
+      "source_end": 11871,
+      "text": "Nhưng lần này, chương trình đã đọc đúng dữ liệu lúc mở màn hình.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ff30ac68d4896ba46bef72cc14145943c6ecb2b84ae6ed05489307744bd70d28"
+    },
+    {
+      "id": "f014-c0213",
+      "source_unit_ids": [
+        "u080"
+      ],
+      "source_start": 11872,
+      "source_end": 11928,
+      "text": "Dữ liệu đổi trong lúc nó đang chờ người dùng quyết định.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "cae5159cd637cf24204b27a128bd785692b021efff800c02b1f10ee65e6d7255"
+    },
+    {
+      "id": "f014-c0214",
+      "source_unit_ids": [
+        "u081"
+      ],
+      "source_start": 11930,
+      "source_end": 11941,
+      "text": "An thử lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e93af822b751058f391c582f35314246cd1c12e1fc9a652b2c894ad6cf75290e"
+    },
+    {
+      "id": "f014-c0215",
+      "source_unit_ids": [
+        "u081"
+      ],
+      "source_start": 11942,
+      "source_end": 11995,
+      "text": "Cậu mở hai cửa sổ, sửa ở một bên, xác nhận ở bên kia.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "7b96d10a456e3330972f63bf921d7b358b768bce4d43d249a08c3ca24c924c7d"
+    },
+    {
+      "id": "f014-c0216",
+      "source_unit_ids": [
+        "u081"
+      ],
+      "source_start": 11996,
+      "source_end": 12094,
+      "text": "Không cần đợi một người khách thực sự tới sai giờ, cả nhóm đã thấy chỗ hỏng ngay trên dữ liệu thử.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "ec65d07a261f0a5bfbd40530e9509fe95f54d50b7452fbde00ba760a4bba52a9"
+    },
+    {
+      "id": "f014-c0217",
+      "source_unit_ids": [
+        "u082"
+      ],
+      "source_start": 12096,
+      "source_end": 12156,
+      "text": "Bạn đề nghị kiểm lại những buổi liên quan ngay khi xác nhận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1caed19f4732cb0aa72ccb93a3cf6aac90a708d530dcc00ecb8f971aff160c1e"
+    },
+    {
+      "id": "f014-c0218",
+      "source_unit_ids": [
+        "u082"
+      ],
+      "source_start": 12157,
+      "source_end": 12295,
+      "text": "Điều kiện chưa bị sửa và việc ghi lịch mới phải được giữ trong cùng một thao tác; không để một người khác chen thay đổi vào giữa hai bước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "86ba6b2125c69e96fb3b45bf908d1ba598719077b3fe0ae17683dcb301d0a945"
+    },
+    {
+      "id": "f014-c0219",
+      "source_unit_ids": [
+        "u082"
+      ],
+      "source_start": 12296,
+      "source_end": 12380,
+      "text": "Nếu có ai vừa sửa, màn hình phải báo và để người vận hành xem lại phần bị ảnh hưởng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fa8245523e75882dcb4b4fe8431593cf324f5230c0af5c13153532450ea616cd"
+    },
+    {
+      "id": "f014-c0220",
+      "source_unit_ids": [
+        "u082"
+      ],
+      "source_start": 12381,
+      "source_end": 12434,
+      "text": "Thảo hỏi liệu chị có phải làm lại cả danh sách không.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "3c854d8c81b254afe1951c7eb65a041b2aa13f71f69fdecbe75cc5bc5ad463f4"
+    },
+    {
+      "id": "f014-c0221",
+      "source_unit_ids": [
+        "u083"
+      ],
+      "source_start": 12436,
+      "source_end": 12471,
+      "text": "Câu trả lời đầu tiên của bạn là có.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "ce0b7b672aa6feebdd164d9eca7998ce1dce0197bbe78b1c9a6491b98a144550"
+    },
+    {
+      "id": "f014-c0222",
+      "source_unit_ids": [
+        "u083"
+      ],
+      "source_start": 12472,
+      "source_end": 12544,
+      "text": "An đề nghị giữ những lựa chọn còn nguyên, chỉ đánh dấu phần đã thay đổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "df3044c62c2458c789bd384f367ad8dff268b9041c387036b255f6fc6a91621e"
+    },
+    {
+      "id": "f014-c0223",
+      "source_unit_ids": [
+        "u084"
+      ],
+      "source_start": 12546,
+      "source_end": 12568,
+      "text": "Cách ấy tốn thêm công.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "48cfd43ea5f0986996d5869cebe42699546f5bd9c98b6116300be9c69fe5b690"
+    },
+    {
+      "id": "f014-c0224",
+      "source_unit_ids": [
+        "u084"
+      ],
+      "source_start": 12569,
+      "source_end": 12648,
+      "text": "Bạn nhờ trợ lý dựng hai phương án trên môi trường thử, cùng An đi qua các bước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "f1933a412ff25ca81383b26fb0b1b39e29656c7319e8a3df8cdbc85432e2bc6d"
+    },
+    {
+      "id": "f014-c0225",
+      "source_unit_ids": [
+        "u084"
+      ],
+      "source_start": 12649,
+      "source_end": 12720,
+      "text": "Một phương án chạy ngắn hơn nhưng khó giải thích khi có nhiều thay đổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "8746f6fbc689993e9537218444f8e903c0129856fab1bb9cd3b7a010ee4ecc35"
+    },
+    {
+      "id": "f014-c0226",
+      "source_unit_ids": [
+        "u084"
+      ],
+      "source_start": 12721,
+      "source_end": 12789,
+      "text": "Hai người chọn phương án còn lại, rồi sửa những chỗ nó vẫn đoán sai.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "ecf578125456880fc01599628dd12f324357220367f15c30f058a965e7eb05d3"
+    },
+    {
+      "id": "f014-c0227",
+      "source_unit_ids": [
+        "u085"
+      ],
+      "source_start": 12791,
+      "source_end": 12838,
+      "text": "Hương không đồng ý đưa tất cả vào cuối tuần ấy.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "176ba35e0d6b9a04884378ec5c39b9b5dee76d0b2e26a4bd04adf68c024e5267"
+    },
+    {
+      "id": "f014-c0228",
+      "source_unit_ids": [
+        "u085"
+      ],
+      "source_start": 12839,
+      "source_end": 12893,
+      "text": "Bạn cũng không muốn cắt phần báo thay đổi để kịp lịch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "9d0fa98d9122dfd6234161fbeaa69f2fdd582b00747883a72882940cf3ebdf0b"
+    },
+    {
+      "id": "f014-c0229",
+      "source_unit_ids": [
+        "u085"
+      ],
+      "source_start": 12894,
+      "source_end": 12997,
+      "text": "Cuối cùng, nhóm chỉ mở cho những lớp đã đối chiếu xong; số còn lại tiếp tục dùng cách cũ thêm một tuần.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "240c90bb04e1ca478d1bf566042e8385e6bfc309e836a796a870148aeec52d74"
+    },
+    {
+      "id": "f014-c0230",
+      "source_unit_ids": [
+        "u086"
+      ],
+      "source_start": 12999,
+      "source_end": 13046,
+      "text": "Thảo thở dài vì phải giữ hai cách làm cùng lúc.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "41ab96a64bdad51bd14efb59db31c97182e5ce7fa20f00eb20ca2da03b4bcb62"
+    },
+    {
+      "id": "f014-c0231",
+      "source_unit_ids": [
+        "u086"
+      ],
+      "source_start": 13047,
+      "source_end": 13136,
+      "text": "Chị chấp nhận, nhưng yêu cầu bạn gửi rõ lớp nào đã chuyển để nhân viên ca sau không nhầm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "70af2c8a89fb8de4c747f005f34f27aece4693fc795167562580a58a447ff253"
+    },
+    {
+      "id": "f014-c0232",
+      "source_unit_ids": [
+        "u087"
+      ],
+      "source_start": 13138,
+      "source_end": 13186,
+      "text": "Không có lời khen cho một quyết định thận trọng.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "662127f5c468dd24f10deb6603a13dc6677608c650d58f52125a7d49f9e7418d"
+    },
+    {
+      "id": "f014-c0233",
+      "source_unit_ids": [
+        "u087"
+      ],
+      "source_start": 13187,
+      "source_end": 13238,
+      "text": "Có một danh sách phải làm thêm và một ngày hẹn mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "c208f07bee6443e6ceb32d1228b14741e5e1c35491939a61750ff0a628e54055"
+    },
+    {
+      "id": "f014-c0234",
+      "source_unit_ids": [
+        "u088"
+      ],
+      "source_start": 13240,
+      "source_end": 13279,
+      "text": "Một tuần sau, An chủ trì buổi thử tiếp.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1c78e7b2b7901925dcaa7565e5ff14b1371c6596f0f11663cb4f2c60abc8198c"
+    },
+    {
+      "id": "f014-c0235",
+      "source_unit_ids": [
+        "u088"
+      ],
+      "source_start": 13280,
+      "source_end": 13359,
+      "text": "Bạn ngồi bên cạnh, nghe cậu giải thích cả trường hợp hệ thống từ chối thay đổi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d8059529d4c16bb88b459534999763e2502368e29f8588a4cceafaa4eeaccfe0"
+    },
+    {
+      "id": "f014-c0236",
+      "source_unit_ids": [
+        "u088"
+      ],
+      "source_start": 13360,
+      "source_end": 13427,
+      "text": "Khi Thảo sửa giờ ở cửa sổ khác, màn hình báo đúng buổi cần xem lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "43f62278ba189c66507431eeee1e9106d2f07e8395aa14a4d914c1ba0569fc11"
+    },
+    {
+      "id": "f014-c0237",
+      "source_unit_ids": [
+        "u088"
+      ],
+      "source_start": 13428,
+      "source_end": 13502,
+      "text": "Cậu chưa biết trả lời một câu hỏi mới của chị, nên ghi lại và hỏi bạn sau.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "921e61057d2a6996d04c13038f035e1fc3783e489b3557cd84c5cda954fce9f7"
+    },
+    {
+      "id": "f014-c0238",
+      "source_unit_ids": [
+        "u089"
+      ],
+      "source_start": 13504,
+      "source_end": 13564,
+      "text": "Lần này bạn không thấy cần trả lời thay ngay trong cuộc gọi.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "6e971a72ae723e2e4113d695d1953823d1bf14308757544cdd5191450add2c88"
+    },
+    {
+      "id": "f014-c0239",
+      "source_unit_ids": [
+        "u091"
+      ],
+      "source_start": 13595,
+      "source_end": 13647,
+      "text": "Cuối tháng mười một, bạn mở bản tự đánh giá của năm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "a77d4a45423b23eeb4665186f20b610c0c057ad53ef5622655a176bfb3964990"
+    },
+    {
+      "id": "f014-c0240",
+      "source_unit_ids": [
+        "u092"
+      ],
+      "source_start": 13649,
+      "source_end": 13787,
+      "text": "Nếu chỉ liệt kê những phần đã làm được, đây là một năm khá dài: xuất lịch, đổi phòng, xem trước, hỗ trợ An, đọc các bản thay đổi của nhóm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d129cf0296dc072871fa7b836b36e00ceae2b6cbfcf64a20eeeaa7a1c0ff741e"
+    },
+    {
+      "id": "f014-c0241",
+      "source_unit_ids": [
+        "u092"
+      ],
+      "source_start": 13788,
+      "source_end": 13861,
+      "text": "Nếu liệt kê những thứ tự tay gõ, trang giấy lại ngắn hơn những năm trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "4520058bd407027b1b95304ca873b70673de7d0bc05054788238988eb9467920"
+    },
+    {
+      "id": "f014-c0242",
+      "source_unit_ids": [
+        "u093"
+      ],
+      "source_start": 13863,
+      "source_end": 13894,
+      "text": "Bạn bỏ con số ấy khỏi bản nháp.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "41e196872a83d7a0c6bd7e70859a35b6485b1861f199138ea7f2c326c78ba2c4"
+    },
+    {
+      "id": "f014-c0243",
+      "source_unit_ids": [
+        "u093"
+      ],
+      "source_start": 13895,
+      "source_end": 13993,
+      "text": "Thay vào đó, bạn ghi phần mình đã quyết định, phần đã làm sai và việc người khác có thể tiếp quản.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "0f13fd7c3cbe0785ded135aaab99cc97a10ace8110a3015188b824469ba078f9"
+    },
+    {
+      "id": "f014-c0244",
+      "source_unit_ids": [
+        "u093"
+      ],
+      "source_start": 13994,
+      "source_end": 14026,
+      "text": "Đến dòng cuối, bạn dừng khá lâu.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "08f68ddf18f31f79aaa8aa475a7b81c0adf1eeb4b0a29ea088a2e1792a4e9899"
+    },
+    {
+      "id": "f014-c0245",
+      "source_unit_ids": [
+        "u093"
+      ],
+      "source_start": 14027,
+      "source_end": 14109,
+      "text": "Không phải chỗ nào bạn đã dùng AI để làm xong cũng là chỗ bạn hiểu đủ để giao lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "7ee6e41cb73bd84fc631433a72668c7379343961f9407067df9dd84479c7aaaa"
+    },
+    {
+      "id": "f014-c0246",
+      "source_unit_ids": [
+        "u094"
+      ],
+      "source_start": 14111,
+      "source_end": 14202,
+      "text": "Trong buổi trao đổi, Hương nói bạn chưa được giao trọn mảng sản phẩm như mong muốn đầu năm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "969c652556c9fa37949f1aac139bbe09f0c1d0d91f89021f981411c34db26082"
+    },
+    {
+      "id": "f014-c0247",
+      "source_unit_ids": [
+        "u094"
+      ],
+      "source_start": 14203,
+      "source_end": 14256,
+      "text": "Phần thông báo đã có người phụ trách, đang chạy tiếp.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "e45620f51a994d044869b59a2739d799dbe55f7297932bc70551fad3c81f0428"
+    },
+    {
+      "id": "f014-c0248",
+      "source_unit_ids": [
+        "u094"
+      ],
+      "source_start": 14257,
+      "source_end": 14364,
+      "text": "Chị giao bạn giữ luồng thay đổi lịch và cùng người kiểm thử lên kế hoạch mở rộng cho các trung tâm còn lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "5dc54f6afac00dbe8b4f70c8629d9368f6914d443a3510a69d8e788abfd3d398"
+    },
+    {
+      "id": "f014-c0249",
+      "source_unit_ids": [
+        "u095"
+      ],
+      "source_start": 14366,
+      "source_end": 14410,
+      "text": "Đó là quyền nhỏ hơn điều bạn từng hình dung.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "581b93349354f57951a66c1c3db91dc9cb19448a2087146a191e57ffb7974ad9"
+    },
+    {
+      "id": "f014-c0250",
+      "source_unit_ids": [
+        "u095"
+      ],
+      "source_start": 14411,
+      "source_end": 14502,
+      "text": "Cũng là một phần việc mà bây giờ bạn biết sẽ chiếm bao nhiêu thời gian ngoài lúc viết code.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "388c3c10e531cbb58b88365ede20653d61f7515fc7caaac747cd17c0d559c374"
+    },
+    {
+      "id": "f014-c0251",
+      "source_unit_ids": [
+        "u096"
+      ],
+      "source_start": 14504,
+      "source_end": 14556,
+      "text": "Bạn xin giữ buổi đọc cùng An trong kế hoạch quý tới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "bfe840a3437e6bcbaf6f2c6e529f35b6687ee71471d506dd78994bb126f10062"
+    },
+    {
+      "id": "f014-c0252",
+      "source_unit_ids": [
+        "u096"
+      ],
+      "source_start": 14557,
+      "source_end": 14610,
+      "text": "Hương đồng ý, rồi hỏi ai sẽ đọc giúp bạn khi chị bận.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1f77f4a1efe9033fc819bd5d866e71464c54ca0b0a7c7c2d9a2de06f858c672f"
+    },
+    {
+      "id": "f014-c0253",
+      "source_unit_ids": [
+        "u096"
+      ],
+      "source_start": 14611,
+      "source_end": 14693,
+      "text": "Hai người phải tìm thêm một người trong nhóm, dành thời gian để họ hiểu phần lịch.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "276992f410c225efc83acbf3176053b581bd9d116a2af53b0e45a10e00f99384"
+    },
+    {
+      "id": "f014-c0254",
+      "source_unit_ids": [
+        "u096"
+      ],
+      "source_start": 14694,
+      "source_end": 14781,
+      "text": "Bạn không còn được xem việc mọi câu hỏi đều quay về mình là dấu hiệu công việc đang ổn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "9387098d1859076119502beee6a1af98f07975958c5bb7749289cb09b37f8a67"
+    },
+    {
+      "id": "f014-c0255",
+      "source_unit_ids": [
+        "u097"
+      ],
+      "source_start": 14783,
+      "source_end": 14816,
+      "text": "Chiều hôm ấy, An gửi một bản sửa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "0a9fd33006b0df0e329517e595dd75bbcef1a59cd2c7c9beff5d70be2e5351ed"
+    },
+    {
+      "id": "f014-c0256",
+      "source_unit_ids": [
+        "u097"
+      ],
+      "source_start": 14817,
+      "source_end": 14905,
+      "text": "Có phần do trợ lý viết, có ghi chú của cậu về chỗ chưa chắc, có tình huống dùng để kiểm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c4769c7bee59ba8d2f282ad0750fc76555aa09e7281dfeb5c98a537a53a3707e"
+    },
+    {
+      "id": "f014-c0257",
+      "source_unit_ids": [
+        "u097"
+      ],
+      "source_start": 14906,
+      "source_end": 14941,
+      "text": "Bạn tìm thấy một vấn đề và trả lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "f8766e18abcf74c11486e1be0d0ca373ee005bf858ba841103068b07140c1e7a"
+    },
+    {
+      "id": "f014-c0258",
+      "source_unit_ids": [
+        "u097"
+      ],
+      "source_start": 14942,
+      "source_end": 14967,
+      "text": "Cậu không hỏi bạn sửa hộ.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "7023b4e095123c8af883dc403c3a756be492e892b9b53d5d13f63bd1a5a7c14e"
+    },
+    {
+      "id": "f014-c0259",
+      "source_unit_ids": [
+        "u098"
+      ],
+      "source_start": 14969,
+      "source_end": 15003,
+      "text": "Bạn đóng phần đọc đúng giờ đã hẹn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "6590a25d7a1477a9cfe9519bb5a3e68d5b6ccd4421db2c0fb591489c60a4acbe"
+    },
+    {
+      "id": "f014-c0260",
+      "source_unit_ids": [
+        "u098"
+      ],
+      "source_start": 15004,
+      "source_end": 15078,
+      "text": "Máy vẫn còn việc chạy trên môi trường thử; kết quả sẽ để tới sáng mai xem.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "27ce251605ff841cb133eff1e8e71c090db4caa657b19e9f8c39861364f31b9a"
+    },
+    {
+      "id": "f014-c0261",
+      "source_unit_ids": [
+        "u098"
+      ],
+      "source_start": 15079,
+      "source_end": 15193,
+      "text": "Trong túi là chiếc điện thoại với hàng loạt tin về công cụ mới, những lời hứa làm được nhiều hơn với ít người hơn.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "2add2c958c57f067dc77c24fae59ed4a17fdb58e69844cc0c4c72fc3f2f39e8b"
+    },
+    {
+      "id": "f014-c0262",
+      "source_unit_ids": [
+        "u098"
+      ],
+      "source_start": 15194,
+      "source_end": 15298,
+      "text": "Bạn chưa biết năm sau nhóm mình sẽ có bao nhiêu người, hay lần đánh giá tới cần chứng minh điều gì khác.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "627d9127cd6f6c787d0ae399da1776d0323f6ea3da388f21b209ce993b6f1ab4"
+    },
+    {
+      "id": "f014-c0263",
+      "source_unit_ids": [
+        "u099"
+      ],
+      "source_start": 15300,
+      "source_end": 15327,
+      "text": "Bạn cũng chưa định bỏ nghề.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "46a1eafa18833d6fd66d263314b2902b2b8c47cdb7af13037a3d10cd6a858f01"
+    },
+    {
+      "id": "f014-c0264",
+      "source_unit_ids": [
+        "u100"
+      ],
+      "source_start": 15329,
+      "source_end": 15362,
+      "text": "Tối ấy, nhóm bạn tập một bài mới.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "b6bed2739439a54f310e7bba5f3573e7cd1b98cef6cbbee5e2eef14ec2b5c121"
+    },
+    {
+      "id": "f014-c0265",
+      "source_unit_ids": [
+        "u100"
+      ],
+      "source_start": 15363,
+      "source_end": 15436,
+      "text": "Đoạn đệm được một người chuẩn bị bằng AI gửi từ trước, nghe rất trơn tru.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "c0b491cf5d4b65b56fe7706c0cb4266aac5dadd5a9ad264513af3da460b89271"
+    },
+    {
+      "id": "f014-c0266",
+      "source_unit_ids": [
+        "u100"
+      ],
+      "source_start": 15437,
+      "source_end": 15459,
+      "text": "Phần của bạn thì chưa.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "fc6d34304a63460ebacc9dc5696415eca04b94b2cee2dc1dbb5f4a4cbe891fd7"
+    },
+    {
+      "id": "f014-c0267",
+      "source_unit_ids": [
+        "u100"
+      ],
+      "source_start": 15460,
+      "source_end": 15514,
+      "text": "Tới chỗ chuyển hợp âm, tay trái vẫn chậm mất một nhịp.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "076b600d4b5604177ade544955ff31ec5fb8c6798c48ef7bcd1fc6e3a8c7bcc8"
+    },
+    {
+      "id": "f014-c0268",
+      "source_unit_ids": [
+        "u101"
+      ],
+      "source_start": 15516,
+      "source_end": 15561,
+      "text": "Bạn đề nghị mọi người đánh lại từ đoạn trước.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "d0cb5919280bfe990e49acb5a5038aee3814fc28f6a857536a29da9c1f27bfb8"
+    },
+    {
+      "id": "f014-c0269",
+      "source_unit_ids": [
+        "u101"
+      ],
+      "source_start": 15562,
+      "source_end": 15636,
+      "text": "Người chơi trống nhìn đồng hồ, nói còn mười phút thôi, mai anh đi làm sớm.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "53d771633450be771523f946ea686832e95875d4ac5d6532bee6c5ff4bb6b828"
+    },
+    {
+      "id": "f014-c0270",
+      "source_unit_ids": [
+        "u102"
+      ],
+      "source_start": 15638,
+      "source_end": 15669,
+      "text": "Bạn gật đầu, chỉnh lại dây đeo.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "1f39dadcf9b6296704a67a8371be6af54e960e3125acaf98c7605738d7445f11"
+    },
+    {
+      "id": "f014-c0271",
+      "source_unit_ids": [
+        "u102"
+      ],
+      "source_start": 15670,
+      "source_end": 15701,
+      "text": "Bản nhạc đã có sẵn từ mấy ngày.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.26,
+      "timing_status": "UNMEASURED",
+      "key": "71c4938dfffa41d95bb8c584e591a7cd221c89c029b97fe663b9a95ed26d0423"
+    },
+    {
+      "id": "f014-c0272",
+      "source_unit_ids": [
+        "u102"
+      ],
+      "source_start": 15702,
+      "source_end": 15762,
+      "text": "Tối nay, bạn mới bắt đầu chơi được cùng những người còn lại.",
+      "speaker": "narrator",
+      "kind": "narration",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV",
+      "speed": 1,
+      "desired_pause_seconds": 0.48,
+      "timing_status": "UNMEASURED",
+      "key": "b7d01f80eebef687fc07d446b84dc2de448e932c907d018c0cef72410f83e17a"
+    }
+  ],
+  "dispositions": [
+    {
+      "source_unit_id": "u001",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "# Người viết phần tiếp theo"
+    },
+    {
+      "source_unit_id": "u002",
+      "disposition": "read",
+      "text": "Câu chuyện hư cấu về một lập trình viên tại TP.HCM trong năm 2026. Nhân vật, công ty và các tình huống được mô phỏng; đây không phải dự báo về tương lai việc làm.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u003",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 1. Việc xong trước bữa trưa"
+    },
+    {
+      "source_unit_id": "u004",
+      "disposition": "read",
+      "text": "Mười một giờ hai mươi, bạn hết việc để gõ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u005",
+      "disposition": "read",
+      "text": "Trên màn hình là phần xuất lịch dạy mà bạn định dành cả buổi chiều để làm. Trợ lý AI đã viết những đoạn xử lý lặp lại, thêm các trường còn thiếu và tạo vài bài kiểm tra. Bạn chạy thử, mở tệp kết quả, đối chiếu với lịch trên màn hình. Một giáo viên dạy ở hai cơ sở bị xếp sai thứ tự. Bạn chỉ ra trường hợp ấy, sửa cách sắp xếp, thử lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u006",
+      "disposition": "read",
+      "text": "Lần này đúng.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u007",
+      "disposition": "read",
+      "text": "Bạn tên Minh, hai mươi tám tuổi, làm lập trình được bốn năm. Công ty bán phần mềm quản lý cho các trung tâm dạy nhạc. Công việc của bạn thường bắt đầu bằng một tấm thẻ trên bảng: sửa bộ lọc, thêm cột, tìm vì sao một báo cáo lệch. Làm xong thì kéo thẻ sang cột chờ kiểm tra. Có những tuần, bạn không biết người ngoài kia đã dùng thứ mình sửa vào việc gì.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u008",
+      "disposition": "read",
+      "text": "Buổi sáng tháng một ấy, bạn gửi bản thay đổi cho Hương, trưởng nhóm, rồi đi ăn đúng giờ. Quán cơm vẫn còn món cá mà những hôm xuống muộn bạn chỉ thấy trong thực đơn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u009",
+      "disposition": "read",
+      "text": "Điện thoại có tin nhắn từ nhóm bạn chơi đàn: tối thứ năm tập được không? Bạn trả lời được. Đã hai lần bạn mang cây đàn tới văn phòng rồi lại chở nguyên về nhà, vì một việc tưởng sửa nửa tiếng kéo đến tối.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u010",
+      "disposition": "read",
+      "text": "Bạn không mới dùng AI. Trước đây, nó thường nằm ở cửa sổ bên cạnh: hỏi một lỗi, nhờ giải thích một hàm. Bây giờ công ty cho dùng trợ lý ngay trong môi trường làm việc, với quyền truy cập đã giới hạn. Nó có thể đi qua nhiều tệp, đề xuất thay đổi rồi chạy thử. Những việc bạn biết cách làm nhưng ngại bắt đầu bỗng ngắn đi rõ rệt.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u011",
+      "disposition": "read",
+      "text": "Bạn vẫn phải đọc. Nhưng đọc một bản đã có hình dễ chịu hơn nhìn trang trống.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u012",
+      "disposition": "read",
+      "text": "Hai ngày sau, người hỗ trợ chuyển tới lời nhắn của một trung tâm: tệp mới mở được, giáo viên đã nhận đủ lịch. Bạn lưu lại tin ấy. Phần mềm không biết bạn đã tự gõ bao nhiêu dòng; người dùng cũng chẳng hỏi. Họ cần tờ lịch trước khi chốt ca dạy. Lần này, thứ bạn làm nhanh hơn đã đến được tay người cần nó, không chỉ nằm trong một bản trình diễn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u013",
+      "disposition": "read",
+      "text": "Chiều đó, Hương hỏi ai muốn nhận phần đổi lịch hàng loạt cho khóa học mới. Bạn giơ tay trước khi chị nói hết.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u014",
+      "disposition": "read",
+      "text": "Bạn muốn làm nhiều hơn những đầu việc lẻ. Muốn có một phần sản phẩm mà khi người dùng nhắc tới, cả nhóm biết nên hỏi bạn. Bạn đã hiểu dữ liệu lịch, từng sửa không ít lỗi ở đó. Có thêm công cụ này, lần đầu tiên bạn nghĩ mình đủ sức nhận từ đầu tới cuối.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u015",
+      "disposition": "read",
+      "text": "Hương giao bạn khảo sát luồng cũ và làm bản thử.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u016",
+      "disposition": "read",
+      "text": "Tối thứ năm, bạn đến chỗ tập đàn sớm. Trong lúc chờ mọi người, bạn mở điện thoại xem lại tấm thẻ vừa được giao. Lần này, phần mô tả còn có chỗ để bạn tự viết.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u017",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 2. Những ô đã chuyển màu"
+    },
+    {
+      "source_unit_id": "u018",
+      "disposition": "read",
+      "text": "Đến tháng ba, bản thử đã chạy được.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u019",
+      "disposition": "read",
+      "text": "Một trung tâm có thể chọn cả khóa học rồi chuyển sang phòng khác. Trước đây, nhân viên phải sửa từng buổi. Thảo, người phụ trách lịch của trung tâm đang dùng thử, nhìn bạn thao tác qua cuộc gọi rồi nói:",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u020",
+      "disposition": "read",
+      "text": "“Được vậy thì đỡ cho chị quá. Đầu khóa đổi phòng suốt.”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u021",
+      "disposition": "read",
+      "text": "Bạn xin chị một bộ tình huống mẫu. Công ty chuẩn bị dữ liệu thử không có thông tin định danh của học viên. Bạn đưa vào trợ lý, mô tả kết quả muốn có, yêu cầu giữ cách tổ chức của phần mềm cũ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u022",
+      "disposition": "read",
+      "text": "Nó đưa ra một cách làm khá gọn: lấy lịch mẫu của khóa, dựng lại những buổi sắp tới với phòng mới. Bạn đọc phần thay đổi, thấy quen. Những đoạn khó hiểu được giải thích ngay bên cạnh. Bộ kiểm tra tự động đi qua từng ngày, đúng phòng, đúng số buổi.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u023",
+      "disposition": "read",
+      "text": "Bạn gửi Hương duyệt. Chị đề nghị tách một phần quá lớn ra cho dễ đọc. Bạn tách, sửa, gửi lại. Đây không phải một lần nhắm mắt bấm đồng ý. Cả hai đã đọc. Chỉ có điều, những buổi dùng để thử đều giống lịch mẫu.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u024",
+      "disposition": "read",
+      "text": "Trong lúc chờ đưa vào dùng, bạn nhận thêm việc xuất báo cáo và chỉnh màn hình nhập học viên. An, cậu lập trình viên mới vào nhóm, hỏi về một đoạn xử lý ngày giờ. Bạn nhìn qua, nhờ AI sửa rồi gửi lại cho cậu.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u025",
+      "disposition": "read",
+      "text": "“Em xem bản này nhé. Anh đang chạy nốt cái kia.”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u026",
+      "disposition": "read",
+      "text": "Cậu cảm ơn. Hai tấm thẻ nữa được chuyển màu.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u027",
+      "disposition": "read",
+      "text": "Đầu tháng tư, tính năng đổi phòng mở cho một trung tâm dùng trước. Bạn ngồi theo dõi. Thảo đổi thử một khóa; màn hình báo thành công. Những buổi tới chuyển sang phòng mới. Bạn nhắn vào nhóm rằng bản thử đang ổn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u028",
+      "disposition": "read",
+      "text": "Khoảng một giờ sau, Thảo gọi lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u029",
+      "disposition": "read",
+      "text": "“Minh, chị chỉ đổi phòng. Sao giờ học của bé này đổi luôn?”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u030",
+      "disposition": "read",
+      "text": "Bạn mở lịch. Thứ tư, năm giờ chiều. Đúng như mẫu của khóa.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u031",
+      "disposition": "read",
+      "text": "“Buổi này vẫn năm giờ mà chị?”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u032",
+      "disposition": "read",
+      "text": "“Không. Riêng thứ tư tuần tới, cô giáo đi diễn. Chị đã hẹn phụ huynh chuyển sang bảy giờ rồi.”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u033",
+      "disposition": "read",
+      "text": "Thảo gửi ảnh tin nhắn thông báo mà phụ huynh vừa nhận. Phòng mới, giờ cũ. Người mẹ đã trả lời hỏi có phải trung tâm lại đổi lịch không.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u034",
+      "disposition": "read",
+      "text": "Bạn tìm buổi học ấy trong bản sao dữ liệu trước lần cập nhật. Bảy giờ. Cùng một buổi, đúng là bảy giờ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u035",
+      "disposition": "read",
+      "text": "Cách làm gọn mà bạn chọn đã dựng nó lại từ lịch mẫu. Cả phần kiểm tra cũng lấy lịch mẫu ấy làm đáp án.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u036",
+      "disposition": "read",
+      "text": "Bạn kéo cửa sổ trò chuyện với trợ lý ra. Câu mô tả vẫn còn đó: đổi phòng cho các buổi học sắp tới của khóa.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u037",
+      "disposition": "read",
+      "text": "Không có câu nào nhắc tới những cuộc hẹn đã được đổi riêng.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u038",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 3. Lịch hẹn không nằm trong đề bài"
+    },
+    {
+      "source_unit_id": "u039",
+      "disposition": "read",
+      "text": "Hương dừng tính năng mới. Những trung tâm khác chưa được mở nên chưa bị ảnh hưởng. Bạn tắt luồng gửi thông báo từ phần đổi phòng, giữ lại dữ liệu trước và sau để đối chiếu.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u040",
+      "disposition": "read",
+      "text": "Trợ lý đề nghị một bản sửa khá nhanh. Bạn không áp dụng ngay. Lần này, điều bạn chưa biết là đã có bao nhiêu cuộc hẹn bị đổi.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u041",
+      "disposition": "read",
+      "text": "Bạn và Thảo đi qua các buổi sắp tới. Có sáu buổi mang giờ khác trước. Không phải buổi nào cũng sai: một số đã được chị chủ động sửa trong ngày. Bạn cần biết thay đổi nào là của người dùng, thay đổi nào do chương trình vừa tạo.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u042",
+      "disposition": "read",
+      "text": "Thảo không thể ngồi với bạn cả chiều. Học viên bắt đầu tới, chị phải ra quầy. Bạn đợi cuộc gọi của chị giữa những tin nhắn từ Hương và người phụ trách hỗ trợ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u043",
+      "disposition": "read",
+      "text": "Đến gần tối, danh sách mới chốt được. Chưa ai tới nhầm giờ, nhưng chị phải liên hệ lại những phụ huynh đã nhận thông báo sai. Có người trả lời ngay. Có người đến hôm sau mới xác nhận.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u044",
+      "disposition": "read",
+      "text": "Bạn hỏi có thể gửi một thông báo đính chính chung không.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u045",
+      "disposition": "read",
+      "text": "“Chị còn phải biết họ đã đọc cái nào,” Thảo nói.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u046",
+      "disposition": "read",
+      "text": "Bạn thôi soạn tin nhắn ấy.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u047",
+      "disposition": "read",
+      "text": "Sáng hôm sau, bạn tới trung tâm. Sau lưng quầy là một tờ lịch có nhiều nét bút gạch. Bạn từng coi những buổi khác mẫu là dữ liệu lẻ cần xử lý. Thảo chỉ từng chỗ: cô giáo đổi lịch biểu diễn, học viên có buổi kiểm tra ở trường, phụ huynh đổi ca làm. Mỗi ô khác đi là một lần có người đã gọi, đã hỏi, đã nhận lời.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u048",
+      "disposition": "read",
+      "text": "Chị không cần bạn nhớ chuyện của từng gia đình. Chị cần đổi phòng mà những lời hẹn ấy còn nguyên.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u049",
+      "disposition": "read",
+      "text": "Về văn phòng, bạn tạo một khóa học giả. Các buổi bình thường bắt đầu lúc năm giờ. Riêng một buổi đã chuyển sang bảy giờ. Bạn viết điều phải giữ trước khi nhờ trợ lý sửa: đổi phòng, không đổi bảy giờ trở lại năm giờ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u050",
+      "disposition": "read",
+      "text": "Chạy trên bản hiện tại, bài kiểm tra báo lỗi. Bạn nhìn đúng buổi đó, đúng chỗ sai, rồi mới bắt đầu thay cách cập nhật. Lần thử sau giữ được bảy giờ. Những trường hợp khác được bổ sung cùng Thảo và người kiểm thử, thay vì tự sinh từ một mẫu duy nhất.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u051",
+      "disposition": "read",
+      "text": "Bản sửa còn phải qua Hương. Các buổi đã bị đổi được khôi phục theo danh sách đã đối chiếu, không đơn giản lấy toàn bộ dữ liệu cũ chép đè lên những thay đổi mới của chị.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u052",
+      "disposition": "read",
+      "text": "Công việc ấy kéo dài hơn phần viết lại code.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u053",
+      "disposition": "read",
+      "text": "Hương nhận phần thiếu sót trong lần duyệt. Chị cũng không chuyển trách nhiệm của bạn sang công cụ. Hai người đã chọn dữ liệu thử quá sạch, rồi dùng kết quả ấy để tin rằng mình hiểu cả luồng công việc.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u054",
+      "disposition": "read",
+      "text": "Trong thời gian bạn làm nốt việc này, mảng thông báo mới được giao cho một người khác. Đó là phần bạn đã xin nhận từ tháng trước. Hương không thu hồi để phạt; chị cần người bắt đầu ngay, còn bạn chưa xong phần đang giữ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u055",
+      "disposition": "read",
+      "text": "Bạn nói hiểu. Đến lúc thấy tên người khác trên bản thiết kế, bạn vẫn mở nó ra đọc một lần.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u056",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 4. Phần việc không được tính"
+    },
+    {
+      "source_unit_id": "u057",
+      "disposition": "read",
+      "text": "Tháng sáu, tính năng đổi phòng được mở lại từng đợt nhỏ. Thảo vẫn kiểm những buổi đã đổi riêng trước khi xác nhận. Mất thêm vài phút, nhưng chị không phải sửa từng dòng như trước.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u058",
+      "disposition": "read",
+      "text": "Bạn có một kết quả thật để ghi vào bản tự đánh giá. Bên cạnh nó là những tuần đã dùng để làm lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u059",
+      "disposition": "read",
+      "text": "Trong nhóm, ai cũng tạo được bản thay đổi nhanh hơn trước. Cột chờ duyệt dài ra. Mỗi người đều có lý do để đẩy thêm việc sang đó: phần mình đã xong, công cụ đã chạy kiểm tra, còn phải bắt đầu việc tiếp theo.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u060",
+      "disposition": "read",
+      "text": "Hương hỏi bạn nhận đọc giúp một số bản. Buổi chiều đầu tiên trôi qua, bạn chưa gửi nổi phần code của mình. Có bản giải quyết đúng vấn đề nhưng sửa cả những tệp không liên quan. Có bản ngắn hơn, nhìn rất sạch, lại bỏ một nhánh dành cho dữ liệu cũ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u061",
+      "disposition": "read",
+      "text": "Trong cuộc họp tuần, bạn hỏi có tính thời gian đọc những bản này vào kế hoạch không. Trên bảng, chúng mang tên người gửi, còn thẻ của bạn đứng yên. Hương mở lịch ra đối chiếu: nhóm đã nhận thêm việc dựa trên tốc độ làm bản đầu, chưa trừ thời gian chờ và sửa. Chị giảm số việc mới được bắt đầu. Một người phản đối vì phần anh đang làm gần xong; cuối cùng cả nhóm phải chọn cái nào thực sự cần tới tay khách trước.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u062",
+      "disposition": "read",
+      "text": "Sau cuộc họp, bạn quay lại bản sửa đã bỏ nhánh xử lý dữ liệu cũ. Bạn nhờ trợ lý giải thích phần vừa bị xóa. Nó đưa ra một lời giải nghe hợp lý. Mở lịch sử thay đổi, bạn thấy lý do ban đầu khác hẳn. Bạn gửi cả đoạn lịch sử vào, hỏi lại. Lần này câu trả lời có ích hơn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u063",
+      "disposition": "read",
+      "text": "An đem tới một lỗi mà bạn từng sửa hộ. Cậu đã thử hỏi AI vài lượt; mỗi lượt lại đổi thêm một chỗ. Bây giờ bài kiểm tra chạy được, nhưng cậu không biết vì sao kết quả đúng.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u064",
+      "disposition": "read",
+      "text": "Bạn đưa tay về phía bàn phím.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u065",
+      "disposition": "read",
+      "text": "An giữ máy lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u066",
+      "disposition": "read",
+      "text": "“Anh chỉ em tìm từ đâu được không? Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u067",
+      "disposition": "read",
+      "text": "Bạn rút tay. Hai người đi từ dữ liệu đầu vào, xem từng bước biến đổi. Có chỗ chính bạn cũng phải mở tài liệu. Không khí hơi ngượng ở đoạn ấy. Bạn đã gửi cho cậu lời giải rất tự tin hồi tháng ba.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u068",
+      "disposition": "read",
+      "text": "Hết buổi, một việc nhỏ vẫn chưa đóng. Nhưng An chỉ được nơi cần đặt bài kiểm tra, và giải thích vì sao bản sửa trước đã che mất triệu chứng mà chưa xử lý hết nguyên nhân.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u069",
+      "disposition": "read",
+      "text": "Tuần sau, bạn xin dành giờ cố định để đọc cùng cậu. Hương hỏi phần nào sẽ lùi. Bạn định nói có thể làm thêm buổi tối, rồi nhìn lịch tập đàn đã bỏ mấy tuần.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u070",
+      "disposition": "read",
+      "text": "Hai người bỏ một cải tiến ít người cần khỏi đợt phát hành. Hương đồng ý giữ giờ hướng dẫn, với điều kiện bạn báo rõ việc nào còn chờ. Thời gian ấy bắt đầu xuất hiện trên lịch làm việc, thay vì nằm sau bữa tối của bạn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u071",
+      "disposition": "read",
+      "text": "An không trở nên thành thạo ngay. Có hôm cậu vẫn mang tới một lời giải chưa hiểu. Có hôm cậu tự tìm được lỗi trước khi bạn ngồi xuống. Bạn cũng bắt đầu nói “anh chưa biết” sớm hơn, trước khi cả hai mất một buổi đi theo câu trả lời đầu tiên.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u072",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 5. Đến lượt người khác cầm bàn phím"
+    },
+    {
+      "source_unit_id": "u073",
+      "disposition": "read",
+      "text": "Tháng chín, Thảo gửi bạn một đường dẫn. Người quen của chị vừa dùng AI dựng thử một màn hình xếp lịch, kéo thả rất tiện. Chị hỏi phần mềm đang trả tiền có làm được như vậy không. Bạn mở thử, thấy có một cách chọn lớp hay hơn bản của nhóm mình. Bạn gửi cho Hương xem, xin dùng ý tưởng tương tác ấy.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u074",
+      "disposition": "read",
+      "text": "Bản thử kia chưa mang những lịch cũ của trung tâm, cũng chưa phải chịu các thay đổi từ nhiều người. Nhưng nó đã cho Thảo một điều cụ thể để đòi hỏi. Bạn không thể trả lời rằng làm phần mềm vốn rất khó rồi giữ nguyên màn hình cũ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u075",
+      "disposition": "read",
+      "text": "Cũng trong tháng ấy, trung tâm của Thảo sửa lại một tầng. Một nhóm lớp cần chuyển phòng trong vài tuần. Chị muốn nhìn toàn bộ thay đổi trước khi xác nhận, vì phòng có đàn piano không thể đổi ngang với phòng chỉ kê ghế.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u076",
+      "disposition": "read",
+      "text": "Bạn đã quen phần lịch hơn. Lần này, bạn và An làm màn hình xem trước bằng những tình huống đã biết. Trợ lý giúp chuẩn bị các bộ lịch giả, chỉ ra những phần code có thể dùng lại. An dựng được bản đầu tiên. Bạn không viết lại theo cách mình thích; hai người kiểm phần nào đáp ứng được yêu cầu rồi giữ phần đó.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u077",
+      "disposition": "read",
+      "text": "Thảo tham gia buổi thử, bận đến mức cứ vài phút lại có người gọi tên.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u078",
+      "disposition": "read",
+      "text": "Trong lúc An mở màn hình xem trước, chị chuyển một buổi học sang giờ khác trên máy của mình. Khi quay lại, An bấm xác nhận. Bản xem trước cũ ghi ngược giờ vừa đổi về như ban đầu.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u079",
+      "disposition": "read",
+      "text": "Bạn nhận ra cảm giác quen ấy trước khi tìm được dòng code.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u080",
+      "disposition": "read",
+      "text": "Vẫn là một lời hẹn bị mất. Nhưng lần này, chương trình đã đọc đúng dữ liệu lúc mở màn hình. Dữ liệu đổi trong lúc nó đang chờ người dùng quyết định.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u081",
+      "disposition": "read",
+      "text": "An thử lại. Cậu mở hai cửa sổ, sửa ở một bên, xác nhận ở bên kia. Không cần đợi một người khách thực sự tới sai giờ, cả nhóm đã thấy chỗ hỏng ngay trên dữ liệu thử.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u082",
+      "disposition": "read",
+      "text": "Bạn đề nghị kiểm lại những buổi liên quan ngay khi xác nhận. Điều kiện chưa bị sửa và việc ghi lịch mới phải được giữ trong cùng một thao tác; không để một người khác chen thay đổi vào giữa hai bước. Nếu có ai vừa sửa, màn hình phải báo và để người vận hành xem lại phần bị ảnh hưởng. Thảo hỏi liệu chị có phải làm lại cả danh sách không.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u083",
+      "disposition": "read",
+      "text": "Câu trả lời đầu tiên của bạn là có. An đề nghị giữ những lựa chọn còn nguyên, chỉ đánh dấu phần đã thay đổi.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u084",
+      "disposition": "read",
+      "text": "Cách ấy tốn thêm công. Bạn nhờ trợ lý dựng hai phương án trên môi trường thử, cùng An đi qua các bước. Một phương án chạy ngắn hơn nhưng khó giải thích khi có nhiều thay đổi. Hai người chọn phương án còn lại, rồi sửa những chỗ nó vẫn đoán sai.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u085",
+      "disposition": "read",
+      "text": "Hương không đồng ý đưa tất cả vào cuối tuần ấy. Bạn cũng không muốn cắt phần báo thay đổi để kịp lịch. Cuối cùng, nhóm chỉ mở cho những lớp đã đối chiếu xong; số còn lại tiếp tục dùng cách cũ thêm một tuần.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u086",
+      "disposition": "read",
+      "text": "Thảo thở dài vì phải giữ hai cách làm cùng lúc. Chị chấp nhận, nhưng yêu cầu bạn gửi rõ lớp nào đã chuyển để nhân viên ca sau không nhầm.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u087",
+      "disposition": "read",
+      "text": "Không có lời khen cho một quyết định thận trọng. Có một danh sách phải làm thêm và một ngày hẹn mới.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u088",
+      "disposition": "read",
+      "text": "Một tuần sau, An chủ trì buổi thử tiếp. Bạn ngồi bên cạnh, nghe cậu giải thích cả trường hợp hệ thống từ chối thay đổi. Khi Thảo sửa giờ ở cửa sổ khác, màn hình báo đúng buổi cần xem lại. Cậu chưa biết trả lời một câu hỏi mới của chị, nên ghi lại và hỏi bạn sau.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u089",
+      "disposition": "read",
+      "text": "Lần này bạn không thấy cần trả lời thay ngay trong cuộc gọi.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u090",
+      "disposition": "visual-only",
+      "reason": "Tên phim/chương hiện trên hình trong cảnh mở đầu; không thêm title hold.",
+      "text": "## 6. Buổi tối vẫn còn việc"
+    },
+    {
+      "source_unit_id": "u091",
+      "disposition": "read",
+      "text": "Cuối tháng mười một, bạn mở bản tự đánh giá của năm.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u092",
+      "disposition": "read",
+      "text": "Nếu chỉ liệt kê những phần đã làm được, đây là một năm khá dài: xuất lịch, đổi phòng, xem trước, hỗ trợ An, đọc các bản thay đổi của nhóm. Nếu liệt kê những thứ tự tay gõ, trang giấy lại ngắn hơn những năm trước.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u093",
+      "disposition": "read",
+      "text": "Bạn bỏ con số ấy khỏi bản nháp. Thay vào đó, bạn ghi phần mình đã quyết định, phần đã làm sai và việc người khác có thể tiếp quản. Đến dòng cuối, bạn dừng khá lâu. Không phải chỗ nào bạn đã dùng AI để làm xong cũng là chỗ bạn hiểu đủ để giao lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u094",
+      "disposition": "read",
+      "text": "Trong buổi trao đổi, Hương nói bạn chưa được giao trọn mảng sản phẩm như mong muốn đầu năm. Phần thông báo đã có người phụ trách, đang chạy tiếp. Chị giao bạn giữ luồng thay đổi lịch và cùng người kiểm thử lên kế hoạch mở rộng cho các trung tâm còn lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u095",
+      "disposition": "read",
+      "text": "Đó là quyền nhỏ hơn điều bạn từng hình dung. Cũng là một phần việc mà bây giờ bạn biết sẽ chiếm bao nhiêu thời gian ngoài lúc viết code.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u096",
+      "disposition": "read",
+      "text": "Bạn xin giữ buổi đọc cùng An trong kế hoạch quý tới. Hương đồng ý, rồi hỏi ai sẽ đọc giúp bạn khi chị bận. Hai người phải tìm thêm một người trong nhóm, dành thời gian để họ hiểu phần lịch. Bạn không còn được xem việc mọi câu hỏi đều quay về mình là dấu hiệu công việc đang ổn.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u097",
+      "disposition": "read",
+      "text": "Chiều hôm ấy, An gửi một bản sửa. Có phần do trợ lý viết, có ghi chú của cậu về chỗ chưa chắc, có tình huống dùng để kiểm. Bạn tìm thấy một vấn đề và trả lại. Cậu không hỏi bạn sửa hộ.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u098",
+      "disposition": "read",
+      "text": "Bạn đóng phần đọc đúng giờ đã hẹn. Máy vẫn còn việc chạy trên môi trường thử; kết quả sẽ để tới sáng mai xem. Trong túi là chiếc điện thoại với hàng loạt tin về công cụ mới, những lời hứa làm được nhiều hơn với ít người hơn. Bạn chưa biết năm sau nhóm mình sẽ có bao nhiêu người, hay lần đánh giá tới cần chứng minh điều gì khác.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u099",
+      "disposition": "read",
+      "text": "Bạn cũng chưa định bỏ nghề.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u100",
+      "disposition": "read",
+      "text": "Tối ấy, nhóm bạn tập một bài mới. Đoạn đệm được một người chuẩn bị bằng AI gửi từ trước, nghe rất trơn tru. Phần của bạn thì chưa. Tới chỗ chuyển hợp âm, tay trái vẫn chậm mất một nhịp.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u101",
+      "disposition": "read",
+      "text": "Bạn đề nghị mọi người đánh lại từ đoạn trước. Người chơi trống nhìn đồng hồ, nói còn mười phút thôi, mai anh đi làm sớm.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    },
+    {
+      "source_unit_id": "u102",
+      "disposition": "read",
+      "text": "Bạn gật đầu, chỉnh lại dây đeo. Bản nhạc đã có sẵn từ mấy ngày. Tối nay, bạn mới bắt đầu chơi được cùng những người còn lại.",
+      "reason": "Giữ đầy đủ lời kể/thoại; framing bỏ ký hiệu Markdown, giữ nguyên chữ."
+    }
+  ],
+  "edit_decisions": [
+    {
+      "unit": "u002",
+      "edit": "Remove surrounding Markdown * only",
+      "reason": "Formatting marker, not spoken content; original source preserved"
+    }
+  ]
+}
