@@ -1,0 +1,52 @@
+{
+  "scope": "Final manuscript static checks, frozen artifact consistency and baseline preservation; no application code/AI effectiveness test",
+  "baseline": "8ae4819847891e99fae54dfa09872ad4992d6336",
+  "baseline_file_count": 902,
+  "baseline_changed": [],
+  "final_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+  "draft_sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a",
+  "body_whitespace_units": 3400,
+  "chapter_body_units": [
+    547,
+    496,
+    573,
+    607,
+    697,
+    480
+  ],
+  "estimated_duration_minutes_250_to_220_units_per_minute": [
+    13.6,
+    15.45
+  ],
+  "framing_and_headings_excluded": true,
+  "read_aloud_measured": false,
+  "checks": {
+    "baseline_902_files_preserved": true,
+    "six_chapters": true,
+    "single_reviewed_local_revision": true,
+    "fiction_framing_present": true,
+    "no_placeholder": true,
+    "no_source_or_runtime_ids_in_script": true,
+    "review_full_read_real_execution": true,
+    "local_markdown_links": true
+  },
+  "broken_links": [],
+  "independent_review_runtime": {
+    "elapsed_seconds": 133.171,
+    "reserved_seconds": 300,
+    "attempts": 1,
+    "requested_model": "gpt-6-astra",
+    "requested_effort": "ultra",
+    "requested_tier": "priority",
+    "serving_model": "not independently attested",
+    "cost": null,
+    "usage_scope": "Raw counts in review-execution-1.json only; not whole-commission telemetry"
+  },
+  "not_run": [
+    "Human acceptance",
+    "Vietnamese practitioner review",
+    "Measured narration",
+    "Application implementation tests",
+    "Universal AI productivity validation"
+  ]
+}

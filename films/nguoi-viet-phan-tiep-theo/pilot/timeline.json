@@ -1,0 +1,285 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 1057,
+  "duration_seconds": 35.233333333333334,
+  "cues": [
+    {
+      "id": "v01",
+      "source_unit_id": "u063",
+      "text": "An đem tới một lỗi mà bạn từng sửa hộ.",
+      "samples": 77448,
+      "audio": "media/reference-voice/b4a7e69fb293afcb09493d68a95c3f28ce3bf830e43b04257868e9c4a9918d0d.wav",
+      "audio_sha256": "8133de9767a1e0ff138775fa7b8b92af045104752ed8aaf62f2490280d58050e",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "b4a7e69fb293afcb09493d68a95c3f28ce3bf830e43b04257868e9c4a9918d0d",
+      "start_frame": 30,
+      "end_frame": 79,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v02",
+      "source_unit_id": "u063",
+      "text": "Cậu đã thử hỏi AI vài lượt; mỗi lượt lại đổi thêm một chỗ.",
+      "samples": 120312,
+      "audio": "media/reference-voice/f2a46ff83da3ad7d652cc7fc1a87a90769d8a9174f3efea3fb781b979cd4204c.wav",
+      "audio_sha256": "82de29cf69e036b3d34d98d5b91b6720d3ffc57e809f9f2b38d3e6f70cced0b2",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "f2a46ff83da3ad7d652cc7fc1a87a90769d8a9174f3efea3fb781b979cd4204c",
+      "start_frame": 91,
+      "end_frame": 167,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v03",
+      "source_unit_id": "u063",
+      "text": "Bây giờ bài kiểm tra chạy được, nhưng cậu không biết vì sao kết quả đúng.",
+      "samples": 132166,
+      "audio": "media/reference-voice/bd91662bf703162b81e5bdda3747e6bb7e5cdda6c057cf74d3377776d8c5e76c.wav",
+      "audio_sha256": "4485cb853aca7febe31ee71ee8a42c2e0d99a97b81ffb3d425a09a32c48d62dc",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "bd91662bf703162b81e5bdda3747e6bb7e5cdda6c057cf74d3377776d8c5e76c",
+      "start_frame": 179,
+      "end_frame": 262,
+      "pause_after_frames": 20
+    },
+    {
+      "id": "v04",
+      "source_unit_id": "u064",
+      "text": "Bạn đưa tay về phía bàn phím.",
+      "samples": 57534,
+      "audio": "media/reference-voice/81067b2d48c61760e168f79e442fc77636398d866bdd047c598d8eda31e9a623.wav",
+      "audio_sha256": "4ed13891e54595422d546680e03c021698bdf55effa2c4d9a2fd024c67428ca9",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "81067b2d48c61760e168f79e442fc77636398d866bdd047c598d8eda31e9a623",
+      "start_frame": 282,
+      "end_frame": 318,
+      "pause_after_frames": 20
+    },
+    {
+      "id": "v05",
+      "source_unit_id": "u065",
+      "text": "An giữ máy lại.",
+      "samples": 30832,
+      "audio": "media/reference-voice/4684943a8ea93e7c1f8bffd86319c5d3e850ef215e194ebfaba3cc97b02848a0.wav",
+      "audio_sha256": "9f5544b1d0d70c554598d1edf49e26eefb291a472224b5806a706b7598e2e051",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "4684943a8ea93e7c1f8bffd86319c5d3e850ef215e194ebfaba3cc97b02848a0",
+      "start_frame": 338,
+      "end_frame": 358,
+      "pause_after_frames": 22
+    },
+    {
+      "id": "v06",
+      "source_unit_id": "u066",
+      "text": "“Anh chỉ em tìm từ đâu được không?",
+      "samples": 57194,
+      "audio": "media/reference-voice/dc746ff4f03a28e0ad3264def727113946ebaf440df4585aaa5053b3fb469a70.wav",
+      "audio_sha256": "21de9c57c1fa5b8f9ac544f7539e948d15bac88bb1a9c996ee0f89200eb7a727",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "dc746ff4f03a28e0ad3264def727113946ebaf440df4585aaa5053b3fb469a70",
+      "start_frame": 380,
+      "end_frame": 416,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v07",
+      "source_unit_id": "u066",
+      "text": "Mai nó lỗi tiếp thì em vẫn phải hỏi anh.”",
+      "samples": 78512,
+      "audio": "media/reference-voice/18ca0ab386201b783f6a06090a20f0e4a85d250d7958565174d3884551b428cf.wav",
+      "audio_sha256": "01f4c3e0de5a04aefe66104f61123d50b18c6ed90d46fe4d9c3513748acc4ce4",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "18ca0ab386201b783f6a06090a20f0e4a85d250d7958565174d3884551b428cf",
+      "start_frame": 428,
+      "end_frame": 478,
+      "pause_after_frames": 22
+    },
+    {
+      "id": "v08",
+      "source_unit_id": "u067",
+      "text": "Bạn rút tay.",
+      "samples": 25448,
+      "audio": "media/reference-voice/c3d2ec8818c8f00fe03d3bafccebe9e2dc6a70bb4611f6519cd617cd78dd0ad7.wav",
+      "audio_sha256": "cc22f0c7cfaa7f0ef8824f3248a46b05fdaff91e17e1d935780ef3fcb7f0fec8",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "c3d2ec8818c8f00fe03d3bafccebe9e2dc6a70bb4611f6519cd617cd78dd0ad7",
+      "start_frame": 500,
+      "end_frame": 516,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v09",
+      "source_unit_id": "u067",
+      "text": "Hai người đi từ dữ liệu đầu vào, xem từng bước biến đổi.",
+      "samples": 107500,
+      "audio": "media/reference-voice/f01dd1f8e55f6569581b4eb1cdc0f872bf25695e2f864f9962ccb1430bafff8d.wav",
+      "audio_sha256": "17ee68861f5ff79a10cc2db78920a65b723284ea5e8ceaee6a143565aec2bba7",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "f01dd1f8e55f6569581b4eb1cdc0f872bf25695e2f864f9962ccb1430bafff8d",
+      "start_frame": 528,
+      "end_frame": 596,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v10",
+      "source_unit_id": "u067",
+      "text": "Có chỗ chính bạn cũng phải mở tài liệu.",
+      "samples": 65482,
+      "audio": "media/reference-voice/6c1c42a94749b914596e9d70e8c1798f709187ed154925b4cfb05927a2b3f25b.wav",
+      "audio_sha256": "94989f2195f260d2701bd6d066dd3116f41572f9691533805a687b6c72430a5e",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "6c1c42a94749b914596e9d70e8c1798f709187ed154925b4cfb05927a2b3f25b",
+      "start_frame": 608,
+      "end_frame": 649,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v11",
+      "source_unit_id": "u067",
+      "text": "Không khí hơi ngượng ở đoạn ấy.",
+      "samples": 54454,
+      "audio": "media/reference-voice/ad2929c14a8c73ba9b389b2f2e14645b556046cdfe0d2e0ab319f826cf14976e.wav",
+      "audio_sha256": "40a571546a021d931e72cb2e3ae1003b72cb3734ce3e59e721d466e3b6e1d953",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "ad2929c14a8c73ba9b389b2f2e14645b556046cdfe0d2e0ab319f826cf14976e",
+      "start_frame": 661,
+      "end_frame": 696,
+      "pause_after_frames": 22
+    },
+    {
+      "id": "v12",
+      "source_unit_id": "u067",
+      "text": "Bạn đã gửi cho cậu lời giải rất tự tin hồi tháng ba.",
+      "samples": 98168,
+      "audio": "media/reference-voice/2f143dfb03981cd0f3bab7bf889dc11f55c3fb2b7df124ceecf628011c7008ee.wav",
+      "audio_sha256": "c4ba2ddfc03ff33fcb31507760afe91b046104483ae1a1c1ceaaff4ca2c3cf1d",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "2f143dfb03981cd0f3bab7bf889dc11f55c3fb2b7df124ceecf628011c7008ee",
+      "start_frame": 718,
+      "end_frame": 780,
+      "pause_after_frames": 22
+    },
+    {
+      "id": "v13",
+      "source_unit_id": "u068",
+      "text": "Hết buổi, một việc nhỏ vẫn chưa đóng.",
+      "samples": 71210,
+      "audio": "media/reference-voice/36f4325f7288d9cb1401b5db02609549eee619fd49f5187ea67e171e60bb752f.wav",
+      "audio_sha256": "5c174e12ecd209befff6159b260156465b7512d7f42a895901681834751c1d2f",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "36f4325f7288d9cb1401b5db02609549eee619fd49f5187ea67e171e60bb752f",
+      "start_frame": 802,
+      "end_frame": 847,
+      "pause_after_frames": 12
+    },
+    {
+      "id": "v14",
+      "source_unit_id": "u068",
+      "text": "Nhưng An chỉ được nơi cần đặt bài kiểm tra, và giải thích vì sao bản sửa trước đã che mất triệu chứng mà chưa xử lý hết nguyên nhân.",
+      "samples": 231412,
+      "audio": "media/reference-voice/e49446882256c1ca33fc94dbf7c3dce0be4da6aaf9a8010692bfc6509c0fc768.wav",
+      "audio_sha256": "77bbcbf4f7898c3f25091e714c35ffda065b1a339baf86571e2ddb69a28e70fc",
+      "voice": "Google Translate trial TTS",
+      "cache_key": "e49446882256c1ca33fc94dbf7c3dce0be4da6aaf9a8010692bfc6509c0fc768",
+      "start_frame": 859,
+      "end_frame": 1004,
+      "pause_after_frames": 17
+    }
+  ],
+  "shots": [
+    {
+      "id": "n014-mentor-s01",
+      "start_frame": 0,
+      "end_frame": 179
+    },
+    {
+      "id": "n014-mentor-s02",
+      "start_frame": 179,
+      "end_frame": 282
+    },
+    {
+      "id": "n014-mentor-s03",
+      "start_frame": 282,
+      "end_frame": 338
+    },
+    {
+      "id": "n014-mentor-s04",
+      "start_frame": 338,
+      "end_frame": 380
+    },
+    {
+      "id": "n014-mentor-s05",
+      "start_frame": 380,
+      "end_frame": 500
+    },
+    {
+      "id": "n014-mentor-s06",
+      "start_frame": 500,
+      "end_frame": 661
+    },
+    {
+      "id": "n014-mentor-s07",
+      "start_frame": 661,
+      "end_frame": 802
+    },
+    {
+      "id": "n014-mentor-s08",
+      "start_frame": 802,
+      "end_frame": 1057
+    }
+  ],
+  "action_frames": {
+    "reach_start": 282,
+    "reach_end": 341,
+    "hold_start": 338,
+    "hold_end": 359,
+    "withdraw_start": 500,
+    "withdraw_end": 524,
+    "trace_start": 528,
+    "docs_start": 608,
+    "awkward_start": 661,
+    "unfinished_start": 802,
+    "explain_start": 859
+  },
+  "pose_frames": [
+    282,
+    294,
+    338,
+    341,
+    347,
+    359,
+    500,
+    512,
+    524
+  ],
+  "review_frames": [
+    0,
+    178,
+    179,
+    281,
+    282,
+    294,
+    337,
+    338,
+    341,
+    347,
+    359,
+    379,
+    380,
+    499,
+    500,
+    512,
+    524,
+    620,
+    660,
+    661,
+    801,
+    802,
+    889,
+    1056
+  ],
+  "rounding": "PCM ceil to 1600 samples/frame; meaningful pauses; no target-duration stretch",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+}

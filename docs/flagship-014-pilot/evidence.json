@@ -1,0 +1,408 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "New continuous actor/laptop actions and source/audio/frame mapping, film-local reversible adapters.",
+  "invariants": {
+    "S": "Selected source/order exact",
+    "A": "An retains laptop; reaching/stopping/withdrawal continuous across cuts",
+    "D": "Current receipt manifest/frame set and encoded AV align"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/index.html",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.test.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.test.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/render.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/finish.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/verify_delivery.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/sound.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/timeline.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "source",
+      "invariants": [
+        "S"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Voice cache identity/source order drift",
+      "technique": "unit",
+      "oracle": "Immutable exact source excerpt and provider profile mutations",
+      "check_ids": [
+        "voice"
+      ]
+    },
+    {
+      "id": "action",
+      "invariants": [
+        "A"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Hand unreachability, ownership loss, cut reset",
+      "technique": "property",
+      "oracle": "Source action, known rig reach lengths, fixed offset and continuous world positions",
+      "check_ids": [
+        "motion"
+      ]
+    },
+    {
+      "id": "stale-receipt",
+      "invariants": [
+        "D"
+      ],
+      "category": "failure",
+      "failure_mode": "Accept old/missing/reordered browser contacts",
+      "technique": "mutation",
+      "oracle": "Expected current manifest and exact timeline-derived sample set",
+      "check_ids": [
+        "receipt"
+      ]
+    },
+    {
+      "id": "delivery",
+      "invariants": [
+        "S",
+        "A",
+        "D"
+      ],
+      "category": "boundary",
+      "failure_mode": "Browser geometry differs from target; wrong segments/subtitles/PTS/audio",
+      "technique": "integration",
+      "oracle": "Rendered endpoints, original source, frame/sample arithmetic, independent ffprobe/decode",
+      "check_ids": [
+        "render",
+        "finish",
+        "delivery"
+      ]
+    },
+    {
+      "id": "regression",
+      "invariants": [
+        "D"
+      ],
+      "category": "boundary",
+      "failure_mode": "Disturb existing studio/pinned dependencies",
+      "technique": "integration",
+      "oracle": "Existing studio suite and pinned package manifest",
+      "check_ids": [
+        "contracts",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "voice",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "films/nguoi-viet-phan-tiep-theo/pilot/voice_reference.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "b1a04f2de774448b9206661f6116467e",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/b1a04f2de774448b9206661f6116467e/receipt.json",
+      "artifact_sha256": "1b7103c866d6934a3b74a2ad37e79d8938cea1c4bad7430e8025887d33d1ce6a",
+      "attempts": [
+        {
+          "attempt_id": "b1a04f2de774448b9206661f6116467e",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/b1a04f2de774448b9206661f6116467e/intent.json",
+          "intent_sha256": "c67ecbe1841b9728f275331a74ce2d7ec88aa6daaa6e5cdebc7b68365d8cfb3f",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/b1a04f2de774448b9206661f6116467e/receipt.json",
+          "artifact_sha256": "1b7103c866d6934a3b74a2ad37e79d8938cea1c4bad7430e8025887d33d1ce6a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "--test",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "2a1d8310a97048a0919763f8c64dccba",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2a1d8310a97048a0919763f8c64dccba/receipt.json",
+      "artifact_sha256": "9752701f1b9baebf5f3018aa7210c7a855f6a7085e99ca2e8ce8323c26203a0d",
+      "attempts": [
+        {
+          "attempt_id": "2a1d8310a97048a0919763f8c64dccba",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2a1d8310a97048a0919763f8c64dccba/intent.json",
+          "intent_sha256": "01bdeca39f102c6cba9a89e8f7515cf53bec8faaf0d5613fcf48232e05e521ba",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2a1d8310a97048a0919763f8c64dccba/receipt.json",
+          "artifact_sha256": "9752701f1b9baebf5f3018aa7210c7a855f6a7085e99ca2e8ce8323c26203a0d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/receipt_checks.test.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "6d93323123fc4184b38e7c7864abca38",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/6d93323123fc4184b38e7c7864abca38/receipt.json",
+      "artifact_sha256": "1cf2b16d89284f3721ee8aad24b0c44982bd78ca72342e193123c1c5c30dd246",
+      "attempts": [
+        {
+          "attempt_id": "6d93323123fc4184b38e7c7864abca38",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/6d93323123fc4184b38e7c7864abca38/intent.json",
+          "intent_sha256": "8a9891e4e0df609a267bc8caff8728f2133f797f09b6fdffe521df83a9020461",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/6d93323123fc4184b38e7c7864abca38/receipt.json",
+          "artifact_sha256": "1cf2b16d89284f3721ee8aad24b0c44982bd78ca72342e193123c1c5c30dd246",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "919e8cb3c1ba49ccad2ad5cf685e4b14",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/919e8cb3c1ba49ccad2ad5cf685e4b14/receipt.json",
+      "artifact_sha256": "fa726fe8e4b59f554e7dc784277fdc81de3ee351127955024ed777707010e595",
+      "attempts": [
+        {
+          "attempt_id": "919e8cb3c1ba49ccad2ad5cf685e4b14",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/919e8cb3c1ba49ccad2ad5cf685e4b14/intent.json",
+          "intent_sha256": "66d3375d0f2073c78d18480d07ca85afb8092e2a944e40f095b6a3a98a7cf3cc",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/919e8cb3c1ba49ccad2ad5cf685e4b14/receipt.json",
+          "artifact_sha256": "fa726fe8e4b59f554e7dc784277fdc81de3ee351127955024ed777707010e595",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd",
+      "attempt_id": "2fb167614b724182ac7d56255d96fd23",
+      "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2fb167614b724182ac7d56255d96fd23/receipt.json",
+      "artifact_sha256": "ed9def81664996e3781ffccca751513eaf8a503a322c09385a47b53beb4d382c",
+      "attempts": [
+        {
+          "attempt_id": "2fb167614b724182ac7d56255d96fd23",
+          "intent": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2fb167614b724182ac7d56255d96fd23/intent.json",
+          "intent_sha256": "db6f8c5fee390f159e365f296986e32a3b9cbee9a0656022f013e88c1a1a4cd3",
+          "artifact": "check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/2fb167614b724182ac7d56255d96fd23/receipt.json",
+          "artifact_sha256": "ed9def81664996e3781ffccca751513eaf8a503a322c09385a47b53beb4d382c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/render.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 300,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ]
+    },
+    {
+      "id": "finish",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/finish.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 300,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ]
+    },
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "python3",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/nguoi-viet-phan-tiep-theo/pilot/verify_delivery.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "PASS.*",
+        "COMPLETE .*",
+        "ALL SEGMENTS COMPLETE",
+        "RENDER .*",
+        ".*tests [0-9]+",
+        ".*pass [0-9]+",
+        ".*fail [0-9]+",
+        "Ran [0-9]+ tests in [0-9.]+s",
+        "OK"
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No continuous AV perception",
+    "No human acceptance",
+    "Independent review pending"
+  ]
+}

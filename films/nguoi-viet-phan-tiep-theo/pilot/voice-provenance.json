@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "provider": "Google Translate trial TTS",
+    "endpoint": "https://translate.google.com/translate_tts",
+    "client": "tw-ob",
+    "language": "vi",
+    "base_tempo": 0.96,
+    "narration_tempo": 1.75,
+    "dialogue_tempo": 1.67,
+    "numeric_tempo": 1.6,
+    "version": "garment-cut2-pilot-v1"
+  },
+  "reference_files": [
+    "films/validation-retail/pilot/voice_reference.py",
+    "examples/cho-trong-tren-chuyen/source/cut2/audio.py"
+  ],
+  "source_sha256": "aae8595037612e7a34b61ce2c3135957a39fb096e35179e522284dd3231ed7d9",
+  "voice_sha256": "a6c5a430da89c55f63953bc2f1ece4320c898427686ced3d649780f4db370a97",
+  "external_requests_this_run": 14,
+  "measured_elapsed_seconds": 5.746091,
+  "authorization": "Existing selected reference voice approach; user authorized this new pilot",
+  "listening_review": "NOT_VERIFIED",
+  "license_scope": "Experimental trial endpoint, no SLA or commercial license claim"
+}

@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "value": "Câu chuyện công việc lập trình viên trong thời kỳ AI hiện tại",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 15,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "TP.HCM; nhóm sản phẩm Việt Nam và trung tâm dạy nhạc hư cấu",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "01–11/2026; cutoff nghiên cứu 02/12/2026",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "15 phút tiếng Việt; nghề lập trình, không bắt mở doanh nghiệp",
+    "Không thay architecture/agents/skills/standards hoặc historical artifacts",
+    "Một tác giả và một critic fresh context; G5 chờ người dùng",
+    "Không push hoặc publication"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Ngôi hai; career journey hư cấu; nhân vật đã làm nghề bốn năm",
+    "Research tối đa 10 web batches, gồm hai batch intake trước handoff; hiện bảy batch đã dùng (kể cả URL lỗi và lượt đọc bổ sung)",
+    "Standard: 1200 giây reservation/project, 300 giây/lượt review; không phải ngân sách thời gian tác giả",
+    "Mọi người, công ty, sản phẩm, sự kiện và quy tắc nghiệp vụ trong truyện là SIMULATION; không dùng số khảo sát làm dự báo mất việc"
+  ],
+  "minimum_source_origins": 4
+}

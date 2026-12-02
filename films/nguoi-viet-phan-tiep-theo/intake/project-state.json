@@ -1,0 +1,770 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-014",
+  "mode": "live",
+  "revision": 28,
+  "profile": "standard",
+  "stage": "human_acceptance",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Câu chuyện công việc lập trình viên trong thời kỳ AI hiện tại",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 15,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "TP.HCM; nhóm sản phẩm Việt Nam và trung tâm dạy nhạc hư cấu",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "01–11/2026; cutoff nghiên cứu 02/12/2026",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "15 phút tiếng Việt; nghề lập trình, không bắt mở doanh nghiệp",
+      "Không thay architecture/agents/skills/standards hoặc historical artifacts",
+      "Một tác giả và một critic fresh context; G5 chờ người dùng",
+      "Không push hoặc publication"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Ngôi hai; career journey hư cấu; nhân vật đã làm nghề bốn năm",
+      "Research tối đa 10 web batches, gồm hai batch intake trước handoff; hiện bảy batch đã dùng (kể cả URL lỗi và lượt đọc bổ sung)",
+      "Standard: 1200 giây reservation/project, 300 giây/lượt review; không phải ngân sách thời gian tác giả",
+      "Mọi người, công ty, sản phẩm, sự kiện và quy tắc nghiệp vụ trong truyện là SIMULATION; không dùng số khảo sát làm dự báo mất việc"
+    ],
+    "minimum_source_origins": 4
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "9205d7f79467476484c6af23df725b6e6c24f51ea6e94d739b4493865604192a",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "readiness-g1.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "10d7e96e0cff47056cb924f46504ebe200fecb245e7ae98be1bd637ff3edac6f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "architecture": {
+      "path": "design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "readiness-g2.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "81ec6914a1fb0214ec59c22d3296a9b6274bd18f845ada7357b976abd6b11a2f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        }
+      },
+      "history": []
+    },
+    "review-G3": {
+      "path": "editorial-review.json",
+      "kind": "evidence",
+      "owner": "n014-independent-critic-1",
+      "version": 1,
+      "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-execution": {
+      "path": "review-execution-1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "ab3fd6a851cd575924cff009ec43075c27efabee2c2c414eda63d78d72bfbeeb",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-acceptance": {
+      "path": "review-task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "faba1024d112d37b75fa2879624798354d68f5d8c2d38b59e13e83dd35bc2ab5",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "review-G3": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a"
+        },
+        "review-G3": {
+          "version": 1,
+          "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+        }
+      },
+      "history": []
+    },
+    "revision-log": {
+      "path": "revision-log.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "cee08bac06599b0e4366178bb5c51f90b432fb7c8108c85f926204a58e8d5c1c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "verification": {
+      "path": "verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4e192891ec28732efd6c38024b87f898bc0e760f5c2e943bfed466898c3418f6",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity": {
+      "path": "integrity-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "25d7233dbf83858a8bb21d330695ea04849253cdda7477c6022ed90c984fccf8",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {
+    "n014-editorial-1": {
+      "id": "n014-editorial-1",
+      "project_id": "FLAGSHIP-014",
+      "purpose": "Independent whole-script critique against own brief",
+      "role": "A2",
+      "actor": "n014-independent-critic-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32",
+          "supplied_sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01",
+          "supplied_sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a",
+          "supplied_sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-G3"
+      ],
+      "outputs": [
+        "review-G3"
+      ],
+      "acceptance_criteria": [
+        "Read all six chapters; strengths and actionable version-bound findings; disclose review limits"
+      ],
+      "limit_seconds": 300,
+      "stop_conditions": [
+        "300-second deadline",
+        "missing or truncated text"
+      ],
+      "failure_behavior": "Preserve genuine partial/error output, do not manufacture critique",
+      "escalation": "Unavailable independent review => G3 pending",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 300,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "e0bc398f7781ed2da9103640c56652b17c7326c963305b805d600d3466406f01"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "10d7e96e0cff47056cb924f46504ebe200fecb245e7ae98be1bd637ff3edac6f"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "81ec6914a1fb0214ec59c22d3296a9b6274bd18f845ada7357b976abd6b11a2f"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Independent whole-draft textual critique completed, one Minor; findings are output not execution gaps",
+            "evidence": [
+              "review-G3",
+              "review-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Writer targeted revision and final self-audit",
+            "acceptance": {
+              "evidence": {
+                "review-acceptance": {
+                  "version": 1,
+                  "sha256": "faba1024d112d37b75fa2879624798354d68f5d8c2d38b59e13e83dd35bc2ab5"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+              },
+              "review-execution": {
+                "version": 1,
+                "sha256": "ab3fd6a851cd575924cff009ec43075c27efabee2c2c414eda63d78d72bfbeeb"
+              }
+            },
+            "actual_outputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Independent whole-draft textual critique completed, one Minor; findings are output not execution gaps",
+        "evidence": [
+          "review-G3",
+          "review-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Writer targeted revision and final self-audit",
+        "acceptance": {
+          "evidence": {
+            "review-acceptance": {
+              "version": 1,
+              "sha256": "faba1024d112d37b75fa2879624798354d68f5d8c2d38b59e13e83dd35bc2ab5"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+          },
+          "review-execution": {
+            "version": 1,
+            "sha256": "ab3fd6a851cd575924cff009ec43075c27efabee2c2c414eda63d78d72bfbeeb"
+          }
+        },
+        "actual_outputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+          }
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n014-coordinator-G1",
+      "report": "g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        }
+      },
+      "scope": "Primary-source mechanism support for 15-minute occupational fiction",
+      "limitations": "Coordinator assessment; not human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "METR",
+          "Stack Overflow",
+          "Anthropic",
+          "Simon Willison",
+          "GitHub"
+        ],
+        "coverage": [
+          {
+            "domain": "AI work and learning",
+            "question": "AI capability and productivity boundaries",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Both benefits and limits; no universal speed claim",
+            "gap": "No Vietnam productivity measurement",
+            "locator": "research.md Q1; S01/S05"
+          },
+          {
+            "domain": "AI work and learning",
+            "question": "Tests and business intent",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Independent expected outcomes and replay",
+            "gap": "Fictional scheduling rules, not documented incident",
+            "locator": "research.md Q2; S04/S05"
+          },
+          {
+            "domain": "AI work and learning",
+            "question": "Learning and completed output",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Knowledge ownership matters without causal overclaim",
+            "gap": "Short trial does not establish lifetime skill loss",
+            "locator": "research.md Q3; S02/S03"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "No material factual legal claim; company controls disclosed fiction"
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "10d7e96e0cff47056cb924f46504ebe200fecb245e7ae98be1bd637ff3edac6f"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n014-coordinator-G2",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+        }
+      },
+      "scope": "Architecture readiness; not script quality",
+      "limitations": "Coordinator assessment; not human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Career growth and learning when AI changes coding work",
+        "scope": "Six stages January–November2026; circa15minutes",
+        "genre": "Immersive occupational career fiction",
+        "causality": "Faster delivery creates overcommitment; domain gap causes repair and lost assignment; mentoring changes later choices",
+        "industry": "Schedule instances/exceptions, testing, review, preview freshness",
+        "world": "Lead chooses assignments, operations has customer commitments independent of programmer",
+        "ending": "Limited responsibility gained, opportunity lost, learning and uncertainty continue",
+        "ambition": "Own an end-to-end product area",
+        "vision": "Remove manual schedule work while preserving commitments",
+        "experience_gap": "Mistakes implementation throughput for whole-change ownership"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "81ec6914a1fb0214ec59c22d3296a9b6274bd18f845ada7357b976abd6b11a2f"
+      }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n014-independent-critic-1",
+      "execution_id": "ephemeral-01a2347f-1035-7021-b8e2-d0398ed66586",
+      "report": "review-G3",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a"
+        }
+      },
+      "scope": "Full frozen draft, all six chapters, own brief",
+      "limitations": "Fresh AI critic, not human; source verification and measured narration not run; final not yet read",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Chương 1: Tin giáo viên đã nhận đủ lịch xác lập một thành quả AI có ích trước khi Minh nhận việc lớn hơn. Món cá và buổi tập đàn khiến thời gian tiết kiệm có giá trị đời sống; ambition sở hữu một phần sản phẩm xuất hiện rõ.",
+          "Chương 2: Cả code lẫn đáp án kiểm tra cùng dựa vào lịch mẫu là cơ chế sai cụ thể của nghề. Chi tiết Hương yêu cầu tách bản thay đổi cho thấy đã có duyệt thật; experience gap nằm ở hiểu nghiệp vụ và lựa chọn bằng chứng.",
+          "Chương 3: Thảo phải ra quầy, phụ huynh xác nhận lệch thời điểm và dữ liệu có thay đổi hợp lệ khiến khắc phục tốn công thực. Mất cơ hội nhận mảng thông báo là hệ quả nghề nghiệp có nguyên nhân, dù Hương vẫn nhận phần trách nhiệm của mình.",
+          "Chương 4: Thẻ mang tên người gửi trong khi thời gian người duyệt biến mất khỏi kế hoạch thể hiện tốt kinh tế lao động của nhóm. An giữ máy và yêu cầu được học tạo agency cho nhân vật phụ; giờ hướng dẫn chỉ có được sau khi bỏ một cải tiến.",
+          "Chương 5: Bản thử do người quen của Thảo làm tạo áp lực cạnh tranh cụ thể. Lỗi dữ liệu đổi trong lúc chờ xác nhận phát triển kiến thức từ sự cố trước; đề xuất giữ lựa chọn còn hợp lệ của An cho thấy quan hệ hướng dẫn đã sinh kết quả.",
+          "Chương 6: Minh nhận phạm vi nhỏ hơn mong muốn và phải chuẩn bị người tiếp quản, nên kết quả không được tô thành thắng lợi trọn vẹn. Cảnh tập đàn có giới hạn mười phút của người chơi trống giữ đời sống và quyền của người khác hiện diện đến câu cuối."
+        ],
+        "findings": [
+          {
+            "id": "N014-EDR-001",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, chương 4: “Bạn nhờ trợ lý giải thích nhánh đó.”",
+            "summary": "Tham chiếu “nhánh đó” quay về bản code ở trước một đoạn họp khá dài. Đoạn ngay trước đang nói về kế hoạch và ưu tiên giao khách, nên chuyển trở lại thao tác đọc code thiếu một điểm nối.",
+            "impact": "Mạch kể đổi từ quyết định của nhóm sang một trường hợp kỹ thuật mà chưa tái xác định bản thay đổi đang được xem. Đây là vướng mắc cục bộ về narration.",
+            "proposed_change": "Đưa đoạn giải thích nhánh sát trường hợp dữ liệu cũ, hoặc thêm một dấu nối ngắn xác định Minh quay lại bản thay đổi ấy. Giữ nguyên phát hiện từ lịch sử chỉnh sửa.",
+            "verification": "Sau chỉnh, đọc liền đoạn họp và đoạn tra lịch sử để kiểm rằng đối tượng của “nhánh” cùng thời điểm quay lại công việc đều rõ.",
+            "limitation": "Đối tượng tham chiếu vẫn có trong chương và có thể truy lại. Không làm sai cơ chế nghề, chronology hay lựa chọn của nhân vật; chỉ cần chỉnh cục bộ."
+          }
+        ],
+        "disposition": "Accept N014-EDR-001 for local narration revision; preserve all six strengths; no material HOLD",
+        "execution_receipt": {
+          "review-execution": {
+            "version": 1,
+            "sha256": "ab3fd6a851cd575924cff009ec43075c27efabee2c2c414eda63d78d72bfbeeb"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "7a69c61bd18e3bbb23b52555b91ab5e4449b0eba155e4f810777bdd8ea0bce38"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n014-coordinator-G4",
+      "report": "integrity",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "8fb1be4a5c4dcb137d4d6e448d5a0ce45259faaf78a46d9e5fda177c1f02df32"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a1c7f29ed1ca2a77929816561acf6bef5508be725b060bd2cffb578c672d8777"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "966f120fedf186c46562b7b47171c7dc52d9c6dd59d23006c22541b15d8062d5"
+        },
+        "revision-log": {
+          "version": 1,
+          "sha256": "cee08bac06599b0e4366178bb5c51f90b432fb7c8108c85f926204a58e8d5c1c"
+        },
+        "verification": {
+          "version": 1,
+          "sha256": "4e192891ec28732efd6c38024b87f898bc0e760f5c2e943bfed466898c3418f6"
+        }
+      },
+      "scope": "Final claim/continuity/source-scope and revision verification",
+      "limitations": "Coordinator assessment; not human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Read entire final203 lines; exact single localized change; six strengths retained; all902 baseline files hash-identical; source applicability/chronology/perspective/data scenarios checked",
+        "claims": "Five distinct source origins; all people/work incidents and results SIMULATION; no current employment/productivity universal claim; no material financial/legal factual claim; no confirmed Critical or material HOLD found within scope",
+        "limits": "Coordinator self-audit, not independent final critique; no measured listening, Vietnam fieldwork, actual scheduling implementation or audience outcome; research 7/10 batches"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "25d7233dbf83858a8bb21d330695ea04849253cdda7477c6022ed90c984fccf8"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 300
+  },
+  "checkpoint": {
+    "stage": "human_acceptance",
+    "reason": "G1–G4 scoped internal checks complete; user must review exact final for G5"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Disclosed occupational scope and proportionate source floor",
+      "invalidated": []
+    }
+  ]
+}

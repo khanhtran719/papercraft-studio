@@ -1,0 +1,43 @@
+{
+  "revision": "n014-pilot-v1",
+  "seed": 1414,
+  "characters": [
+    {
+      "id": "minh",
+      "identity": "Minh 28 tuổi, bốn năm nghề",
+      "appearance": "áo xanh, kính mực",
+      "rig": "local layered front/rear cutout from retail r4 mechanics"
+    },
+    {
+      "id": "an",
+      "identity": "An, lập trình viên mới",
+      "appearance": "áo vàng, không kính",
+      "rig": "same local rig, distinct instance"
+    }
+  ],
+  "environment": {
+    "id": "office-june",
+    "world": "TP.HCM fictional software office",
+    "instances": 1
+  },
+  "props": [
+    {
+      "id": "ans-laptop",
+      "owner": "an",
+      "instances": 1,
+      "initial_position": [
+        0.65,
+        1.66,
+        1.02
+      ],
+      "grip_local": [
+        -0.62,
+        0.09,
+        -0.2
+      ],
+      "paper_hand_layer_offset": 0.06
+    }
+  ],
+  "reuse": "rig/helper mechanics from retail r5; new office, screen states, wardrobe palette and blocking; no historical garment assets",
+  "source_sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5"
+}
