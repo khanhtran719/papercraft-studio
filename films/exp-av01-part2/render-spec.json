@@ -1,0 +1,17 @@
+{
+  "purpose": "Continuous A7-A9 experimental pilot, no full film",
+  "width": 960,
+  "height": 540,
+  "fps": 30,
+  "sample_rate": 48000,
+  "profile_dimensions": [
+    1920,
+    1080
+  ],
+  "explicit_preview_override": "Half-resolution draft for bounded Phase02 validation; final master not requested in this fixture",
+  "no_dialogue": true,
+  "no_subtitle": true,
+  "seed": 13201,
+  "max_media_bytes": 1073741824,
+  "max_pilot_frames": 600
+}
