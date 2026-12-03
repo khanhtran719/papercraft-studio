@@ -1,0 +1,169 @@
+{
+  "base_art_commit": "059f07b5ab9f3dfca6d85984b564952ec75996b7",
+  "base_readiness_commit": "b7d37d960b7aa0fa7f897a7057dff0908c2540bf",
+  "scope": "Static Clover and tortoise refinement: r4 intermediate, r5 current; failed captures preserved",
+  "production_authorized": false,
+  "human_art_acceptance": "PENDING",
+  "review": "Coordinator self-review only",
+  "delivery": "visuals-r5/attempt-03/",
+  "checks": {
+    "node_syntax": "PASS",
+    "python_source_compile": "PASS",
+    "package": "PASS: 167 pinned files / 74 links",
+    "receipt_hash_readback": "PASS: 10 PNGs and 6 source inputs across r4 and r5 delivery",
+    "visual_inspection": "All five r4 and five r5 delivery PNGs opened; two r5 partial scenes also opened",
+    "shared_behavior_suite": "NOT_RUN: static art/local capture only, no shared helper changes"
+  },
+  "files": [
+    {
+      "path": "visuals-r4/A-poses.png",
+      "sha256": "a0c6f28ef5b629c26f112d07a357f67a5edfbbb451da0bb2f03bbc03f045596d",
+      "bytes": 1190099
+    },
+    {
+      "path": "visuals-r4/A-scene.png",
+      "sha256": "bc9033cb12870f8d14a487e237b259fb5034116f26b94676a4f59ec981e83d7c",
+      "bytes": 2161129
+    },
+    {
+      "path": "visuals-r4/A-tortoise.png",
+      "sha256": "6da18143fcc659f4c18bb1689d205c79a73d3624fa6b7dc8a3579a65bd96e23d",
+      "bytes": 1204129
+    },
+    {
+      "path": "visuals-r4/B-poses.png",
+      "sha256": "18c6d9b2438d83f991ab20eaeafe89b90a369486ffc4b542a9c97fcb52b6af4e",
+      "bytes": 1189076
+    },
+    {
+      "path": "visuals-r4/B-scene.png",
+      "sha256": "1529844bfe521a2de69741d79c5a64bcfdc42119a4d6b1a78cd0bb19b3a549e8",
+      "bytes": 2143089
+    },
+    {
+      "path": "visuals-r4/README.md",
+      "sha256": "98fce99303048a795aadfa2922f9c38f1ef70dee3bd55c284f4ed828f32b0a7e",
+      "bytes": 3120
+    },
+    {
+      "path": "visuals-r4/capture-receipt.json",
+      "sha256": "ada51e5c1f67c8f645ce1798d90d2589cde1fbffd3efd926ebfa1a3c71b817a3",
+      "bytes": 3834
+    },
+    {
+      "path": "visuals-r4/capture_stills.py",
+      "sha256": "5dff35e96c2a905dab3ab96b6e7f3ee7a46ed396b3a98376ed4c75f32c1d2a3e",
+      "bytes": 2613
+    },
+    {
+      "path": "visuals-r4/index.html",
+      "sha256": "1ef9a30a94b3ef432da674db83e7e62f11b278326162d64b2de498113e5efb39",
+      "bytes": 1524
+    },
+    {
+      "path": "visuals-r4/scene.js",
+      "sha256": "02d392a43b22894b7a996563a7feb843f9c2c4ca55f4ef8bdeba28eb1e179981",
+      "bytes": 22942
+    },
+    {
+      "path": "visuals-r5/A-scene.png",
+      "sha256": "aaf6e4816263d928137ee7bad3048de07b06d026d24e0efa21c442a41cf91eec",
+      "bytes": 2161301
+    },
+    {
+      "path": "visuals-r5/B-scene.png",
+      "sha256": "d72e92f14cb4a6626409c9d360bc59c19db152118a3d26bbb4dc6bbf448ab428",
+      "bytes": 2143353
+    },
+    {
+      "path": "visuals-r5/README.md",
+      "sha256": "09fa2c4f2654bef985483729627acc044ea5991dfd607bd8741e9880266e59ef",
+      "bytes": 6292
+    },
+    {
+      "path": "visuals-r5/attempt-01-inventory.json",
+      "sha256": "9bf8656e1c8323c5065154a8a286c13e63af83353a6ece6607ff8bb50f827291",
+      "bytes": 1067
+    },
+    {
+      "path": "visuals-r5/attempt-02/capture-failed.log",
+      "sha256": "8929cecf95003a4f2118b3f612dbed4c231d3d420c07d96932d43716080da130",
+      "bytes": 1649
+    },
+    {
+      "path": "visuals-r5/attempt-02/capture-receipt.json",
+      "sha256": "dcd9fe9442287ae3b36184fa91586493ef67b58beb69dd48642f0a10230eb486",
+      "bytes": 462
+    },
+    {
+      "path": "visuals-r5/attempt-03/A-poses.png",
+      "sha256": "896b313ec6d28d2b276056526f5e88ca25231232d65a6d27f69a74c6b22562bc",
+      "bytes": 1188913
+    },
+    {
+      "path": "visuals-r5/attempt-03/A-scene.png",
+      "sha256": "aaf6e4816263d928137ee7bad3048de07b06d026d24e0efa21c442a41cf91eec",
+      "bytes": 2161301
+    },
+    {
+      "path": "visuals-r5/attempt-03/A-tortoise.png",
+      "sha256": "5b9a6ac687cc67cf579dc56bd9977c4e611fdf15fe20f26614586c8d552c9a88",
+      "bytes": 1203770
+    },
+    {
+      "path": "visuals-r5/attempt-03/B-poses.png",
+      "sha256": "f37c0ebc4969e2cbcf3b55885db953715625aa4e172f2be69f1b21b62adde0e5",
+      "bytes": 1188589
+    },
+    {
+      "path": "visuals-r5/attempt-03/B-scene.png",
+      "sha256": "d72e92f14cb4a6626409c9d360bc59c19db152118a3d26bbb4dc6bbf448ab428",
+      "bytes": 2143353
+    },
+    {
+      "path": "visuals-r5/attempt-03/capture-receipt.json",
+      "sha256": "ec4c856a8b7ca5616d5b555c8a9f73ed99e086b1bc98e2717c1a6ccc5dcfbdbd",
+      "bytes": 6822
+    },
+    {
+      "path": "visuals-r5/capture-failed.log",
+      "sha256": "cc18df9572ba5ae94aa35ce25d29dfba19d1a969fe8aa6aa78dac6954116f59b",
+      "bytes": 1674
+    },
+    {
+      "path": "visuals-r5/capture_retry.py",
+      "sha256": "6598dd132aab56026809d369a9d29a2bee461a4e8bc669447ed9cb046470068b",
+      "bytes": 3073
+    },
+    {
+      "path": "visuals-r5/capture_stills.py",
+      "sha256": "c3247e6fa994cd9f1ba1ea2a7f60b7cf970dfa0dd7356969e2e87235875ac72c",
+      "bytes": 2613
+    },
+    {
+      "path": "visuals-r5/capture_verified.py",
+      "sha256": "febf68ba831c12a433a1f56f82291e178039f6104bd93d238f79b4c5324b078c",
+      "bytes": 3480
+    },
+    {
+      "path": "visuals-r5/index.html",
+      "sha256": "1b34f46ac99f71702206bb4fbcd79ff9fb3ad51a9ba0de67464637cebd47760d",
+      "bytes": 1524
+    },
+    {
+      "path": "visuals-r5/pose-diagnostic.json",
+      "sha256": "8acb041e10ffc31864c92b290e743afaf24df373526dedd5770c5e4e819e0947",
+      "bytes": 966
+    },
+    {
+      "path": "visuals-r5/scene-diagnostic.json",
+      "sha256": "95f153b3eec072d14a2bd6d0fb414b91b3ecf78d4ac0c4a2aa6815d916e3d64f",
+      "bytes": 971
+    },
+    {
+      "path": "visuals-r5/scene.js",
+      "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+      "bytes": 23023
+    }
+  ]
+}

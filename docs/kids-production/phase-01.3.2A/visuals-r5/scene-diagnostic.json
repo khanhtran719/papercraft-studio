@@ -1,0 +1,35 @@
+[
+  {
+    "console": "warning",
+    "message": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+  },
+  {
+    "console": "warning",
+    "message": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+  },
+  {
+    "state": {
+      "ready": true,
+      "direction": "A",
+      "mode": "scene",
+      "meshes": 801,
+      "finite_vertices": true,
+      "three_revision": "187",
+      "tortoise_feet": 4,
+      "scope": "STATIC_ART_REVISION_5_ONLY",
+      "camera": {
+        "pos": [
+          2.3,
+          6.5,
+          15.1
+        ],
+        "target": [
+          0,
+          1.55,
+          0
+        ],
+        "fov": 30
+      }
+    }
+  }
+]

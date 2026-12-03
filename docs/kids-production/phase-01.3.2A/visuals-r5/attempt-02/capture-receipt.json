@@ -1,0 +1,11 @@
+{
+  "scope": "r5 static studies, isolated-browser retry; no animation",
+  "status": "FAILED",
+  "source_hashes": {
+    "index.html": "1b34f46ac99f71702206bb4fbcd79ff9fb3ad51a9ba0de67464637cebd47760d",
+    "scene.js": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+    "capture_retry.py": "6598dd132aab56026809d369a9d29a2bee461a4e8bc669447ed9cb046470068b"
+  },
+  "frames": [],
+  "error": "Page.wait_for_function: Timeout 30000ms exceeded."
+}
