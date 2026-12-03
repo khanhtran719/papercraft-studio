@@ -1,0 +1,181 @@
+{
+  "status": "PASS",
+  "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+  "delivery_files_checked": 81,
+  "packages": [
+    {
+      "experiment_id": "EXP-AV01",
+      "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+      "manifest_sha256": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a",
+      "source": {
+        "repository": "https://github.com/khanhtran719/kids-animation-lab",
+        "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+        "story_id": "C01",
+        "revision": "Round02 edited candidate frozen before comparative and Red Team",
+        "path": "research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+        "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d"
+      },
+      "adaptation": {
+        "revision": "1.0.0",
+        "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+        "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+      },
+      "beat_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "creative_invariants": [
+        "Clover chưa biết rùa trước A9; audience có head cue A1",
+        "Lettuce là động cơ; Clover choices gây escalation",
+        "Sandwich chase/reveal/bite rõ; không explanatory narration",
+        "Unloading A10, không animal distress/restraint"
+      ],
+      "target_production_profile_historical": {
+        "repository": "https://github.com/khanhtran719/papercraft-studio",
+        "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+        "channel": "kids-animation (CANDIDATE)",
+        "format": "kids-story (CANDIDATE)",
+        "audience": "User brief: 5–7; understands everyday English; unvalidated",
+        "status": "BLOCKED_AGE_INTERVAL_5_7",
+        "effective_profile": null
+      },
+      "approval_status": {
+        "adaptation_authoring": "AUTHORIZED",
+        "human_acceptance": "PENDING",
+        "production": "NOT_AUTHORIZED",
+        "audience_validation": "NOT_RUN"
+      },
+      "files_checked": 20,
+      "integrity": "PASS",
+      "production_authorized": false,
+      "limit": "Read-only intake; no semantic performance, rights, audience or production approval."
+    },
+    {
+      "experiment_id": "EXP-AV02",
+      "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+      "manifest_sha256": "79c061ca257666f7a774289de1812bf22558bd76ecab3d647956536686bc8714",
+      "source": {
+        "repository": "https://github.com/khanhtran719/kids-animation-lab",
+        "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+        "story_id": "C06",
+        "revision": "Round02 edited candidate frozen before comparative and Red Team",
+        "path": "research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+        "sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b"
+      },
+      "adaptation": {
+        "revision": "1.0.0",
+        "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+        "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24"
+      },
+      "beat_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "creative_invariants": [
+        "Em chủ động chọn lượt cuối; Kit chờ và mời",
+        "Giữ hai source lines và neutral prior-context card",
+        "Remnant→thin ice→cave, không restoration/refreeze",
+        "Không moral/narration hoặc ép buồn; pine cone transfer rõ"
+      ],
+      "target_production_profile_historical": {
+        "repository": "https://github.com/khanhtran719/papercraft-studio",
+        "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+        "channel": "kids-animation (CANDIDATE)",
+        "format": "kids-story (CANDIDATE)",
+        "audience": "User brief: 5–7; understands everyday English; unvalidated",
+        "status": "BLOCKED_AGE_INTERVAL_5_7",
+        "effective_profile": null
+      },
+      "approval_status": {
+        "adaptation_authoring": "AUTHORIZED",
+        "human_acceptance": "PENDING",
+        "production": "NOT_AUTHORIZED",
+        "audience_validation": "NOT_RUN"
+      },
+      "files_checked": 20,
+      "integrity": "PASS",
+      "production_authorized": false,
+      "limit": "Read-only intake; no semantic performance, rights, audience or production approval."
+    },
+    {
+      "experiment_id": "EXP-AV03",
+      "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+      "manifest_sha256": "0a8a11d4afa056db9fbc0b1af60dba5544b65e76a2cff3f3e4faae6956392177",
+      "source": {
+        "repository": "https://github.com/khanhtran719/kids-animation-lab",
+        "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+        "story_id": "C05",
+        "revision": "Round02 edited candidate frozen before comparative and Red Team",
+        "path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+        "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692"
+      },
+      "adaptation": {
+        "revision": "1.0.2",
+        "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+        "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
+      },
+      "beat_ids": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "creative_invariants": [
+        "Red/white boundaries có nghĩa; Etta discovery trước blue thử",
+        "Contact precedes crossing; one whale identity",
+        "Wool-tail/ocean-nose và ocean waves/ship/circle giữ nguyên",
+        "Không mở rộng local source observations thành mọi blue surface; không bỏ mechanic"
+      ],
+      "target_production_profile_historical": {
+        "repository": "https://github.com/khanhtran719/papercraft-studio",
+        "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+        "channel": "kids-animation (CANDIDATE)",
+        "format": "kids-story (CANDIDATE)",
+        "audience": "User brief: 5–7; understands everyday English; unvalidated",
+        "status": "BLOCKED_AGE_INTERVAL_5_7",
+        "effective_profile": null
+      },
+      "approval_status": {
+        "adaptation_authoring": "AUTHORIZED",
+        "human_acceptance": "PENDING",
+        "production": "NOT_AUTHORIZED",
+        "audience_validation": "NOT_RUN"
+      },
+      "files_checked": 21,
+      "integrity": "PASS",
+      "production_authorized": false,
+      "limit": "Read-only intake; no semantic performance, rights, audience or production approval."
+    }
+  ],
+  "production_authorized": false,
+  "human_acceptance": "PENDING",
+  "local_profile": {
+    "sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178",
+    "file_sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98",
+    "status": "CANDIDATE",
+    "audience": {
+      "age_band": "4-6",
+      "max_age": 7,
+      "min_age": 5
+    },
+    "resolution": "RESOLVED",
+    "approval": "NOT_AUTHORIZED_FOR_PRODUCTION"
+  }
+}

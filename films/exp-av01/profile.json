@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "film",
+  "id": "EXP-AV01",
+  "version": "1.0.0",
+  "channel_id": "kids-animation",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "docs/kids-production/phase-01.3.2A/readiness-authorization.json",
+    "sha256": "270c7bebf0d01c9414ac5890ecde32d752fe064795589fdde5fdaecbc742ff89"
+  },
+  "values": {
+    "identity": {
+      "film_id": "EXP-AV01"
+    },
+    "audience": {
+      "min_age": 5,
+      "max_age": 7
+    },
+    "narration": {
+      "mode": "non-verbal"
+    }
+  },
+  "overrides": [
+    "audience.min_age",
+    "audience.max_age",
+    "narration.mode"
+  ],
+  "locks": []
+}

@@ -1,0 +1,48 @@
+{
+  "revision": "phase02-completion-r1",
+  "runtime_commit": "02e1e0c",
+  "office_command": [
+    "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+    "scripts/render_runtime_pilot.py",
+    "--slug",
+    "nguoi-viet-phan-tiep-theo",
+    "--revision",
+    "phase02-completion-r1"
+  ],
+  "office_exit_code": 0,
+  "retail_status": "COMPLETE",
+  "limits": [
+    "No new TTS request",
+    "No old captures overwritten",
+    "Production render is separate from full-film delivered revision",
+    "Full-speed watching/listening not claimed"
+  ],
+  "retail_exit_code": 0,
+  "retail_command": [
+    "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+    "scripts/render_runtime_pilot.py",
+    "--slug",
+    "validation-retail",
+    "--revision",
+    "phase02-completion-r1"
+  ],
+  "verification_status": "COMPLETE",
+  "verification_exit_code": 0,
+  "verification_command": [
+    "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+    "scripts/verify_runtime_pilots.py",
+    "--revision",
+    "phase02-completion-r1",
+    "--report",
+    "docs/phase-02/completion/narrative-r5/verification.json"
+  ],
+  "review_frames": {
+    "office": 31,
+    "retail": 28,
+    "exit_codes": [
+      0,
+      0
+    ]
+  },
+  "initial_help_attempt": "System python --help could not import PIL; no output/capture. Used existing media venv, no installation."
+}

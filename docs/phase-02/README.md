@@ -1,5 +1,9 @@
 # Phase 02 — trạng thái hiện hành
 
+**Phạm vi mới nhất:** người dùng đã loại phần rùa/thỏ (Kids AV01) khỏi phase hiện tại. Đã dừng phần đó; các diễn giải mở lại AV01 bên dưới là lịch sử bị thay thế. Xem [điều chỉnh phạm vi](completion/scope-correction.md).
+
+**Đợt hoàn tất ngày 03/12/2026 đang tiếp tục tại [completion/](completion/README.md).** Shared nonverbal mux/concat đã kiểm chứng và review độc lập; hai Narrative pilots đã render lại, 2.479 decoded frames khớp baseline. Yêu cầu hiện hành đã mở lại experimental Kids validation; các câu “Kids hoãn” bên dưới thuộc những mốc lịch sử. Phase 02 chưa được ghi COMPLETE và không mở Phase 03.
+
 **F13/F14 đã sửa và kiểm chứng; toàn Phase 02 vẫn PARTIAL.** Sửa trực tiếp main. Kids production đang hoãn; không Phase 03.
 
 - [Kiểm chứng sản xuất hiện hành: runtime-r4](runtime-r4/README.md), [review handoff](runtime-r4/review-handoff.md).

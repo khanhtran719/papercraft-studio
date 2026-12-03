@@ -1,0 +1,20 @@
+{
+  "task": "phase02_av01_performance",
+  "thread_id": "01a23a7e-c6f0-7682-97d9-6fb1cfa729f2",
+  "session_id": 39132,
+  "exit_code_observed": 0,
+  "outcome": "PARTIAL",
+  "observed_at": "2026-12-03T06:19:02.920795+00:00",
+  "served_model": "NOT_ATTESTED",
+  "result_sha256": "4595d0399b8a331e99b0d05a1e31c97883f80e8219e94c9699ac6faf9eece626",
+  "ownership": "Transferred back to coordinator after process exit; scene.js local-frame integration was then applied.",
+  "files_at_integration": {
+    "films/exp-av01/assets.js": "8ff270854c754f5f82a156cb74dd4eb2f7846c9d7cf74b06312fdbf15ce8472d",
+    "films/exp-av01/motion.mjs": "892e13610a38a3eeb6bb53cdec24e8f9b2bda380cb88d13261826c9d10d3af04",
+    "films/exp-av01/scene.js": "5d6ae436a948de5ec9e31d0c812cfc5df984f83ea80f657e2ed72af501b25f13",
+    "films/exp-av01/index.html": "a29559221409e1999efa4464439bca51a240c30e6cbc6ae4607c0e6a1e6fff3d",
+    "films/exp-av01/asset-registry.json": "06747fd9aa1a537373a6325e33db6799fe327dfab4751f62d0759ed19ef2e1e4",
+    "films/exp-av01/performance-plan.md": "b74ae93174a9a2a73fca3a2c59ac0177922b610e229ca19d959eb5b378f5fa36",
+    "films/exp-av01/check_motion.mjs": "9fe0c058b1f491a3499a800444898c9b67b25c37833cc72d32e9f53fae1ae395"
+  }
+}

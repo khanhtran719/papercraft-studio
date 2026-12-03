@@ -1,0 +1,35 @@
+{
+  "revision": "phase02-completion-r1",
+  "pilots": [
+    {
+      "slug": "validation-retail",
+      "frames": 1422,
+      "shots": 5,
+      "preparation_seconds": 0.014536791999999993,
+      "capture_seconds": 63.218349417,
+      "post_seconds": 25.325728250000004,
+      "verification_seconds": 35.4521645,
+      "capture_frames_per_second": 22.493469271401302,
+      "reused_segments": 0,
+      "voice_cues_reused": 17,
+      "external_voice_requests": 0
+    },
+    {
+      "slug": "nguoi-viet-phan-tiep-theo",
+      "frames": 1057,
+      "shots": 8,
+      "preparation_seconds": 0.011602915999999991,
+      "capture_seconds": 50.391603417,
+      "post_seconds": 17.055914917000003,
+      "verification_seconds": 25.709809333000003,
+      "capture_frames_per_second": 20.97571675291072,
+      "reused_segments": 0,
+      "voice_cues_reused": 14,
+      "external_voice_requests": 0
+    }
+  ],
+  "limits": [
+    "CPU/RAM/GPU/authoring cost not measured",
+    "No controlled performance comparison; actual wall times only"
+  ]
+}

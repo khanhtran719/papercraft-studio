@@ -1,0 +1,37 @@
+{
+  "scope": "AV01 experimental r1",
+  "review": "coordinator static/temporal samples from encoded r1 movies; not full-speed or audio listening",
+  "findings": [
+    {
+      "id": "AV01-R1-01",
+      "severity": "MAJOR",
+      "locator": "MT1 local f0-150 / absolute900-1050",
+      "problem": "Clover feet freeze at end of previous run while root continues; disconnected or extended leg shapes visible",
+      "action": "Use complete authored locomotion intervals and a reach-feasible leg solve; add leg mesh endpoint oracle"
+    },
+    {
+      "id": "AV01-R1-02",
+      "severity": "MAJOR",
+      "locator": "MT2 local f120-225 / A9",
+      "problem": "Clover occludes tortoise head/leaf during recognition; source information is not readable",
+      "action": "Separate actor blocking after gentle-foot contact and reframe reveal; no earlier Clover knowledge"
+    },
+    {
+      "id": "AV01-R1-03",
+      "severity": "MAJOR",
+      "locator": "A10 source implementation",
+      "problem": "Unloading root moves with planted feet fixed to root; locomotion missing",
+      "action": "Stance/swing gait on actual unload path; inspect all transfer boundaries"
+    },
+    {
+      "id": "AV01-R1-04",
+      "severity": "MEDIUM",
+      "locator": "r1 preflight startup",
+      "problem": "Local HTTP backlog reset concurrent module requests",
+      "action": "Use bounded larger listen backlog and persist request failures",
+      "status": "FIX_IMPLEMENTED"
+    }
+  ],
+  "full_sequence": "HOLD_PENDING_R2",
+  "revision_budget": "one corrective revision per microtrial"
+}

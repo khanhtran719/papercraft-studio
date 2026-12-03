@@ -1,0 +1,46 @@
+{
+  "scope": "EXP-AV01 Part2 A7-A9 only",
+  "stage": "G1",
+  "status": "PASS_WITH_NOTES",
+  "actor": "coordinator /root",
+  "review_kind": "SELF_REVIEW",
+  "source_adaptation_sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+  "timing": "One 570-frame shot, 30fps, 19s after motion precheck; source clock [900,1470). Nonverbal, no voice measurement required.",
+  "coverage": {
+    "A7": "P10 / local[0,150)",
+    "A8": "P11-P12 / local[150,390)",
+    "A9": "P12 / local[390,570)"
+  },
+  "design_review": "Read full C01/adaptation and master task; preserve lettuce cause, audience-before-Clover information, prop order, single leaf catch, foot trigger, recognition and endpoint. No cut, no retiming, no A10 in pilot.",
+  "visual_review": "Corrected preflight static frames inspected: leaf/mouth and tortoise separated from Clover, same R2 final placement, recognition crouch maintained. Initial occlusion finding P2-PREFLIGHT-001 corrected before capture.",
+  "inputs": {
+    "README.md": "cc42a92ebc979d9a961e74ceb13c7ff0d6b050884d01e562a3e228b40cdfb543",
+    "adapted-sequence.md": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+    "asset-registry.json": "06747fd9aa1a537373a6325e33db6799fe327dfab4751f62d0759ed19ef2e1e4",
+    "assets.js": "853c2e39063638b41ae52bf504f11aa99f66dce09b85c8f3b1bd15a6bd377210",
+    "audio.mjs": "87ffadb9bd3a102484378f482dc3fd9fd43552fa8cf4f77c6ef0f3e41a7e9795",
+    "authorization.json": "a142f7267be691d04e98de45c33a87afcf1578231a9be4224aaff3b0b9afb811",
+    "budget.py": "f61f7a440efefbd74a22a92803ee2237855d62790b81ec5dcaf518f1465eea8e",
+    "check_budget.py": "b2f69476dceb29302e96a7a10d08fc9ce30f5ca85f92982064841905306889de",
+    "check_pilot.mjs": "cf23b14a8ae708d5a88c8a518ac45513d943021ba99fec9e056bfe805c50af20",
+    "contacts.py": "0b3736076ca3fe7156b5794dc8926f75140e31098f45e1c180f3f6c363add7c8",
+    "effective-profile.json": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98",
+    "handoff-manifest.json": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a",
+    "index.html": "9bdcdfb50c635d85540ed3de771ab9f0d533f9d1fff053f52b045c3229cfdedd",
+    "motion.mjs": "ebe0049b98a8018d822c7ecd30798d63ec3a3511168288eccd26cf39d22db46e",
+    "precheck.py": "156f4d609bbcd0e53c81c8c64f008c259061f8a9d6df9a139ac08e7b17d71592",
+    "production.py": "e5d7a86f8a9dbf899a18acaf12ef0ff0ff8ad8d318262a73552e0723dec73b20",
+    "profile.json": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589",
+    "render-spec.json": "51da56eb9b6f29162b4d9629fe157e90f340f7092e29fd8ff1378427c3e893ba",
+    "scene.js": "b77adce42cf3409430b4793c6199b45f9aa9e151106b9a13e92ccd96ec8ec368",
+    "source-beat-map.json": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b",
+    "source.md": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+    "stage_workspace.py": "7f1d7622560a349f6ced20f1797b3a5cbb6e4c7ea0ca610b22b8711bc30d48fb"
+  },
+  "preflight_report_sha256": "07d4eb9ede4f4a4884c0e2e7f9ecec94a2c9cc1a1f18f46a5e3af9ad6642556f",
+  "limits": [
+    "G1 design only, not G2 audiovisual performance or whole-film approval.",
+    "Foreleg stretch remains deferred. Far-side feet can be partly occluded; actual identity/number checked numerically, perception still for encoded review.",
+    "FULL_AV/independent review not yet available."
+  ]
+}

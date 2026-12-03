@@ -1,0 +1,16 @@
+{
+  "finding": "P2-PREFLIGHT-001",
+  "severity": "MAJOR",
+  "observed": "Initial Part 2 path moved Clover in front of leaf/mouth and hid tortoise at recognition.",
+  "evidence_scope": "STATIC_FRAMES_ONLY",
+  "locators": [
+    "pilot-354.png",
+    "pilot-465.png",
+    "pilot-569.png"
+  ],
+  "first_preflight": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/preflight-final",
+  "disposition": "Adjust film-local path to end at accepted R2 position; rerun same 12 selected frames before the one primary capture.",
+  "cap_interpretation": "12 unique preflight frame selections, same selections resampled after blocking correction. All browser time and both versions counted; no creative video capture yet.",
+  "old_report_sha256": "0458ccadbd555e2f41d4a0e89748446eaafb71866a7739b051fde193d841505b",
+  "new_motion_sha256": "ebe0049b98a8018d822c7ecd30798d63ec3a3511168288eccd26cf39d22db46e"
+}

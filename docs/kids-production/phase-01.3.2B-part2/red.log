@@ -1,0 +1,42 @@
+{
+  "frames": 570,
+  "travelAfter37s": 0,
+  "unsupported": 0,
+  "backward": 0,
+  "maxLeg": 0.9613557860048823,
+  "minSupport": 3,
+  "maxStep": 0.016810801529189765,
+  "failures": [
+    "continuous A7-A9 coverage must be [900,1470), 570 frames",
+    "A8 needs continued walk after former MT1 excerpt, not stationary reaching",
+    "A9 exit must retain recognition crouch"
+  ]
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'continuous A7-A9 coverage must be [900,1470), 570 frames',
++   'A8 needs continued walk after former MT1 excerpt, not stationary reaching',
++   'A9 exit must retain recognition crouch'
++ ]
+- []
+
+    at file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/check_pilot.mjs:39:8 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'continuous A7-A9 coverage must be [900,1470), 570 frames',
+    'A8 needs continued walk after former MT1 excerpt, not stationary reaching',
+    'A9 exit must retain recognition crouch'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.17.0

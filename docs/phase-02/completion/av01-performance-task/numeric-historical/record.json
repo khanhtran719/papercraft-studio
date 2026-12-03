@@ -1,0 +1,191 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Film-local reversible behavior; contact/continuity claims require real mesh/media evidence",
+  "invariants": {
+    "clock": "Pure finite absolute clock and reverse/random seek",
+    "ownership": "A6 basket, A8 single leaf, A10 ordered unload",
+    "boundary": "30fps ranges and profile speed, finite input rejection",
+    "render": "Mesh contacts and readable causal performance need browser/media"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/check_motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/index.html",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01/asset-registry.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "parse",
+      "invariants": [
+        "clock"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "JS parse error",
+      "technique": "static",
+      "oracle": "ECMAScript parser",
+      "check_ids": [
+        "assets-parse",
+        "scene-parse"
+      ]
+    },
+    {
+      "id": "motion",
+      "invariants": [
+        "clock",
+        "ownership"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "State resets, duplicated leaf, wrong unload",
+      "technique": "unit",
+      "oracle": "User task and C01 A1-A10 action/ownership order",
+      "check_ids": [
+        "motion-numeric"
+      ]
+    },
+    {
+      "id": "boundary",
+      "invariants": [
+        "boundary"
+      ],
+      "category": "boundary",
+      "failure_mode": "Frame range, camera limit or finite numeric violation",
+      "technique": "unit",
+      "oracle": "30fps, 240-frame trials, effective-profile max_speed=1.5",
+      "check_ids": [
+        "motion-numeric"
+      ]
+    },
+    {
+      "id": "failure",
+      "invariants": [
+        "boundary"
+      ],
+      "category": "failure",
+      "failure_mode": "NaN or Infinity accepted",
+      "technique": "unit",
+      "oracle": "Finite deterministic frame contract",
+      "check_ids": [
+        "motion-numeric"
+      ]
+    },
+    {
+      "id": "media",
+      "invariants": [
+        "render"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Occluded/missing contact or sliding feet",
+      "technique": "e2e",
+      "oracle": "Actual mesh diagnostics and real-speed media review",
+      "check_ids": [
+        "browser-media"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "assets-parse",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "--check",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7",
+      "attempt_id": "61eff5e154414661b03883def3501709",
+      "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/61eff5e154414661b03883def3501709/receipt.json",
+      "artifact_sha256": "3121f1189d8c5cb4c684e7ede9ad88df2a486d12d5d7bb19e3b8611d123dbccf",
+      "attempts": [
+        {
+          "attempt_id": "61eff5e154414661b03883def3501709",
+          "intent": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/61eff5e154414661b03883def3501709/intent.json",
+          "intent_sha256": "d5bdf5aeda6d1ece1200584ce6b701bffe6b0684acb945ada2379d468fc0dcca",
+          "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/61eff5e154414661b03883def3501709/receipt.json",
+          "artifact_sha256": "3121f1189d8c5cb4c684e7ede9ad88df2a486d12d5d7bb19e3b8611d123dbccf",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "scene-parse",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "--check",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7",
+      "attempt_id": "cd0b165f62e64312b94b324ddb2839c8",
+      "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/cd0b165f62e64312b94b324ddb2839c8/receipt.json",
+      "artifact_sha256": "704485aea0584384c65f32b551f3d83f070617e5f1fed53147040451189683be",
+      "attempts": [
+        {
+          "attempt_id": "cd0b165f62e64312b94b324ddb2839c8",
+          "intent": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/cd0b165f62e64312b94b324ddb2839c8/intent.json",
+          "intent_sha256": "694ee4f1a5748b09f0b14c41087c318dfec230d33e4a0486284177591f070236",
+          "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/cd0b165f62e64312b94b324ddb2839c8/receipt.json",
+          "artifact_sha256": "704485aea0584384c65f32b551f3d83f070617e5f1fed53147040451189683be",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion-numeric",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7",
+      "attempt_id": "b227a889c27b4db8aad7d0c7b30c1431",
+      "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/b227a889c27b4db8aad7d0c7b30c1431/receipt.json",
+      "artifact_sha256": "5cfbbdeec024d7d0dfdf74c30ab80cfa70123c858879472a611aae4e0b9a80e7",
+      "attempts": [
+        {
+          "attempt_id": "b227a889c27b4db8aad7d0c7b30c1431",
+          "intent": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/b227a889c27b4db8aad7d0c7b30c1431/intent.json",
+          "intent_sha256": "f63908b5b947aecaf6177775f467bfe7ff73d6f99c02d0783826b7140012a5bf",
+          "artifact": "check-evidence/d7b8733908494b8663ecdb1e923622326482d3b90de0d34707412e7ebe59c7e7/b227a889c27b4db8aad7d0c7b30c1431/receipt.json",
+          "artifact_sha256": "5cfbbdeec024d7d0dfdf74c30ab80cfa70123c858879472a611aae4e0b9a80e7",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "browser-media",
+      "required": true,
+      "status": "not-run",
+      "reason": "Task assigns browser/media to coordinator; this specialist may only check syntax and numeric own files",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio"
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "Browser/media not run; A10 stance locomotion incomplete; A1 daisy and A5 bump contact oracle missing"
+  ]
+}
