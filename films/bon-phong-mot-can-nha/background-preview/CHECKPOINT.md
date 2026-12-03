@@ -1,42 +1,45 @@
-# FLAGSHIP-015 — checkpoint background-r2
+# FLAGSHIP-015 — checkpoint background-r3 (2026-12-04)
 
-Phạm vi hoàn tất: bố cục kiến trúc và 4 ảnh tĩnh 1920×1080 từ Papercraft/Three.js/Chrome thật. **Chờ người dùng chốt bối cảnh.** State vẫn Stage B, revision 3, pilot-only / sequence:n015-threshold; G2/G3/G4 chưa chạy. Không sửa production-state hay xem đây là pilot acceptance.
+Đã dựng đủ vách, trần và mái cho **khối nhà đang có trong source**, theo phản hồi giữ cầu thang nhưng bỏ cách trình bày cắt lớp. Bàn giao 4 ảnh runtime 1920×1080 ở `media/background-r3/pass02/`. **Chờ người dùng chốt bối cảnh; dừng sản xuất tại đây.** Production state giữ nguyên Stage B, revision 3, pilot-only / sequence:n015-threshold; G2/G3/G4 NOT_RUN. Đây không phải pilot/full-film acceptance.
 
-## Phương án và source
+## Bố cục và source
 
-Cầu thang chữ U bên trái: từ cửa bếp → vế dưới đi sang trái → chiếu nghỉ quay lại → vế trên → hành lang lõm trước Phòng 02. Bếp phía dưới và phòng phía trên phù hợp visual bible và đoạn tiếng nói vọng lên trong tháng 4/2024. Đầu thang không đâm vào tường bên phòng; chân thang có khoảng đến ngưỡng bếp rộng hơn. Tường, khuôn cửa, đà trên và bảng số phòng cùng một cấu trúc; lịch 04/2024 treo trên mảng tường cạnh cửa, không tự thêm ngày cụ thể.
+- Giữ cầu thang chữ U bên trái, bếp phía dưới, Phòng 02 tầng trên. Giữ hướng vế thang và các chiếu nghỉ; thêm vách bao buồng thang, mặt trước nhà, các đoạn bị hở, trần và mái gấp xanh. Cửa/cửa sổ có ô mở thật, khung và bậu. Cửa nhà nằm ở phía sàn trống của bếp.
+- Cửa Phòng 02 tiếp tục gắn trong mảng tường; số phòng ngay trên cửa, lịch treo 04/2024 đúng sequence. Không thêm ngày cụ thể.
+- `pilot/assets.js` được cả `pilot/scene.js` và `pilot-r2/scene.js` import; kiến trúc chung nằm trong `pilot/architecture.mjs`.
+- `background-preview/index.html` → `scene.js` → `pilot/scene.js` ở mode environment. Preview ghép phòng với bếp theo `roomAssemblyOffset=[5.7,5.61,1.2]` (bếp tại `[24,0,0]`), đứng thời gian 0 và không chạy performance/audio. Không có tường bị ẩn ở bốn góc này; camera nội thất nằm trong nhà. Fill/exposure preview nội thất được nâng để đọc được vách kín, chưa chốt ánh sáng production.
+- Production scenes vẫn giữ origins cũ để không tự thay motion/blocking. Sau khi người dùng chốt background phải kiểm lại bố trí/camera từng shot trước khi dùng cho phim. Bao kín khối nhà hiện có **không đồng nghĩa đã dựng đủ nội thất/mặt bằng cả bốn phòng**.
 
-- `pilot/assets.js` là asset chung, được cả `pilot/scene.js` và `pilot-r2/scene.js` import. Nó gọi `pilot/architecture.mjs` cho kiến trúc mới.
-- `background-preview/index.html` → `scene.js` → `pilot/scene.js` ở mode environment. Preview lắp hai set theo `roomAssemblyOffset=[5.7,5.61,1.2]` tương đối với set bếp; đồng hồ đứng tại 0, không chạy performance/audio.
-- Tường trước/phải được ẩn có chủ ý theo cutaway, giữ chân tường để đọc ranh giới. Đây là bản cắt lớp kiểm bối cảnh. Production scenes vẫn giữ origins cũ để không tự sửa animation; cần kiểm shot/blocking sau khi người dùng chốt.
-- Giữ nguyên bàn/ghế, diễn xuất, motion/timeline, narration, pilot-r2 và quality evidence cũ. Các media pilot cũ không phải bằng chứng cho asset mới.
+Không sửa bàn/ghế, diễn xuất, animation/timeline, narration, `pilot-r2/`, quality evidence cũ hay `exp-av*`. R2 đã commit ở `1292b77`; metadata bàn giao R2 được lưu tại `history/background-r2/`, giữ nguyên các tham chiếu evidence tương đối gốc để đối chiếu lịch sử, không dùng làm evidence hiện tại. Media R2 và pass01 R3 giữ nguyên.
 
-Đã kế thừa bản nháp background có sẵn trong working tree, không nhận toàn bộ nó là phần mới làm. Bản trước chỉnh được bảo toàn ở `media/background-r2/input-snapshot/`. Phần sửa thêm lần này: nối sàn không chồng, lắp tầng trên tránh tường chắn đầu thang, chân tường cutaway, sàn/chống đỡ, lan can mép hành lang, thu tường bên đúng biên sàn, nới khoảng đến cửa bếp và bốn camera review. Không sửa `exp-av*`.
+## Ảnh đã xem và nhận xét
 
-## Ảnh đã xem và kết quả
+Đã mở xem đủ `overview.png`, `door.png`, `stairs.png`, `kitchen.png` trong **background-r3/pass02**. Hash ảnh và toàn bộ runtime inputs ở `capture-receipt.json`; nhận xét từng góc ở `review.json`.
 
-Bộ bàn giao: `media/background-r2/pass03/` — `overview.png`, `door.png`, `stairs.png`, `kitchen.png`. Đã mở xem cả 4 ảnh cuối; hash/input closure ở `capture-receipt.json`, nhận xét từng góc ở `review.json`. `background-r1/pass01` và `background-r2/pass01` và `pass02` là lịch sử, không phải bộ bàn giao.
+- Tổng thể: vách hai tầng và mái tạo khối kín; cửa/cửa sổ thuộc rõ kiến trúc, phong cách giấy/kem/xanh được giữ.
+- Cửa: toàn bộ biển PHÒNG 02, khung cửa và lịch 04/2024 đọc rõ, có tường và trần bao quanh.
+- Thang–hành lang: vế trên nối chiếu nghỉ và hành lang đến cửa; vách mới không chắn lối lên trong góc đã xem. Cửa hiển thị mở 90°, chưa kiểm sweep hay actor di chuyển.
+- Bếp: từ ngưỡng vào thấy trần/vách kín và cửa nhà phía sàn trống. Khe trần/vách và khe cuối hành lang phát hiện ở pass01 đã sửa trước pass02. Không đánh giá hay sửa va chạm bàn/ghế.
 
-Tự kiểm: cửa có tường/khung/đà; số phòng ngay trên cửa; lịch đọc rõ 04/2024; đường từ hai vế thang qua chiếu nghỉ ra hành lang liên tục trong các góc đã xem. Không thấy giao cắt kiến trúc cản lối ở những góc này. Đo runtime: cửa thông thủy 1.645 units; khoảng từ bậc dưới đến mảng tường bếp 1.755; landing trên dài danh nghĩa 1.63; nhân vật hiện có cao 3.55, thân rộng .84. Đây là kiểm tỷ lệ hình, không chứng nhận công trình thật. Cửa tĩnh được xem đóng và mở 90°, chưa kiểm actor/sweep liên tục.
+Đo từ runtime: cửa thông thủy 1.645 units, khoảng đến chân thang 1.755; chiếu nghỉ trên dài danh nghĩa 1.63, bậc rộng 1.5/cao .24, so với nhân vật cao 3.55/thân rộng .84. Đây là kiểm tỷ lệ hình; không phải kiểm công trình thực tế hoặc chứng minh mọi chuyển động đều không va chạm. Không thấy giao cắt kiến trúc cản lối trong các góc đã xem.
 
-## Kiểm tra thực chạy
+## Kiểm tra thực chạy cho R3
 
-- PASS: capture bốn PNG mới, không page/HTTP errors; 1920×1080, bốn hash khác nhau, hash inputs còn khớp.
-- PASS: kiểm vị trí biển/lịch với tường, khoảng cửa, đầu thang–tường, cùng cao độ và nối sàn; xem `check-preview.py` và `verification.json`.
-- PASS: attempt trùng và `../escape` bị từ chối; hash toàn bộ ảnh cũ giữ nguyên.
-- PASS: Node syntax checks; Python compile cho adapter cũ; `git diff --check`.
-- Bộ test project và package: xem `project-checks.json` (log bộ helper project; layout được kiểm riêng bằng pass03).
-- Evidence validator: `~/.agents/skills/expert-orchestration/scripts/verify-evidence.py check .../background-preview/verification.json` PASS; chỉ xác minh receipt/check contract, không phê duyệt hình hay G2.
-- NOT_RUN: animation/diễn xuất/bàn-ghế, audio, pilot có tiếng, full film, G2/G3/G4, independent review. Review này là **self-review**.
+- PASS capture: bốn PNG runtime thật, 1920×1080, hash khác nhau, không browser/HTTP errors. Chrome 158.0.8127.89 qua Node Playwright đã cài; dùng server capture ghim trong vendor, không cài dependency.
+- PASS receipt: hash inputs còn khớp, zero cutaway; 14 tia kiểm vị trí vách/trần chọn trước đều trúng kiến trúc dự kiến. Kiểm số phòng/lịch gắn tường, khoảng cửa/đầu thang và nối sàn đạt. Tia kiểm là lấy mẫu, không khẳng định kín tuyệt đối mọi điểm.
+- PASS negative: attempt trùng `pass02` và `../escape` bị từ chối; hash toàn bộ file trong output giữ nguyên.
+- PASS project: `python3 -m unittest discover -s tests -v` — 186 tests; `python3 scripts/check_package.py` — 167 pinned files, 77 local links. Log/hash ở `project-checks.json`.
+- PASS Node syntax cho architecture/capture/preview scene; Python compile cho hai adapter/check scripts; `git diff --check`.
+- PASS evidence validator: capture, receipt và negative có receipt thực thi trong `verification.json`; validator contract không phải phê duyệt hình hay G2.
+- Python adapter được giữ để tương thích và kiểm compile; capture thực chạy dùng `capture.mjs` vì Python mặc định không có Playwright.
+- NOT_RUN: animation/contact/diễn xuất/bàn-ghế, narration/audio, pilot có tiếng, full-film, G2/G3/G4, independent review. Nhận xét hình là **coordinator self-review**.
 
-Python mặc định không có Playwright. Đã dùng Node Playwright có sẵn, không cài dependency/dịch vụ. `capture.py` cũ được giữ với tên view/revision cập nhật, chỉ compile; đường capture thực chạy là `capture.mjs`, dùng server ghim của vendor và Chrome đã cài. Lần setup validator đầu thiếu `cwd` nên chưa tạo process/receipt/capture; đã đối chiếu không có pass02 trước khi sửa schema và chạy.
-
-Tái chụp từ repo root, chọn tên attempt mới:
+Tái chụp từ repo root bằng attempt mới (không ghi đè):
 
 ```sh
-node films/bon-phong-mot-can-nha/background-preview/capture.mjs pass04 /Users/trankhanh/MyFolder/Tools/auto-videos/node_modules/playwright/index.mjs
+node films/bon-phong-mot-can-nha/background-preview/capture.mjs pass03 /Users/trankhanh/MyFolder/Tools/auto-videos/node_modules/playwright/index.mjs
 ```
 
-## Điểm chờ quyết định
+## Quyết định tiếp theo
 
-Người dùng chốt hoặc yêu cầu sửa phương án cầu thang chữ U bên trái, Phòng 02 tầng trên và bếp phía dưới. Không còn quyết định không gian nào chặn bộ preview hiện tại. Bố trí các phòng còn lại/cổng/hiên chưa nằm trong phần này. Dừng tại đây; chưa dựng tiếp phim.
+Người dùng xem và chốt hình khối đủ vách/mái cùng quan hệ cầu thang–hành lang–Phòng 02–bếp. Không còn quyết định thiếu nào chặn bộ preview này. Bố trí chi tiết các phòng còn lại, hoàn thiện ngoại cảnh và kiểm shot/blocking thuộc công việc sau khi có chỉ đạo tiếp. Không tự chạy tiếp phase sản xuất.

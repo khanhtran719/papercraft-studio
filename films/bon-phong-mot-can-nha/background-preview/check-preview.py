@@ -8,13 +8,18 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-OUT = HERE.parent / 'media/background-r2/pass03'
+OUT = HERE.parent / 'media/background-r3/pass02'
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 
 def receipt():
     data = json.loads((OUT/'capture-receipt.json').read_text())
     assert data['errors'] == []
     assert [x['view'] for x in data['frames']] == ['overview', 'door', 'stairs', 'kitchen']
+    assert all(r['cutaway'] == [] and r['envelopeVisible'] and all(w['visible'] for w in r['wallsPresent']) for r in data['frames'])
+    assert len(data['enclosure']) == 14
+    for probe in data['enclosure']:
+        assert probe['expected'] in probe['ancestors'], probe
+        assert 0 < probe['distance'] < 15, probe
     hashes = []
     for row in data['frames']:
         p = Path(row['file']); raw = p.read_bytes()
@@ -46,12 +51,12 @@ def receipt():
     # .035 combined edge thickness is allowed at the join, not a doubled floor area.
     assert abs(landing['max'][0]-g['upper-floor']['min'][0]) < .04
     assert g['room-left']['max'][2] < g['upper-10']['min'][2]
-    print(f'PASS receipt: 4 distinct 1920x1080 PNGs; fresh inputs; door {opening:.3f}; ground arrival {arrival:.3f}')
+    print(f'PASS receipt: 4 distinct 1920x1080 PNGs; fresh inputs; 14 enclosure probes; zero hidden walls; door {opening:.3f}; ground arrival {arrival:.3f}')
 
 def negative():
     before = {p.name:sha(p) for p in OUT.iterdir() if p.is_file()}
     module = sys.argv[2]
-    for attempt in ['../escape', 'pass03']:
+    for attempt in ['../escape', 'pass02']:
         result = subprocess.run(['node', str(HERE/'capture.mjs'), attempt, module], capture_output=True)
         assert result.returncode != 0
         expected = b'Supply a new attempt' if attempt.startswith('..') else b'EEXIST'

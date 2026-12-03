@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-MEDIA = HERE.parent / 'media' / 'background-r2'
+MEDIA = HERE.parent / 'media' / 'background-r3'
 
 
 def main():
@@ -53,7 +53,7 @@ def main():
         version = browser.version
         browser.close()
     inputs = {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in sorted(requests) if (ROOT / p).is_file()}
-    result = dict(revision='background-r2', scope='static-background-only', resolution=[1920,1080],
+    result = dict(revision='background-r3', scope='static-background-only', resolution=[1920,1080],
                   browser=version, errors=errors, frames=frames, inputs=inputs, geometry=geometry,
                   review_type='self-review', production_gates='UNCHANGED / NOT_RUN')
     (out / 'capture-receipt.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')

@@ -1,32 +1,35 @@
 {
-  "id": "flagship015-background-r2",
+  "id": "flagship015-background-r3",
+  "reviewed_on": "2026-12-04",
   "state_revision": 3,
   "stage": "B",
-  "scope": "static architecture/background preview for n015-threshold",
+  "scope": "Enclose the existing house block and capture four static background views for n015-threshold",
   "actor": "coordinator-direct",
   "review_type": "self-review",
   "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+  "runtime_input_hashes": "capture-receipt.json#/inputs",
   "acceptance": "PENDING_USER_BACKGROUND_REVIEW",
   "production_gates": "UNCHANGED; G2/G3/G4 NOT_RUN",
+  "user_direction": "Giữ cầu thang hiện tại; dựng đủ vách cho nhà, không dùng cutaway để trình bày cảnh.",
   "viewed": [
     {
-      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/overview.png",
-      "sha256": "41b1bf3bf86ff812c6e1a7da277f7ba3c8e273928f032c479b99c80d4abc7d8f",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/overview.png",
+      "sha256": "92489eba24fbd58f8f2ffb91f5aabda65ced5402b3e9dda11f4d73f1850197f6",
       "view": "overview"
     },
     {
-      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/door.png",
-      "sha256": "ce8838beb075b5b0d5e3136a17166804ce547f8bb21e86cef04abf265e997d47",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/door.png",
+      "sha256": "134e5643be97c6403c12d588f4ee38978f89107564eb1f99c4a5b1f9e5aba8d5",
       "view": "door"
     },
     {
-      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/stairs.png",
-      "sha256": "cadadbb233b85c165fc5a8624a347566dea5bee12ece6267bf59adfe03e338d7",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/stairs.png",
+      "sha256": "cf9a6886f22525d18c1da90f032f8a811226017b4152d1c23cacbbb41b803553",
       "view": "stairs"
     },
     {
-      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/kitchen.png",
-      "sha256": "c26ea4ee16d01a17effd99b60ba9603cefcaa08f88d37090470ed56396556852",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/kitchen.png",
+      "sha256": "0b4e0b5eaf0a138fbbe4552883c6f2fc21aa8f2cea89b00d365f1b2dc0886825",
       "view": "kitchen"
     }
   ],
@@ -34,24 +37,30 @@
     {
       "view": "overview",
       "result": "PASS_WITH_SCOPE_LIMITS",
-      "observation": "Cutaway shows two stair flights, intermediate and upper landings, upper room above kitchen; floor edges meet without doubled surface; front/right walls intentionally omitted with bases retained."
+      "observation": "Khối nhà hiện có được bao bởi vách hai tầng, cửa/cửa sổ có khung và lỗ mở thật, mái gấp xanh và hồi mái. Không ẩn tường. Các mép vách/sàn/mái nối liền trong góc đã xem; chưa phải toàn bộ mặt bằng bốn phòng."
     },
     {
       "view": "door",
       "result": "PASS",
-      "observation": "Door is seated in jambs and wall piers/lintel. PHÒNG 02 centered directly above door. Physical wall calendar reads 2024 / THÁNG / 04. All in the same architectural group."
+      "observation": "Cửa nằm trong mảng tường có khung và đà trên; PHÒNG 02 nằm ngay trên cửa, lịch treo bên cạnh đọc rõ 2024 / THÁNG / 04. Khung và biển không bị crop; tường/trần bao quanh hành lang."
     },
     {
       "view": "stairs",
       "result": "PASS_WITH_SCOPE_LIMITS",
-      "observation": "Upper stair exit clears the room side wall; route continues across landing to recessed door. Door shown open at 90 degrees, furniture preserved. No actor movement verified."
+      "observation": "Camera ở trong buồng thang kín, thấy vế trên nối sàn chiếu nghỉ và hành lang dẫn đến Phòng 02. Không thấy vách mới xuyên qua lối lên ở góc này. Cửa mở 90 độ để đọc liên hệ không gian; chưa kiểm sweep cửa hay di chuyển nhân vật."
     },
     {
       "view": "kitchen",
       "result": "PASS_WITH_SCOPE_LIMITS",
-      "observation": "Lower tread ends before the wall; widened arrival leads through a framed kitchen opening. Rails/support posts sit outside the central entrance. Existing furniture not reworked or accepted."
+      "observation": "Nhìn từ ngưỡng vào bếp thấy trần, vách và cửa nhà trên phía sàn trống. Khe trần/vách của pass01 đã đóng. Bàn/ghế và diễn xuất không thuộc đánh giá lần này."
     }
   ],
+  "enclosure_checks": {
+    "probe_count": 14,
+    "passed": true,
+    "hidden_architectural_walls": 0,
+    "limit": "14 ray probes cover selected opaque wall/ceiling locations; not a proof of every seam or actor collision."
+  },
   "measurements_world_units": {
     "character_height": 3.55,
     "character_torso_width": 0.84,
@@ -63,10 +72,11 @@
     "stair_rise": 0.24
   },
   "limitations": [
-    "Four static cameras only, no full trajectory/actor collision/audio review.",
-    "Assembly offset is preview-only: production scenes retain their separate set origins and existing animation. New architecture will need shot/blocking validation after user background approval.",
-    "Cutaway is a set-layout review, not a finished shot or full house plan. Other guest rooms/front gate are outside this scope.",
-    "No independent reviewer or human acceptance. Old pilot evidence does not verify changed assets."
+    "Four static cameras only; no continuous door sweep, actor/contact, furniture or audio review.",
+    "Room/kitchen assembly offset [5.7,5.61,1.2] is preview-only. Production scenes retain separate origins and existing motion; shots/blocking need validation after user background approval.",
+    "Enclosure covers the existing modeled house block (guestroom, hall, stairs and kitchen); other guestroom interiors and complete four-room plan have not been authored.",
+    "Interior preview fill/exposure was adjusted to read the closed room; this is not final production lighting.",
+    "No independent review or user acceptance; old pilot media does not verify current assets."
   ],
   "preservation": {
     "adopted_existing_draft": [
@@ -83,8 +93,9 @@
       "quality/check-evidence/",
       "films/exp-av*"
     ],
-    "production_state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+    "production_state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+    "previous_delivery": "history/background-r2/ (archived metadata; original relative evidence paths retained)"
   },
   "next_owner": "user",
-  "next_action": "Approve or revise this U-stair / upper room / lower kitchen background. Stop production here."
+  "next_action": "Chốt hoặc yêu cầu sửa hình khối đủ vách/mái và bố cục trong bộ background-r3/pass02. Dừng sản xuất tại đây."
 }

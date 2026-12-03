@@ -11,7 +11,7 @@ const [attempt,modulePath]=process.argv.slice(2);
 if(!/^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(attempt||'')||!modulePath?.startsWith('/'))
   throw new Error('Supply a new attempt name and absolute path to installed Playwright; no packages are installed.');
 const {chromium}=await import(pathToFileURL(modulePath));
-const out=resolve(here,'../media/background-r2',attempt);
+const out=resolve(here,'../media/background-r3',attempt);
 await mkdir(out); // Exclusive directory: preserve all previous and partial attempts.
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const server=spawn('python3',['-u','-c',`import importlib.util,sys,threading
@@ -48,12 +48,37 @@ try{
     return Object.fromEntries(names.map(n=>{const o=a.root.getObjectByName(n),b=new T.Box3().setFromObject(o);
       return [n,{min:b.min.toArray(),max:b.max.toArray()}];}));
   });
+  const enclosure=await page.evaluate(()=>{
+    const T=pilotHarness.THREE,a=pilotAssets;pilotHarness.scene.updateMatrixWorld(true);
+    const probes=[
+      ['kitchen-right',[31,3,2],[1,0,0],'kitchen-right'],
+      ['kitchen-back',[32,3,-2],[0,0,-1],'kitchen-back'],
+      ['kitchen-front',[31,3,3],[0,0,1],'house-front-ground'],
+      ['kitchen-ceiling',[31,3,3],[0,1,0],'upper-floor'],
+      ['ceiling-wall-joint',[31,5.4,2],[1,0,0],'kitchen-right'],
+      ['hall-return',[26.5,8,6],[1,0,0],'door-reveal-return'],
+      ['hall-end',[24.6,8,5.8],[0,0,1],'hall-end-wall'],
+      ['stairwell-west',[15,6,0],[-1,0,0],'stairwell-left-upper'],
+      ['stairwell-back',[18,8,0],[0,0,-1],'stairwell-back-upper'],
+      ['stairwell-front',[21,8,4.5],[0,0,1],'stairwell-front-upper'],
+      ['room-right',[33,8,0],[1,0,0],'room-right'],
+      ['room-back',[35.5,8,0],[0,0,-1],'room-back'],
+      ['room-front',[35,8,3],[0,0,1],'room-front'],
+      ['room-ceiling',[33,9,0],[0,1,0],'room-ceiling']
+    ];
+    return probes.map(([id,origin,direction,expected])=>{
+      const ray=new T.Raycaster(new T.Vector3(...origin),new T.Vector3(...direction),.02,30);
+      const hit=ray.intersectObjects([a.architecture.roomShell,a.architecture.kitchenShell],true)[0];
+      const ancestors=[];for(let o=hit?.object;o;o=o.parent)if(o.name)ancestors.push(o.name);
+      return {id,origin,direction,expected,ancestors,distance:hit?.distance??null};
+    });
+  });
   const inputs={};
   requests.add(relative(root,fileURLToPath(import.meta.url)));
   requests.add('vendor/papercraft/skills/papercraft/scripts/capture.py');
   for(const p of [...requests].sort())try{inputs[p]=hash(await readFile(join(root,p)));}catch(e){if(e.code!=='ENOENT')throw e;}
-  await writeFile(join(out,'capture-receipt.json'),JSON.stringify({revision:'background-r2',scope:'static-background-only',
-    resolution:[1920,1080],browser:browser.version(),errors,frames,inputs,geometry,
+  await writeFile(join(out,'capture-receipt.json'),JSON.stringify({revision:'background-r3',scope:'static-background-only',
+    resolution:[1920,1080],browser:browser.version(),errors,frames,inputs,geometry,enclosure,
     review_type:'self-review',production_gates:'UNCHANGED / NOT_RUN'},null,2)+'\n');
   if(errors.length)throw new Error(JSON.stringify(errors));
   console.log('PASS four static runtime screenshots; no browser/HTTP errors');
