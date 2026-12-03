@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-03",
+  "scope": "two comparison demos; not complete full-film r2",
+  "fps": 30,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "frames_per_demo": 1235,
+  "seconds_per_demo": 41.166666666666664,
+  "fresh_capture_frames": 1205,
+  "fresh_capture_shots": 8,
+  "historical_segments_reused": 0,
+  "narration_cues": 10,
+  "narration_speed": 1,
+  "removed_framing": [
+    "f014-c0001",
+    "f014-c0002"
+  ],
+  "coordinator_review": "sampled encoded stills and technical checks; not full-speed listening or independent review",
+  "G4": "PENDING",
+  "files": {
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/Demo-A.mp4": {
+      "bytes": 25877997,
+      "sha256": "8ea9009e9c42d4f4f447f273ec913778e0714c3b455a22af3b85f34e5102163b"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/Demo-B.mp4": {
+      "bytes": 25857523,
+      "sha256": "88d5276689256482eb3d6fe8f29fdbb47393e69ffb23d9c12bf172dcc6f1dab8"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/subtitle.srt": {
+      "bytes": 1067,
+      "sha256": "5d3cf8c1db8e00fa0f05c01ca8538deb7ae730ba7f404567caae0486aec4bd0a"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/timeline.json": {
+      "bytes": 10144,
+      "sha256": "2e497224fc4d5df5c9474dc3490d5f3b6c8a166b7556e6c35613bee562571b0c"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/post-input-manifest.json": {
+      "bytes": 16074,
+      "sha256": "d7c5ff31f3353599a742d25d749305c7d1dea7763d9501046fdeb0e92b32c813"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/A-qa.json": {
+      "bytes": 963,
+      "sha256": "92f0dfc1152f5e9b4aff83bd9a482acb008732fe6bfbac87907e4511d3c423d3"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/delivery/B-qa.json": {
+      "bytes": 963,
+      "sha256": "e9ff5687529dec3dddbefc11899a8689667ff396356ce4b75f065b12abfba78c"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/evidence.json": {
+      "bytes": 8544,
+      "sha256": "b5980e1f619dae381a16237974b5e87d3fa1b446f6ad4349256fe43c786e7598"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/segments/input-manifest.json": {
+      "bytes": 14658,
+      "sha256": "115a335a9d9093700831ef1a5fef0a9959c48f7e1560505d35fcf7ba18bbc75c"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/segments/segment-receipts.json": {
+      "bytes": 6692,
+      "sha256": "40b11112a5ede55fead42030a7b92c31de3c3afbdbdb7efef70487d28820f299"
+    },
+    "films/nguoi-viet-phan-tiep-theo/media/edit-r2/demo-r1/segments/browser-checks.json": {
+      "bytes": 119258,
+      "sha256": "dd6395c26472a83baba426dc21b1c8fdb220f0418ded27d3aaf93d9555624a64"
+    }
+  }
+}

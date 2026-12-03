@@ -1,0 +1,65 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 1205,
+  "shots": [
+    {
+      "id": "opening-r2",
+      "start_frame": 0,
+      "end_frame": 283,
+      "edit_start_frame": 0,
+      "edit_end_frame": 283
+    },
+    {
+      "id": "export-s02",
+      "start_frame": 283,
+      "end_frame": 413,
+      "edit_start_frame": 283,
+      "edit_end_frame": 413
+    },
+    {
+      "id": "early-music-s02",
+      "start_frame": 413,
+      "end_frame": 549,
+      "edit_start_frame": 4547,
+      "edit_end_frame": 4683
+    },
+    {
+      "id": "early-music-s03",
+      "start_frame": 549,
+      "end_frame": 658,
+      "edit_start_frame": 4683,
+      "edit_end_frame": 4792
+    },
+    {
+      "id": "demo-s01",
+      "start_frame": 658,
+      "end_frame": 743,
+      "edit_start_frame": 4792,
+      "edit_end_frame": 4877
+    },
+    {
+      "id": "demo-s02",
+      "start_frame": 743,
+      "end_frame": 929,
+      "edit_start_frame": 4877,
+      "edit_end_frame": 5063
+    },
+    {
+      "id": "demo-s03",
+      "start_frame": 929,
+      "end_frame": 1110,
+      "edit_start_frame": 5063,
+      "edit_end_frame": 5244
+    },
+    {
+      "id": "demo-s04",
+      "start_frame": 1110,
+      "end_frame": 1205,
+      "edit_start_frame": 5244,
+      "edit_end_frame": 5339
+    }
+  ],
+  "cues": []
+}
