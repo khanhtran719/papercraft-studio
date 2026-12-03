@@ -1,0 +1,242 @@
+{
+  "revision": "background-r3",
+  "reviewed_on": "2026-12-04",
+  "actor": "coordinator-direct",
+  "review_type": "self-review-reassessment",
+  "independent_reviewer": false,
+  "findings": [
+    {
+      "id": "BGR3-01",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Chưa có mặt bằng toàn nhà đáng tin",
+      "view": "overview",
+      "observation": "Khối nhà được đóng quanh một guestroom và bếp/thang, chưa thể hiện dãy bốn phòng phía sau, phần cha mẹ sinh hoạt phía trước, hiên và lối nối. Hiện là một khối hộp dài với mặt bên đặc và mái liền; thiếu quan hệ kiến trúc mà source/visual bible đã xác lập.",
+      "consequence": "Đủ vách nhưng không giải thích được căn nhà của câu chuyện; đổi góc sau này dễ phải nối thêm không gian tuỳ tiện.",
+      "requested_revision": "Chốt sơ đồ tổng thể đơn giản, vị trí bốn phòng và tuyến đi trước; chỉ cần khối/vách/cửa dự phòng, chưa cần nội thất các phòng còn lại. Giữ thang U nếu nằm hợp lý trên sơ đồ này.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md",
+          "line": 8,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt",
+          "line": 23,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 114,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-02",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Cửa mở và đồ hành lang tạo điểm thắt ngay đầu thang",
+      "view": "stairs, door",
+      "observation": "Cánh cửa mở 90 độ ra hành lang, gần vùng đến từ chiếu nghỉ. Mép cửa và khối service có khoảng AABB theo x chỉ 1.055 units tại dải z chồng nhau khoảng .185; thân nhân vật rộng .84. Đây là điểm thắt tiềm năng ở chỗ đổi hướng, không phải bằng chứng toàn bộ đường đi bị chặn.",
+      "consequence": "Người vừa lên thang phải xử lý mở cửa/đứng nói chuyện/vòng qua đồ trong cùng vùng nhỏ; preview cửa đóng che mất vấn đề này.",
+      "requested_revision": "Tạo khoảng đứng trước cửa rõ ràng, tách nó khỏi đầu thang; kiểm hướng mở cửa vào phòng hoặc hốc cửa. Vị trí khối service cần được cân nhắc sau khi chốt luồng đi, chưa sửa prop ở lượt review.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+          "line": 77,
+          "sha256": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+          "line": 85,
+          "sha256": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "line": 26,
+          "sha256": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-03",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Bếp quá rỗng so với cụm sinh hoạt",
+      "view": "kitchen",
+      "observation": "Bàn/tủ dồn ở trái, nửa phải và hậu cảnh là sàn/tường trống rất lớn; cửa nhà nằm tận rìa. Không gian đọc như gian nhà chưa bố trí, trọng tâm sinh hoạt gia đình yếu.",
+      "consequence": "Cảnh dừng ở ngưỡng bếp thiếu cảm giác gia đình đang sống, và khoảng trống không có công năng đủ rõ trong góc này.",
+      "requested_revision": "Điều chỉnh ranh giới/kích thước hoặc phân khu của phòng theo công năng và đường vào; chọn góc thấy lớp ngưỡng–cụm sinh hoạt–hậu cảnh. Không lấp sàn bằng đồ trang trí ngẫu nhiên, chưa sửa bàn/ghế.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 64,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 130,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "line": 16,
+          "sha256": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-04",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Cửa sổ chưa nhất quán và thiếu chiều sâu ngoài nhà",
+      "view": "stairs, kitchen, overview",
+      "observation": "Cửa sổ mới ở mặt trước mở ra nền be rỗng; cửa sổ sau bếp/phòng vẫn là panel có cây giấy gắn trước mảng tường đặc. Hai cách dựng đọc khác nhau; ngoài cửa sổ chưa có lớp mái nhà/vườn như visual bible.",
+      "consequence": "Không gian kín trông như hộp dựng giữa nền trống; cửa sổ bếp dễ đọc như tranh/ô trang trí.",
+      "requested_revision": "Thống nhất cửa sổ thành lỗ mở có chiều dày và khung, đặt lớp cảnh ngoài tối thiểu có khoảng cách thật ở các hướng camera thấy.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+          "line": 70,
+          "sha256": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 65,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md",
+          "line": 10,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-05",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Camera review làm tỷ lệ và luồng đi khó đọc",
+      "view": "door, stairs, kitchen",
+      "observation": "FOV cửa/thang/bếp lần lượt 60/59/66 trong khi visual bible định hướng 34–38. Tiền cảnh sát máy phình lớn, các mảng sàn bị kéo dài; góc thang chỉ diễn giải tốt vế trên, chưa cho đọc trọn quan hệ chân thang–bếp. Không có người mẫu tỷ lệ tĩnh trong bộ ảnh.",
+      "consequence": "Người xem khó phân biệt chật/rộng do thiết kế hay do phối cảnh; bộ preview chưa đủ tốt để chốt lưu thông.",
+      "requested_revision": "Dùng camera có khoảng lùi hợp lý, lens gần định hướng phim; thêm một góc ngang tầm mắt có nhân vật đứng tĩnh làm thước tỷ lệ và góc giải thích chân thang. Không ẩn tường để cứu khung hình.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "line": 12,
+          "sha256": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md",
+          "line": 16,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-06",
+      "severity": "MINOR",
+      "status": "OPEN",
+      "title": "Lan can cũ bị chôn trong vách mới",
+      "view": "stairs / source",
+      "observation": "hall-guard có bbox x[21,22.4175], y[7.0025,7.1375], z[6.3325,6.4675], nằm trong thể tích thiết kế của pier phía phải stairwell-front-upper: x[19.6,22.62], y[5.45,11.06], z[6.31,6.49]. Đo kiểm mặt mesh không phát hiện mặt cắt nhau; đây là cấu kiện bị bao trong khối vách, không phải kết luận va chạm bề mặt.",
+      "consequence": "Còn sót cấu kiện của phương án cutaway sau khi đóng nhà; chi tiết mép chiếu nghỉ chưa được tổ chức lại.",
+      "requested_revision": "Rà lại lan can theo mép sàn thực sự hở, bỏ đoạn nằm trong vách và nối tay vịn rõ ở các chỗ chuyển tiếp.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 107,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 118,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-07",
+      "severity": "MINOR",
+      "status": "OPEN",
+      "title": "Vật liệu, bảng phòng và lịch quá nặng về thị giác",
+      "view": "all, especially door",
+      "observation": "Tường/sàn/trần cùng vùng nâu xám với vân dày và viền tối; ít tách lớp. Biển rộng 1.45 so với cánh cửa 1.55 (khoảng 94%), lịch rộng 1.0; cụm chữ chiếm ưu thế trong góc cửa. Vị trí và tháng/năm đúng, nhưng tỷ lệ/độ tương phản tạo cảm giác bảng minh hoạ.",
+      "consequence": "Chất Papercraft mềm và cảm giác nhà ở bị yếu; người xem chú ý bảng nhãn nhiều hơn không gian.",
+      "requested_revision": "Giảm nhiễu/vân ở mảng lớn, tách sáng tường–trần–gỗ; thu gọn biển/lịch vừa đủ đọc ở camera chốt. Đây là đánh giá mỹ thuật, không phải sai số hình học.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 52,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "line": 55,
+          "sha256": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md",
+          "line": 14,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    },
+    {
+      "id": "BGR3-08",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "title": "Bố cục kiểm chưa là bố cục dùng chung với shot",
+      "view": "source / delivery",
+      "observation": "Phòng chỉ được đưa lên trên bếp trong background-preview/scene.js; asset gốc vẫn khởi tạo room tại gốc và kitchen tại x=24. Bộ ảnh thể hiện một cấu hình lắp ráp riêng.",
+      "consequence": "Chốt ảnh hiện tại chưa bảo đảm shot thật đọc cùng một căn nhà; các checks hiện có không chứng minh điều này.",
+      "requested_revision": "Sau khi thống nhất thiết kế, xác lập một bố cục canonical và kế hoạch áp cho các shot. Lượt review này không sửa animation, camera production hay origin.",
+      "source_refs": [
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "line": 11,
+          "sha256": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f"
+        },
+        {
+          "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+          "line": 67,
+          "sha256": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068"
+        }
+      ],
+      "affected_artifacts": [
+        "pilot/architecture.mjs",
+        "background-preview/scene.js"
+      ]
+    }
+  ]
+}

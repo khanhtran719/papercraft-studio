@@ -43,3 +43,7 @@ node films/bon-phong-mot-can-nha/background-preview/capture.mjs pass03 /Users/tr
 ## Quyết định tiếp theo
 
 Người dùng xem và chốt hình khối đủ vách/mái cùng quan hệ cầu thang–hành lang–Phòng 02–bếp. Không còn quyết định thiếu nào chặn bộ preview này. Bố trí chi tiết các phòng còn lại, hoàn thiện ngoại cảnh và kiểm shot/blocking thuộc công việc sau khi có chỉ đạo tiếp. Không tự chạy tiếp phase sản xuất.
+
+## Review lại theo phản hồi người dùng — 2026-12-04
+
+Kết luận mỹ thuật/bố cục trước đây được thay bằng **HOLD_BACKGROUND_DESIGN**; xem `review-r3-critique/creative-review.md`, `review-findings.json` và `review-verdict.json`. Có 6 MAJOR, 2 MINOR; không thay source, media hoặc production-state. Các check kỹ thuật R3 vẫn là bằng chứng chạy được, không phải bối cảnh đã đạt. Đã kiểm freshness và đo runtime tĩnh cửa mở/service/lan can; chưa kiểm chuyển động. Chờ quyết định hướng sửa, không chạy tiếp sản xuất.

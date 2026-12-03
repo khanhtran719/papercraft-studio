@@ -1,0 +1,62 @@
+{
+  "revision": "background-r3",
+  "source_commit": "4a2a57ff344d0bc2543eb9882d8d14169bd5a150",
+  "actor": "coordinator-direct",
+  "review_type": "self-review-reassessment",
+  "independent_reviewer": false,
+  "verdict": "HOLD_BACKGROUND_DESIGN",
+  "scope": "Static architecture/art/camera review only; not G2/G3/G4",
+  "blocking_findings": [
+    "BGR3-01",
+    "BGR3-02",
+    "BGR3-03",
+    "BGR3-04",
+    "BGR3-05",
+    "BGR3-08"
+  ],
+  "targets": [
+    {
+      "view": "overview",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/overview.png",
+      "sha256": "92489eba24fbd58f8f2ffb91f5aabda65ced5402b3e9dda11f4d73f1850197f6"
+    },
+    {
+      "view": "door",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/door.png",
+      "sha256": "134e5643be97c6403c12d588f4ee38978f89107564eb1f99c4a5b1f9e5aba8d5"
+    },
+    {
+      "view": "stairs",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/stairs.png",
+      "sha256": "cf9a6886f22525d18c1da90f032f8a811226017b4152d1c23cacbbb41b803553"
+    },
+    {
+      "view": "kitchen",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/kitchen.png",
+      "sha256": "0b4e0b5eaf0a138fbbe4552883c6f2fc21aa8f2cea89b00d365f1b2dc0886825"
+    }
+  ],
+  "freshness": "All four PNG and recorded runtime input hashes checked and match.",
+  "runtime_probe": {
+    "door_open_degrees": 90,
+    "door_service_bbox_gap_x": 1.054999999850992,
+    "bbox_overlap_z": 0.1850000001490117,
+    "character_torso_width": 0.84,
+    "rail_surface_intersections_found": 0,
+    "rail_contained_in_nominal_solid_wall_volume": true,
+    "limits": "Gap is a local AABB measurement, not an actor/sweep or global path collision test. Rail containment compares measured box to source wall volume."
+  },
+  "supersedes": "Earlier visual PASS/PASS_WITH_SCOPE_LIMITS assessment in background-preview/review.json; mechanical check results remain unchanged.",
+  "strengths": [
+    "Cửa có khung và mảng tường; biển số đặt ngay trên cửa.",
+    "Lịch 04/2024 đúng thời điểm.",
+    "Có liên hệ tầng trên/bếp qua thang U và phong cách giấy/kem/xanh còn được giữ."
+  ],
+  "not_run": [
+    "New capture/render",
+    "Animation/contact/furniture review",
+    "Audio/full pilot/full film",
+    "Independent review"
+  ],
+  "production_state": "UNCHANGED; user acceptance absent; no gate promotion"
+}
