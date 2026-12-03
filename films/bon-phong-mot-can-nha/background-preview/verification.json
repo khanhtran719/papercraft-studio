@@ -1,0 +1,188 @@
+{
+  "risk": "LOW",
+  "risk_reason": "Local static preview capture only; unique output directory, local server, no audio/video or remote writes.",
+  "invariants": {
+    "four-stills": "Exactly four different 1920x1080 runtime PNGs, fresh inputs, no page errors.",
+    "preserve": "Existing attempt directories and production inputs are never overwritten."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/check-preview.py"
+  ],
+  "categories": {
+    "boundary": {
+      "status": "required",
+      "reason": "Existing output directories must be refused."
+    },
+    "changed-behavior": {
+      "status": "required",
+      "reason": "Capture current architecture from the four requested views."
+    }
+  },
+  "scenarios": [
+    {
+      "id": "static-preview",
+      "invariants": [
+        "four-stills"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Missing, stale, blank or wrong-size frame; browser load error.",
+      "technique": "integration",
+      "oracle": "User requests four distinct real runtime previews at known output size; independently decode PNG IHDR and verify receipt hashes.",
+      "check_ids": [
+        "capture",
+        "receipt"
+      ]
+    },
+    {
+      "id": "no-overwrite",
+      "invariants": [
+        "preserve"
+      ],
+      "category": "boundary",
+      "failure_mode": "Reusing an attempt or traversal overwrites media.",
+      "technique": "integration",
+      "oracle": "Existing preview bytes and hashes must remain identical; invalid/traversal attempt and duplicate attempt must exit nonzero.",
+      "check_ids": [
+        "negative"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "capture",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "13ee4f4bd60b4ae3b72616464baac326",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/13ee4f4bd60b4ae3b72616464baac326/receipt.json",
+      "artifact_sha256": "8a9fe5f833c93f37b10bd759f9af559f00532ee74070f491f5827e64c37719d1",
+      "attempts": [
+        {
+          "attempt_id": "f3ddbf695c0b41239b6f3d5208bc9c8c",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/f3ddbf695c0b41239b6f3d5208bc9c8c/intent.json",
+          "intent_sha256": "2617ef802b4000f4ea4a600a08b9a154056a7dff4877584839a05c9bc1e1ce57",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/f3ddbf695c0b41239b6f3d5208bc9c8c/receipt.json",
+          "artifact_sha256": "daf4829b8a637e46aaa9957ef9cad46c48c7eed55657a720f734b13d53963a76",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "13ee4f4bd60b4ae3b72616464baac326",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/13ee4f4bd60b4ae3b72616464baac326/intent.json",
+          "intent_sha256": "325b2bae997dc136df6ef33b361b76c1f0af0ca5e011cd062a8cc7128af9f418",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/13ee4f4bd60b4ae3b72616464baac326/receipt.json",
+          "artifact_sha256": "8a9fe5f833c93f37b10bd759f9af559f00532ee74070f491f5827e64c37719d1",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "fbb6b1da950147ffa4781dff6b9795a9",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/fbb6b1da950147ffa4781dff6b9795a9/receipt.json",
+      "artifact_sha256": "9742724dee5b1f2425b4f0c20fa7ed3c1c9470157d92684edaac0cffe8353fea",
+      "attempts": [
+        {
+          "attempt_id": "9f7882c491f5417d82976dc5c5a63cb4",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/9f7882c491f5417d82976dc5c5a63cb4/intent.json",
+          "intent_sha256": "d731fcd917cafcba4d18d1bc05de0af0f41ce70a27c8352b25152bde210b7cc8",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/9f7882c491f5417d82976dc5c5a63cb4/receipt.json",
+          "artifact_sha256": "badb5a71a8ce0861ff94d811501b6e3c9d49f066c9999504a42997c471287e45",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "fbb6b1da950147ffa4781dff6b9795a9",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/fbb6b1da950147ffa4781dff6b9795a9/intent.json",
+          "intent_sha256": "71cddbee41ca41e7905abe83947ec44cb4c4205d5fd82382a4b86e1912d339b5",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/fbb6b1da950147ffa4781dff6b9795a9/receipt.json",
+          "artifact_sha256": "9742724dee5b1f2425b4f0c20fa7ed3c1c9470157d92684edaac0cffe8353fea",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "86099e400cf649408195ad0c7ae4c36f",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/86099e400cf649408195ad0c7ae4c36f/receipt.json",
+      "artifact_sha256": "221cae337f1c7057c12b46d253eb7e5318e22268dded4d00ab5ca3e126622f2c",
+      "attempts": [
+        {
+          "attempt_id": "73f0a3f2c58a4c8e8cd21bad7a1998aa",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/73f0a3f2c58a4c8e8cd21bad7a1998aa/intent.json",
+          "intent_sha256": "da583c683cbb6bebf6491956ead3f5e991b030700697821b747da0bcfbaff498",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/73f0a3f2c58a4c8e8cd21bad7a1998aa/receipt.json",
+          "artifact_sha256": "aa734312584f98bf1b0cba584e5ff9495ed26450e40ee6262a21365d43c6a16c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "86099e400cf649408195ad0c7ae4c36f",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/86099e400cf649408195ad0c7ae4c36f/intent.json",
+          "intent_sha256": "d2b088fdb4829694c5551a30020f345659a1c277b1c956bbe161daf4d8ca56d9",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/86099e400cf649408195ad0c7ae4c36f/receipt.json",
+          "artifact_sha256": "221cae337f1c7057c12b46d253eb7e5318e22268dded4d00ab5ca3e126622f2c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No audiovisual pilot, full film or animation/contact validation.",
+    "Self-review only; no independent reviewer or human background acceptance."
+  ],
+  "runner_setup_note": "First run was not started: missing cwd field raised KeyError before receipt or process creation; no pass02 directory/process existed. Corrected record schema."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "flagship015-background-r2",
+  "state_revision": 3,
+  "stage": "B",
+  "scope": "static architecture/background preview for n015-threshold",
+  "actor": "coordinator-direct",
+  "review_type": "self-review",
+  "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+  "acceptance": "PENDING_USER_BACKGROUND_REVIEW",
+  "production_gates": "UNCHANGED; G2/G3/G4 NOT_RUN",
+  "viewed": [
+    {
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/overview.png",
+      "sha256": "41b1bf3bf86ff812c6e1a7da277f7ba3c8e273928f032c479b99c80d4abc7d8f",
+      "view": "overview"
+    },
+    {
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/door.png",
+      "sha256": "ce8838beb075b5b0d5e3136a17166804ce547f8bb21e86cef04abf265e997d47",
+      "view": "door"
+    },
+    {
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/stairs.png",
+      "sha256": "cadadbb233b85c165fc5a8624a347566dea5bee12ece6267bf59adfe03e338d7",
+      "view": "stairs"
+    },
+    {
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r2/pass03/kitchen.png",
+      "sha256": "c26ea4ee16d01a17effd99b60ba9603cefcaa08f88d37090470ed56396556852",
+      "view": "kitchen"
+    }
+  ],
+  "visual_findings": [
+    {
+      "view": "overview",
+      "result": "PASS_WITH_SCOPE_LIMITS",
+      "observation": "Cutaway shows two stair flights, intermediate and upper landings, upper room above kitchen; floor edges meet without doubled surface; front/right walls intentionally omitted with bases retained."
+    },
+    {
+      "view": "door",
+      "result": "PASS",
+      "observation": "Door is seated in jambs and wall piers/lintel. PHÒNG 02 centered directly above door. Physical wall calendar reads 2024 / THÁNG / 04. All in the same architectural group."
+    },
+    {
+      "view": "stairs",
+      "result": "PASS_WITH_SCOPE_LIMITS",
+      "observation": "Upper stair exit clears the room side wall; route continues across landing to recessed door. Door shown open at 90 degrees, furniture preserved. No actor movement verified."
+    },
+    {
+      "view": "kitchen",
+      "result": "PASS_WITH_SCOPE_LIMITS",
+      "observation": "Lower tread ends before the wall; widened arrival leads through a framed kitchen opening. Rails/support posts sit outside the central entrance. Existing furniture not reworked or accepted."
+    }
+  ],
+  "measurements_world_units": {
+    "character_height": 3.55,
+    "character_torso_width": 0.84,
+    "door_clear_width": 1.645,
+    "door_leaf_height": 3.85,
+    "lower_arrival_clearance": 1.755,
+    "upper_landing_nominal_depth_along_travel": 1.63,
+    "stair_tread_width": 1.5,
+    "stair_rise": 0.24
+  },
+  "limitations": [
+    "Four static cameras only, no full trajectory/actor collision/audio review.",
+    "Assembly offset is preview-only: production scenes retain their separate set origins and existing animation. New architecture will need shot/blocking validation after user background approval.",
+    "Cutaway is a set-layout review, not a finished shot or full house plan. Other guest rooms/front gate are outside this scope.",
+    "No independent reviewer or human acceptance. Old pilot evidence does not verify changed assets."
+  ],
+  "preservation": {
+    "adopted_existing_draft": [
+      "pilot/assets.js architectural import",
+      "pilot/architecture.mjs r1",
+      "background-preview r1"
+    ],
+    "pre_task_snapshot": "media/background-r2/input-snapshot/manifest.json",
+    "untouched_and_unstaged": [
+      "pilot-r2/",
+      "quality/findings-register.json",
+      "quality/revision-r2-evidence.json",
+      "quality/black-silence-scan.json",
+      "quality/check-evidence/",
+      "films/exp-av*"
+    ],
+    "production_state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+  },
+  "next_owner": "user",
+  "next_action": "Approve or revise this U-stair / upper room / lower kitchen background. Stop production here."
+}
