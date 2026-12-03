@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "timing": "audio",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 1881,
+  "total_samples": 3009600,
+  "cues": [
+    {
+      "id": "c0001",
+      "text": "Quỳnh đặt năm đêm trong tháng tư.",
+      "source_unit_ids": [
+        "u056"
+      ],
+      "samples": 73805,
+      "audio": "voice/c0001.wav",
+      "audio_sha256": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+      "pause_after_frames": 12,
+      "cache_key": "28bfd5a60ffbef3c5d7e0de6722e10c85385957fa2af558a69dd3ca7299d383d",
+      "start_frame": 24,
+      "end_frame": 71,
+      "start_sample": 38400
+    },
+    {
+      "id": "c0002",
+      "text": "Buổi đầu, chị kê máy tính lên bàn rồi chuyển ghế hai lần.",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "samples": 173973,
+      "audio": "voice/c0002.wav",
+      "audio_sha256": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+      "pause_after_frames": 10,
+      "cache_key": "7bb3b8b8f46f3ed215d8bf7858dfe9ef749f06b1a7308555e055de0f048db31c",
+      "start_frame": 83,
+      "end_frame": 192,
+      "start_sample": 132800
+    },
+    {
+      "id": "c0003",
+      "text": "Cái ghế mây của bạn nhìn hợp với phòng nhưng tựa lưng không hợp với một buổi làm việc dài.",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "samples": 218605,
+      "audio": "voice/c0003.wav",
+      "audio_sha256": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+      "pause_after_frames": 16,
+      "cache_key": "42003d69c539eaf88f604c4fc1a37b3cc988d2cfec3664c494b68f11b74a83e9",
+      "start_frame": 202,
+      "end_frame": 339,
+      "start_sample": 323200
+    },
+    {
+      "id": "c0004",
+      "text": "Bạn đổi chiếc ghế chắc hơn từ dưới nhà.",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "samples": 112189,
+      "audio": "voice/c0004.wav",
+      "audio_sha256": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+      "pause_after_frames": 16,
+      "cache_key": "4ee76f55ff1410a8491cb4cc81564ea30b327aa7772e94e3ef31e2245b71df9a",
+      "start_frame": 355,
+      "end_frame": 426,
+      "start_sample": 568000
+    },
+    {
+      "id": "c0005",
+      "text": "Chị ngồi thử, cảm ơn, đóng cửa lại.",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "samples": 125555,
+      "audio": "voice/c0005.wav",
+      "audio_sha256": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+      "pause_after_frames": 26,
+      "cache_key": "9c170ebc5b7dbb0ecfa006b254df4032b2dbd0ce2f02fc63cabdcc5245af023d",
+      "start_frame": 442,
+      "end_frame": 521,
+      "start_sample": 707200
+    },
+    {
+      "id": "c0006",
+      "text": "Đến chiều, mẹ có hai người bạn tới chơi.",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "samples": 118732,
+      "audio": "voice/c0006.wav",
+      "audio_sha256": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+      "pause_after_frames": 10,
+      "cache_key": "7de2f8470c6925836ef8b548950147303f55e3db04df01ca0d98441a39dd0557",
+      "start_frame": 547,
+      "end_frame": 622,
+      "start_sample": 875200
+    },
+    {
+      "id": "c0007",
+      "text": "Họ nói chuyện dưới bếp.",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "samples": 48249,
+      "audio": "voice/c0007.wav",
+      "audio_sha256": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+      "pause_after_frames": 12,
+      "cache_key": "823376cbfc119ab11459997702268c9cd614ce46b578e3280137870381db2de3",
+      "start_frame": 632,
+      "end_frame": 663,
+      "start_sample": 1011200
+    },
+    {
+      "id": "c0008",
+      "text": "Bạn đang làm phòng bên cạnh thì nhận tin của Quỳnh: tiếng nói vọng lên trong cuộc họp.",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "samples": 183568,
+      "audio": "voice/c0008.wav",
+      "audio_sha256": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+      "pause_after_frames": 20,
+      "cache_key": "edc40d897bd9e6b0d4f07034604934d6f287572f1875a0e3d190ef8b1ec4d791",
+      "start_frame": 675,
+      "end_frame": 790,
+      "start_sample": 1080000
+    },
+    {
+      "id": "c0009",
+      "text": "Bạn xuống cầu thang, định nhờ mọi người nói nhỏ.",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "samples": 120366,
+      "audio": "voice/c0009.wav",
+      "audio_sha256": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+      "pause_after_frames": 12,
+      "cache_key": "e4ce39f3c11f45ff3749345d53c39817639317aebe769c3158213a52f4a58e2f",
+      "start_frame": 810,
+      "end_frame": 886,
+      "start_sample": 1296000
+    },
+    {
+      "id": "c0010",
+      "text": "Mẹ đứng dậy lấy thêm chén, nhường lối cho bạn, rồi quay lại câu chuyện đang dở.",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "samples": 210528,
+      "audio": "voice/c0010.wav",
+      "audio_sha256": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+      "pause_after_frames": 14,
+      "cache_key": "96fd88cc7d4c8f70d2c50213303ac2a5f13bf7257133e1bc1e9a1df763c2b527",
+      "start_frame": 898,
+      "end_frame": 1030,
+      "start_sample": 1436800
+    },
+    {
+      "id": "c0011",
+      "text": "Bạn dừng ở cửa bếp.",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "samples": 50951,
+      "audio": "voice/c0011.wav",
+      "audio_sha256": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+      "pause_after_frames": 24,
+      "cache_key": "39bc99fa85dc5e0ead5e4dddcc98b2b6ff59788fedd73af62f23bb481d055aa2",
+      "start_frame": 1044,
+      "end_frame": 1076,
+      "start_sample": 1670400
+    },
+    {
+      "id": "c0012",
+      "text": "Đây không phải ba vị khách đang làm ồn ở sảnh khách sạn.",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "samples": 140574,
+      "audio": "voice/c0012.wav",
+      "audio_sha256": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+      "pause_after_frames": 36,
+      "cache_key": "9e17ec6058d22204731119b39aa8930cd7bd578d3b13e8d9d997408189796d5d",
+      "start_frame": 1100,
+      "end_frame": 1188,
+      "start_sample": 1760000
+    },
+    {
+      "id": "c0013",
+      "text": "Tối ấy, bạn giải thích với Quỳnh rằng nhà có sinh hoạt chung, không yên tuyệt đối cả ngày.",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "samples": 261987,
+      "audio": "voice/c0013.wav",
+      "audio_sha256": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+      "pause_after_frames": 14,
+      "cache_key": "c820ca9defce6e7f7de0d8e97f8d0a089ef52f00bc40657efa805befd88a7cb0",
+      "start_frame": 1224,
+      "end_frame": 1388,
+      "start_sample": 1958400
+    },
+    {
+      "id": "c0014",
+      "text": "Chị nói chỉ cần biết trước khoảng nào có tiếng động để thu xếp buổi gọi quan trọng.",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "samples": 234764,
+      "audio": "voice/c0014.wav",
+      "audio_sha256": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+      "pause_after_frames": 16,
+      "cache_key": "2cbc84d9bdef87dea10e09bde8ede0d5355a3f7806c62c3666a510c018d0fc51",
+      "start_frame": 1402,
+      "end_frame": 1549,
+      "start_sample": 2243200
+    },
+    {
+      "id": "c0015",
+      "text": "Bạn thử đóng cửa phòng cùng chị, nghe lại từ hành lang, đổi chỗ bàn sang phía trong.",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "samples": 238849,
+      "audio": "voice/c0015.wav",
+      "audio_sha256": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+      "pause_after_frames": 28,
+      "cache_key": "2c0c5222c216fa3e367c41138c1121bb3d5aff102eee9879e9292e446a0190e7",
+      "start_frame": 1565,
+      "end_frame": 1715,
+      "start_sample": 2504000
+    },
+    {
+      "id": "c0016",
+      "text": "Phần nào không sửa được, bạn nói rõ.",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "samples": 113876,
+      "audio": "voice/c0016.wav",
+      "audio_sha256": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+      "pause_after_frames": 0,
+      "cache_key": "b2c6d4905b4d4d75d2f9e43c1056a699f49979a7cb9eb0690c25b1d0493aa3ed",
+      "start_frame": 1743,
+      "end_frame": 1815,
+      "start_sample": 2788800
+    }
+  ],
+  "shots": [
+    {
+      "id": "n015-threshold-s01",
+      "start_frame": 0,
+      "end_frame": 198
+    },
+    {
+      "id": "n015-threshold-s02",
+      "start_frame": 198,
+      "end_frame": 351
+    },
+    {
+      "id": "n015-threshold-s03",
+      "start_frame": 351,
+      "end_frame": 438
+    },
+    {
+      "id": "n015-threshold-s04",
+      "start_frame": 438,
+      "end_frame": 543
+    },
+    {
+      "id": "n015-threshold-s05",
+      "start_frame": 543,
+      "end_frame": 671
+    },
+    {
+      "id": "n015-threshold-s06",
+      "start_frame": 671,
+      "end_frame": 806
+    },
+    {
+      "id": "n015-threshold-s07",
+      "start_frame": 806,
+      "end_frame": 894
+    },
+    {
+      "id": "n015-threshold-s08",
+      "start_frame": 894,
+      "end_frame": 1040
+    },
+    {
+      "id": "n015-threshold-s09",
+      "start_frame": 1040,
+      "end_frame": 1220
+    },
+    {
+      "id": "n015-threshold-s10",
+      "start_frame": 1220,
+      "end_frame": 1561
+    },
+    {
+      "id": "n015-threshold-s11",
+      "start_frame": 1561,
+      "end_frame": 1881
+    }
+  ],
+  "actions": [
+    {
+      "id": "adjust-chair",
+      "start_frame": 83,
+      "end_frame": 192,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "replace-chair",
+      "start_frame": 347,
+      "end_frame": 436,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "close-door",
+      "start_frame": 442,
+      "end_frame": 521,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "notification",
+      "start_frame": 675,
+      "end_frame": 790,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "stairs",
+      "start_frame": 806,
+      "end_frame": 886,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "cup",
+      "start_frame": 898,
+      "end_frame": 1030,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "hesitate",
+      "start_frame": 1044,
+      "end_frame": 1188,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "negotiate",
+      "start_frame": 1224,
+      "end_frame": 1549,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "test-door",
+      "start_frame": 1561,
+      "end_frame": 1620,
+      "clock": "sequence-absolute"
+    },
+    {
+      "id": "move-desk",
+      "start_frame": 1695,
+      "end_frame": 1770,
+      "clock": "sequence-absolute"
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 1920,
+  "height": 1080,
+  "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+  "revision": "pilot-r1",
+  "action_frames": {
+    "adjust-chair": {
+      "start_frame": 83,
+      "end_frame": 192
+    },
+    "replace-chair": {
+      "start_frame": 347,
+      "end_frame": 436
+    },
+    "close-door": {
+      "start_frame": 442,
+      "end_frame": 521
+    },
+    "notification": {
+      "start_frame": 675,
+      "end_frame": 790
+    },
+    "stairs": {
+      "start_frame": 806,
+      "end_frame": 886
+    },
+    "cup": {
+      "start_frame": 898,
+      "end_frame": 1030
+    },
+    "hesitate": {
+      "start_frame": 1044,
+      "end_frame": 1188
+    },
+    "negotiate": {
+      "start_frame": 1224,
+      "end_frame": 1549
+    },
+    "test-door": {
+      "start_frame": 1561,
+      "end_frame": 1620
+    },
+    "move-desk": {
+      "start_frame": 1695,
+      "end_frame": 1770
+    }
+  },
+  "duration_seconds": 62.7,
+  "voice_provider": "LucyLab",
+  "voice_id": "vobfq29MDccJJPpsVLHZxV",
+  "pose_frames": [
+    83,
+    137,
+    192,
+    347,
+    391,
+    436,
+    442,
+    481,
+    521,
+    675,
+    732,
+    790,
+    806,
+    846,
+    886,
+    898,
+    964,
+    1030,
+    1044,
+    1116,
+    1188,
+    1224,
+    1386,
+    1549,
+    1561,
+    1590,
+    1620,
+    1695,
+    1732,
+    1770
+  ],
+  "review_frames": [
+    0,
+    83,
+    99,
+    137,
+    192,
+    197,
+    198,
+    274,
+    347,
+    350,
+    351,
+    391,
+    394,
+    436,
+    437,
+    438,
+    442,
+    481,
+    490,
+    521,
+    542,
+    543,
+    607,
+    670,
+    671,
+    675,
+    732,
+    738,
+    790,
+    805,
+    806,
+    846,
+    850,
+    886,
+    893,
+    894,
+    898,
+    964,
+    967,
+    1030,
+    1039,
+    1040,
+    1044,
+    1116,
+    1130,
+    1188,
+    1219,
+    1220,
+    1224,
+    1386,
+    1390,
+    1549,
+    1560,
+    1561,
+    1590,
+    1620,
+    1695,
+    1721,
+    1732,
+    1770,
+    1880
+  ]
+}

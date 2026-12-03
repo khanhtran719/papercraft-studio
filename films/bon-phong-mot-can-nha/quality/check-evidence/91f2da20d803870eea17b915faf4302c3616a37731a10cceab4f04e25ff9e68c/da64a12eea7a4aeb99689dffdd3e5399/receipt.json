@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "record_id": "91f2da20d803870eea17b915faf4302c3616a37731a10cceab4f04e25ff9e68c",
+  "check_id": "motion",
+  "attempt_id": "da64a12eea7a4aeb99689dffdd3e5399",
+  "command": [
+    "node",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T10:27:33.476257+00:00",
+  "finished": "2026-12-03T10:27:33.561879+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/index.html": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/scene.js": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/motion.mjs": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/subtitle.srt": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/authorization.json": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/timeline.json": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/check-production.py": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/check-motion.mjs": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/production.py": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/sound.mjs": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js": "1211aeb115e09b53257034b323f7e089ba57a898b1e38a94eef580a8bf8de573"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 1,
+  "stderr_omitted_lines": 0
+}
