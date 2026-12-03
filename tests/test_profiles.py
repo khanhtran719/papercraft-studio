@@ -126,8 +126,8 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(impact(a,c,['camera'])['decision'],'REUSE')
         self.assertEqual(impact(a,c,['@provenance'])['decision'],'STALE')
 
-    def test_T09_age_band_applies_to_actual_interval(self):
-        x=inputs('kids-animation');x[1]['values']['audience']['max_age']=8
+    def test_T09_supported_age_range_applies_to_actual_interval(self):
+        x=inputs('kids-animation');x[1]['values']['audience']['max_age']=11
         with self.assertRaisesRegex(ProfileError,'age'):resolve(x)
         x=inputs('kids-animation');del x[1]['values']['safety']
         with self.assertRaises(ProfileError):resolve(x)

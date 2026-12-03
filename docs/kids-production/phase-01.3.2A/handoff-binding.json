@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+  "repository": "https://github.com/khanhtran719/kids-animation-lab",
+  "schema": {
+    "path": "research/phase-01.3/handoff-contract.schema.json",
+    "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+  },
+  "delivery_manifest": {
+    "path": "research/phase-01.3/evidence/package-manifest.json",
+    "sha256": "b36049cbe9297515e1f11cff64f5fa6c46e49d45c3b93bd2294c9eadce34aabb"
+  },
+  "source_freeze": {
+    "path": "research/phase-01.3/source-freeze.json",
+    "sha256": "7abcaa2c8c987f4ded4afa8ae9d3bd2a0d306e3c932df9f50230512b5de896e1"
+  },
+  "packages": [
+    {
+      "experiment_id": "EXP-AV01",
+      "manifest_path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "manifest_sha256": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a",
+      "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+      "adaptation_revision": "1.0.0",
+      "beat_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "creative_invariants": [
+        "Clover chưa biết rùa trước A9; audience có head cue A1",
+        "Lettuce là động cơ; Clover choices gây escalation",
+        "Sandwich chase/reveal/bite rõ; không explanatory narration",
+        "Unloading A10, không animal distress/restraint"
+      ]
+    },
+    {
+      "experiment_id": "EXP-AV02",
+      "manifest_path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "manifest_sha256": "79c061ca257666f7a774289de1812bf22558bd76ecab3d647956536686bc8714",
+      "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+      "adaptation_revision": "1.0.0",
+      "beat_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "creative_invariants": [
+        "Em chủ động chọn lượt cuối; Kit chờ và mời",
+        "Giữ hai source lines và neutral prior-context card",
+        "Remnant→thin ice→cave, không restoration/refreeze",
+        "Không moral/narration hoặc ép buồn; pine cone transfer rõ"
+      ]
+    },
+    {
+      "experiment_id": "EXP-AV03",
+      "manifest_path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "manifest_sha256": "0a8a11d4afa056db9fbc0b1af60dba5544b65e76a2cff3f3e4faae6956392177",
+      "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+      "adaptation_revision": "1.0.2",
+      "beat_ids": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W8"
+      ],
+      "creative_invariants": [
+        "Red/white boundaries có nghĩa; Etta discovery trước blue thử",
+        "Contact precedes crossing; one whale identity",
+        "Wool-tail/ocean-nose và ocean waves/ship/circle giữ nguyên",
+        "Không mở rộng local source observations thành mọi blue surface; không bỏ mechanic"
+      ]
+    }
+  ]
+}

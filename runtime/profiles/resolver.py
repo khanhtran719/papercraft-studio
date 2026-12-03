@@ -140,10 +140,13 @@ def resolve(layers):
     if channel=='kids-animation':require(band!='adult','kids age band required')
     if band!='adult':
         band_low,band_high=map(int,band.split('-'))
-        require(band_low<=low<=high<=band_high,'age interval outside production age band')
+        # The exact target interval may span guidance bands. Keep the primary
+        # guidance anchored to the youngest target age; never clamp the brief.
+        require(2<=low<=high<=10,'age interval outside supported kids ages 2-10')
+        require(band_low<=low<=band_high,'age band must contain youngest target age')
     else:require(low>=18,'adult age range must begin at 18 or above')
     status=next((s for s in ('DRAFT','CANDIDATE') if any(x['status']==s for x in layers)),'APPROVED')
-    result={'schema_version':1,'resolver_version':'1.0.0','schema_sha256':hashlib.sha256(SCHEMA_PATH.read_bytes()).hexdigest(),
+    result={'schema_version':1,'resolver_version':'1.1.0','schema_sha256':hashlib.sha256(SCHEMA_PATH.read_bytes()).hexdigest(),
             'status':status,'values':expand(values),'origins':origins,'locks':locked,'layers':records}
     result['sha256']=digest(result)
     return result
@@ -152,7 +155,7 @@ def verify_snapshot(snapshot):
     require(isinstance(snapshot,dict),'invalid snapshot')
     data={k:v for k,v in snapshot.items() if k!='sha256'}
     require(snapshot.get('sha256')==digest(data),'effective profile hash mismatch')
-    require(snapshot.get('schema_version')==1 and snapshot.get('resolver_version')=='1.0.0','unsupported snapshot version')
+    require(snapshot.get('schema_version')==1 and snapshot.get('resolver_version') in ('1.0.0','1.1.0'),'unsupported snapshot version')
     require(snapshot.get('schema_sha256')==hashlib.sha256(SCHEMA_PATH.read_bytes()).hexdigest(),'stale schema hash')
 
 def freeze(snapshot,path):
