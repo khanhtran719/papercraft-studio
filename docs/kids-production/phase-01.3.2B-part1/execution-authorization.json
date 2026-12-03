@@ -1,0 +1,66 @@
+{
+  "user_request": "/Users/trankhanh/.codex/attachments/ce3a17a9-65de-4ffb-844e-566b39501512/Pasted text.txt",
+  "request_sha256": "7b633d1f83d044e0496d33445531bbd8056556dc34caad9cd402a1f1fa7fe88c",
+  "scope": "MT1 and MT2 only; each <=8s; Direction A/C1 r5 experimental working art",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "handoff_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+  "adaptation_revision": "1.0.0",
+  "adaptation_sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+  "profile_hash": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178",
+  "reviewed_baseline": "8385df40e45476739214125a6ab08955484faee2",
+  "actual_head": "02e1e0c7cdd29d49dfaccfa5c1f2caf1bc5300aa",
+  "inherited_uncommitted_source": {
+    "origin": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01",
+    "hashes": {
+      "assets.js": "b9c0bf40183359cb0de7bf81fb6fb9608daefde519eaff87b88e8c69b383e35d",
+      "motion.mjs": "5214b3cd0ab50675bfbf68d0177a809333c11f9227e58ffb2475c93cf14fa311",
+      "scene.js": "5d6ae436a948de5ec9e31d0c812cfc5df984f83ea80f657e2ed72af501b25f13",
+      "index.html": "a29559221409e1999efa4464439bca51a240c30e6cbc6ae4607c0e6a1e6fff3d",
+      "asset-registry.json": "06747fd9aa1a537373a6325e33db6799fe327dfab4751f62d0759ed19ef2e1e4",
+      "check_motion.mjs": "a0cf7d411cc58317b219e4f82eefe9784e4ad8d6e1a6153cea992d5aa28dd9d5",
+      "source.md": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "adapted-sequence.md": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+      "profile.json": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589",
+      "effective-profile.json": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98",
+      "handoff-manifest.json": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a",
+      "source-beat-map.json": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b",
+      "production.py": "fb160dab090a1dae5c2c1475c5f8641197c3a1a4475ae45d87a49f27469c4ec0",
+      "contacts.py": "79cf4ba10433e1a4e2699a489b9c98cf25c9bbb6e0e0922337c1bbcc422265d4",
+      "audio.mjs": "87ffadb9bd3a102484378f482dc3fd9fd43552fa8cf4f77c6ef0f3e41a7e9795",
+      "render-spec.json": "65fcf7ec496de8e8659e4fa7b0ac4d44f4d28b0a104c7c7f2ed8ada556c164d4"
+    },
+    "owner_thread": "01a2373b-9a98-7c83-843e-a86ab72f19bd",
+    "owner_status_observed": "idle/interrupted; last turn completed 2026-12-03T06:28:22Z",
+    "preservation": "read-only copy; original files and media are outside this task edits"
+  },
+  "art_revision": "visuals-r5/attempt-03",
+  "storyboard_revision": "storyboard-r1 selected-delivery",
+  "media_directory": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203",
+  "disk_free_bytes": 6869696512,
+  "clock": {
+    "conservative_start_utc": "2026-12-03T06:40:00+00:00",
+    "deadline_utc": "2026-12-03T08:10:00+00:00",
+    "recorded_utc": "2026-12-03T06:48:21.792335+00:00"
+  },
+  "caps": {
+    "primary_launches": 2,
+    "per_trial_launches": 1,
+    "clip_seconds": 8,
+    "agent_elapsed_minutes": 90,
+    "render_wall_minutes": 30,
+    "media_bytes": 2147483648,
+    "human_active_hours": 2,
+    "paid_services": 0
+  },
+  "prior_trials": "Historical r1 MT1/MT2 completed before this task, not reused as current output. This new request supplies two bounded primary launches; no revisions authorized.",
+  "stop_conditions": [
+    "any cap",
+    "input drift",
+    "capture failure or material rerender needed: preserve and propose revision; no automatic retry",
+    "no full AV01 or Part 2"
+  ],
+  "launches": [],
+  "human_acceptance": "PENDING",
+  "channel_art_approval": "NOT_GRANTED",
+  "official_species": "UNSPECIFIED"
+}

@@ -1,0 +1,114 @@
+{
+  "source_handoff": {
+    "files": [
+      {
+        "repository": "https://github.com/khanhtran719/kids-animation-lab",
+        "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+        "story_id": "C01",
+        "revision": "Round02 edited candidate frozen before comparative and Red Team",
+        "path": "research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+        "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/README.md",
+        "sha256": "6d9e649b757475ad2a67ad4587bff39a4b8736458d74d5062368b175bb98f6af"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+        "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/beat-map.json",
+        "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+        "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+        "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+        "sha256": "5623c2ba4e20d61ffcaf57e8784fec554b67a36e9c78e1523ffd1987c3d13ac2"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+        "sha256": "841d5571200276b45feb5b201c79c508cb6df50f6f0a17514f2dae421cb91909"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+        "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/requirements-index.json",
+        "sha256": "c81379b0c06106e1a1c8f15491e7a35cea442b45d9dfe3beec62fcd2520a7d26"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/source-reference.json",
+        "sha256": "76d2d69255bbad14bb38d463c2376fa4bbc6439867188dbd953ed7e8f2b43da7"
+      },
+      {
+        "path": "research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+        "sha256": "494cc20502dce44d96de5496fbc413982d59dbd3ef88028b9278f29aa8d8e3cc"
+      },
+      {
+        "path": "research/phase-01.3/handoff-contract-v0.1.md",
+        "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+      },
+      {
+        "path": "research/phase-01.3/handoff-contract.schema.json",
+        "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+      },
+      {
+        "path": "research/phase-01.3/audiovisual-review-rubric.md",
+        "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+      },
+      {
+        "path": "research/phase-01.3/production-feedback-contract.md",
+        "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6"
+      },
+      {
+        "path": "research/phase-01.3/papercraft-capability-audit.md",
+        "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c"
+      },
+      {
+        "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+        "sha256": "f8a7a00b98452d4c428f72aea2771a5a07830fc96a3629e8c4e355885f7aef19"
+      },
+      {
+        "path": "research/phase-01.3/experiment-portfolio.md",
+        "sha256": "bc73a6496b6581b212636134f5b9e634ee5a33482c6b3b10fadbcde922a8f4b7"
+      }
+    ],
+    "status": "PASS"
+  },
+  "profile": {
+    "content_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178",
+    "status": "PASS"
+  },
+  "visuals-r5": {
+    "manifest_sha256": "abab0cb9ea36cd2ff07058974f300de2cec2dd30b30963a0c40e27d220bdcd64",
+    "files": 30,
+    "status": "PASS"
+  },
+  "storyboard-r1": {
+    "manifest_sha256": "333a6c0895109d63987a3f9a56cd911b5bed7329d8a8c8d6f7af3335c29a77aa",
+    "files": 59,
+    "status": "PASS"
+  },
+  "baseline_tests": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "exit": 0,
+    "tests": 176,
+    "log_sha256": "89bb729d61591716aea64aa5d6ca27ea140e2f4b71174e8fb2057f7a722a67c7"
+  },
+  "environment": {
+    "python": "3.9.13",
+    "node": "v24.17.0",
+    "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2 Copyright (c) 2007-2026 the FFmpeg developers",
+    "head": "02e1e0c7cdd29d49dfaccfa5c1f2caf1bc5300aa"
+  }
+}
