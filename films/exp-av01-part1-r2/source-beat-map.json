@@ -1,0 +1,216 @@
+{
+  "schema_version": "0.1",
+  "sequence_id": "EXP-AV01-SEQ01",
+  "adaptation_revision": "1.0.0",
+  "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+  "sequence_scope": "C01 P03–P14; primary experiment P04–P12, no P15–P17 ending",
+  "necessary_context": "Opening đã có picnic và giỏ rau như P01–P02. Source P03 được đưa vào đầu để audience biết hơn Clover; P13–P14 là exit context. Không cần context card hoặc lời dẫn.",
+  "target_seconds": 56,
+  "clock": "Ordered creative beats; not a render frame timeline",
+  "beats": [
+    {
+      "beat_id": "A1",
+      "source_paragraphs": [
+        "P02",
+        "P03"
+      ],
+      "proposed_seconds": 4,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Mùi rau ở giỏ",
+      "character_intention": "Rùa tìm rau; Clover chỉnh picnic",
+      "visible_action": "A small green head peeps from beneath the yellow cloth. Its nostrils twitch towards the lettuce in Clover’s basket. Clover straightens a daisy, looking away.",
+      "observable_reaction": "Nose hướng giỏ, Clover không quay theo.",
+      "information_and_function": "Audience có cue sớm; Clover chưa biết bàn là rùa.",
+      "ending_state": "Picnic trên mai; giỏ ở tay Clover; lettuce còn giỏ.",
+      "continuity_dependency": "Clover eyeline khỏi mép khăn; audience thấy head.",
+      "failure_condition": "Clover thấy head hoặc audience không thấy cue.",
+      "suggested_framing": "Một composition chứa Clover, giỏ và mép khăn; không cần full animal reveal.",
+      "audio_intent": "Rustle nhẹ; không voice/explanatory cue.",
+      "estimate_start_seconds": 0,
+      "estimate_end_seconds": 4
+    },
+    {
+      "beat_id": "A2",
+      "source_paragraphs": [
+        "P04"
+      ],
+      "proposed_seconds": 4,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Clover lùi ngắm bàn",
+      "character_intention": "Giữ picnic đẹp; rùa theo rau",
+      "visible_action": "Clover steps back to admire the picnic. The covered table shuffles after her. A cup gives her tummy a gentle bump. She blinks.",
+      "observable_reaction": "Blink/ngừng chân, không đau.",
+      "information_and_function": "Cause basket→table; movement surprise.",
+      "ending_state": "Giỏ vẫn theo Clover; cup nguyên vị trí trên mai.",
+      "continuity_dependency": "Cup không bay/đổi owner; khoảng đi ngắn.",
+      "failure_condition": "Bump mạnh hoặc motion không liên hệ giỏ.",
+      "suggested_framing": "Giữ cả người/bàn trong cùng khung nếu đủ.",
+      "audio_intent": "Soft cup rattle tại contact, không crash.",
+      "estimate_start_seconds": 4,
+      "estimate_end_seconds": 8
+    },
+    {
+      "beat_id": "A3",
+      "source_paragraphs": [
+        "P05"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Bàn chạm quá gần",
+      "character_intention": "Clover thử đổi vị trí ghế",
+      "visible_action": "She moves her stool along the path. The table follows. She takes the stool back. The table follows again. The daisies nod with it.",
+      "observable_reaction": "Clover nhìn từ ghế sang bàn, khó hiểu.",
+      "information_and_function": "Repetition với reverse direction; thất bại do giỏ vẫn theo người.",
+      "ending_state": "Ghế và Clover ở vị trí thứhai; table gần giỏ.",
+      "continuity_dependency": "Basket attached to arm throughout, distinct cup/jug positions.",
+      "failure_condition": "Bàn follow stool khi giỏ đứng yên hoặc camera đảo trục gây nhầm.",
+      "suggested_framing": "Shared wide giữ đường đi; insert không thay causal view.",
+      "audio_intent": "Footstep/shuffle phân lớp, không accent mọi nhịp.",
+      "estimate_start_seconds": 8,
+      "estimate_end_seconds": 14
+    },
+    {
+      "beat_id": "A4",
+      "source_paragraphs": [
+        "P06"
+      ],
+      "proposed_seconds": 5,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Clover đi vòng ghế",
+      "character_intention": "Thử xem bàn còn theo không",
+      "visible_action": "Clover walks round the stool. The table follows her round. She stops. It stops. Her eyes narrow. Under the cloth, two other eyes narrow back.",
+      "observable_reaction": "Hai gaze đối ứng nhưng Clover không nhìn thấy eyes thấp.",
+      "information_and_function": "Pattern recognition của audience, không giải đố xong cho Clover.",
+      "ending_state": "Cả hai dừng; giỏ trong tầm mùi.",
+      "continuity_dependency": "Stool cố định; rùa không teleport giữa sides.",
+      "failure_condition": "Reaction pair làm Clover phát hiện rùa trước reveal.",
+      "suggested_framing": "Có thể low cutaway chỉ audience nhìn, giữ axis.",
+      "audio_intent": "Khoảng yên khi cả hai dừng.",
+      "estimate_start_seconds": 14,
+      "estimate_end_seconds": 19
+    },
+    {
+      "beat_id": "A5",
+      "source_paragraphs": [
+        "P07"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Giỏ được giấu sau lưng",
+      "character_intention": "Clover muốn nhìn vật cứ bám mình",
+      "visible_action": "Clover tucks the basket behind her back. The table edges towards it. As she turns to inspect the table, the basket turns with her. The table follows it behind her again. She turns in a small, increasingly awkward circle.",
+      "observable_reaction": "Liếc sau vai, động tác hơi bực chứ hoảng.",
+      "information_and_function": "Audience thấy lettuce motivation; Clover tự duy trì chase.",
+      "ending_state": "Giỏ vẫn tay; không chuyển lên bàn.",
+      "continuity_dependency": "Path theo food target và khoảng trống chân/ghế.",
+      "failure_condition": "Continuous spinning vô cớ hoặc rùa đẩy ngã.",
+      "suggested_framing": "Framing thấy basket và face-turn đồng thời.",
+      "audio_intent": "Shuffle/rustle; tránh nhạc ra lệnh cười.",
+      "estimate_start_seconds": 19,
+      "estimate_end_seconds": 26
+    },
+    {
+      "beat_id": "A6",
+      "source_paragraphs": [
+        "P08",
+        "P09"
+      ],
+      "proposed_seconds": 4,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Clover chán vòng đuổi",
+      "character_intention": "Dùng giỏ như vật chặn",
+      "visible_action": "She plants the basket in the middle of the cloth. The table stops. Clover folds her arms and gives it a firm, satisfied nod.",
+      "observable_reaction": "Nod tự tin có pause để nhận false success.",
+      "information_and_function": "Successful solution creates next demand.",
+      "ending_state": "Giỏ owner=mai/table; cups/jug/plate không biến mất.",
+      "continuity_dependency": "Bàn dừng do target giờ ở trên, không do clamp.",
+      "failure_condition": "Thêm dây/weight pin rùa hoặc cause đọc thành trừng phạt.",
+      "suggested_framing": "Medium đủ thấy đặt giỏ/contact trước reaction.",
+      "audio_intent": "Soft set-down rồi quiet beat.",
+      "estimate_start_seconds": 26,
+      "estimate_end_seconds": 30
+    },
+    {
+      "beat_id": "A7",
+      "source_paragraphs": [
+        "P10"
+      ],
+      "proposed_seconds": 5,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Rau giờ cao trên mai",
+      "character_intention": "Rùa cố với phần rau",
+      "visible_action": "A green nose rises beside the basket. It stretches upwards, then around the rim. The lettuce remains just beyond it. The table begins a slow turn. Clover watches her sandwiches move away.",
+      "observable_reaction": "Clover chuyển gaze theo sandwich, không cúi nhìn đầu.",
+      "information_and_function": "Đổi pursuit sang rotation; động cơ không đổi.",
+      "ending_state": "Rau chưa ở miệng; basket ổn định giữa.",
+      "continuity_dependency": "Head extension có limit, body turn/contact không xuyên đồ.",
+      "failure_condition": "Rùa có rau ngay trước rotation hoặc đồ xoay không cùng mai.",
+      "suggested_framing": "Causal view rồi reaction; không camera orbit giả object motion.",
+      "audio_intent": "Cloth/rim rustle hỗ trợ, không thoại.",
+      "estimate_start_seconds": 30,
+      "estimate_end_seconds": 35
+    },
+    {
+      "beat_id": "A8",
+      "source_paragraphs": [
+        "P11",
+        "P12"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Sandwich rời tầm tay",
+      "character_intention": "Clover muốn lấy một miếng; rùa muốn một lá",
+      "visible_action": "The cups pass Clover, then the sandwiches, then the daisies. She reaches, but the sandwiches sail past. She walks round with one paw out. As the picnic turns, a loose lettuce leaf tips over the basket rim; the tortoise catches its edge beneath the cloth. Clover is still following the plate.",
+      "observable_reaction": "Reach trễ một nhịp; rùa ngoạm nhẹ.",
+      "information_and_function": "Escalation: người bị đuổi thành người đuổi đồ; nối gap rau P10→P12.",
+      "ending_state": "Một leaf chuyển basket→mouth; cả bunch không teleport.",
+      "continuity_dependency": "Loose leaf tip/bite là adaptation interpretation; visible to audience, not Clover.",
+      "failure_condition": "Leaf xuất hiện miệng không event; spin vì bất kỳ lý do ngoài với rau.",
+      "suggested_framing": "Giữ vòng order cups→sandwich→daisies; bite có thể ở mép frame rõ.",
+      "audio_intent": "Subtle bite/rustle sau visual event; không dùng sound thay event.",
+      "estimate_start_seconds": 35,
+      "estimate_end_seconds": 42
+    },
+    {
+      "beat_id": "A9",
+      "source_paragraphs": [
+        "P12"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Chân rùa chạm chân Clover",
+      "character_intention": "Clover kiểm nguyên nhân mới",
+      "visible_action": "Something wrinkly touches Clover’s foot. She looks down and crouches. Four little legs stand beneath the cloth. A tortoise peers back at her, a lettuce leaf dangling from his mouth. Clover looks from his face to the picnic.",
+      "observable_reaction": "Recognition qua gaze, không speech.",
+      "information_and_function": "Clover bắt kịp audience; reveal earned.",
+      "ending_state": "Rùa dừng; leaf mouth; Clover crouched.",
+      "continuity_dependency": "No painful stomp; đúng bốn chân/đầu cùng body.",
+      "failure_condition": "Reveal unrelated animal hoặc rewind prop state.",
+      "suggested_framing": "Hạ framing theo eyeline; cần thấy đủ relation cloth/mai.",
+      "audio_intent": "Motion quiet; một crunch nhỏ không che recognition.",
+      "estimate_start_seconds": 42,
+      "estimate_end_seconds": 48
+    },
+    {
+      "beat_id": "A10",
+      "source_paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "proposed_seconds": 8,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Clover hiểu lỗi nhầm",
+      "character_intention": "Trả rùa tự do và dọn picnic",
+      "visible_action": "Clover’s ears fold over her face. She lifts the basket down onto the grass. The tortoise turns towards the lettuce. While he crunches, she takes down the cups, plate and jug. Last comes the yellow cloth. The tortoise is left unburdened beside the food.",
+      "observable_reaction": "Embarrassed small reaction rồi chăm dọn, không sermon.",
+      "information_and_function": "Exit context tránh reward animal-as-furniture; source-derived closure không toàn ending.",
+      "ending_state": "Props trên grass; cloth removed; lettuce available; tortoise unrestrained.",
+      "continuity_dependency": "Một owner mỗi đồ; đừng cutaway để biến mất tất cả.",
+      "failure_condition": "Kết với rùa bị tải/khống chế hoặc thêm moral.",
+      "suggested_framing": "Có thể giữ wide để unloading đọc được; không phải mandatory shot count.",
+      "audio_intent": "Gentle contacts, garden tone; không applause cue.",
+      "estimate_start_seconds": 48,
+      "estimate_end_seconds": 56
+    }
+  ]
+}
