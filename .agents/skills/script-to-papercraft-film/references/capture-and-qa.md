@@ -39,6 +39,7 @@ Audio có thể cần padding/trimming tới endpoint; tính số mẫu từ rat
 | Timeline | Coverage `[0,totalFrames)`, không gap/overlap shot ngoài chủ ý, cue timing hữu hạn; frame arithmetic độc lập |
 | State/animation | Seek/replay, prop owner/contact, cut continuity, pose/hành động chạy tốc độ thật |
 | Hình ảnh | Một still encoded mỗi shot, đầu/cuối/cut, contact sheet, crop quan trọng; so với paper spec và pilot |
+| Bối cảnh và góc máy | Kiểm lại các góc xéo/mép set và đường camera trong video đã encode theo [bố trí nền cảnh](../../../../studio/workflows/creative-practice.md); ghi shot/frame có vùng trống ngoài chủ đích, độ sâu thiếu hoặc NPC/đạo cụ nền che hành động chính; không chỉ xem góc chính đẹp |
 | Audio | Pause/silence, stems length, peak/loudness, AAC/PCM alignment/correlation, tail samples, nghe phạm vi được ghi |
 | Media | ffprobe dimensions/FPS/codecs/frame count/duration; mọi video PTS, full FFmpeg decode `-xerror`; metadata chương/subtitle đối chiếu nguồn |
 | Delivery | Required files, manifest hash/bytes, archive CRC và local links; source đủ tái dựng với phụ thuộc/media được khai báo |
