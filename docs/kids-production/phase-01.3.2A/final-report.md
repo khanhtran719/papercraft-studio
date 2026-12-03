@@ -2,13 +2,13 @@
 
 ## Executive summary
 
-Profile blocker5–7 đã giải quyết bằng OptionA tối thiểu; không đổi audience/safety/schema hoặc renderer. Ba frozen handoffs tiếp nhận được với exact Git/byte bindings. Có hai visual directions/four actual still studies, AV01 asset/capability matrix và standalone production plan. Full production/technical motion trials chưa thực hiện. Human acceptance **PENDING**. Independent review đang được hoàn tất trước closing commit; kết quả cuối sẽ ghi tại [review](independent-readiness-review.md).
+Profile blocker5–7 đã giải quyết bằng OptionA tối thiểu; không đổi audience/safety/schema hoặc renderer. Ba frozen handoffs tiếp nhận được với exact Git/byte bindings. Có hai visual directions/four actual still studies, AV01 asset/capability matrix và standalone production plan. Full production/technical motion trials chưa thực hiện. Human acceptance **PENDING**. [Independent review](independent-readiness-review.md) đã hoàn tất trong context mới: no material findings trên supplied code/docs/4PNG; không independent test rerun hoặc actual motion review.
 
 ## Baseline và code
 
 Production baseline thực: `218bb073622bed1ac55f0418fac874036efd70f1` trên local main. Audit `cf2b17a8b62283ef07d1683fef8a932f4c3b776b` và closing `ac52167cb780cc5d13bfd8fe1cbb274bd558656a` có local/ancestor, không nằm trong advertised remote main `e33e4c9debf86d5f9364786a4b588db61d67293f`. Ahead26/behind0 lúc intake; không upstream drift bị nhập. KAL local/remote clean tại `953888f3f4a8b16de459935e8ef7d916e9c67c83`; source `96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c`. [Baseline record](production-baseline.json), [sync assessment](repository-sync-assessment.md).
 
-38/38 KAL-audited files khớp baseline trước sửa. Trong2A chỉ resolver và creative-profile contract trong inventory thay đổi có chủ đích; không claim38/38 vẫn nguyên sau fix. Những runtime capability conclusions cũ phải đọc cùng current gap matrix; source code không thành successful performance.
+[Closing environment](evidence/closing-environment.json) xác nhận remote main không đổi, KAL vẫn sạch/pinned; interpreter static dùng Playwright1.60.0/Pillow11.3.0/numpy2.0.2 đã cài. 38/38 KAL-audited files khớp baseline trước sửa. Trong2A chỉ resolver và creative-profile contract trong inventory thay đổi có chủ đích; không claim38/38 vẫn nguyên sau fix. Những runtime capability conclusions cũ phải đọc cùng current gap matrix; source code không thành successful performance.
 
 Thay đổi: `runtime/profiles/resolver.py` hỗ trợ interval2–10 vượt primary band; band chứa min_age, exact5–7 giữ nguyên. Resolver1.1.0 đọc1.0.0/1.1.0 snapshots cùng schema hash, old values/origins/locks/layers/status giữ nguyên; re-resolve đổi metadata/hash. `runtime/validation/kids_intake.py` và `scripts/validate_kids_handoff.py` thêm read-only pinned intake, không integration platform. Tests cover boundaries/compatibility/denials; không runtime engine/scene/audio changes.
 
@@ -47,4 +47,4 @@ G-A baseline/drift recorded; G-B profile resolved; G-C integrity/mapping/authori
 
 ## Delivery revision
 
-Branch `codex/kids-readiness-0132a`; baseline dossier commit `79911dc` (full SHA trong final commit receipt). Code/docs review revision và closing manifest sẽ được ghi sau review. Không push, merge, KAL writes hoặc unrelated commits. Changed scope: profile resolver/contract/tests; new intake CLI/module/tests/schema fixture; readiness dossier/evidence/stills. Dừng để người dùng nghiệm thu; không bắt đầu2B/full animation.
+Branch `codex/kids-readiness-0132a`. Exact baseline dossier commit `79911dc0d001c97eecb0c3fabd6f2e041912d521`; implementation commit `96d15471eef6ab4e360be00c5bb1eb776c9e1c57`; code/docs revision đã independent review `ad963939b16d46616e5c04c52ced2d92110713dd`. [Delivery manifest](evidence/delivery-manifest.json) ghi exact byte hashes/changed-files của final artifacts; commit chứa closing report/manifest được ghi ở lời bàn giao và lấy bằng `git rev-parse HEAD` trên branch này, tránh tự hash commit vào chính nó. Không push, merge, KAL writes hoặc unrelated commits. Changed scope: profile resolver/contract/tests; new intake CLI/module/tests/schema fixture; readiness dossier/evidence/stills. Dừng để người dùng nghiệm thu; không bắt đầu2B/full animation.

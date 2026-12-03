@@ -1,0 +1,255 @@
+{
+  "observed_utc": "2026-12-03T04:31:36.314717+00:00",
+  "date_local": "2026-12-03",
+  "phase": "2A readiness closure before final commit",
+  "reviewed_revision": "ad963939b16d46616e5c04c52ced2d92110713dd",
+  "papercraft_remote": {
+    "argv": [
+      "git",
+      "ls-remote",
+      "--heads",
+      "origin"
+    ],
+    "exit_code": 0,
+    "stdout": "e33e4c9debf86d5f9364786a4b588db61d67293f\trefs/heads/main",
+    "stderr": ""
+  },
+  "kids_remote": {
+    "argv": [
+      "git",
+      "ls-remote",
+      "--heads",
+      "origin"
+    ],
+    "exit_code": 0,
+    "stdout": "953888f3f4a8b16de459935e8ef7d916e9c67c83\trefs/heads/main",
+    "stderr": ""
+  },
+  "kids_head": {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+    "stderr": ""
+  },
+  "kids_status": {
+    "argv": [
+      "git",
+      "status",
+      "--porcelain=v1",
+      "--untracked-files=all"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "audited_files": [
+    {
+      "path": "AGENTS.md",
+      "baseline_sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+      "current_sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f"
+    },
+    {
+      "path": "README.md",
+      "baseline_sha256": "af5b8dee877cc56dbbe9f019d5610f1e2edcea99aa9fab4f091e03710fd20e63",
+      "current_sha256": "af5b8dee877cc56dbbe9f019d5610f1e2edcea99aa9fab4f091e03710fd20e63"
+    },
+    {
+      "path": "FLOW.md",
+      "baseline_sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026",
+      "current_sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026"
+    },
+    {
+      "path": "runtime/README.md",
+      "baseline_sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d",
+      "current_sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d"
+    },
+    {
+      "path": "runtime/characters/layered-rig.mjs",
+      "baseline_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+      "current_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    },
+    {
+      "path": "runtime/animation/actions.mjs",
+      "baseline_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+      "current_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f"
+    },
+    {
+      "path": "runtime/animation/math.mjs",
+      "baseline_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+      "current_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "runtime/camera/shot.mjs",
+      "baseline_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+      "current_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+    },
+    {
+      "path": "runtime/assets/paper.mjs",
+      "baseline_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+      "current_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+    },
+    {
+      "path": "runtime/assets/registry.mjs",
+      "baseline_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+      "current_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+    },
+    {
+      "path": "runtime/profiles/resolver.py",
+      "baseline_sha256": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+      "current_sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde"
+    },
+    {
+      "path": "runtime/timeline/compiler.py",
+      "baseline_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+      "current_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62"
+    },
+    {
+      "path": "runtime/audio/production.py",
+      "baseline_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+      "current_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4"
+    },
+    {
+      "path": "runtime/capture/finish.py",
+      "baseline_sha256": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6",
+      "current_sha256": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6"
+    },
+    {
+      "path": "runtime/capture/driver.py",
+      "baseline_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+      "current_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72"
+    },
+    {
+      "path": "runtime/capture/receipts.py",
+      "baseline_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+      "current_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3"
+    },
+    {
+      "path": "runtime/validation/media.py",
+      "baseline_sha256": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194",
+      "current_sha256": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194"
+    },
+    {
+      "path": "profiles/README.md",
+      "baseline_sha256": "5ae10ac6930439e8fdbb3616a00de2f8eb03fcd0351fbfb7ee4a89290cf54549",
+      "current_sha256": "5ae10ac6930439e8fdbb3616a00de2f8eb03fcd0351fbfb7ee4a89290cf54549"
+    },
+    {
+      "path": "profiles/studio.json",
+      "baseline_sha256": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc",
+      "current_sha256": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc"
+    },
+    {
+      "path": "profiles/channels/kids-animation/profile.json",
+      "baseline_sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d",
+      "current_sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d"
+    },
+    {
+      "path": "profiles/formats/kids-story.json",
+      "baseline_sha256": "e634a0190d07b0924ac4d6f55a2f127f1b6cec4bf17ffc58461fbe9d5497a7e6",
+      "current_sha256": "e634a0190d07b0924ac4d6f55a2f127f1b6cec4bf17ffc58461fbe9d5497a7e6"
+    },
+    {
+      "path": "profiles/examples/kids-design-only.json",
+      "baseline_sha256": "1dd107c581645ea86648cfa6cd4367f743266cab7c08a79f51f14f966697e218",
+      "current_sha256": "1dd107c581645ea86648cfa6cd4367f743266cab7c08a79f51f14f966697e218"
+    },
+    {
+      "path": "profiles/schemas/creative-profile.json",
+      "baseline_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+      "current_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce"
+    },
+    {
+      "path": "studio/contracts/creative-profile.md",
+      "baseline_sha256": "7942c974d722bb971b2ad4e8b5475fec005828e88c4cae6c2c8997096400e955",
+      "current_sha256": "ee68523b380558ba910e57cf80ae4c9d16e0cf8a3f85d37041996c5d1956d4bd"
+    },
+    {
+      "path": "studio/quality-gates/README.md",
+      "baseline_sha256": "ca65fa5b8db4bc13c81058db6848de375e97c0022f48f34b623bce57c13b84e1",
+      "current_sha256": "ca65fa5b8db4bc13c81058db6848de375e97c0022f48f34b623bce57c13b84e1"
+    },
+    {
+      "path": "studio/role-matrix.md",
+      "baseline_sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975",
+      "current_sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975"
+    },
+    {
+      "path": "studio/skill-registry.md",
+      "baseline_sha256": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb",
+      "current_sha256": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb"
+    },
+    {
+      "path": "studio/workflows/creative-practice.md",
+      "baseline_sha256": "978827c6bd2362f88cafbb36a61efcdbe743c028a0b1c41cefbd6e8f5dcefa82",
+      "current_sha256": "978827c6bd2362f88cafbb36a61efcdbe743c028a0b1c41cefbd6e8f5dcefa82"
+    },
+    {
+      "path": "docs/phase-02/README.md",
+      "baseline_sha256": "18340f438e31f7bcf81ed1132de7dacda81ed9ef97c6a33a4ebd2672e37cb1d1",
+      "current_sha256": "18340f438e31f7bcf81ed1132de7dacda81ed9ef97c6a33a4ebd2672e37cb1d1"
+    },
+    {
+      "path": "docs/phase-02/runtime-r4/README.md",
+      "baseline_sha256": "c2690a18b5e751e663f978e02d7bea5e3d01f8d327e84f42df023bdadebe1076",
+      "current_sha256": "c2690a18b5e751e663f978e02d7bea5e3d01f8d327e84f42df023bdadebe1076"
+    },
+    {
+      "path": "docs/phase-02/workflow-check/probe-report.md",
+      "baseline_sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679",
+      "current_sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679"
+    },
+    {
+      "path": "docs/phase-02/kids-channel-review.md",
+      "baseline_sha256": "80e37d87f3c67de389f9ef73a8528f48ea19899b865348cfa0a30de673722c19",
+      "current_sha256": "80e37d87f3c67de389f9ef73a8528f48ea19899b865348cfa0a30de673722c19"
+    },
+    {
+      "path": "library/characters/README.md",
+      "baseline_sha256": "1c584d4ec2d2a4bd16ce809e177699da4943bfb10bd19697f2607da7cf003a2a",
+      "current_sha256": "1c584d4ec2d2a4bd16ce809e177699da4943bfb10bd19697f2607da7cf003a2a"
+    },
+    {
+      "path": "tests/runtime_assets.test.mjs",
+      "baseline_sha256": "7d643e5affd22f442471ad61d8775c4c75ef0bda78c46e12804840b80f0b7016",
+      "current_sha256": "7d643e5affd22f442471ad61d8775c4c75ef0bda78c46e12804840b80f0b7016"
+    },
+    {
+      "path": "tests/runtime_motion.test.mjs",
+      "baseline_sha256": "3d489da35a959d7ff42a418235749e1fe4dcb582f8262f5b5155ad842c302b52",
+      "current_sha256": "3d489da35a959d7ff42a418235749e1fe4dcb582f8262f5b5155ad842c302b52"
+    },
+    {
+      "path": "scripts/render_runtime_pilot.py",
+      "baseline_sha256": "e0316f7bca4721553e98d15c16201e9c5545d3fd87a6e5ac1c5b678cf8983769",
+      "current_sha256": "e0316f7bca4721553e98d15c16201e9c5545d3fd87a6e5ac1c5b678cf8983769"
+    },
+    {
+      "path": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "baseline_sha256": "207fad01988c6ba14a52fec23537c536e4e04cd5e9731350e808418053c7a16c",
+      "current_sha256": "207fad01988c6ba14a52fec23537c536e4e04cd5e9731350e808418053c7a16c"
+    },
+    {
+      "path": ".agents/skills/cinematic-continuity/SKILL.md",
+      "baseline_sha256": "999239384a2e377662e725b1c14e270f3ab05c94cf73c934eb02ab79ae484630",
+      "current_sha256": "999239384a2e377662e725b1c14e270f3ab05c94cf73c934eb02ab79ae484630"
+    }
+  ],
+  "static_python": {
+    "argv": [
+      "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+      "-c",
+      "import sys,importlib.metadata,json; print(json.dumps({\"python\":sys.version,\"packages\":{p:importlib.metadata.version(p) for p in [\"playwright\",\"Pillow\",\"numpy\"]}}))"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"python\": \"3.9.13 (main, Jun 22 2025, 18:09:46) \\n[Clang 16.0.0 (clang-1600.0.26.3)]\", \"packages\": {\"playwright\": \"1.60.0\", \"Pillow\": \"11.3.0\", \"numpy\": \"2.0.2\"}}",
+    "stderr": ""
+  },
+  "vendor_licenses": {
+    "vendor/papercraft/LICENSE": "af6de1c2f8b64543f158327a80eb008c195825b4400331296b51e1f9f686506c",
+    "examples/cho-trong-tren-chuyen/source/vendor/three/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  }
+}

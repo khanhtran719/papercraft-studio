@@ -1,0 +1,260 @@
+{
+  "task": "kids_readiness_0132a_review",
+  "scope_revision": "ad963939b16d46616e5c04c52ced2d92110713dd",
+  "context": "fresh ephemeral CLI; supplied raw packet, no prior conversation",
+  "role": "code_reviewer instructions plus film-quality-review scope; not native role invocation",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "high",
+  "packet_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/kids-readiness-review-2xl4mtre/packet.md",
+  "packet_sha256": "25521dceb6f43d1c969b88e287cb4d35b938d535066b463256a4910cd06d244c",
+  "packet_bytes": 437261,
+  "inputs": [
+    {
+      "path": "/Users/trankhanh/.codex/agents/code_reviewer.toml",
+      "sha256": "6b4dcd8f5a25ecc5dc2e4671810f763b6de7736dd194d1ea1836e98ac4bdc36c"
+    },
+    {
+      "path": "/Users/trankhanh/.codex/attachments/8c56842e-7cf5-47f1-b974-6b020d346b93/Pasted text.txt",
+      "sha256": "37bfe233bf69ccc9557a16bbc6ac2eb7ede17f4e6856bb6c9f9f7db81f8843ff"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/AGENTS.md",
+      "sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/role-matrix.md",
+      "sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/FLOW.md",
+      "sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/film-quality-review/SKILL.md",
+      "sha256": "ddf8a22260d3527b1ba9ef704ac3b902ffdede70ef32a7547f7cc4c409cff306"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/README.md",
+      "sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py",
+      "sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/creative-profile.md",
+      "sha256": "ee68523b380558ba910e57cf80ae4c9d16e0cf8a3f85d37041996c5d1956d4bd"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/resolve_profile.py",
+      "sha256": "6c583305161845a22294989127edb930f50f818d8e4229eb755a34e659b07bc4"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/kids_intake.py",
+      "sha256": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/validate_kids_handoff.py",
+      "sha256": "4396eb93b5c01dcf5e27de899f10c8e78dfe3bf7154b966e44653456386ef270"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_profiles.py",
+      "sha256": "7b9d49c8921e05fa62be96a220f6c6f2072c40a9c28da56b2bbb799ae22c3c26"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py",
+      "sha256": "1343efd37e83c0e5c4ff4571ddaae8cd2d8ddf6577cf9e1dce55ac306be7d2d4"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py",
+      "sha256": "b9bad9fc2ad295b7217837ed884ec26dadcefb6e3cebd8024d3e128bd7ce7838"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/fixtures/kids-handoff-schema-v0.1.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/channels/kids-animation/profile.json",
+      "sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/profiles/schemas/creative-profile.json",
+      "sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/AV01-capability-gap-analysis.md",
+      "sha256": "78f015c623d6a59b624cb468a48db91e1b528d67e7ad290001225e4170c3d912"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/AV01-character-and-asset-plan.md",
+      "sha256": "d12556989aeef73908be5a2e4bcadad8cfa7c68de542f29a5b06a31b495729d4"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/AV01-production-plan.md",
+      "sha256": "60d3186dcc5b619cf1ad1e4500e51b7b90491b66326b1d19f9566ae22a378ef1"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/AV01-technical-trial-proposal.md",
+      "sha256": "0da7cd86274450531695725958d4f4b0b947d939aac07dd3ac4f1ebe3671b6ef"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/README.md",
+      "sha256": "4de1110c48bad3d48a6493e7244ee1385d63226f9f3375b90b19dae3f484a97b"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/channel-architecture-assessment.md",
+      "sha256": "cb33def6d9746b6e1d213d27c89c5057cde3c30514bab5a307182f21e24f320f"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/final-report.md",
+      "sha256": "107113a3f10c0a84e256c7733271952236fc132ae9fb69984c13af3a472e5cc5"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/handoff-compatibility-report.md",
+      "sha256": "de8d3943c3387dfeb1497fe5da82bd8c6debbd294dff897a1c1f37900a71a157"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/kids-visual-direction.md",
+      "sha256": "2685bc4347c02718986dfb8ac5f78a9e20a5a9874daeca5b40e17454f2d188f1"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/phase-01.3.2B-execution-brief.md",
+      "sha256": "e633325d2575bead01351c95323a9c3330ad033fcf990c4db4e104e6e66f1028"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/profile-resolution-report.md",
+      "sha256": "2953f46b542712552c74d79f7e79a0a4829a3f07f206d3a73b04aa0dd71662c0"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/regression-test-report.md",
+      "sha256": "535a37bf92d53569f98273bb3718e004665047466e699e8179ff097a100b49f8"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/repository-sync-assessment.md",
+      "sha256": "b0ff0e7636e718977afaf2c86fa64d3e131232d58691b8535b082dbc2597b577"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/risk-and-findings-register.md",
+      "sha256": "cb6b8e0d8a5d73b6c75c0abd70a44fd98428c669bad79d32d79d3c211c5e7f48"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/handoff-binding.json",
+      "sha256": "44d07798453e6c11ce2d2fa8134711d9b34d04025b6230106b01579e82034afb"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/readiness-authorization.json",
+      "sha256": "270c7bebf0d01c9414ac5890ecde32d752fe064795589fdde5fdaecbc742ff89"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/candidate-film-profile.json",
+      "sha256": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/effective-kids-profile.json",
+      "sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/verification-check.json",
+      "sha256": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/intake-result.json",
+      "sha256": "f0a98657525cdb1524504ba0d403661f00a617efb71e1e9a324c60ca67f25658"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/capture-receipt.json",
+      "sha256": "b0f13ae9a46e1975e50116991b7f93334c36f7cfd853954fab3b98ffce0a52a6"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "sha256": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "sha256": "79c061ca257666f7a774289de1812bf22558bd76ecab3d647956536686bc8714"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "sha256": "0a8a11d4afa056db9fbc0b1af60dba5544b65e76a2cff3f3e4faae6956392177"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "77187e629c93cdce7a3df0efa5e095aea3f30014aa0aa664361c3406b87570c2"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/verification-record.json",
+      "sha256": "a254ddbca40b96b25bc7280d7d54d8d4c36e563c2f0c477b825873952a86e422"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/dc2dd883c1b84e8aa9bf96e75781b795/receipt.json",
+      "sha256": "d18bf85bbd6629352cc813d1d852507eaf68da7600bd0dacea45ea9bcf3296f7"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/008271347a244c66bb303da19ad39c0a/receipt.json",
+      "sha256": "39300cca40210028cc23e08c7d2f3573f1155f4ae7e265433ee4cb195bb789f3"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/4e926c0e91354b1cad158f9f69388734/receipt.json",
+      "sha256": "41f1c2da56af99840c28b5ab39564b5de330d3e77e8b1a1caddedfd9fdf7fdd7"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/5e2452001e30487b8992457c47acbbc3/receipt.json",
+      "sha256": "eb22e2d32ee377edf74bc8c2289ac3d82377fe3840ffa139765118c26137547d"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/da4b7492b6e9423aab235a77a1625296/receipt.json",
+      "sha256": "c02886e8e4a972a06656e08e5839f1b4d4ab1e175d38021853d6ddc496f1c77d"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/407fce002f3646aa9a7f5e5ac6445e54/receipt.json",
+      "sha256": "ae08a9d01478e672a6fd402670367f68c943b0e10c748d6129ff4e2f7b405142"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/8b8535b77a1e4463a9ac998193060d27/receipt.json",
+      "sha256": "57e9060c0670fdb29cd936e754c039a7fd08b68208eb28d91e17b6a8dd73ab6c"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/A-scene.png",
+      "sha256": "efbce0468f596a6ec122688841a7af1c080b49f82c52b500ac91f545b4d03e4b"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/A-faces.png",
+      "sha256": "c46399e87b0a97d59f498698a11d59d99da589367007619ee88d987b195bb90a"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/B-scene.png",
+      "sha256": "bf7da5526650cd53aed9bde57902d35608cf741add9db86757ed3db022f86719"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/B-faces.png",
+      "sha256": "c8a7dde08c4d6fd90340db23b082fe2e075720ec0f63983efc09c575105f930f"
+    }
+  ],
+  "workdir": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/kids-readiness-review-2xl4mtre",
+  "image_order": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/A-scene.png",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/A-faces.png",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/B-scene.png",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/kids-production/phase-01.3.2A/visuals/B-faces.png"
+  ]
+}

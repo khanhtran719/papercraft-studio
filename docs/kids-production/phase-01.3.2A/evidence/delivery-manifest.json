@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "scope": "Phase01.3.2A final artifacts; excludes this manifest to avoid self-reference",
+  "production_baseline": "218bb073622bed1ac55f0418fac874036efd70f1",
+  "implementation_commit": "96d15471eef6ab4e360be00c5bb1eb776c9e1c57",
+  "reviewed_commit": "ad963939b16d46616e5c04c52ced2d92110713dd",
+  "closing_commit": "Commit containing this manifest; exact SHA in final user delivery, not self-embedded",
+  "human_acceptance": "PENDING",
+  "production_authorized": false,
+  "files": [
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-capability-gap-analysis.md",
+      "sha256": "78f015c623d6a59b624cb468a48db91e1b528d67e7ad290001225e4170c3d912",
+      "bytes": 5903
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-character-and-asset-plan.md",
+      "sha256": "d12556989aeef73908be5a2e4bcadad8cfa7c68de542f29a5b06a31b495729d4",
+      "bytes": 4716
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-production-plan.md",
+      "sha256": "60d3186dcc5b619cf1ad1e4500e51b7b90491b66326b1d19f9566ae22a378ef1",
+      "bytes": 8296
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-technical-trial-proposal.md",
+      "sha256": "0da7cd86274450531695725958d4f4b0b947d939aac07dd3ac4f1ebe3671b6ef",
+      "bytes": 3714
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/README.md",
+      "sha256": "e12e09fbff6d449a02f299f16c173cd8c20a8107c8dee9ab97e41894636d02c7",
+      "bytes": 1337
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/candidate-film-profile.json",
+      "sha256": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589",
+      "bytes": 624
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/channel-architecture-assessment.md",
+      "sha256": "cb33def6d9746b6e1d213d27c89c5057cde3c30514bab5a307182f21e24f320f",
+      "bytes": 4563
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/effective-kids-profile.json",
+      "sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98",
+      "bytes": 6871
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/baseline-node.log",
+      "sha256": "dcf1d73858af48f39ec91f0eec2d7a8b771757d943e1f688aa1246aa8a5bb62f",
+      "bytes": 791
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/baseline-package.log",
+      "sha256": "c4d5fed2ebe8f1236fea298727906ab0ef93eaad6c282188151acd5e08a8a3b4",
+      "bytes": 70
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/baseline-unittest.log",
+      "sha256": "45f7a30994856ad2f04ca1bc3faed100c29ae0b01e071954d0a9f7a29d621162",
+      "bytes": 13071
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/008271347a244c66bb303da19ad39c0a/intent.json",
+      "sha256": "42ae497e922fd3202d15ebc7474a4d26ef470bf4b130c4e0b59cb01a30ab63d2",
+      "bytes": 13379
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/008271347a244c66bb303da19ad39c0a/receipt.json",
+      "sha256": "39300cca40210028cc23e08c7d2f3573f1155f4ae7e265433ee4cb195bb789f3",
+      "bytes": 14915
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/407fce002f3646aa9a7f5e5ac6445e54/intent.json",
+      "sha256": "ce6e9490879414236f96aa73af4ffea2237f6aafabc15346c664e8b79d8dd966",
+      "bytes": 13393
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/407fce002f3646aa9a7f5e5ac6445e54/receipt.json",
+      "sha256": "ae08a9d01478e672a6fd402670367f68c943b0e10c748d6129ff4e2f7b405142",
+      "bytes": 14339
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/4e926c0e91354b1cad158f9f69388734/intent.json",
+      "sha256": "e64c8cefc9c9844f7dbe21453841a0cd2b708f1b3e4efcd7712fe44636acdfd5",
+      "bytes": 13403
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/4e926c0e91354b1cad158f9f69388734/receipt.json",
+      "sha256": "41f1c2da56af99840c28b5ab39564b5de330d3e77e8b1a1caddedfd9fdf7fdd7",
+      "bytes": 13552
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/5e2452001e30487b8992457c47acbbc3/intent.json",
+      "sha256": "fae0f8ad868e7a35ca08a05ffba9c25ab9dc25075677ad15346bcd7758826190",
+      "bytes": 13402
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/5e2452001e30487b8992457c47acbbc3/receipt.json",
+      "sha256": "eb22e2d32ee377edf74bc8c2289ac3d82377fe3840ffa139765118c26137547d",
+      "bytes": 13578
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/8b8535b77a1e4463a9ac998193060d27/intent.json",
+      "sha256": "beea63a98be951824329df49a3c4119514c3a4411ffa32d9c9e8831b33e25ddd",
+      "bytes": 13295
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/8b8535b77a1e4463a9ac998193060d27/receipt.json",
+      "sha256": "57e9060c0670fdb29cd936e754c039a7fd08b68208eb28d91e17b6a8dd73ab6c",
+      "bytes": 13382
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/da4b7492b6e9423aab235a77a1625296/intent.json",
+      "sha256": "379b50268f8f115cc56bc60b3d6bda96a6eb5b4dd9839b5df8ba0ac8e636b46b",
+      "bytes": 13341
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/da4b7492b6e9423aab235a77a1625296/receipt.json",
+      "sha256": "c02886e8e4a972a06656e08e5839f1b4d4ab1e175d38021853d6ddc496f1c77d",
+      "bytes": 28524
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/dc2dd883c1b84e8aa9bf96e75781b795/intent.json",
+      "sha256": "02001b6777824b874bee7e6323379562ba1e9a69dd459f7f4d669ab2e773e56b",
+      "bytes": 13377
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check-evidence/72f8c2b3a8fcfa9345a6c2fd7f8c7e1a05bb56fd9e9c8fcc254560b9a60d5e3e/dc2dd883c1b84e8aa9bf96e75781b795/receipt.json",
+      "sha256": "d18bf85bbd6629352cc813d1d852507eaf68da7600bd0dacea45ea9bcf3296f7",
+      "bytes": 15535
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/check_boundaries.py",
+      "sha256": "5b639622fd8517d8b5cebcac0bece8ebe9f29270b5a8ce1e2ea42bbec9ab6464",
+      "bytes": 2712
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/closing-environment.json",
+      "sha256": "33eeffd16eca8fbdb09e9efcdd990d2c50cf406dee7e8ae53f68449815eec207",
+      "bytes": 11097
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/intake-completeness-red.log",
+      "sha256": "cfd5ea5c338d9728e60ef5639bec43e2025529d4be2c2f16d50265af16a90aaa",
+      "bytes": 4269
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/intake-green.log",
+      "sha256": "cf9b8f3af2e73a384ecb8bf841ebca25e54859c34af8d6b59c97993cb49cae14",
+      "bytes": 1141
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/intake-red.log",
+      "sha256": "60a4861d1edced483fdec9f98c1519349dd148383831059fe5dbd4b8c7c87eda",
+      "bytes": 1017
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/intake-result.json",
+      "sha256": "f0a98657525cdb1524504ba0d403661f00a617efb71e1e9a324c60ca67f25658",
+      "bytes": 7192
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/legacy-resolutions.json",
+      "sha256": "060378a37291e32d68995777db393af37b9875d5992e5a8d8cc7ed4291ac083e",
+      "bytes": 23101
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/profile-green.log",
+      "sha256": "590af816d8db3b5fcf7369df7feb546c0bf5cfc6418c638db3d1e626137824f8",
+      "bytes": 2122
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/profile-red.log",
+      "sha256": "bfc2d255594865cb5084adb2193fa1eebf8da3f41de2365bd1e5484cd7c9a1b7",
+      "bytes": 6168
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/review/events.jsonl",
+      "sha256": "ca6cd28bf841e1440cb361ca2a4ed3ec7c7220fb9489e8a8d37ba8aa485eb6b1",
+      "bytes": 4503
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/review/execution.json",
+      "sha256": "46f310361d22af048864703debda9f36cb7788cb802a6208ccd6aa34a0914f7c",
+      "bytes": 1515
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/review/request.json",
+      "sha256": "de449b659174afea9ec4d4ca309df70d7db1064d4ae79c44625ddb5536e3ae6e",
+      "bytes": 14756
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/review/review-raw.md",
+      "sha256": "4521d6d62c76979a4a385fbd448a99d068f9746a201d5d47a9610be5c83f31d9",
+      "bytes": 3801
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/review/stderr.log",
+      "sha256": "ab5bbb28085a1d9e9bc51fa36a2ba2e3052faba304abbf279697d130d93e0a1a",
+      "bytes": 3369
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/static-capture.log",
+      "sha256": "a14dca68d59541dfeb0e555d735e5c16821be96a626887bbfe5defc89a4b30ff",
+      "bytes": 2481
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/test-scenario-matrix.md",
+      "sha256": "292415aad6b7852f952534143a18a3e1a87673d3bc79900a5546f62c299e9a12",
+      "bytes": 2247
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/verification-check.json",
+      "sha256": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8",
+      "bytes": 128
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/evidence/verification-record.json",
+      "sha256": "a254ddbca40b96b25bc7280d7d54d8d4c36e563c2f0c477b825873952a86e422",
+      "bytes": 23378
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/final-report.md",
+      "sha256": "b1de7e0c0297ebe0d79d8fa86c776d7aeb274d679acf7ff8cddc01f8d132b0b7",
+      "bytes": 7142
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/handoff-binding.json",
+      "sha256": "44d07798453e6c11ce2d2fa8134711d9b34d04025b6230106b01579e82034afb",
+      "bytes": 3085
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/handoff-compatibility-report.md",
+      "sha256": "de8d3943c3387dfeb1497fe5da82bd8c6debbd294dff897a1c1f37900a71a157",
+      "bytes": 4375
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/independent-readiness-review.md",
+      "sha256": "44e1d1de7533c28bf86d2c3c29ca00fc875d9a48e7ee19f299ec92720c1bed94",
+      "bytes": 3275
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/kids-visual-direction.md",
+      "sha256": "2685bc4347c02718986dfb8ac5f78a9e20a5a9874daeca5b40e17454f2d188f1",
+      "bytes": 4940
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/phase-01.3.2B-execution-brief.md",
+      "sha256": "e633325d2575bead01351c95323a9c3330ad033fcf990c4db4e104e6e66f1028",
+      "bytes": 2694
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/production-baseline.json",
+      "sha256": "9a4354fbba1f0252d8e48ba56dfc34a3cede43eac83573251ca7ac50bc36e6cb",
+      "bytes": 20455
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/profile-resolution-report.md",
+      "sha256": "2953f46b542712552c74d79f7e79a0a4829a3f07f206d3a73b04aa0dd71662c0",
+      "bytes": 5030
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/readiness-authorization.json",
+      "sha256": "270c7bebf0d01c9414ac5890ecde32d752fe064795589fdde5fdaecbc742ff89",
+      "bytes": 986
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/regression-test-report.md",
+      "sha256": "535a37bf92d53569f98273bb3718e004665047466e699e8179ff097a100b49f8",
+      "bytes": 3363
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/repository-sync-assessment.md",
+      "sha256": "b0ff0e7636e718977afaf2c86fa64d3e131232d58691b8535b082dbc2597b577",
+      "bytes": 2315
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/risk-and-findings-register.md",
+      "sha256": "cb6b8e0d8a5d73b6c75c0abd70a44fd98428c669bad79d32d79d3c211c5e7f48",
+      "bytes": 3185
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/A-faces.png",
+      "sha256": "c46399e87b0a97d59f498698a11d59d99da589367007619ee88d987b195bb90a",
+      "bytes": 661532
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/A-scene.png",
+      "sha256": "efbce0468f596a6ec122688841a7af1c080b49f82c52b500ac91f545b4d03e4b",
+      "bytes": 961153
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/B-faces.png",
+      "sha256": "c8a7dde08c4d6fd90340db23b082fe2e075720ec0f63983efc09c575105f930f",
+      "bytes": 607284
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/B-scene.png",
+      "sha256": "bf7da5526650cd53aed9bde57902d35608cf741add9db86757ed3db022f86719",
+      "bytes": 964125
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/capture-receipt.json",
+      "sha256": "b0f13ae9a46e1975e50116991b7f93334c36f7cfd853954fab3b98ffce0a52a6",
+      "bytes": 3083
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/capture_stills.py",
+      "sha256": "793d8636d88d72d45e5543fd00d7d30ec441e8ba7bec9bd54693d632f0514830",
+      "bytes": 2582
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/index.html",
+      "sha256": "b464b00ecf6b9f8a4777497ec2e80cc608bb87ed9db85bee909a90f7f210f3d4",
+      "bytes": 1397
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals/scene.js",
+      "sha256": "14bd1d444c03ddc1a596366982e62398f6b3aa72c51276f7c65f18cfd27719f7",
+      "bytes": 10021
+    },
+    {
+      "path": "runtime/profiles/resolver.py",
+      "sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+      "bytes": 10484
+    },
+    {
+      "path": "runtime/validation/kids_intake.py",
+      "sha256": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+      "bytes": 12140
+    },
+    {
+      "path": "scripts/validate_kids_handoff.py",
+      "sha256": "4396eb93b5c01dcf5e27de899f10c8e78dfe3bf7154b966e44653456386ef270",
+      "bytes": 1051
+    },
+    {
+      "path": "studio/contracts/creative-profile.md",
+      "sha256": "ee68523b380558ba910e57cf80ae4c9d16e0cf8a3f85d37041996c5d1956d4bd",
+      "bytes": 3948
+    },
+    {
+      "path": "tests/fixtures/kids-handoff-schema-v0.1.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4",
+      "bytes": 7011
+    },
+    {
+      "path": "tests/test_kids_intake.py",
+      "sha256": "b9bad9fc2ad295b7217837ed884ec26dadcefb6e3cebd8024d3e128bd7ce7838",
+      "bytes": 11801
+    },
+    {
+      "path": "tests/test_kids_profile.py",
+      "sha256": "1343efd37e83c0e5c4ff4571ddaae8cd2d8ddf6577cf9e1dce55ac306be7d2d4",
+      "bytes": 4354
+    },
+    {
+      "path": "tests/test_profiles.py",
+      "sha256": "7b9d49c8921e05fa62be96a220f6c6f2072c40a9c28da56b2bbb799ae22c3c26",
+      "bytes": 8818
+    }
+  ]
+}
