@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "record_id": "da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9",
+  "check_id": "no-overwrite",
+  "attempt_id": "b74cf0d0deb94fe194ec2412a4385030",
+  "command": [
+    "python3",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T08:46:00.357954+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/audio.mjs": "64df34bd8383a02a7b8e6e017de911a633921e80971e7c83dd9845d4fb2ff2e1",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/check_sound.mjs": "4dcbe5f11279ec359c24f50a27ee48a5ae595d62ebd47a186eaa3a71fefef619",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/repair.py": "ac38c657182f65a5013f560bf02c06387f2c5ecea4ed5bf6353edc4813d09f2e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/verification-plan.md": "e5181e57858d4d911922426a30eeb3b4ab48f42d704ea0a07a1074acd1d8c19f",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/check_no_overwrite.py": "c47c3242aa4cf5d3bc6478d70929145b9874b399379d205a5364e8fa1605aa00"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

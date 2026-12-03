@@ -1,0 +1,57 @@
+{
+  "utc": "2026-12-03T08:51:42.292944+00:00",
+  "before_bytes": 168320859,
+  "deleted_files": [
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/AV01-PILOT.mp4",
+      "bytes": 7652839,
+      "sha256": "54a6204669c5c7117b0af0a89bac7bccd2ae3535227b20be2cba30cda7966e6d",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/delivery/pilot-a7-a9-r1.mp4",
+      "proof": "entire decoded-video SHA-256 identical"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/picture.mp4",
+      "bytes": 7654473,
+      "sha256": "85539a82524290d00d265e5291a3f8e7dcc1eacb6eacf2049f1a0f58e51a0d3f",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/delivery/pilot-a7-a9-r1.mp4",
+      "proof": "entire decoded-video SHA-256 identical"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/audio/sfx.pcm",
+      "bytes": 3648000,
+      "sha256": "c29f0df446d6f8ac9e3ca2a3c44f8d18129ecdb6e29131fd20e44ea8b1616107",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/audio/sfx.wav",
+      "proof": "all PCM bytes equal WAV payload"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/audio/ambience.pcm",
+      "bytes": 3648000,
+      "sha256": "61e8eb9855d85521c452ab006588e7265d9b3c2f7439409796a78496f60f5a63",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/audio/ambience.wav",
+      "proof": "all PCM bytes equal WAV payload"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/sfx.pcm",
+      "bytes": 3648000,
+      "sha256": "dab32608a2379594602b3cf8b41d674daffcb5fdcc69fd8abb13cf10600bff1b",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/sfx.wav",
+      "proof": "all PCM bytes equal WAV payload"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/ambience.pcm",
+      "bytes": 3648000,
+      "sha256": "3ac2f567c32931034755004c9e8aeefa894545dc4d13e16c44c88a20a477777c",
+      "replacement": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/ambience.wav",
+      "proof": "all PCM bytes equal WAV payload"
+    }
+  ],
+  "reclaimed_disk_bytes": 29899312,
+  "after_bytes": 138421547,
+  "not_ram_measurement": true,
+  "retained": [
+    "AV01-PILOT.h264: full decoded hash differs; cannot prove disposable",
+    "mix.wav: bytes differ from master.wav",
+    "all preflight versions, failed checks, QA, sources and deliveries",
+    "work/workshop-captures/opening: historical replacement proof failed"
+  ]
+}

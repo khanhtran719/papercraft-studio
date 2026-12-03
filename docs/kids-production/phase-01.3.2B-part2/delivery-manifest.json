@@ -1,0 +1,85 @@
+{
+  "status": "DELIVERED_FOR_REVIEW_NOT_ACCEPTED",
+  "scope": "A7-A9 only; both 19s with identical picture",
+  "original_implementation_commit": "7f616d61d113414d337364be6e6ae45756408e49",
+  "observed_head_at_handoff": "3b3a0cca610e5dcc050714329f69dcc7e7cd8225",
+  "assets": [
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/delivery/pilot-a7-a9-r1.mp4",
+      "bytes": 8141779,
+      "sha256": "d2c41f945c8129ac9e097ded3dd34db6586d20f89d41ed5e98492696813c21be"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/delivery/pilot-a7-a9-sound-r2.mp4",
+      "bytes": 8127017,
+      "sha256": "c47c6faa7bbaf1d9468c443cc8dabdc545592dda099209914f232e49c1d61f62"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/timeline.json",
+      "bytes": 1101,
+      "sha256": "7da32f08c566e05592eacb2b5c3e6ba413438d8e959e373d5e752d4fe11a87cb"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/audio/provenance.json",
+      "bytes": 1143,
+      "sha256": "11446b708f9e275ad15e4849e38bb1157bfb388949b086b213d0a8a8aa7c451d"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/input-manifest.json",
+      "bytes": 13926,
+      "sha256": "6a9124101a23453b0eb1e6345adbc214e30958eae3a608cde2c7dd538dbc0a45"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/post-input-manifest.json",
+      "bytes": 7617,
+      "sha256": "b9ca7a7acd98b378e046ee57a9b2474f064ee51a85485aa554e39771553ca9cf"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/technical-qa.json",
+      "bytes": 1868,
+      "sha256": "2d4f85260aaef147b2e28bff04a36f9d6e9e269f0f9e8c99e0cc7734b07aabfb"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/decoded-review/contact-sheet.jpg",
+      "bytes": 429112,
+      "sha256": "2a75e65048765b5c6f6a14c0b2100125256baba56e185a395db909a58f97c401"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/encoded-event-review/index.json",
+      "bytes": 304,
+      "sha256": "df4a72579e6c6f93d31bb1c14b1c0c41828b640a4561117bfdcc3cbff403cee8"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/input-manifest.json",
+      "bytes": 1012,
+      "sha256": "46fcfed6ea2858debe34096c7afe04563a5ced7d804da4de88674def550431b8"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/cues.json",
+      "bytes": 3495,
+      "sha256": "e92a3da8a56d04b4e1ac8681b31ba416548af431080df4f4cb666ce71c586d5e"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/master.wav",
+      "bytes": 3648078,
+      "sha256": "28314fc751f62b8200afbad3cd2a20f624e4021d077819d15636f2cf7e501d7e"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/sound-r2/technical-qa.json",
+      "bytes": 1432,
+      "sha256": "1ea1811ce5bb952fb0fff52b14c7a43ed429539f81189d9d0a05ed48977bb92d"
+    }
+  ],
+  "source_workspace": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace",
+  "source_repo": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2",
+  "source_integrity": "22 original film files remain byte-identical to captured workspace; repair source is in separate sound-r2/ and visual-r2/ directories",
+  "visual_candidate": "17s / 510f; analytic checks only, no current render",
+  "gates": {
+    "G1": "PILOT_DESIGN_PASS_WITH_NOTES",
+    "G2": "HOLD",
+    "G3": "HOLD_FULL_GATE_ENCODING_INTEGRITY_PASS",
+    "G4": "NOT_ACCEPTED_R1_SOUND_R2_PENDING"
+  },
+  "full_av_assistant_seconds": 0,
+  "repair_source_commit": "5c688170afdb730cb700910199039e0bb4fdcdc2"
+}

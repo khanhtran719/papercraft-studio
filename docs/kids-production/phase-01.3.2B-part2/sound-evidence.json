@@ -1,0 +1,184 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Film-local foley and real AAC mux; existing video and old evidence must remain immutable.",
+  "invariants": {
+    "picture": "Same 570 decoded frames; no image capture or retime",
+    "audio": "912000 samples, quiet nonverbal mix, source-aligned subset of cues",
+    "preserve": "No overwrite or automatic retry"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/audio.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/check_sound.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/repair.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/sound-r2/verification-plan.md"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "foley",
+      "invariants": [
+        "audio"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Overamplified impacts and doubled secondary footsteps",
+      "technique": "contract",
+      "oracle": "User feedback; upstream quiet music-free foley; original event IDs/times",
+      "check_ids": [
+        "sound"
+      ]
+    },
+    {
+      "id": "mux",
+      "invariants": [
+        "picture",
+        "audio"
+      ],
+      "category": "boundary",
+      "failure_mode": "Picture drift or truncated/replaced audio",
+      "technique": "integration",
+      "oracle": "Old decoded frame hash, 19*30 frames and 19*48000 samples",
+      "check_ids": [
+        "delivery"
+      ]
+    },
+    {
+      "id": "invalid",
+      "invariants": [
+        "audio"
+      ],
+      "category": "failure",
+      "failure_mode": "Invalid duration/event produces incorrect media",
+      "technique": "contract",
+      "oracle": "Bounded <=20s clip and known event kinds",
+      "check_ids": [
+        "sound"
+      ]
+    },
+    {
+      "id": "preserve",
+      "invariants": [
+        "preserve"
+      ],
+      "category": "failure",
+      "failure_mode": "Second sound launch overwrites an existing delivery",
+      "technique": "integration",
+      "oracle": "Exact before/after delivery hashes and rejected existing operation",
+      "check_ids": [
+        "no-overwrite"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "sound",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "^Sound contract PASS: contact subset, bounds, determinism, quiet PCM$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9",
+      "attempt_id": "4d13abeff84f4ebda7e21dfa6cf7987c",
+      "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/4d13abeff84f4ebda7e21dfa6cf7987c/receipt.json",
+      "artifact_sha256": "f76c6733235f31c0c67d8719d27c02a9c60bef00f7dce7e78c9d3fb441215dae",
+      "attempts": [
+        {
+          "attempt_id": "4d13abeff84f4ebda7e21dfa6cf7987c",
+          "intent": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/4d13abeff84f4ebda7e21dfa6cf7987c/intent.json",
+          "intent_sha256": "6d2063d89a3464018dc8e9811e1c00244b5fa4b23c11230f3ea001d9d301c657",
+          "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/4d13abeff84f4ebda7e21dfa6cf7987c/receipt.json",
+          "artifact_sha256": "f76c6733235f31c0c67d8719d27c02a9c60bef00f7dce7e78c9d3fb441215dae",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "^Sound contract PASS: contact subset, bounds, determinism, quiet PCM$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9",
+      "attempt_id": "562685b8c2c94f44bfa92b2341757814",
+      "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/562685b8c2c94f44bfa92b2341757814/receipt.json",
+      "artifact_sha256": "4495eb18118737482c5935ab76b96cde6a52aa931270e6060f1bb328cd68ff1e",
+      "attempts": [
+        {
+          "attempt_id": "562685b8c2c94f44bfa92b2341757814",
+          "intent": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/562685b8c2c94f44bfa92b2341757814/intent.json",
+          "intent_sha256": "1bc03f8fbd85c6d083a0ac1c5beb2e0e584a04cace1337a319ecc96c096b074a",
+          "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/562685b8c2c94f44bfa92b2341757814/receipt.json",
+          "artifact_sha256": "4495eb18118737482c5935ab76b96cde6a52aa931270e6060f1bb328cd68ff1e",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "no-overwrite",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "^No-overwrite rejection PASS$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9",
+      "attempt_id": "ae5e7cb32f8d4f1289be9c5224bf9f21",
+      "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/ae5e7cb32f8d4f1289be9c5224bf9f21/receipt.json",
+      "artifact_sha256": "80c5071287bc6daeda43b40295e2bb84e95c80aaa7d2be1a03d04bc87c92a2ea",
+      "attempts": [
+        {
+          "attempt_id": "b74cf0d0deb94fe194ec2412a4385030",
+          "intent": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/b74cf0d0deb94fe194ec2412a4385030/intent.json",
+          "intent_sha256": "853236a53c78039b3324fe2790788152dfd4679f85187e3e656328c2ea69adeb",
+          "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/b74cf0d0deb94fe194ec2412a4385030/receipt.json",
+          "artifact_sha256": "38bf792e6876c6972872ee1acfaa310044b091ee52b827c232e8d8c8a38cf281",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "ae5e7cb32f8d4f1289be9c5224bf9f21",
+          "intent": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/ae5e7cb32f8d4f1289be9c5224bf9f21/intent.json",
+          "intent_sha256": "77d342b734bccc8952bc3ac214a69cb4539687f53e9923ec23b7af68cd3213b9",
+          "artifact": "check-evidence/da0c391efb86746179f941fe5b1e1ea94d61a8ec33cb527a7619a26f1ddecee9/ae5e7cb32f8d4f1289be9c5224bf9f21/receipt.json",
+          "artifact_sha256": "80c5071287bc6daeda43b40295e2bb84e95c80aaa7d2be1a03d04bc87c92a2ea",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Actual listening and pace acceptance pending. Audio-only repair cannot shorten visual waits.",
+    "Initial check_sound run failed due to missing implementation import; it is scaffolding, not behavioral RED. Behavioral RED is measured r1 overamplification in sound-red.json."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "record_id": "e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99",
+  "check_id": "analytic",
+  "attempt_id": "3e0b8b471ca54e1da3ed5708997b3c7c",
+  "command": [
+    "node",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T08:50:11.819822+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/README.md": "425ca1c79b6a78fdd4c8df0c85d3ac5e89f9fbaa67e2144b8403db974b69be56",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/check_motion.mjs": "9aec47b853ccfa761a9bfa629d018c8290b421e86564dc0c38c52ecab70e26cf",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/motion.mjs": "aece7c8495c441c7d9cec64be16bb13b357b6abd43c79f170134a2b36c4aba46",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/motion.mjs": "ebe0049b98a8018d822c7ecd30798d63ec3a3511168288eccd26cf39d22db46e"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

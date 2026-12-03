@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-03T08:39:55.506208+00:00",
+  "video_checks": [
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/pilot.mp4",
+      "bytes": 8141779,
+      "sha256": "d2c41f945c8129ac9e097ded3dd34db6586d20f89d41ed5e98492696813c21be",
+      "decoded_hash": "SHA256=2969846e839cb97d363df85673f1e33ac9f0a2c935659c59349cbd09d6e926d8",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/AV01-PILOT.h264",
+      "bytes": 11975468,
+      "sha256": "1beb9c17d2e170983f318ea6db9b346095bb1195e7938406cdef64cc30b109a5",
+      "decoded_hash": "SHA256=50e1d2600f778c911af1b651cf96d317f0da094720a36b35cf57c0313f635886",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/AV01-PILOT.mp4",
+      "bytes": 7652839,
+      "sha256": "54a6204669c5c7117b0af0a89bac7bccd2ae3535227b20be2cba30cda7966e6d",
+      "decoded_hash": "SHA256=2969846e839cb97d363df85673f1e33ac9f0a2c935659c59349cbd09d6e926d8",
+      "exit_code": 0,
+      "error": ""
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/picture.mp4",
+      "bytes": 7654473,
+      "sha256": "85539a82524290d00d265e5291a3f8e7dcc1eacb6eacf2049f1a0f58e51a0d3f",
+      "decoded_hash": "SHA256=2969846e839cb97d363df85673f1e33ac9f0a2c935659c59349cbd09d6e926d8",
+      "exit_code": 0,
+      "error": ""
+    }
+  ],
+  "eligible_video_paths": [
+    "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/AV01-PILOT.mp4",
+    "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/workspace/films/exp-av01-part2/media/pilot-r1/segments/picture.mp4"
+  ],
+  "mix_equals_master": false,
+  "deleted": false
+}

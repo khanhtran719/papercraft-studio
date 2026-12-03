@@ -1,0 +1,114 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Unrendered candidate changes contact, hand boundary and local timing; no shared helper or delivered video change.",
+  "invariants": {
+    "continuous": "Hand retract continuous; foot touches shoe surface without sampled interior penetration",
+    "timeline": "510 frames, contact before recognition and bite before foot trigger",
+    "deterministic": "Seek order invariant; invalid frames rejected"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/README.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/check_motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/motion.mjs"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "repair",
+      "invariants": [
+        "continuous",
+        "timeline"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Hand snap, shoe penetration or reordered source events",
+      "technique": "property",
+      "oracle": "Independent frozen shoe/foot polygon geometry; reviewer locators; source causal order",
+      "check_ids": [
+        "analytic"
+      ]
+    },
+    {
+      "id": "seeking",
+      "invariants": [
+        "deterministic",
+        "timeline"
+      ],
+      "category": "boundary",
+      "failure_mode": "Reverse seek or event boundary changes result",
+      "technique": "property",
+      "oracle": "Stored forward states and source event milestones",
+      "check_ids": [
+        "analytic"
+      ]
+    },
+    {
+      "id": "invalid",
+      "invariants": [
+        "deterministic"
+      ],
+      "category": "failure",
+      "failure_mode": "Non-finite frame accepted",
+      "technique": "contract",
+      "oracle": "Finite frame contract",
+      "check_ids": [
+        "analytic"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "analytic",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "^Visual candidate analytic contract PASS; mesh/AV NOT_VERIFIED$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99",
+      "attempt_id": "051789f4ab5449eba114c009f450da2e",
+      "artifact": "check-evidence/e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99/051789f4ab5449eba114c009f450da2e/receipt.json",
+      "artifact_sha256": "0fd35ceaf01637ba3e11876451dd0adfd2f39e31cb3f6f4d44710e6f5ba2c5aa",
+      "attempts": [
+        {
+          "attempt_id": "3e0b8b471ca54e1da3ed5708997b3c7c",
+          "intent": "check-evidence/e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99/3e0b8b471ca54e1da3ed5708997b3c7c/intent.json",
+          "intent_sha256": "f92cd3a54b46d86ec13d2901e164f60799b74ede18e8698e29a261823ad99950",
+          "artifact": "check-evidence/e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99/3e0b8b471ca54e1da3ed5708997b3c7c/receipt.json",
+          "artifact_sha256": "9cf692079be2f9fcc17fff8ca20188ddebed0d3c49e1b4f3269f3fd584bc74d6",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "051789f4ab5449eba114c009f450da2e",
+          "intent": "check-evidence/e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99/051789f4ab5449eba114c009f450da2e/intent.json",
+          "intent_sha256": "193528111a2e5d24c9e399ea863507fed31cd6e2d6cfd687adfd55b18090f345",
+          "artifact": "check-evidence/e89b8de49ef3f4385902fc997baf270946a9d4f43b0b93241ad2097cfddaca99/051789f4ab5449eba114c009f450da2e/receipt.json",
+          "artifact_sha256": "0fd35ceaf01637ba3e11876451dd0adfd2f39e31cb3f6f4d44710e6f5ba2c5aa",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Candidate analytic state only. No scene adapter, actual mesh, raster, capture or full-speed AV for visual-r2.",
+    "Delivered picture still contains reviewer findings; no G2 closure. Proposed 17-second pacing unreviewed."
+  ]
+}

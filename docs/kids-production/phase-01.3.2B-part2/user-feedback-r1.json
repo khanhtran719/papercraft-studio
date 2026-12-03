@@ -1,0 +1,23 @@
+{
+  "received_utc": "2026-12-03T08:41:20.925895+00:00",
+  "delivery_sha256": "d2c41f945c8129ac9e097ded3dd34db6586d20f89d41ed5e98492696813c21be",
+  "text": "Âm thanh nghe khá khó chịu, không giống tiếng chân, nó như tiếng đập gì đó thôi, mà cảm giác tiết tấu hơi chậm nhỉ",
+  "modality": "USER_REPORTED_LISTENING_AND_PACING_OBSERVATION",
+  "assistant_full_av": false,
+  "findings": [
+    {
+      "id": "P2-SOUND-001",
+      "severity": "MAJOR",
+      "status": "OPEN",
+      "issue": "Footsteps perceived as unpleasant impacts"
+    },
+    {
+      "id": "P2-PACING-001",
+      "severity": "REVIEW_REQUIRED",
+      "status": "OPEN",
+      "issue": "User perceives overall pace as somewhat slow"
+    }
+  ],
+  "acceptance": "NOT_ACCEPTED",
+  "two_adult_protocol": "NOT_RUN"
+}

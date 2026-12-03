@@ -1,0 +1,78 @@
+{
+  "recorded_utc": "2026-12-03T08:55:42.616214+00:00",
+  "conservative_epoch": "2026-12-03T08:10:00+00:00",
+  "elapsed_minutes": 45.71027023333333,
+  "deadline": "2026-12-03T09:40:00+00:00",
+  "operations": [
+    {
+      "operation": "pilot-capture.start.json",
+      "start_utc": "2026-12-03T08:28:37.406941+00:00",
+      "end_utc": "2026-12-03T08:34:00.794848+00:00",
+      "status": "PASS",
+      "recorded_seconds": 41.093121209,
+      "utc_span_seconds": 323.387907,
+      "charged_seconds": 323.387907
+    },
+    {
+      "operation": "pilot-finish.start.json",
+      "start_utc": "2026-12-03T08:36:37.562015+00:00",
+      "end_utc": "2026-12-03T08:36:43.752899+00:00",
+      "status": "PASS",
+      "recorded_seconds": 6.190850666,
+      "utc_span_seconds": 6.190884,
+      "charged_seconds": 6.190884
+    },
+    {
+      "operation": "pilot-precheck-final.start.json",
+      "start_utc": "2026-12-03T08:26:08.253885+00:00",
+      "end_utc": "2026-12-03T08:27:00.948903+00:00",
+      "status": "PASS",
+      "recorded_seconds": 52.694711084000005,
+      "utc_span_seconds": 52.695018,
+      "charged_seconds": 52.695018
+    },
+    {
+      "operation": "pilot-precheck.start.json",
+      "start_utc": "2026-12-03T08:23:41.508281+00:00",
+      "end_utc": "2026-12-03T08:24:35.269086+00:00",
+      "status": "PASS",
+      "recorded_seconds": 53.760456334000004,
+      "utc_span_seconds": 53.760805,
+      "charged_seconds": 53.760805
+    },
+    {
+      "operation": "pilot-sound-remix-r2.start.json",
+      "start_utc": "2026-12-03T08:44:16.872036+00:00",
+      "end_utc": "2026-12-03T08:44:23.661160+00:00",
+      "status": "PASS",
+      "recorded_seconds": 6.775287584,
+      "utc_span_seconds": 6.789124,
+      "charged_seconds": 6.789124
+    }
+  ],
+  "conservative_render_post_seconds": 442.823738,
+  "render_post_cap_seconds": 1200,
+  "primary_captures": 1,
+  "revision_captures": 0,
+  "audio_only_remuxes": 1,
+  "unique_preflight_selections": 12,
+  "preflight_images_produced": 24,
+  "preflight_limit_disposition": "DEVIATION: 12 unique selections resampled after correction; 24 images exceeds literal 12-image reading. Not retrospectively authorized or described as compliant.",
+  "max_observed_media_bytes": 168320859,
+  "exact_peak_bytes": "NOT_SAMPLED_CONTINUOUSLY",
+  "media_cap_bytes": 1073741824,
+  "current_media_logical_bytes": 138862595,
+  "paid_services": 0,
+  "human_active_hours": "UNKNOWN",
+  "assistant_full_av_seconds": 0,
+  "reviewer_full_av_seconds": 0,
+  "reviewer_seconds": 396.38688,
+  "clock_note": "Capture monotonic receipt=41.09s but UTC span=323.39s; charge larger value. No change to historical receipts.",
+  "remaining_launch_authority": 0,
+  "concurrent_commits": "HEAD advanced externally during work to 3b3a0cc; preserved those commits and scoped new changes only.",
+  "unmetered_small_decode_extraction_checks_conservative_reserve_seconds": 60,
+  "total_render_post_charge_including_reserve_seconds": 502.823738,
+  "reserve_note": "Conservative accounting allowance, not a measured runtime; covers small decode/extraction checks outside the five operation receipts.",
+  "checkpoint_utc": "2026-12-03T08:56:24.459264+00:00",
+  "elapsed_minutes_at_checkpoint": 46.4076544
+}

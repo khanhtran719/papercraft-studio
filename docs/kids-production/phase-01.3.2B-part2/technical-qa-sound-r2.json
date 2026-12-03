@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "sha256": "c47c6faa7bbaf1d9468c443cc8dabdc545592dda099209914f232e49c1d61f62",
+  "frames": 570,
+  "dimensions": [
+    960,
+    540
+  ],
+  "fps": 30,
+  "pts_max_error": 3.3333333604446125e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9983840119152934,
+        "rmse": 7.197397498681784e-05
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9986076384565173,
+        "rmse": 7.786609991491151e-05
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "28314fc751f62b8200afbad3cd2a20f624e4021d077819d15636f2cf7e501d7e",
+  "master_samples": 912000,
+  "decoded_samples": 912000,
+  "aac_tail_samples": 0,
+  "subtitle_policy": "absent",
+  "subtitle_cues": 0,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "original_sha256": "d2c41f945c8129ac9e097ded3dd34db6586d20f89d41ed5e98492696813c21be",
+  "decoded_video_hash": "SHA256=2969846e839cb97d363df85673f1e33ac9f0a2c935659c59349cbd09d6e926d8",
+  "picture_identical": true,
+  "peak_dbfs": -30.93933972811566,
+  "normalization_gain_db": 0,
+  "creative_capture_launches": 0,
+  "listening": "PENDING",
+  "pacing": "UNCHANGED",
+  "delivery": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/delivery/pilot-a7-a9-sound-r2.mp4"
+}

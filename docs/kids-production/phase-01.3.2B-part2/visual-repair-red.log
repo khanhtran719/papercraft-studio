@@ -1,0 +1,16 @@
+{"frames":570,"max_hand_step":1.0370141471453052,"shoe_penetration_samples":617}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: hand retract must not snap by a body-width in one frame
+    at file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part2/visual-r2/check_motion.mjs:32:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.17.0

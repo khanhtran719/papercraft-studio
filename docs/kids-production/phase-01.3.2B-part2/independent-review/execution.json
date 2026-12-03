@@ -1,0 +1,14 @@
+{
+  "start_utc": "2026-12-03T08:38:00.601484+00:00",
+  "end_utc": "2026-12-03T08:44:36.987364+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "runtime": "Codex CLI ephemeral fresh context",
+  "role_instructions": ".codex/agents/papercraft_reviewer.toml",
+  "model_override": null,
+  "events_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part2-20261203/independent-review/events.jsonl",
+  "events_sha256": "71e713a3db2859c98202fdb8597893da0832fb203ac74a08cdc1d71eb7016e01",
+  "thread_id": "01a23b0d-aa09-7803-b874-44b4474e6e4b",
+  "actual_model": "NOT_REPORTED",
+  "independence": "fresh CLI context; role instructions explicitly supplied, not named-role runtime invocation"
+}
