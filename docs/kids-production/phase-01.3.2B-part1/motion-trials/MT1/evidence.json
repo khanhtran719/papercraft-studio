@@ -1,0 +1,70 @@
+{
+  "delivery": {
+    "trial": "MT1",
+    "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/delivery/MT1-motion-prop-support.mp4",
+    "captured_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt1-r1/segments/pilot.mp4",
+    "sha256": "0e33146d53ffdd801a013d39e1a2c42d8b591b836f8300db173e432bacf9b264",
+    "bytes": 3409187,
+    "duration_seconds": 8.0,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "8.000000",
+        "language": "und"
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "8.000000",
+        "language": "eng"
+      }
+    ],
+    "frames": 240,
+    "dimensions": [
+      960,
+      540
+    ],
+    "fps": 30,
+    "source_commit": "62d9240",
+    "input_manifest_sha256": "b981e06534e3efff6a3f63b3fb43d707d5868c25864877626f3861154fa94512",
+    "post_input_manifest_sha256": "adb3554a0396562000021b5035fa1c29c6cc087f3a138f7c34c33fcdf20ee0d2",
+    "technical_qa": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt1-r1/segments/technical-qa.json",
+    "full_av_review": "NOT_VERIFIED"
+  },
+  "browser": {
+    "binding": {
+      "film_id": "EXP-AV01",
+      "scope": "experimental-mt1",
+      "revision": "r1",
+      "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+    },
+    "input_manifest_sha256": "b981e06534e3efff6a3f63b3fb43d707d5868c25864877626f3861154fa94512",
+    "pixel_seek_repeat": "PASS",
+    "pixel_sha256": "7b28212bac4110682d3185f034c48b2ca389afc6c4e62761c196d1db1a83beb3",
+    "errors": [],
+    "browser": "158.0.8127.89",
+    "contact": {
+      "status": "PASS",
+      "frames": 240,
+      "max_grip_error": 0,
+      "max_bite_error": 0,
+      "max_root_step": 0.04609013418402799,
+      "max_planted_sole_displacement": 0.006940007443493981,
+      "max_leg_joint_gap": 3.3306690738754696e-16,
+      "min_tortoise_support_feet": 3,
+      "contact_tolerance_units": 0.035,
+      "support_tolerance_units": 0.04,
+      "limits": [
+        "Numeric anchors do not establish occlusion, expression, planted-foot perception, comedy, child comprehension or human acceptance."
+      ]
+    }
+  },
+  "sample_count": 240,
+  "browser_checks_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt1-r1/segments/browser-checks.json",
+  "browser_checks_sha256": "f7df619e16fac4d99afb1975a1c6ebc2c83d423e5c5e0bf27be0d60380a49aa2",
+  "decoded_frames_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/encoded-diagnostics/mt1",
+  "review_scope": "FRAME_SEQUENCE_ONLY",
+  "initial_final_scope": "absolute [900,1140): basket supported, leaf remains basket-owned; neck reaches then partial turn and Clover reach"
+}

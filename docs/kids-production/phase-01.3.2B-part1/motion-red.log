@@ -1,0 +1,42 @@
+{
+  "frames": 480,
+  "deterministic": true,
+  "maxLegReach": 0.8212356307328813,
+  "minSupport": 0,
+  "defects": [
+    "tortoise has fewer than two planted feet: 0",
+    "Clover looks down before foot-touch at f1302",
+    "mouth does not open before bite"
+  ]
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'tortoise has fewer than two planted feet: 0',
++   'Clover looks down before foot-touch at f1302',
++   'mouth does not open before bite'
++ ]
+- []
+
+    at file:///Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1/check_trials.mjs:23:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:633:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'tortoise has fewer than two planted feet: 0',
+    'Clover looks down before foot-touch at f1302',
+    'mouth does not open before bite'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.17.0

@@ -1,0 +1,94 @@
+{
+  "operations": {
+    "mt1-final-precheck.end.json": {
+      "status": "PASS",
+      "error": null,
+      "elapsed_seconds": 54.744287875000005,
+      "utc": "2026-12-03T07:10:50.960824+00:00",
+      "bytes_after": 109392731
+    },
+    "mt2-finish.start.json": {
+      "trial": "mt2",
+      "stage": "finish",
+      "revision": "r1",
+      "pid": 55108,
+      "utc": "2026-12-03T07:14:09.317570+00:00",
+      "remaining_seconds": 1471.1196425839998,
+      "bytes_before": 156119665,
+      "primary_launch": false
+    },
+    "mt1-capture.start.json": {
+      "trial": "mt1",
+      "stage": "capture",
+      "revision": "r1",
+      "pid": 54556,
+      "utc": "2026-12-03T07:11:21.665659+00:00",
+      "remaining_seconds": 1542.033367,
+      "bytes_before": 109393088,
+      "primary_launch": true
+    },
+    "mt1-finish.end.json": {
+      "status": "PASS",
+      "error": null,
+      "elapsed_seconds": 3.418639208,
+      "utc": "2026-12-03T07:12:56.352783+00:00",
+      "bytes_after": 143510285
+    },
+    "mt2-capture.start.json": {
+      "trial": "mt2",
+      "stage": "capture",
+      "revision": "r1",
+      "pid": 54979,
+      "utc": "2026-12-03T07:13:14.633082+00:00",
+      "remaining_seconds": 1490.992753167,
+      "bytes_before": 143513915,
+      "primary_launch": true
+    },
+    "mt1-finish.start.json": {
+      "trial": "mt1",
+      "stage": "finish",
+      "revision": "r1",
+      "pid": 54880,
+      "utc": "2026-12-03T07:12:52.934127+00:00",
+      "remaining_seconds": 1494.411392375,
+      "bytes_before": 121465898,
+      "primary_launch": false
+    },
+    "mt1-capture.end.json": {
+      "status": "PASS",
+      "error": null,
+      "elapsed_seconds": 47.621974625,
+      "utc": "2026-12-03T07:12:09.287911+00:00",
+      "bytes_after": 121465539
+    },
+    "mt1-final-precheck.start.json": {
+      "trial": "mt1",
+      "stage": "final-precheck",
+      "revision": "r1",
+      "pid": 52595,
+      "utc": "2026-12-03T07:09:56.216224+00:00",
+      "remaining_seconds": 1596.777654875,
+      "bytes_before": 92378030,
+      "primary_launch": false
+    },
+    "mt2-capture.end.json": {
+      "status": "PASS",
+      "error": null,
+      "elapsed_seconds": 19.873110583,
+      "utc": "2026-12-03T07:13:34.506301+00:00",
+      "bytes_after": 156119318
+    },
+    "mt2-finish.end.json": {
+      "status": "PASS",
+      "error": null,
+      "elapsed_seconds": 3.102564833,
+      "utc": "2026-12-03T07:14:12.420143+00:00",
+      "bytes_after": 178573113
+    }
+  },
+  "primary_launch_count": 2,
+  "failed_primary_launches": 0,
+  "revision_launches": 0,
+  "premature_finish_denial": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/mt1-finish.log",
+  "no_automatic_rerender": true
+}

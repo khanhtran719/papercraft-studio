@@ -1,0 +1,28 @@
+[
+  {
+    "shot": "AV01-S04",
+    "start_frame": 0,
+    "end_frame": 240,
+    "frames": 240,
+    "binding": {
+      "film_id": "EXP-AV01",
+      "scope": "experimental-mt1",
+      "revision": "r1",
+      "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+    },
+    "input_manifest_sha256": "b981e06534e3efff6a3f63b3fb43d707d5868c25864877626f3861154fa94512",
+    "sha256": "2dea80880ff42240ef747ea2ece1e2d09584d6cc0179bd1a5b174c55d6a1c3eb",
+    "bytes": 3201632,
+    "elapsed_seconds": 12.179970791999999,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 240,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 10.85387775,
+      "mode": "quantizer"
+    }
+  }
+]

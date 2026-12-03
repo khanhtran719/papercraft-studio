@@ -1,0 +1,19 @@
+test_missing_audio_rejected (__main__.NonverbalFixture) ... ok
+test_missing_required_or_unwanted_subtitle_rejected_before_writes (__main__.NonverbalFixture) ... ok
+test_missing_video_rejected (__main__.NonverbalFixture) ... ok
+test_narrative_subtitle_preserved_and_unexpected_track_rejected (__main__.NonverbalFixture) ... ok
+test_nonverbal_sound_without_subtitle_and_no_overwrite (__main__.NonverbalFixture) ... ok
+test_wrong_audio_endpoint_rejected (__main__.NonverbalFixture) ... FAIL
+
+======================================================================
+FAIL: test_wrong_audio_endpoint_rejected (__main__.NonverbalFixture)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1/check_delivery.py", line 35, in test_wrong_audio_endpoint_rejected
+    with self.assertRaises(ValueError):self.export(None)
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.539s
+
+FAILED (failures=1)

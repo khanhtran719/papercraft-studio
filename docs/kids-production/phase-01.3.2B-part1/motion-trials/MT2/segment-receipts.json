@@ -1,0 +1,54 @@
+[
+  {
+    "shot": "AV01-BITE",
+    "start_frame": 0,
+    "end_frame": 90,
+    "frames": 90,
+    "binding": {
+      "film_id": "EXP-AV01",
+      "scope": "experimental-mt2",
+      "revision": "r1",
+      "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+    },
+    "input_manifest_sha256": "1ff18c2ed7c13f23f090c29e3041dc698c5934054e6673b46434672d7ac6e13b",
+    "sha256": "1eff59df047d6a8bacff1876f55cb62fdd0062872f189d101a48565a50b284a5",
+    "bytes": 1445066,
+    "elapsed_seconds": 7.232029749999999,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 90,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 6.289749707999999,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "AV01-S05",
+    "start_frame": 90,
+    "end_frame": 240,
+    "frames": 150,
+    "binding": {
+      "film_id": "EXP-AV01",
+      "scope": "experimental-mt2",
+      "revision": "r1",
+      "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+    },
+    "input_manifest_sha256": "1ff18c2ed7c13f23f090c29e3041dc698c5934054e6673b46434672d7ac6e13b",
+    "sha256": "08c47e81fdece4ae953782ae61df9d9350933ab632d2c214d46fd95e28a6a481",
+    "bytes": 1778274,
+    "elapsed_seconds": 2.832530792,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 150,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 1.9625383750000012,
+      "mode": "quantizer"
+    }
+  }
+]

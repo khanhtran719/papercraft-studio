@@ -1,0 +1,38 @@
+{
+  "generator": "Papercraft pinned synthFlap/synthStep + film-local seeded low-pass breeze",
+  "external_services": 0,
+  "narration": "NONE_BY_DESIGN",
+  "music": "NONE_BY_DESIGN",
+  "samples": {
+    "voice": {
+      "samples": 384000,
+      "channels": 2,
+      "sample_rate": 48000,
+      "sample_width": 2,
+      "sha256": "46ea71da247c66a543a722efb94bc0008c5448bc6b03da650b8d818627c196ac"
+    },
+    "music": {
+      "samples": 384000,
+      "channels": 2,
+      "sample_rate": 48000,
+      "sample_width": 2,
+      "sha256": "46ea71da247c66a543a722efb94bc0008c5448bc6b03da650b8d818627c196ac"
+    },
+    "ambience": {
+      "samples": 384000,
+      "channels": 2,
+      "sample_rate": 48000,
+      "sample_width": 2,
+      "sha256": "84a6e5dc99211002c7eda04c6949b5a0b6d7270e4f573e42660eaeb80f798b9b"
+    },
+    "sfx": {
+      "samples": 384000,
+      "channels": 2,
+      "sample_rate": 48000,
+      "sample_width": 2,
+      "sha256": "86de66ddba66547a25fdd7f14d7e63de19cea482305837d0885d1678ff198125"
+    }
+  },
+  "events_sha256": "94cedf5dce107b1ccc3645bf5fdc57883435f08a16e864952b2e3fb7ddb2faae",
+  "human_listening": "NOT_VERIFIED"
+}

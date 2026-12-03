@@ -1,0 +1,36 @@
+{
+  "conservative_start_utc": "2026-12-03T06:40:00+00:00",
+  "measured_at_utc": "2026-12-03T07:27:57.711741+00:00",
+  "agent_elapsed_minutes": 47.961862350000004,
+  "agent_deadline_utc": "2026-12-03T08:10:00+00:00",
+  "primary_capture_process_seconds": 67.495085208,
+  "per_shot_encode_capture_seconds": 22.244531333999998,
+  "tracked_preflight_capture_finish_seconds": 331.982922249,
+  "unmetered_decode_review_fixture_reserve_seconds": 120,
+  "conservative_render_seconds": 451.982922249,
+  "render_cap_seconds": 1800,
+  "media_logical_bytes": 260081359,
+  "media_cap_bytes": 2147483648,
+  "active_human_effort": "0 recorded during agent execution; not independently measurable, future review excluded",
+  "paid_services_or_assets_invoked": 0,
+  "monetary_cost": "NOT_MEASURED; no paid provider/asset invocation, do not infer API/token bill",
+  "parent_token_usage": "UNAVAILABLE",
+  "independent_reviewer_usage": {
+    "input_tokens": 526233,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9786,
+    "reasoning_output_tokens": 0
+  },
+  "shared_code_changes": 0,
+  "primary_launches": 2,
+  "failed_primary_launches": 0,
+  "revision_launches": 0,
+  "preflight_failures": [
+    "preflight-02 camera declaration",
+    "preflight-04 mutation fixture target",
+    "preflight-05 broad input drift"
+  ],
+  "staging_failures": 1,
+  "post_lock_denials": 1
+}

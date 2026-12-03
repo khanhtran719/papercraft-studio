@@ -1,0 +1,44 @@
+[
+  {
+    "id": "DEV-01",
+    "scope": "preflight-02",
+    "status": "RESOLVED_BEFORE_CAPTURE",
+    "error": "camera speed check rejected undeclared t40 camera change",
+    "correction": "declared motivated bite insert at t40 as own shot; check unchanged"
+  },
+  {
+    "id": "DEV-02",
+    "scope": "preflight-04",
+    "status": "TEST_CORRECTED",
+    "error": "sliding mutation placed on a swinging Clover foot, so not a stance oracle",
+    "correction": "mutate actually planted tortoise sole pair; final oracle rejects it"
+  },
+  {
+    "id": "DEV-03",
+    "scope": "preflight-05",
+    "status": "STALE_PRESERVED",
+    "error": "test adapter file changed during broad input freeze",
+    "correction": "current frozen workspace preflight-07 completed with no input drift"
+  },
+  {
+    "id": "DEV-04",
+    "scope": "pipeline-fixture-red.log",
+    "status": "TEST_CORRECTED",
+    "error": "short source SFX stem was expected to fail, but padding is designed behavior",
+    "correction": "test invalid final master endpoint against exact decoded movie"
+  },
+  {
+    "id": "DEV-05",
+    "scope": "workspace-staging-failed-01",
+    "status": "RESOLVED_BEFORE_CAPTURE",
+    "error": "profile schema missing from self-contained copy",
+    "correction": "copy/bind profiles/schemas unchanged; previous staging retained"
+  },
+  {
+    "id": "DEV-06",
+    "scope": "mt1-finish.log",
+    "status": "SAFELY_REJECTED",
+    "error": "finish invoked before capture process released writer lock",
+    "correction": "waited for process completion and aggregate capture receipts before first accepted finish"
+  }
+]

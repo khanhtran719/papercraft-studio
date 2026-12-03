@@ -1,0 +1,40 @@
+{
+  "identity_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a23ac1-9952-76c3-b208-977f79e2246e"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 526233,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9786,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "method": "fresh ephemeral Codex CLI context, read-only sandbox, explicit papercraft_reviewer role remit in prompt; not named runtime role invocation",
+  "source_commit": "62d9240",
+  "prompt_sha256": "9830ac1fdc13af7032a065038ed3e119eb6cb020efc925eb007d5aa28b64e54c",
+  "events_sha256": "4eff67a919a22198fc2727cd0d1cd0bd02ca8c1bba1faac82dd86a9431321ba2",
+  "report_sha256": "83f15a60204a6b56629034315f43e233fccbbb1ba4261d3d9096a8e8d1fa4e5e",
+  "events_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/independent-review-events.jsonl",
+  "targets": [
+    {
+      "trial": "mt1",
+      "mp4": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt1-r1/segments/pilot.mp4",
+      "sha256": "0e33146d53ffdd801a013d39e1a2c42d8b591b836f8300db173e432bacf9b264"
+    },
+    {
+      "trial": "mt2",
+      "mp4": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt2-r1/segments/pilot.mp4",
+      "sha256": "995e5384d904d4e357dd1ef32d27d615b50524b8aa6703bd1b920456b29ea061"
+    }
+  ],
+  "model": "not asserted; project role does not specify one"
+}

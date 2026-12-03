@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "timing": "action",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 240,
+  "total_samples": 384000,
+  "cues": [],
+  "shots": [
+    {
+      "id": "AV01-BITE",
+      "start_frame": 0,
+      "end_frame": 90
+    },
+    {
+      "id": "AV01-S05",
+      "start_frame": 90,
+      "end_frame": 240
+    }
+  ],
+  "actions": [
+    {
+      "id": "A8",
+      "start_frame": 0,
+      "end_frame": 90,
+      "clock": "sequence-absolute",
+      "source_paragraphs": [
+        "P11",
+        "P12"
+      ],
+      "read": false
+    },
+    {
+      "id": "A9",
+      "start_frame": 90,
+      "end_frame": 240,
+      "clock": "sequence-absolute",
+      "source_paragraphs": [
+        "P12"
+      ],
+      "read": false
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 960,
+  "height": 540,
+  "absolute_start_frame": 1200,
+  "scope": "mt2",
+  "source_read_disposition": "nonverbal visual adaptation; source text is not narration"
+}

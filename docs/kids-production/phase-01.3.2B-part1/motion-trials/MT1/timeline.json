@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "timing": "action",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 240,
+  "total_samples": 384000,
+  "cues": [],
+  "shots": [
+    {
+      "id": "AV01-S04",
+      "start_frame": 0,
+      "end_frame": 240
+    }
+  ],
+  "actions": [
+    {
+      "id": "A7",
+      "start_frame": 0,
+      "end_frame": 150,
+      "clock": "sequence-absolute",
+      "source_paragraphs": [
+        "P10"
+      ],
+      "read": false
+    },
+    {
+      "id": "A8",
+      "start_frame": 150,
+      "end_frame": 240,
+      "clock": "sequence-absolute",
+      "source_paragraphs": [
+        "P11",
+        "P12"
+      ],
+      "read": false
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 960,
+  "height": 540,
+  "absolute_start_frame": 900,
+  "scope": "mt1",
+  "source_read_disposition": "nonverbal visual adaptation; source text is not narration"
+}

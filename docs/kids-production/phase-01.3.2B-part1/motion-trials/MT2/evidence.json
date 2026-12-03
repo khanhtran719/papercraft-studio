@@ -1,0 +1,70 @@
+{
+  "delivery": {
+    "trial": "MT2",
+    "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/delivery/MT2-leaf-bite-reveal.mp4",
+    "captured_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt2-r1/segments/pilot.mp4",
+    "sha256": "995e5384d904d4e357dd1ef32d27d615b50524b8aa6703bd1b920456b29ea061",
+    "bytes": 3425192,
+    "duration_seconds": 8.0,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "duration": "8.000000",
+        "language": "und"
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "duration": "8.000000",
+        "language": "eng"
+      }
+    ],
+    "frames": 240,
+    "dimensions": [
+      960,
+      540
+    ],
+    "fps": 30,
+    "source_commit": "62d9240",
+    "input_manifest_sha256": "1ff18c2ed7c13f23f090c29e3041dc698c5934054e6673b46434672d7ac6e13b",
+    "post_input_manifest_sha256": "c1d65318219ff42a6c7a2325a3eac0fa611d923fbc89709527f6cf10626945fd",
+    "technical_qa": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt2-r1/segments/technical-qa.json",
+    "full_av_review": "NOT_VERIFIED"
+  },
+  "browser": {
+    "binding": {
+      "film_id": "EXP-AV01",
+      "scope": "experimental-mt2",
+      "revision": "r1",
+      "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+    },
+    "input_manifest_sha256": "1ff18c2ed7c13f23f090c29e3041dc698c5934054e6673b46434672d7ac6e13b",
+    "pixel_seek_repeat": "PASS",
+    "pixel_sha256": "fb4f6b13a181c3d4f4a540c962b82a65c7a3e5738cef9cdccb87ea59ae00cf21",
+    "errors": [],
+    "browser": "158.0.8127.89",
+    "contact": {
+      "status": "PASS",
+      "frames": 240,
+      "max_grip_error": 0,
+      "max_bite_error": 4.577566798522237e-16,
+      "max_root_step": 0.04169312248198251,
+      "max_planted_sole_displacement": 0.001109237903897008,
+      "max_leg_joint_gap": 4.577566798522237e-16,
+      "min_tortoise_support_feet": 3,
+      "contact_tolerance_units": 0.035,
+      "support_tolerance_units": 0.04,
+      "limits": [
+        "Numeric anchors do not establish occlusion, expression, planted-foot perception, comedy, child comprehension or human acceptance."
+      ]
+    }
+  },
+  "sample_count": 240,
+  "browser_checks_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/workspace/films/exp-av01-part1/media/mt2-r1/segments/browser-checks.json",
+  "browser_checks_sha256": "65c16ecc14fee49519e282ef477c39ca447b43f03c8520b113c70509237e9641",
+  "decoded_frames_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-20261203/encoded-diagnostics/mt2",
+  "review_scope": "FRAME_SEQUENCE_ONLY",
+  "initial_final_scope": "absolute [1200,1440): basket leaf tips/contact/transfers to mouth, foot-touch precedes crouch/recognition; later look up/A10 deferred"
+}
