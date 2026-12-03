@@ -1,0 +1,59 @@
+test_cli_missing_input_is_hold_and_nonzero (test_kids_intake.KidsIntakeTests) ... ok
+test_committed_complete_package_does_not_authorize_production (test_kids_intake.KidsIntakeTests) ... ok
+test_duplicate_artifact_and_json_keys_rejected (test_kids_intake.KidsIntakeTests) ... ok
+test_duration_and_source_paragraph_conflicts_rejected (test_kids_intake.KidsIntakeTests) ... ok
+test_hash_drift_missing_artifact_and_wrong_commit_rejected (test_kids_intake.KidsIntakeTests) ... ok
+test_invariant_and_profile_conflict_rejected (test_kids_intake.KidsIntakeTests) ... ok
+test_manifest_rehash_cannot_bypass_package_commit (test_kids_intake.KidsIntakeTests) ... ok
+test_manifest_schema_and_approval_denials (test_kids_intake.KidsIntakeTests) ... ok
+test_phase_intake_requires_all_three_unique_packages (test_kids_intake.KidsIntakeTests) ... test_required_artifact_omitted_even_with_valid_hashes (test_kids_intake.KidsIntakeTests) ... ok
+test_required_shared_artifact_cannot_be_omitted (test_kids_intake.KidsIntakeTests) ... ok
+test_schema_subset_fails_closed_for_unknown_keywords (test_kids_intake.KidsIntakeTests) ... ok
+test_source_reference_conflict_and_source_commit_mismatch (test_kids_intake.KidsIntakeTests) ... ok
+test_unsafe_paths_symlinks_and_duplicate_entries_rejected (test_kids_intake.KidsIntakeTests) ... ok
+test_wrong_beats_and_revision_semantically_rejected (test_kids_intake.KidsIntakeTests) ... ok
+
+======================================================================
+ERROR: test_phase_intake_requires_all_three_unique_packages (test_kids_intake.KidsIntakeTests) (ids=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py", line 130, in test_phase_intake_requires_all_three_unique_packages
+    validate_intake(self.root,binding)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/kids_intake.py", line 151, in validate_intake
+    verify_revision_file(root, commit, binding[key])
+KeyError: 'schema'
+
+======================================================================
+ERROR: test_phase_intake_requires_all_three_unique_packages (test_kids_intake.KidsIntakeTests) (ids=['EXP-AV01'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py", line 130, in test_phase_intake_requires_all_three_unique_packages
+    validate_intake(self.root,binding)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/kids_intake.py", line 151, in validate_intake
+    verify_revision_file(root, commit, binding[key])
+KeyError: 'schema'
+
+======================================================================
+ERROR: test_phase_intake_requires_all_three_unique_packages (test_kids_intake.KidsIntakeTests) (ids=['EXP-AV01', 'EXP-AV02', 'EXP-AV02'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py", line 130, in test_phase_intake_requires_all_three_unique_packages
+    validate_intake(self.root,binding)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/kids_intake.py", line 151, in validate_intake
+    verify_revision_file(root, commit, binding[key])
+KeyError: 'schema'
+
+======================================================================
+ERROR: test_phase_intake_requires_all_three_unique_packages (test_kids_intake.KidsIntakeTests) (ids=['EXP-AV01', 'EXP-AV02', 'EXP-AV99'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py", line 130, in test_phase_intake_requires_all_three_unique_packages
+    validate_intake(self.root,binding)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/kids_intake.py", line 151, in validate_intake
+    verify_revision_file(root, commit, binding[key])
+KeyError: 'schema'
+
+----------------------------------------------------------------------
+Ran 15 tests in 4.061s
+
+FAILED (errors=4)

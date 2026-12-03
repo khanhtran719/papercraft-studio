@@ -1,0 +1,84 @@
+test_adult_lower_boundary_unchanged (test_kids_profile.KidsAudienceTests) ... ok
+test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) ... test_determinism_and_immutability (test_kids_profile.KidsAudienceTests) ... ERROR
+test_existing_bands_and_subintervals (test_kids_profile.KidsAudienceTests) ... ok
+test_explicit_project_override_and_scene_protection (test_kids_profile.KidsAudienceTests) ... ERROR
+test_legacy_values_and_frozen_profiles_remain_usable (test_kids_profile.KidsAudienceTests) ... ok
+test_missing_and_noninteger_age_rejected (test_kids_profile.KidsAudienceTests) ... ok
+test_reversed_unsupported_and_conflicting_primary_guidance (test_kids_profile.KidsAudienceTests) ... ok
+
+======================================================================
+ERROR: test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) (low=5, high=7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 25, in test_cross_band_intervals_keep_exact_target
+    result=resolve(self.audience(low,high,band))
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+======================================================================
+ERROR: test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) (low=3, high=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 25, in test_cross_band_intervals_keep_exact_target
+    result=resolve(self.audience(low,high,band))
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+======================================================================
+ERROR: test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) (low=6, high=7)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 25, in test_cross_band_intervals_keep_exact_target
+    result=resolve(self.audience(low,high,band))
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+======================================================================
+ERROR: test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) (low=2, high=10)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 25, in test_cross_band_intervals_keep_exact_target
+    result=resolve(self.audience(low,high,band))
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+======================================================================
+ERROR: test_determinism_and_immutability (test_kids_profile.KidsAudienceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 55, in test_determinism_and_immutability
+    self.assertEqual(resolve(x),resolve(json.loads(json.dumps(x,sort_keys=True))))
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+======================================================================
+ERROR: test_explicit_project_override_and_scene_protection (test_kids_profile.KidsAudienceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_profile.py", line 47, in test_explicit_project_override_and_scene_protection
+    result=resolve(x)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 143, in resolve
+    require(band_low<=low<=high<=band_high,'age interval outside production age band')
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/profiles/resolver.py", line 20, in require
+    raise ProfileError(message)
+runtime.profiles.resolver.ProfileError: age interval outside production age band
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+FAILED (errors=6)

@@ -1,0 +1,130 @@
+{
+  "scope": "four static studies, not animation trials",
+  "source_hashes": {
+    "index.html": "b464b00ecf6b9f8a4777497ec2e80cc608bb87ed9db85bee909a90f7f210f3d4",
+    "scene.js": "14bd1d444c03ddc1a596366982e62398f6b3aa72c51276f7c65f18cfd27719f7",
+    "capture_stills.py": "793d8636d88d72d45e5543fd00d7d30ec441e8ba7bec9bd54693d632f0514830"
+  },
+  "frames": [
+    {
+      "path": "A-scene.png",
+      "sha256": "efbce0468f596a6ec122688841a7af1c080b49f82c52b500ac91f545b4d03e4b",
+      "seconds": 2.695,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "A",
+        "mode": "scene",
+        "meshes": 323,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": 4,
+        "scope": "STATIC_ART_STUDY_ONLY",
+        "camera": {
+          "pos": [
+            2.3,
+            5.2,
+            17
+          ],
+          "target": [
+            0,
+            1.45,
+            0
+          ],
+          "fov": 33
+        }
+      }
+    },
+    {
+      "path": "A-faces.png",
+      "sha256": "c46399e87b0a97d59f498698a11d59d99da589367007619ee88d987b195bb90a",
+      "seconds": 0.875,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "A",
+        "mode": "faces",
+        "meshes": 184,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": null,
+        "scope": "STATIC_ART_STUDY_ONLY",
+        "camera": {
+          "pos": [
+            0,
+            3.2,
+            18
+          ],
+          "target": [
+            0,
+            2.1,
+            0
+          ],
+          "fov": 32
+        }
+      }
+    },
+    {
+      "path": "B-scene.png",
+      "sha256": "bf7da5526650cd53aed9bde57902d35608cf741add9db86757ed3db022f86719",
+      "seconds": 1.816,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "B",
+        "mode": "scene",
+        "meshes": 356,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": 4,
+        "scope": "STATIC_ART_STUDY_ONLY",
+        "camera": {
+          "pos": [
+            7.5,
+            7.2,
+            15
+          ],
+          "target": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 33
+        }
+      }
+    },
+    {
+      "path": "B-faces.png",
+      "sha256": "c8a7dde08c4d6fd90340db23b082fe2e075720ec0f63983efc09c575105f930f",
+      "seconds": 0.845,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "B",
+        "mode": "faces",
+        "meshes": 88,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": null,
+        "scope": "STATIC_ART_STUDY_ONLY",
+        "camera": {
+          "pos": [
+            0,
+            3.2,
+            18
+          ],
+          "target": [
+            0,
+            2.1,
+            0
+          ],
+          "fov": 32
+        }
+      }
+    }
+  ]
+}

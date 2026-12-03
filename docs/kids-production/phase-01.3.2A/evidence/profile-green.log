@@ -1,0 +1,27 @@
+test_adult_lower_boundary_unchanged (test_kids_profile.KidsAudienceTests) ... ok
+test_cross_band_intervals_keep_exact_target (test_kids_profile.KidsAudienceTests) ... ok
+test_determinism_and_immutability (test_kids_profile.KidsAudienceTests) ... ok
+test_existing_bands_and_subintervals (test_kids_profile.KidsAudienceTests) ... ok
+test_explicit_project_override_and_scene_protection (test_kids_profile.KidsAudienceTests) ... ok
+test_legacy_values_and_frozen_profiles_remain_usable (test_kids_profile.KidsAudienceTests) ... ok
+test_missing_and_noninteger_age_rejected (test_kids_profile.KidsAudienceTests) ... ok
+test_reversed_unsupported_and_conflicting_primary_guidance (test_kids_profile.KidsAudienceTests) ... ok
+test_new_voice_requires_new_audio_evidence_not_refreezing_history (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... ok
+test_real_cli_inherits_voice_only_for_narrative (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... ok
+test_voice_swap_requires_explicit_film_override (test_narrative_voice_profile.NarrativeVoiceProfileTests) ... ok
+test_T01_T02_T08_channel_resolution_and_no_leakage (test_profiles.ProfileTests) ... ok
+test_T03_requires_one_explicit_channel_and_correct_order (test_profiles.ProfileTests) ... ok
+test_T04_reject_invalid_versions_unknown_fields_and_types (test_profiles.ProfileTests) ... ok
+test_T05_locks_and_scene_protection (test_profiles.ProfileTests) ... ok
+test_T06_determinism_input_immutability_and_exclusive_freeze (test_profiles.ProfileTests) ... ok
+test_T07_dependency_proof_and_metadata_changes (test_profiles.ProfileTests) ... ok
+test_T09_supported_age_range_applies_to_actual_interval (test_profiles.ProfileTests) ... ok
+test_T10_series_identity_and_canon_are_immutable_below_series (test_profiles.ProfileTests) ... ok
+test_explicit_override_and_provenance (test_profiles.ProfileTests) ... ok
+test_identity_cannot_be_forged_and_lock_must_exist (test_profiles.ProfileTests) ... ok
+test_studio_has_no_creative_defaults (test_profiles.ProfileTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.107s
+
+OK

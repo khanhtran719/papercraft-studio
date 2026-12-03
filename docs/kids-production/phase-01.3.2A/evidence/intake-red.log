@@ -1,0 +1,20 @@
+test_kids_intake (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: test_kids_intake (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_kids_intake
+Traceback (most recent call last):
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_intake.py", line 10, in <module>
+    from runtime.validation.kids_intake import validate_package, validate_schema
+ModuleNotFoundError: No module named 'runtime.validation.kids_intake'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
