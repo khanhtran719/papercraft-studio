@@ -1,0 +1,31 @@
+{
+  "kind": "LOCAL_READINESS_AUTHORIZATION_NOT_PRODUCTION",
+  "user_instruction": {
+    "title": "MASTER TASK — Phase 01.3.2A: Kids Production Readiness & Profile Resolution",
+    "attachment_sha256": "37bfe233bf69ccc9557a16bbc6ac2eb7ede17f4e6856bb6c9f9f7db81f8843ff"
+  },
+  "package_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+  "approved_scope": [
+    "readiness audit",
+    "minimal profile and intake fixes/tests",
+    "static style studies",
+    "AV01 plan",
+    "independent readiness review",
+    "task-scoped local commits"
+  ],
+  "resource_cap": {
+    "paid_services": 0,
+    "full_probe_renders": 0,
+    "production_microtrials": 0,
+    "new_dependencies": 0,
+    "hours": "not specified for 2A; future 8/8/10/4 hours remain proposal"
+  },
+  "restrictions": [
+    "no source canon/adaptation edits",
+    "no global config changes",
+    "no Kids Animation Lab writes",
+    "no production approval",
+    "no Phase 2B execution"
+  ],
+  "human_acceptance": "PENDING"
+}

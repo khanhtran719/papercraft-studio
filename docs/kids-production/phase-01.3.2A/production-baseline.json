@@ -1,0 +1,476 @@
+{
+  "date_local": "2026-12-03",
+  "observed_utc": "2026-12-03T04:08:44.763657+00:00",
+  "production_path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "kids_path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab",
+  "papercraft": {
+    "head": {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "218bb073622bed1ac55f0418fac874036efd70f1",
+      "stderr": ""
+    },
+    "branch": {
+      "argv": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 0,
+      "stdout": "main",
+      "stderr": ""
+    },
+    "status": {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all"
+      ],
+      "exit_code": 0,
+      "stdout": "?? docs/kids-production/phase-01.3.2A/evidence/baseline-unittest.log",
+      "stderr": ""
+    },
+    "branches": {
+      "argv": [
+        "git",
+        "branch",
+        "-vv"
+      ],
+      "exit_code": 0,
+      "stdout": "* main 218bb07 [origin/main: ahead 26] feat(film): finalize full six-chapter delivery and verified review",
+      "stderr": ""
+    },
+    "remotes": {
+      "argv": [
+        "git",
+        "remote",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "origin\thttps://github.com/khanhtran719/papercraft-studio.git (fetch)\norigin\thttps://github.com/khanhtran719/papercraft-studio.git (push)",
+      "stderr": ""
+    },
+    "remote_heads": {
+      "argv": [
+        "git",
+        "ls-remote",
+        "--heads",
+        "origin"
+      ],
+      "exit_code": 0,
+      "stdout": "e33e4c9debf86d5f9364786a4b588db61d67293f\trefs/heads/main",
+      "stderr": ""
+    },
+    "ahead_behind": {
+      "argv": [
+        "git",
+        "rev-list",
+        "--left-right",
+        "--count",
+        "origin/main...HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "0\t26",
+      "stderr": ""
+    },
+    "unpublished_commits": {
+      "argv": [
+        "git",
+        "log",
+        "--format=%H %s",
+        "origin/main..HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "218bb073622bed1ac55f0418fac874036efd70f1 feat(film): finalize full six-chapter delivery and verified review\nac52167cb780cc5d13bfd8fe1cbb274bd558656a fix(film): repair full-film concat timestamps without changing captures\ncf2b17a8b62283ef07d1683fef8a932f4c3b776b feat(film): prepare full FLAGSHIP-014 and verify voiced pilots\nc82922d2422b0af91d1c1a58ff801089ddf59bd9 docs(skills): package script-driven assets and accepted continuous-motion reference\n9546a3f94575dd28f947fe672b4945079fa9aaae docs(workflow): record fresh-film verification metrics and review limits\naadf12fc8ec8f3290824df2f90c3aca2c83a1b6a feat(film): exercise fresh dossier with deterministic silent office preview\n8356c1cff94954b65d45de13d3a5ea54b4d5870a docs(review): bound pilot review to inspected visual evidence\ncd1bb7373a53faf16af4904a448a2c77092385b3 docs(voice): record provisional sample acceptance and defer integration\n419ed814e7d0d328d86e79947b81e48374ee8ef7 feat(voice): list LucyLab voices and trial separate An dialogue\n4cd115796cfbb075d86cad35ed426eb1dcb27190 docs(film): verify Narrative r1 delivery and record review limits\n655d25809ea8f25909c46ab104c44267a4858970 feat(film): retime FLAGSHIP-014 pilot for Narrative voice\nbbd1f8bdb500b9d2be9bb68fc999f3f94e29283c feat(skills): package selected LucyLab voice for Narrative\n985cfda23480db354a3806d5b52194f25eabfe94 feat(audio): add sentence-based LucyLab voice trial CLI\n9a515f3415e575fbcb826ab9e25334dd8f35d956 test(production): verify both pilots against current runtime-r4 inputs\n510092df448cea6fb49737bae142e225aa1932ab docs(phase-02): record F13 F14 regressions and current verification\n45c02f19e1e769eb1d4242794971f69c24bcbd57 fix(validation): bind production scopes and reviewed source dispositions\n7d713714eb16d4ac7aaae56e2063987c06a844bb docs(phase-02): record verified runtime migrations and remaining limits\n7e80751fa4f2e221b26d2fff06cbadecef484590 feat(studio): integrate shared runtime into the existing production workflow\n72c52a49ad7047ae634157a17ac8d6c0e3ba8231 refactor(pilots): migrate retail and office to the shared production runtime\nd3928324390f56d4de1c750cf6118178bf27b3a1 feat(runtime): consolidate deterministic capture and delivery verification\n746b08e69baaebefebfe09eb4d64ee6436eac75d feat(audio): extract reusable voice cache PCM subtitle and mixing helpers\nfcb3f18af29fc641b183cd97180096a788a28618 feat(runtime): extract absolute motion camera and measured timeline helpers\n9c5a19cf05b7130c17c9fe9653b49e06fdd13f8d feat(runtime): extract reusable assets and configurable paper character rigs\na4eb970ae76d96be18d0685778edbea240f3bc7e feat(channels): establish narrative and kids animation creative identities\n0ccbeadc03695b1c2f15621fef869911ae430e76 feat(profiles): establish versioned multi-channel creative configuration\n217b06925c3dcc522b1df8fa006a4feeaf324b3f audit(runtime): establish multi-channel production baseline",
+      "stderr": ""
+    }
+  },
+  "kids": {
+    "head": {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+      "stderr": ""
+    },
+    "branch": {
+      "argv": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 0,
+      "stdout": "main",
+      "stderr": ""
+    },
+    "status": {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "branches": {
+      "argv": [
+        "git",
+        "branch",
+        "-vv"
+      ],
+      "exit_code": 0,
+      "stdout": "* main 953888f [origin/main] docs: deliver Phase 01.3.1 reviewed adaptation handoff",
+      "stderr": ""
+    },
+    "remotes": {
+      "argv": [
+        "git",
+        "remote",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "origin\thttps://github.com/khanhtran719/kids-animation-lab.git (fetch)\norigin\thttps://github.com/khanhtran719/kids-animation-lab.git (push)",
+      "stderr": ""
+    },
+    "remote_heads": {
+      "argv": [
+        "git",
+        "ls-remote",
+        "--heads",
+        "origin"
+      ],
+      "exit_code": 0,
+      "stdout": "953888f3f4a8b16de459935e8ef7d916e9c67c83\trefs/heads/main",
+      "stderr": ""
+    },
+    "ahead_behind": {
+      "argv": [
+        "git",
+        "rev-list",
+        "--left-right",
+        "--count",
+        "origin/main...HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "0\t0",
+      "stderr": ""
+    },
+    "unpublished_commits": {
+      "argv": [
+        "git",
+        "log",
+        "--format=%H %s",
+        "origin/main..HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "initial_worktree": "CLEAN before task-created dossier",
+  "commits": {
+    "cf2b17a8b62283ef07d1683fef8a932f4c3b776b": {
+      "local_exists": true,
+      "ancestor_local_head": true,
+      "ancestor_remote_main": false
+    },
+    "ac52167cb780cc5d13bfd8fe1cbb274bd558656a": {
+      "local_exists": true,
+      "ancestor_local_head": true,
+      "ancestor_remote_main": false
+    },
+    "e33e4c9debf86d5f9364786a4b588db61d67293f": {
+      "local_exists": true,
+      "ancestor_local_head": true,
+      "ancestor_remote_main": true
+    }
+  },
+  "audited_files": [
+    {
+      "path": "AGENTS.md",
+      "audit_sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+      "baseline_sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+      "matches_audit": true
+    },
+    {
+      "path": "README.md",
+      "audit_sha256": "af5b8dee877cc56dbbe9f019d5610f1e2edcea99aa9fab4f091e03710fd20e63",
+      "baseline_sha256": "af5b8dee877cc56dbbe9f019d5610f1e2edcea99aa9fab4f091e03710fd20e63",
+      "matches_audit": true
+    },
+    {
+      "path": "FLOW.md",
+      "audit_sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026",
+      "baseline_sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/README.md",
+      "audit_sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d",
+      "baseline_sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/characters/layered-rig.mjs",
+      "audit_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+      "baseline_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/animation/actions.mjs",
+      "audit_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+      "baseline_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/animation/math.mjs",
+      "audit_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+      "baseline_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/camera/shot.mjs",
+      "audit_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+      "baseline_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/assets/paper.mjs",
+      "audit_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+      "baseline_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/assets/registry.mjs",
+      "audit_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+      "baseline_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/profiles/resolver.py",
+      "audit_sha256": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+      "baseline_sha256": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/timeline/compiler.py",
+      "audit_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+      "baseline_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/audio/production.py",
+      "audit_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+      "baseline_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/capture/finish.py",
+      "audit_sha256": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6",
+      "baseline_sha256": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/capture/driver.py",
+      "audit_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+      "baseline_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/capture/receipts.py",
+      "audit_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+      "baseline_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+      "matches_audit": true
+    },
+    {
+      "path": "runtime/validation/media.py",
+      "audit_sha256": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194",
+      "baseline_sha256": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/README.md",
+      "audit_sha256": "5ae10ac6930439e8fdbb3616a00de2f8eb03fcd0351fbfb7ee4a89290cf54549",
+      "baseline_sha256": "5ae10ac6930439e8fdbb3616a00de2f8eb03fcd0351fbfb7ee4a89290cf54549",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/studio.json",
+      "audit_sha256": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc",
+      "baseline_sha256": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/channels/kids-animation/profile.json",
+      "audit_sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d",
+      "baseline_sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/formats/kids-story.json",
+      "audit_sha256": "e634a0190d07b0924ac4d6f55a2f127f1b6cec4bf17ffc58461fbe9d5497a7e6",
+      "baseline_sha256": "e634a0190d07b0924ac4d6f55a2f127f1b6cec4bf17ffc58461fbe9d5497a7e6",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/examples/kids-design-only.json",
+      "audit_sha256": "1dd107c581645ea86648cfa6cd4367f743266cab7c08a79f51f14f966697e218",
+      "baseline_sha256": "1dd107c581645ea86648cfa6cd4367f743266cab7c08a79f51f14f966697e218",
+      "matches_audit": true
+    },
+    {
+      "path": "profiles/schemas/creative-profile.json",
+      "audit_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+      "baseline_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+      "matches_audit": true
+    },
+    {
+      "path": "studio/contracts/creative-profile.md",
+      "audit_sha256": "7942c974d722bb971b2ad4e8b5475fec005828e88c4cae6c2c8997096400e955",
+      "baseline_sha256": "7942c974d722bb971b2ad4e8b5475fec005828e88c4cae6c2c8997096400e955",
+      "matches_audit": true
+    },
+    {
+      "path": "studio/quality-gates/README.md",
+      "audit_sha256": "ca65fa5b8db4bc13c81058db6848de375e97c0022f48f34b623bce57c13b84e1",
+      "baseline_sha256": "ca65fa5b8db4bc13c81058db6848de375e97c0022f48f34b623bce57c13b84e1",
+      "matches_audit": true
+    },
+    {
+      "path": "studio/role-matrix.md",
+      "audit_sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975",
+      "baseline_sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975",
+      "matches_audit": true
+    },
+    {
+      "path": "studio/skill-registry.md",
+      "audit_sha256": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb",
+      "baseline_sha256": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb",
+      "matches_audit": true
+    },
+    {
+      "path": "studio/workflows/creative-practice.md",
+      "audit_sha256": "978827c6bd2362f88cafbb36a61efcdbe743c028a0b1c41cefbd6e8f5dcefa82",
+      "baseline_sha256": "978827c6bd2362f88cafbb36a61efcdbe743c028a0b1c41cefbd6e8f5dcefa82",
+      "matches_audit": true
+    },
+    {
+      "path": "docs/phase-02/README.md",
+      "audit_sha256": "18340f438e31f7bcf81ed1132de7dacda81ed9ef97c6a33a4ebd2672e37cb1d1",
+      "baseline_sha256": "18340f438e31f7bcf81ed1132de7dacda81ed9ef97c6a33a4ebd2672e37cb1d1",
+      "matches_audit": true
+    },
+    {
+      "path": "docs/phase-02/runtime-r4/README.md",
+      "audit_sha256": "c2690a18b5e751e663f978e02d7bea5e3d01f8d327e84f42df023bdadebe1076",
+      "baseline_sha256": "c2690a18b5e751e663f978e02d7bea5e3d01f8d327e84f42df023bdadebe1076",
+      "matches_audit": true
+    },
+    {
+      "path": "docs/phase-02/workflow-check/probe-report.md",
+      "audit_sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679",
+      "baseline_sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679",
+      "matches_audit": true
+    },
+    {
+      "path": "docs/phase-02/kids-channel-review.md",
+      "audit_sha256": "80e37d87f3c67de389f9ef73a8528f48ea19899b865348cfa0a30de673722c19",
+      "baseline_sha256": "80e37d87f3c67de389f9ef73a8528f48ea19899b865348cfa0a30de673722c19",
+      "matches_audit": true
+    },
+    {
+      "path": "library/characters/README.md",
+      "audit_sha256": "1c584d4ec2d2a4bd16ce809e177699da4943bfb10bd19697f2607da7cf003a2a",
+      "baseline_sha256": "1c584d4ec2d2a4bd16ce809e177699da4943bfb10bd19697f2607da7cf003a2a",
+      "matches_audit": true
+    },
+    {
+      "path": "tests/runtime_assets.test.mjs",
+      "audit_sha256": "7d643e5affd22f442471ad61d8775c4c75ef0bda78c46e12804840b80f0b7016",
+      "baseline_sha256": "7d643e5affd22f442471ad61d8775c4c75ef0bda78c46e12804840b80f0b7016",
+      "matches_audit": true
+    },
+    {
+      "path": "tests/runtime_motion.test.mjs",
+      "audit_sha256": "3d489da35a959d7ff42a418235749e1fe4dcb582f8262f5b5155ad842c302b52",
+      "baseline_sha256": "3d489da35a959d7ff42a418235749e1fe4dcb582f8262f5b5155ad842c302b52",
+      "matches_audit": true
+    },
+    {
+      "path": "scripts/render_runtime_pilot.py",
+      "audit_sha256": "e0316f7bca4721553e98d15c16201e9c5545d3fd87a6e5ac1c5b678cf8983769",
+      "baseline_sha256": "e0316f7bca4721553e98d15c16201e9c5545d3fd87a6e5ac1c5b678cf8983769",
+      "matches_audit": true
+    },
+    {
+      "path": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "audit_sha256": "207fad01988c6ba14a52fec23537c536e4e04cd5e9731350e808418053c7a16c",
+      "baseline_sha256": "207fad01988c6ba14a52fec23537c536e4e04cd5e9731350e808418053c7a16c",
+      "matches_audit": true
+    },
+    {
+      "path": ".agents/skills/cinematic-continuity/SKILL.md",
+      "audit_sha256": "999239384a2e377662e725b1c14e270f3ab05c94cf73c934eb02ab79ae484630",
+      "baseline_sha256": "999239384a2e377662e725b1c14e270f3ab05c94cf73c934eb02ab79ae484630",
+      "matches_audit": true
+    }
+  ],
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.9.13 (main, Jun 22 2025, 18:09:46) \n[Clang 16.0.0 (clang-1600.0.26.3)]",
+    "executables": {
+      "node": {
+        "argv": [
+          "node",
+          "--version"
+        ],
+        "exit_code": 0,
+        "stdout": "v24.17.0",
+        "stderr": ""
+      },
+      "ffmpeg": {
+        "argv": [
+          "ffmpeg",
+          "-version"
+        ],
+        "exit_code": 0,
+        "stdout": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with Apple clang version 21.0.0 (clang-2100.3.34.2)\nconfiguration: --prefix=/opt/homebrew/Cellar/ffmpeg/9.0.2_1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvmaf --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon\nlibavutil      61.  1.102 / 61.  1.102\nlibavcodec     63.  1.102 / 63.  1.102\nlibavformat    63.  1.102 / 63.  1.102\nlibavdevice    63.  1.102 / 63.  1.102\nlibavfilter    12.  1.102 / 12.  1.102\nlibswscale     10.  1.102 / 10.  1.102\nlibswresample   7.  1.102 /  7.  1.102\n\nExiting with exit code 0",
+        "stderr": ""
+      },
+      "ffprobe": {
+        "argv": [
+          "ffprobe",
+          "-version"
+        ],
+        "exit_code": 0,
+        "stdout": "ffprobe version 9.0.2 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with Apple clang version 21.0.0 (clang-2100.3.34.2)\nconfiguration: --prefix=/opt/homebrew/Cellar/ffmpeg/9.0.2_1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvmaf --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon\nlibavutil      61.  1.102 / 61.  1.102\nlibavcodec     63.  1.102 / 63.  1.102\nlibavformat    63.  1.102 / 63.  1.102\nlibavdevice    63.  1.102 / 63.  1.102\nlibavfilter    12.  1.102 / 12.  1.102\nlibswscale     10.  1.102 / 10.  1.102\nlibswresample   7.  1.102 /  7.  1.102",
+        "stderr": ""
+      },
+      "chrome": {
+        "argv": [
+          "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "--version"
+        ],
+        "exit_code": 0,
+        "stdout": "Google Chrome 158.0.8127.89",
+        "stderr": ""
+      }
+    },
+    "python_packages": {
+      "playwright": "NOT_INSTALLED_IN_PYTHON3",
+      "Pillow": "NOT_INSTALLED_IN_PYTHON3",
+      "numpy": "NOT_INSTALLED_IN_PYTHON3",
+      "jsonschema": "NOT_INSTALLED_IN_PYTHON3"
+    }
+  }
+}
