@@ -1,0 +1,70 @@
+{
+  "scope": "two r3 static studies; refined props and composition, not animation trials",
+  "source_hashes": {
+    "index.html": "07f8c0bb9d72f4d0e76243fee98e94df24d4e7b37ec332185c69217856954e89",
+    "scene.js": "728b4c5718c100f706fc019861996d8d7a77584d61bfdac4fe349e7fa1fa76ec",
+    "capture_stills.py": "6c56edff653b28d91a9f21e24e530c3e603c09678484d4408eeec6f096e2e215"
+  },
+  "frames": [
+    {
+      "path": "A-scene.png",
+      "sha256": "ce623d8350ecf9445ec97d109c16ab985f3d5844f433d0d78c40efcbf16a3763",
+      "seconds": 14.973,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "A",
+        "mode": "scene",
+        "meshes": 598,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": 4,
+        "scope": "STATIC_ART_REVISION_3_ONLY",
+        "camera": {
+          "pos": [
+            2.3,
+            6.5,
+            15.1
+          ],
+          "target": [
+            0,
+            1.55,
+            0
+          ],
+          "fov": 30
+        }
+      }
+    },
+    {
+      "path": "B-scene.png",
+      "sha256": "c995cda1b8d4f5ceceda017fbd9ca79a526976aad3ebd2e4238e207ca24d4749",
+      "seconds": 16.411,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "state": {
+        "ready": true,
+        "direction": "B",
+        "mode": "scene",
+        "meshes": 621,
+        "finite_vertices": true,
+        "three_revision": "187",
+        "tortoise_feet": 4,
+        "scope": "STATIC_ART_REVISION_3_ONLY",
+        "camera": {
+          "pos": [
+            6.5,
+            7.2,
+            15
+          ],
+          "target": [
+            0,
+            1.5,
+            0
+          ],
+          "fov": 31
+        }
+      }
+    }
+  ]
+}

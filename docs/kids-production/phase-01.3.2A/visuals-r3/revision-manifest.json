@@ -1,0 +1,74 @@
+{
+  "base_readiness_commit": "b7d37d960b7aa0fa7f897a7057dff0908c2540bf",
+  "scope": "User feedback: fuller, less basic static art; r2 intermediate / r3 current candidates",
+  "production_authorized": false,
+  "human_acceptance": "PENDING",
+  "review": "coordinator self-review only",
+  "files": [
+    {
+      "path": "visuals-r2/A-scene.png",
+      "sha256": "1ececc059a6224e30cad23d4ea8a58aa8e6e36f6cd64157786c0fe33258a88b5",
+      "bytes": 2133343
+    },
+    {
+      "path": "visuals-r2/B-scene.png",
+      "sha256": "13e231d63b6e9497f6a7ccebf251e4320a9c0dcae09a616235ef484570e5b2d3",
+      "bytes": 2113596
+    },
+    {
+      "path": "visuals-r2/capture-receipt.json",
+      "sha256": "389a02141e80aa5294f26cd925d1d904f472d7320d45495499bb430e4e7b07f6",
+      "bytes": 1761
+    },
+    {
+      "path": "visuals-r2/capture_stills.py",
+      "sha256": "f8985c629839b1c5fddb3a14f52f7a54ae80a7f79aa7551e7950b433d69ca617",
+      "bytes": 2599
+    },
+    {
+      "path": "visuals-r2/index.html",
+      "sha256": "5a6546b0e89a65dbac50dab03d85a247a514539e03fce4964bb034d29442e2f7",
+      "bytes": 1391
+    },
+    {
+      "path": "visuals-r2/scene.js",
+      "sha256": "4fae4447f9851fffea668ed2951da5c88c06aa429230b74370de138f602b20ba",
+      "bytes": 15148
+    },
+    {
+      "path": "visuals-r3/A-scene.png",
+      "sha256": "ce623d8350ecf9445ec97d109c16ab985f3d5844f433d0d78c40efcbf16a3763",
+      "bytes": 2148340
+    },
+    {
+      "path": "visuals-r3/B-scene.png",
+      "sha256": "c995cda1b8d4f5ceceda017fbd9ca79a526976aad3ebd2e4238e207ca24d4749",
+      "bytes": 2127675
+    },
+    {
+      "path": "visuals-r3/README.md",
+      "sha256": "66bfca1c0c84a2414f819273c5fa8349c439332447a8353780f34de9ba3e496b",
+      "bytes": 3105
+    },
+    {
+      "path": "visuals-r3/capture-receipt.json",
+      "sha256": "25dbf91865b105e721d2892015eb43eefbd06246c77c196ec507d3bd837fc18f",
+      "bytes": 1771
+    },
+    {
+      "path": "visuals-r3/capture_stills.py",
+      "sha256": "6c56edff653b28d91a9f21e24e530c3e603c09678484d4408eeec6f096e2e215",
+      "bytes": 2609
+    },
+    {
+      "path": "visuals-r3/index.html",
+      "sha256": "07f8c0bb9d72f4d0e76243fee98e94df24d4e7b37ec332185c69217856954e89",
+      "bytes": 1391
+    },
+    {
+      "path": "visuals-r3/scene.js",
+      "sha256": "728b4c5718c100f706fc019861996d8d7a77584d61bfdac4fe349e7fa1fa76ec",
+      "bytes": 16617
+    }
+  ]
+}
