@@ -1,0 +1,92 @@
+{
+  "mt1-final-precheck.end.json": {
+    "status": "PASS",
+    "error": null,
+    "elapsed_seconds": 56.911053124999995,
+    "utc": "2026-12-03T07:53:12.717522+00:00",
+    "bytes_after": 78935595
+  },
+  "mt2-finish.start.json": {
+    "trial": "mt2",
+    "stage": "finish",
+    "revision": "r2",
+    "pid": 90460,
+    "utc": "2026-12-03T07:56:42.563285+00:00",
+    "remaining_seconds": 797.436955,
+    "bytes_before": 124872237,
+    "primary_launch": false,
+    "revision_launch": false
+  },
+  "mt1-capture.start.json": {
+    "trial": "mt1",
+    "stage": "capture",
+    "revision": "r2",
+    "pid": 88129,
+    "utc": "2026-12-03T07:54:05.096995+00:00",
+    "remaining_seconds": 954.9032,
+    "bytes_before": 78935747,
+    "primary_launch": false,
+    "revision_launch": true
+  },
+  "mt1-finish.end.json": {
+    "status": "PASS",
+    "error": null,
+    "elapsed_seconds": 3.471150834,
+    "utc": "2026-12-03T07:55:22.331604+00:00",
+    "bytes_after": 113416835
+  },
+  "mt2-capture.start.json": {
+    "trial": "mt2",
+    "stage": "capture",
+    "revision": "r2",
+    "pid": 88660,
+    "utc": "2026-12-03T07:55:54.512465+00:00",
+    "remaining_seconds": 845.487796,
+    "bytes_before": 113420469,
+    "primary_launch": false,
+    "revision_launch": true
+  },
+  "mt1-finish.start.json": {
+    "trial": "mt1",
+    "stage": "finish",
+    "revision": "r2",
+    "pid": 88520,
+    "utc": "2026-12-03T07:55:18.860471+00:00",
+    "remaining_seconds": 881.139857,
+    "bytes_before": 91282992,
+    "primary_launch": false,
+    "revision_launch": false
+  },
+  "mt1-capture.end.json": {
+    "status": "PASS",
+    "error": null,
+    "elapsed_seconds": 46.346666,
+    "utc": "2026-12-03T07:54:51.443919+00:00",
+    "bytes_after": 91282649
+  },
+  "mt1-final-precheck.start.json": {
+    "trial": "mt1",
+    "stage": "final-precheck",
+    "revision": "r2",
+    "pid": 86431,
+    "utc": "2026-12-03T07:52:15.806159+00:00",
+    "remaining_seconds": 1064.194253,
+    "bytes_before": 61754037,
+    "primary_launch": false,
+    "revision_launch": false
+  },
+  "mt2-capture.end.json": {
+    "status": "PASS",
+    "error": null,
+    "elapsed_seconds": 46.859852042,
+    "utc": "2026-12-03T07:56:41.372576+00:00",
+    "bytes_after": 124871890
+  },
+  "mt2-finish.end.json": {
+    "status": "PASS",
+    "error": null,
+    "elapsed_seconds": 4.19688025,
+    "utc": "2026-12-03T07:56:46.760179+00:00",
+    "bytes_after": 147232646
+  }
+}

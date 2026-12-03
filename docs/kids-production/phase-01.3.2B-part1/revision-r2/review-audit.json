@@ -1,0 +1,62 @@
+{
+  "reviewer": "coordinator self-review",
+  "scope": "FRAME_SEQUENCE_ONLY",
+  "source_commit": "9a55259d4ad26b53e76ffc5563c05753a8816ec1",
+  "deliveries": [
+    {
+      "trial": "MT1",
+      "sha256": "2f0d4797e536f96715d632f50592ab6c630dd0af77923b6c42656bbb42962992",
+      "sampled_frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        195,
+        210,
+        225,
+        239
+      ]
+    },
+    {
+      "trial": "MT2",
+      "sha256": "bd2749272680a7f14680a32b677aadbc84e66f1db5f3026f0b0a1df1e6cd042b",
+      "sampled_frames": [
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        89,
+        90,
+        102,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        195,
+        210,
+        225,
+        239
+      ]
+    }
+  ],
+  "full_resolution_mt2": [
+    60,
+    102,
+    165
+  ],
+  "full_av": "NOT_VERIFIED",
+  "independent_review_r2": "NOT_RUN; r1 review not reused as r2 evidence"
+}

@@ -1,0 +1,250 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Film-local staged movement/ownership and explicit r2 launch guard; no shared engine change.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/render-spec.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/index.html",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/audio.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/contacts.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/check_budget.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/effective-profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/source-beat-map.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/source.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/budget.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/authorization.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/stage_workspace.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/README.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/precheck.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/check_revision.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/check_trials.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/adapted-sequence.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/handoff-manifest.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/asset-registry.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/production.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/profile.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/check_delivery.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/exp-av01-part1-r2/assets.js"
+  ],
+  "invariants": {
+    "support": "Clover retains one planted foot and crouches in place",
+    "continuity": "Reachable deterministic contacts and causal order",
+    "cap": "One r2 launch per MT1/MT2; reject unknown operations and r1/r3/full"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "support",
+      "invariants": [
+        "support"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "airborne backwards hopping or recognition drift",
+      "technique": "property",
+      "oracle": "User feedback plus physically grounded walking and A9 crouch",
+      "check_ids": [
+        "revision"
+      ]
+    },
+    {
+      "id": "continuity",
+      "invariants": [
+        "continuity"
+      ],
+      "category": "boundary",
+      "failure_mode": "unreachable limb or discontinuous transfer",
+      "technique": "property",
+      "oracle": "Two 0.5-unit leg lengths, one leaf identity, frozen A8/A9",
+      "check_ids": [
+        "motion"
+      ]
+    },
+    {
+      "id": "cap",
+      "invariants": [
+        "cap"
+      ],
+      "category": "failure",
+      "failure_mode": "duplicate/unresolved/unapproved launch",
+      "technique": "contract",
+      "oracle": "Explicit follow-up: one revision per trial, preserve original deadline and caps",
+      "check_ids": [
+        "budget"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "revision",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "^Revision invariants PASS$",
+        "^OK$",
+        "^Ran [0-9]+ tests? in .*$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "films/exp-av01-part1-r2/check_revision.mjs"
+      ],
+      "record_id": "b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d",
+      "attempt_id": "fa5842ebaf3e47a49239dcacd4a88760",
+      "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/fa5842ebaf3e47a49239dcacd4a88760/receipt.json",
+      "artifact_sha256": "d32005dda13befcd3331d7d8e07c6705372a0602bcce3eaeeed90a64a2bb73b2",
+      "attempts": [
+        {
+          "attempt_id": "92b27e2ffa1e403392b61c65799da2bf",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/92b27e2ffa1e403392b61c65799da2bf/intent.json",
+          "intent_sha256": "d3e6739f3f9d3d7e0735b9036d5d8139eb6d24a84de71e513a6f97087dfa519e",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/92b27e2ffa1e403392b61c65799da2bf/receipt.json",
+          "artifact_sha256": "f7c02838354ca60891334e0f30076140d6b68f4b2391fa72019956149621795a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "f5a74ea59648419a866339d8cf0451ff",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/f5a74ea59648419a866339d8cf0451ff/intent.json",
+          "intent_sha256": "e1bb5b106d74109ebdde5c9859528ea8aba76575ebbaa7aaa31c526ca4cb9a2e",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/f5a74ea59648419a866339d8cf0451ff/receipt.json",
+          "artifact_sha256": "3956aee556e70cffa628ad080050a6bff74d714ad8dd26cfbfd41a8bea0d54d3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "fa5842ebaf3e47a49239dcacd4a88760",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/fa5842ebaf3e47a49239dcacd4a88760/intent.json",
+          "intent_sha256": "08a1e345b61b91dfb92674288ee81744c9823b181f835242b2b034bf76cf4d43",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/fa5842ebaf3e47a49239dcacd4a88760/receipt.json",
+          "artifact_sha256": "d32005dda13befcd3331d7d8e07c6705372a0602bcce3eaeeed90a64a2bb73b2",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "^Revision invariants PASS$",
+        "^OK$",
+        "^Ran [0-9]+ tests? in .*$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "films/exp-av01-part1-r2/check_trials.mjs"
+      ],
+      "record_id": "b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d",
+      "attempt_id": "c39f2c8b68c4436d9e7ff43dc2592b02",
+      "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/c39f2c8b68c4436d9e7ff43dc2592b02/receipt.json",
+      "artifact_sha256": "1af0721c6c853fd476ea460fb3443ba4664e92d6483ad439d87b21ef89c8533c",
+      "attempts": [
+        {
+          "attempt_id": "ae8cc9ba23094cb885b67d9a281a71e7",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/ae8cc9ba23094cb885b67d9a281a71e7/intent.json",
+          "intent_sha256": "3afa0e5a2a620e7eaf3477283082e2f80e3ffe25582e996cb91082bb0e5bb1c0",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/ae8cc9ba23094cb885b67d9a281a71e7/receipt.json",
+          "artifact_sha256": "49c4f35e8cc96caf163587ac2b36568198c3cea6bcb0b8666fc5654307563fb2",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "fcb61b18151e4e17ba247a0202f0da50",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/fcb61b18151e4e17ba247a0202f0da50/intent.json",
+          "intent_sha256": "4f746ec11d70231f8c87a828f15ac238a1b90b971df4959441a0c4fdb4759dca",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/fcb61b18151e4e17ba247a0202f0da50/receipt.json",
+          "artifact_sha256": "6a40deaaab1c1e1d3d9e29dd7429f9031ff7f3e6558625d44a206bfc736af8f3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "c39f2c8b68c4436d9e7ff43dc2592b02",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/c39f2c8b68c4436d9e7ff43dc2592b02/intent.json",
+          "intent_sha256": "efb5d68a80b693e8784c0ff91856e98146d9cbe924e7b2f8b8cde1ed264f1697",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/c39f2c8b68c4436d9e7ff43dc2592b02/receipt.json",
+          "artifact_sha256": "1af0721c6c853fd476ea460fb3443ba4664e92d6483ad439d87b21ef89c8533c",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "^Revision invariants PASS$",
+        "^OK$",
+        "^Ran [0-9]+ tests? in .*$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "films/exp-av01-part1-r2/check_budget.py"
+      ],
+      "record_id": "b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d",
+      "attempt_id": "dbf0df5c1d3e4c3094ae86bb467140c4",
+      "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/dbf0df5c1d3e4c3094ae86bb467140c4/receipt.json",
+      "artifact_sha256": "7c20948413903098b2aa1d4b3957da59c98c84eb66552ad8b34e75a0bfddb812",
+      "attempts": [
+        {
+          "attempt_id": "4d09931e0d3d4b0ca9ede413e7055ca8",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/4d09931e0d3d4b0ca9ede413e7055ca8/intent.json",
+          "intent_sha256": "78a66f6212e7e21bdb66ffab96a6e51207c07743721ace94a387c6d777074361",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/4d09931e0d3d4b0ca9ede413e7055ca8/receipt.json",
+          "artifact_sha256": "eb42aa1295d9ab3645380b5dedfb4e4aa1a07222cd960b361dea2471c77ccbb8",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "043f0376d51e4befa5d4b2a0d7836c97",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/043f0376d51e4befa5d4b2a0d7836c97/intent.json",
+          "intent_sha256": "ed64d34df85016fac32c6652cc4e3bd64ab65e2e4ae28773f84c868d8e269a08",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/043f0376d51e4befa5d4b2a0d7836c97/receipt.json",
+          "artifact_sha256": "81a6d4ad007b6c2e687cd82c8a15af994de4b43d1dd4c93d8b5c7c4ca7b4fa0a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "dbf0df5c1d3e4c3094ae86bb467140c4",
+          "intent": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/dbf0df5c1d3e4c3094ae86bb467140c4/intent.json",
+          "intent_sha256": "df70aa64a38a5b973ea6efd66b8c525d5ce335dd6ab94a2c802a64b5ea9fefb3",
+          "artifact": "check-evidence/b73af50870e94780b700c1628ac13f8cd0f38a4f088a46cc45dadbd5295ca69d/dbf0df5c1d3e4c3094ae86bb467140c4/receipt.json",
+          "artifact_sha256": "7c20948413903098b2aa1d4b3957da59c98c84eb66552ad8b34e75a0bfddb812",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Real-speed audiovisual perception unavailable; encoded frames and technical checks only.",
+    "User acceptance pending; no full-production claim."
+  ]
+}

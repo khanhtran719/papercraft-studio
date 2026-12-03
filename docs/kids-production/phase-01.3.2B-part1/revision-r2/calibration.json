@@ -1,0 +1,17 @@
+{
+  "measured_at_utc": "2026-12-03T07:59:32.505236+00:00",
+  "original_start_utc": "2026-12-03T06:40:00+00:00",
+  "revision_request_utc": "2026-12-03T07:40:00+00:00",
+  "original_elapsed_minutes": 79.54175393333334,
+  "revision_elapsed_minutes": 19.541753933333332,
+  "original_deadline_utc": "2026-12-03T08:10:00+00:00",
+  "render_seconds_including_prior_and_reserve": 761.924728499,
+  "render_cap_seconds": 1800,
+  "revision_media_logical_bytes": 120298515,
+  "revision_captures": 2,
+  "failed_revision_captures": 0,
+  "paid_services": 0,
+  "scope": "Two r2 clips; prior r1 usage carried into render total; human effort/token billing not measured",
+  "revision_start_note": "07:40 UTC is a conservative accounting epoch, not a measured chat-message timestamp",
+  "cleanup_total_bytes": 4942223072
+}

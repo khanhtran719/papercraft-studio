@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "sha256": "bd2749272680a7f14680a32b677aadbc84e66f1db5f3026f0b0a1df1e6cd042b",
+  "frames": 240,
+  "dimensions": [
+    960,
+    540
+  ],
+  "fps": 30,
+  "pts_max_error": 3.33333333379926e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9989537758857491,
+        "rmse": 0.001705664377329616
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9989533715725621,
+        "rmse": 0.0017049446028529222
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "a86eeff5103688d8c52cf8b4f8493de174032d106a5866d18e87a7ef66b490be",
+  "master_samples": 384000,
+  "decoded_samples": 384000,
+  "aac_tail_samples": 0,
+  "subtitle_policy": "absent",
+  "subtitle_cues": 0,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "binding": {
+    "film_id": "EXP-AV01",
+    "scope": "experimental-mt2",
+    "revision": "r2",
+    "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+    "profile_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+  },
+  "input_manifest_sha256": "a7e26732b81a5832fee9a0a74b9675508a9c64603af3809c964630dd7071ada6",
+  "post_input_manifest_sha256": "f22132ddbdbe177377bbcf59bd25222abde9bfc8d829e18d54a6d73a36182e49",
+  "media": "films/exp-av01-part1-r2/media/mt2-r2/segments/pilot.mp4",
+  "mix_gain_db": 27.29,
+  "mix_measurement": {
+    "input_i": "-45.29",
+    "input_tp": "-34.67",
+    "input_lra": "18.20",
+    "input_thresh": "-57.96",
+    "output_i": "-19.11",
+    "output_tp": "-4.51",
+    "output_lra": "19.40",
+    "output_thresh": "-33.65",
+    "normalization_type": "dynamic",
+    "target_offset": "1.11"
+  },
+  "elapsed_seconds": 3.171272625
+}

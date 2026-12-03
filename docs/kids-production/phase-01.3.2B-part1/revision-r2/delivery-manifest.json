@@ -1,0 +1,44 @@
+[
+  {
+    "trial": "MT1",
+    "revision": "r2",
+    "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/delivery/MT1-r2-grounded-walk.mp4",
+    "captured_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/workspace/films/exp-av01-part1-r2/media/mt1-r2/segments/pilot.mp4",
+    "sha256": "2f0d4797e536f96715d632f50592ab6c630dd0af77923b6c42656bbb42962992",
+    "bytes": 3478964,
+    "dimensions": [
+      960,
+      540
+    ],
+    "fps": 30,
+    "frames": 240,
+    "duration_seconds": 8.0,
+    "technical_qa_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/workspace/films/exp-av01-part1-r2/media/mt1-r2/segments/technical-qa.json",
+    "technical_qa_sha256": "8dc7ac58574aed61d34c150a1a619d818a04003994e9cec712ece332116ed986",
+    "input_manifest_sha256": "f6cb4eac640306fe15a1117b3e3b290aa6ed1fd56bac28ca3c428a517157ec13",
+    "post_input_manifest_sha256": "aaceb380e47d4fbad863d80bcca94cb71931ed609ee0dd9a85f7f2bf91d44294",
+    "source_commit": "9a55259d4ad26b53e76ffc5563c05753a8816ec1",
+    "review_scope": "FRAME_SEQUENCE_ONLY"
+  },
+  {
+    "trial": "MT2",
+    "revision": "r2",
+    "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/delivery/MT2-r2-clear-bite-reveal.mp4",
+    "captured_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/workspace/films/exp-av01-part1-r2/media/mt2-r2/segments/pilot.mp4",
+    "sha256": "bd2749272680a7f14680a32b677aadbc84e66f1db5f3026f0b0a1df1e6cd042b",
+    "bytes": 3208766,
+    "dimensions": [
+      960,
+      540
+    ],
+    "fps": 30,
+    "frames": 240,
+    "duration_seconds": 8.0,
+    "technical_qa_path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/workspace/films/exp-av01-part1-r2/media/mt2-r2/segments/technical-qa.json",
+    "technical_qa_sha256": "781b13fa5355e59223348c93501ab4eca946125d6143d16ba586af83e1b08cdc",
+    "input_manifest_sha256": "a7e26732b81a5832fee9a0a74b9675508a9c64603af3809c964630dd7071ada6",
+    "post_input_manifest_sha256": "f22132ddbdbe177377bbcf59bd25222abde9bfc8d829e18d54a6d73a36182e49",
+    "source_commit": "9a55259d4ad26b53e76ffc5563c05753a8816ec1",
+    "review_scope": "FRAME_SEQUENCE_ONLY"
+  }
+]
