@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "task": "EXP-AV01-PART2-BRIEF",
+  "mode": "plan-only",
+  "status": "BRIEF_COMPLETE_EXECUTION_PROPOSED",
+  "created_on_user_local_date": "2026-12-03",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "checked_at_utc": "2026-12-03T08:11:32.687231+00:00",
+  "producer": {
+    "identity": "current coordinator /root",
+    "context": "current conversation",
+    "review": "SELF_REVIEW_DOCUMENTS_AND_SOURCE",
+    "independent_reviewer": null
+  },
+  "authorization": {
+    "user_request": "Oke, triển khai tiếp đi",
+    "context": "Continuation after recommendation to prepare a Part 2 brief/master task.",
+    "authorized_current_work": "Write and verify Part 2 brief; no new capture in this turn.",
+    "production_execution": "NOT_AUTHORIZED_BY_THIS_DOCUMENT",
+    "part1_budget": "CLOSED_NOT_RESET",
+    "part1_capture_launches_consumed": 4
+  },
+  "baseline": {
+    "repository_head": "66a90c8e18484aff29007e2946e7e996c47062c9",
+    "branch": "codex/av01-motion-part1-20261203",
+    "r2_implementation_commit": "9a55259d4ad26b53e76ffc5563c05753a8816ec1",
+    "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+    "handoff_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+    "profile_content_sha256": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178"
+  },
+  "inputs": [
+    {
+      "path": "films/exp-av01-part1-r2/source.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "bytes": 2861,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+      "bytes": 2968,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/source-beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b",
+      "bytes": 12557,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/profile.json",
+      "sha256": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589",
+      "bytes": 624,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/effective-profile.json",
+      "sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98",
+      "bytes": 6871,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/asset-registry.json",
+      "sha256": "06747fd9aa1a537373a6325e33db6799fe327dfab4751f62d0759ed19ef2e1e4",
+      "bytes": 14190,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/assets.js",
+      "sha256": "853c2e39063638b41ae52bf504f11aa99f66dce09b85c8f3b1bd15a6bd377210",
+      "bytes": 26302,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/motion.mjs",
+      "sha256": "6cd1b65577ab0e8a515ad864e1217294df618097b81841e0e201f5f04e673cbf",
+      "bytes": 13655,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/scene.js",
+      "sha256": "6a1c14cdaa78547bd7862158a50e2ac430562d597c07c203ce13db291b901616",
+      "bytes": 8508,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/audio.mjs",
+      "sha256": "87ffadb9bd3a102484378f482dc3fd9fd43552fa8cf4f77c6ef0f3e41a7e9795",
+      "bytes": 1834,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "films/exp-av01-part1-r2/render-spec.json",
+      "sha256": "65fcf7ec496de8e8659e4fa7b0ac4d44f4d28b0a104c7c7f2ed8ada556c164d4",
+      "bytes": 446,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/storyboard-r1/shot-plan.md",
+      "sha256": "ababdbdf914c8c818dea8e417c3bb234141e05f9fb5c1b284175071f8c544f0b",
+      "bytes": 5956,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/storyboard-r1/storyboard.json",
+      "sha256": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+      "bytes": 9275,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/storyboard-r1/selected-delivery.json",
+      "sha256": "6f8e4c1d98d6869a198667742e5a53babb9366550e90527135ddf971f7bf97ef",
+      "bytes": 13646,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part1/revision-r2/README.md",
+      "sha256": "968c3f68722ffbed84292a72a9d155366deed32aa60a0028b4664061e58d9c1f",
+      "bytes": 4565,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part1/revision-r2/review-notes.md",
+      "sha256": "f24e4cb0c2fc8fc1f185ebeae06a20445453ecfd47f109f6501039a4f7030cdd",
+      "bytes": 1647,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part1/revision-r2/delivery-manifest.json",
+      "sha256": "af45f1c7432bed54da6bf61d9095f7214b9348f1e035846d1e3650ad98edb92f",
+      "bytes": 2195,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part1/revision-r2/cleanup-receipt.json",
+      "sha256": "eefb0305c1ed37b7b23d330db4a6146e8e531087b5fba30acccad6c9a51d3314",
+      "bytes": 160719,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part1/revision-r2/calibration.json",
+      "sha256": "fbd1a3412a768cb7999b69f0317d340dbac9a94d70999e8d06fd715dd79def77",
+      "bytes": 801,
+      "matches_r2_dossier_commit": true
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a",
+      "bytes": 3241,
+      "matches_part1_frozen_handoff": true
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8",
+      "bytes": 2169,
+      "matches_part1_frozen_handoff": true
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9",
+      "bytes": 1883,
+      "matches_part1_frozen_handoff": true
+    }
+  ],
+  "prior_deliveries_verified": [
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/delivery/MT1-r2-grounded-walk.mp4",
+      "sha256": "2f0d4797e536f96715d632f50592ab6c630dd0af77923b6c42656bbb42962992",
+      "bytes": 3478964,
+      "matches_r2_delivery_manifest": true,
+      "check_scope": "BYTES_ONLY_NO_NEW_DECODE_OR_AV_REVIEW"
+    },
+    {
+      "path": "/Users/trankhanh/Movies/Papercraft/exp-av01-part1-r2-20261203/delivery/MT2-r2-clear-bite-reveal.mp4",
+      "sha256": "bd2749272680a7f14680a32b677aadbc84e66f1db5f3026f0b0a1df1e6cd042b",
+      "bytes": 3208766,
+      "matches_r2_delivery_manifest": true,
+      "check_scope": "BYTES_ONLY_NO_NEW_DECODE_OR_AV_REVIEW"
+    }
+  ],
+  "reference_timeline": {
+    "status": "R2_SOURCE_REFERENCE_NOT_PART2_FRAME_LOCK",
+    "fps": 30,
+    "a7_a9_absolute_frame_range_half_open": [
+      900,
+      1470
+    ],
+    "r2_captured_ranges_half_open": [
+      [
+        900,
+        1140
+      ],
+      [
+        1200,
+        1440
+      ]
+    ],
+    "r2_uncaptured_ranges_half_open": [
+      [
+        1140,
+        1200
+      ],
+      [
+        1440,
+        1470
+      ]
+    ],
+    "uncaptured_seconds": 3,
+    "source_adaptation_estimate_seconds": 18,
+    "r2_authored_span_seconds": 19
+  },
+  "execution_proposal": {
+    "status": "PROPOSED_NOT_AUTHORIZATION",
+    "beats": [
+      "A7",
+      "A8",
+      "A9"
+    ],
+    "target_seconds": 19,
+    "maximum_seconds": 20,
+    "fps": 30,
+    "dimensions": [
+      960,
+      540
+    ],
+    "primary_launches": 1,
+    "automatic_revision_or_retry_launches": 0,
+    "agent_elapsed_minutes": 90,
+    "render_wall_minutes": 20,
+    "media_cache_peak_bytes": 1073741824,
+    "human_active_hours_cap_proposal": 1,
+    "paid_services_assets": 0
+  },
+  "deferred_findings": [
+    {
+      "id": "AV01-R2-LEG-STRETCH",
+      "issue": "Tortoise reaching foreleg appears excessively long at Clover foot contact.",
+      "disposition": "USER_TEMPORARILY_ACCEPTED_DEFERRED",
+      "scope": "Keep proportions/rig for pilot; no new polish loop. Not a waiver for new contact or continuity failures.",
+      "evidence": "User latest R2 feedback and revision-r2/review-notes.md",
+      "user_feedback": "Nhưng thôi cugn tạm được. Mình sẽ cải tiến tiêp sau.",
+      "resolution": "NOT_FIXED"
+    }
+  ],
+  "gates": {
+    "G1": "NOT_RUN",
+    "G2": "NOT_RUN",
+    "G3": "NOT_RUN",
+    "G4": "NOT_RUN"
+  },
+  "checks": {
+    "baseline_bytes": "PASS",
+    "source_adaptation_identity": "PASS",
+    "profile_content_identity": "PASS",
+    "r2_delivery_hashes": "PASS",
+    "r2_coverage_arithmetic": "PASS",
+    "json_parse": "PASS",
+    "local_markdown_links": "PASS",
+    "whitespace": "PASS",
+    "independent_review": "NOT_RUN",
+    "runtime_tests": "NOT_RUN_STATIC_DOCUMENT_CHANGE",
+    "new_media_capture": "NOT_RUN",
+    "new_media_decode": "NOT_RUN",
+    "full_av_observation": "NOT_RUN"
+  },
+  "current_task_media_cache_bytes_created": 0,
+  "limitations": [
+    "This is a planning record, not a runtime authorization or production-state.",
+    "Prior QA is cited as historical evidence only; no Part 2 motion/audio has been implemented or reviewed.",
+    "No child-audience observation or full-film acceptance."
+  ],
+  "verification_counts": {
+    "input_files": 22,
+    "r2_mp4_hashes": 2,
+    "markdown_links": 8
+  },
+  "documents": [
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part2/README.md",
+      "sha256": "459011d00775339924406a058a3c3b0f57a30b28183b2d094473799d374960bf"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2B-part2/master-task.md",
+      "sha256": "b3810943a7f0149b142223b30fb3bfc2e78ae38e9bde97aec7633233923937ee"
+    }
+  ]
+}
