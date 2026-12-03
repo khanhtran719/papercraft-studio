@@ -1,0 +1,849 @@
+{
+  "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+  "milestones": [
+    {
+      "sequence_id": "n015-promise",
+      "source_unit_ids": [
+        "u002",
+        "u004",
+        "u005",
+        "u006",
+        "u007",
+        "u008"
+      ],
+      "story_time": "Cuối2023",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy trả lời, đặt điện thoại xuống rồi chụp lại ảnh có dấu sinh hoạt",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-handover",
+      "source_unit_ids": [
+        "u009",
+        "u010",
+        "u011"
+      ],
+      "story_time": "Trước cuối2023",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Trước cuối2023",
+        "vy.location": "hotel",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Trước cuối2023",
+        "vy.location": "hotel",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chuyển phiếu cho đồng nghiệp, cởi thẻ rồi đi khỏi quầy",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-family-terms",
+      "source_unit_ids": [
+        "u012",
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017"
+      ],
+      "story_time": "Cuối2023",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ chỉ gian bếp, cầm giỏ của mình; Vy gạch bữa sáng khỏi giấy",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-capital",
+      "source_unit_ids": [
+        "u018",
+        "u019",
+        "u020"
+      ],
+      "story_time": "Trước mở cửa",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Trước mở cửa",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Trước mở cửa",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy trao hồ sơ cho người hỗ trợ chuyên môn, cất vào ngăn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-test-stay",
+      "source_unit_ids": [
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "story_time": "Cuối2023 → tháng1/2024",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối2023 → tháng1/2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối2023 → tháng1/2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy sửa lời giới thiệu, đón khách rồi gom khăn sau trả phòng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-tet",
+      "source_unit_ids": [
+        "u025",
+        "u026",
+        "u027"
+      ],
+      "story_time": "Tết2024",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tết2024",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tết2024",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Đôi khách đặt cốc trà, hỏi Vy; cô lưu số",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-turnover",
+      "source_unit_ids": [
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033"
+      ],
+      "story_time": "Gần trưa Tết2024",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Gần trưa Tết2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Gần trưa Tết2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy rút bộ cuối trong tủ, nhìn ga còn phơi rồi kiểm nước nóng và gõ cửa",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-meals",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "story_time": "Tối Tết2024",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tối Tết2024",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tối Tết2024",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ dọn bát của mình, Vy về tới bàn đã vắng một ghế",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-march-calendar",
+      "source_unit_ids": [
+        "u035",
+        "u036",
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "story_time": "Cuối tháng2",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối tháng2",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối tháng2",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy dừng gửi ảnh bốn cửa sáng, mở tuần trắng tháng3",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-discount",
+      "source_unit_ids": [
+        "u041",
+        "u042",
+        "u043",
+        "u044",
+        "u045"
+      ],
+      "story_time": "Tháng3",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Tay Vy đối soát350k với phí/quỹ/biến phí, còn khoảng180k",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-fit",
+      "source_unit_ids": [
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "story_time": "Cuối tháng3",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cất biển giảm, gọi từng người; vườn vẫn trống ghế",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-desk",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054"
+      ],
+      "story_time": "Cuối tháng3",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy dời hoa, đặt hai tay lên bàn và đo khoảng trống",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-threshold",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059",
+        "u060"
+      ],
+      "story_time": "Tháng4: sáng → chiều → tối",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng4: sáng → chiều → tối",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng4: sáng → chiều → tối",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy và Quỳnh đóng cửa, nghe hành lang; dời bàn vào trong; Vy mở tay nói rõ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-long-stay",
+      "source_unit_ids": [
+        "u061",
+        "u062",
+        "u063",
+        "u064"
+      ],
+      "story_time": "Sau năm đêm tháng4",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Sau năm đêm tháng4",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Sau năm đêm tháng4",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy đọc referral không đặt và lượt3đêm; sửa mô tả phòng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-packages",
+      "source_unit_ids": [
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "story_time": "Tháng5–6",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng5–6",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng5–6",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cùng Dung ghi lịch nhận đồ/khu chung rồi kéo rèm kiểm ray",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-stain",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "story_time": "Chiều tháng6",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Chiều tháng6",
+        "vy.location": "garden",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Chiều tháng6",
+        "vy.location": "garden",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy nâng chậu sang bóng râm, vệt tường sẫm lộ ra",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-damp",
+      "source_unit_ids": [
+        "u073",
+        "u074",
+        "u075",
+        "u076"
+      ],
+      "story_time": "Tháng7 mưa",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng7 mưa",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng7 mưa",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy điều chỉnh giờ, khép cửa khu sửa khi người khác nghỉ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-repair",
+      "source_unit_ids": [
+        "u077",
+        "u078",
+        "u079",
+        "u080",
+        "u081"
+      ],
+      "story_time": "Tháng7",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng7",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng7",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy báo đã sửa cho khách cũ, cất phone khi nhận cảm ơn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-refill",
+      "source_unit_ids": [
+        "u082",
+        "u083",
+        "u084",
+        "u085"
+      ],
+      "story_time": "Tháng7→8",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng7→8",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng7→8",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy kiểm phòng kỹ, nhận tin thuê trọn và chưa trả lời",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-cancel",
+      "source_unit_ids": [
+        "u087",
+        "u088",
+        "u089",
+        "u090",
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "story_time": "Tháng9",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng9",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng9",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy viết hai điều kiện, giữ booking cũ nguyên trạng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-whole-house",
+      "source_unit_ids": [
+        "u094",
+        "u095",
+        "u096",
+        "u097",
+        "u098",
+        "u099"
+      ],
+      "story_time": "Cuối năm, sau tháng9",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối năm, sau tháng9",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối năm, sau tháng9",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ tự mang trái cây khi muốn; Vy bỏ lời hứa bữa chung",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-agency",
+      "source_unit_ids": [
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "story_time": "Tháng10–11",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng10–11",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng10–11",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy kiểm việc xong, tới quán với bạn, cất phone sau1lần nhìn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-ordinary",
+      "source_unit_ids": [
+        "u104",
+        "u105",
+        "u106"
+      ],
+      "story_time": "Tháng12",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Tháng12",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Tháng12",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chỉ phòng, khách ngồi hiên rồi đi chơi",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-accounts",
+      "source_unit_ids": [
+        "u107",
+        "u108",
+        "u109",
+        "u110"
+      ],
+      "story_time": "Cuối tháng12",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối tháng12",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối tháng12",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy nhìn giường/rèm/thiết bị rồi phần nhà cha mẹ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-time",
+      "source_unit_ids": [
+        "u111",
+        "u112",
+        "u113"
+      ],
+      "story_time": "Cuối năm",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối năm",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối năm",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cùng bố mẹ xem lịch/sổ, ba người cùng chỗ ngồi",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    },
+    {
+      "sequence_id": "n015-family-days",
+      "source_unit_ids": [
+        "u114",
+        "u115",
+        "u116",
+        "u117"
+      ],
+      "story_time": "Cuối2024, chọn lịch2025",
+      "identity": "Vy29, Thu mẹ; không aging trong1năm",
+      "entry": {
+        "world.story_time": "Cuối2024, chọn lịch2025",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit": {
+        "world.story_time": "Cuối2024, chọn lịch2025",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chỉ đường khách qua cổng; trở lại hiên với khoảng lịch giữ riêng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "time_transition": "Ellipsis theo story_time, không suy action liên tục giữa hai tháng.",
+      "facts": "Giữ nguyên ledger native và source; required_facts trong beat.",
+      "assumptions": "Layout/costume/camera là thiết kế phim, không facts được nghiên cứu."
+    }
+  ],
+  "pilot_special_invariants": [
+    "Ghế chắc remains in room after swap, ghế mây to wall.",
+    "Cup belongs shelf→Thu→table once.",
+    "Quỳnh laptop remains on desk when table shifts.",
+    "Vy phone does not duplicate; towel remains where left.",
+    "No door intersects actor; two spaces use explicit afternoon/evening ellipsis."
+  ]
+}

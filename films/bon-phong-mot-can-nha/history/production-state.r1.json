@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "film_id": "bon-phong-mot-can-nha",
+  "revision": 1,
+  "mode": "full-production",
+  "stage": "A",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "source_approval": "UNKNOWN",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "status": "FROZEN",
+      "dependencies": []
+    }
+  ],
+  "tasks": [],
+  "evidence": [],
+  "findings": [],
+  "checkpoints": [],
+  "outstanding_decisions": [],
+  "gates": {
+    "G1": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  }
+}

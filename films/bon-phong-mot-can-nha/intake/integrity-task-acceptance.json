@@ -1,0 +1,31 @@
+{
+  "task_id": "n015-integrity-1",
+  "attempt": 1,
+  "inputs": {
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+    }
+  },
+  "outputs": {
+    "audit-draft": {
+      "version": 1,
+      "sha256": "a9cfc8efac7682899e0148a7a1070e6e52e3134cc2c2d4a4c4ca07164b9ee0e5"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read full actual raw output and execution receipt; confirmed distinct ephemeral thread, packet/input/output snapshots, complete chapter-specific scope, strengths/findings/limits and execution within reservation. COMPLETE is review delivery, not source/human or final approval."
+}

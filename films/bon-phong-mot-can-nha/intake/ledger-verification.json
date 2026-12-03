@@ -1,0 +1,23 @@
+{
+  "command": "python3 projects/FLAGSHIP-015/verify-ledger.py",
+  "exit_code": 0,
+  "ledger_sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2",
+  "checker_sha256": "048c8086c3e5031f426c1b600ecad2566f27e23aa39507bbe48efdcd01971b90",
+  "actor": "author",
+  "independent": false,
+  "output": {
+    "status": "PASS arithmetic in declared simulation",
+    "checks": 165,
+    "annual_revenue": 299020000,
+    "operating_remainder": 91174200,
+    "uncommitted_cash": 99174200,
+    "not_established": [
+      "Actual market prices or occupancy",
+      "actual assessed taxes or legal compliance",
+      "intraday liquidity",
+      "accounting/economic profit",
+      "human listening quality"
+    ]
+  },
+  "scope": "Declared simulated monthly arithmetic only"
+}

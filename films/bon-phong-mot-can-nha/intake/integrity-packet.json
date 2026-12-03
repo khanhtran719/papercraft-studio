@@ -1,0 +1,69 @@
+{
+  "task_id": "n015-integrity-1",
+  "packet_sha256": "e5c690307385a454d85271fa80cd7b8a3e46bcbdf238bcce9728ee28616da0da",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "skills/narrative-integrity-audit/SKILL.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "supplied_sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/brief.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059",
+      "supplied_sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/draft-v1.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+      "supplied_sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/ledger.json",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2",
+      "supplied_sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/research.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a",
+      "supplied_sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+    }
+  ],
+  "excluded": [
+    "desired verdict",
+    "old scores",
+    "author revision intent",
+    "historical scripts"
+  ],
+  "reconstruction": "Full files listed in order with task instructions, exact bytes supplied; content reading must be separately attested"
+}

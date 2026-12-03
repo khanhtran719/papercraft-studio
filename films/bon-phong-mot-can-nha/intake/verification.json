@@ -1,0 +1,63 @@
+{
+  "scope": "Static manuscript checks, native financial replay and preserved-source/input provenance; not software behavior tests",
+  "baseline": "7d08f37ee6c4121f1d829f4236dcea9bf447b2dc",
+  "baseline_files": 923,
+  "baseline_changed": [],
+  "final_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+  "draft_sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+  "body_whitespace_units": 4472,
+  "chapter_body_units": [
+    819,
+    531,
+    549,
+    750,
+    557,
+    645,
+    621
+  ],
+  "estimated_minutes_at_250_to_220": [
+    17.89,
+    20.33
+  ],
+  "headings_and_framing_excluded": true,
+  "pause_time": "not measured",
+  "read_aloud_measured": false,
+  "checks": {
+    "baseline_923_files_preserved": true,
+    "seven_chapters": true,
+    "chapters_2_3_5_6_unchanged": true,
+    "frozen_draft_hash_preserved": true,
+    "final_matches_registered_hash": true,
+    "fiction_framing_present": true,
+    "no_placeholder": true,
+    "no_runtime_ids_or_source_tags_in_narration": true,
+    "ledger_replay_165": true,
+    "independent_input_output_snapshots": true
+  },
+  "packets": {
+    "editorial": {
+      "packet_hash_verified": true,
+      "full_required_text_present": true,
+      "output_hash_verified": true,
+      "execution_elapsed_seconds": 291.961,
+      "runtime_identity": "01a23b27-ed7a-7b41-8b46-3683de3e4a3b"
+    },
+    "integrity": {
+      "packet_hash_verified": true,
+      "full_required_text_present": true,
+      "output_hash_verified": true,
+      "execution_elapsed_seconds": 240.748,
+      "runtime_identity": "01a23b27-ed7a-7e11-b8a5-b316fbd62974"
+    }
+  },
+  "author_full_final_read": "All seven chapters read after targeted revision; claim-level scope in integrity-audit.md",
+  "source_scope": "Historical research read assertions corrected by additive research-correction.md; no new web retrieval",
+  "not_run": [
+    "Human acceptance",
+    "Measured narration",
+    "Practitioner validation",
+    "New original-source legal verification",
+    "Daily cash/booking reconciliation",
+    "Liquidation value and actual tax assessment"
+  ]
+}

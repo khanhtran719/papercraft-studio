@@ -1,0 +1,89 @@
+{
+  "actor": "coordinator-n015",
+  "context": "current-chat-n015-production",
+  "kind": "self-review",
+  "scope": "full-film-preproduction",
+  "result": "PASS_WITH_NOTES",
+  "binding": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": 2,
+    "production_scope": "sequence:n015-threshold",
+    "scope": "full-film",
+    "source": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    }
+  },
+  "targets": {
+    "source": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "provenance": {
+      "version": 1,
+      "sha256": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13"
+    },
+    "context": {
+      "version": 1,
+      "sha256": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02"
+    },
+    "direction": {
+      "version": 1,
+      "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+    },
+    "profile": {
+      "version": 1,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    "cinematic": {
+      "version": 1,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+    },
+    "classification": {
+      "version": 1,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    "visual-bible": {
+      "version": 1,
+      "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+    },
+    "narration": {
+      "version": 1,
+      "sha256": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c"
+    },
+    "editing": {
+      "version": 1,
+      "sha256": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52"
+    },
+    "technical": {
+      "version": 1,
+      "sha256": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320"
+    },
+    "pilot-authority": {
+      "version": 1,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    }
+  },
+  "checks": [
+    "source_fidelity",
+    "coverage",
+    "visual_treatment",
+    "visual_bible",
+    "storyboard",
+    "continuity",
+    "constraints",
+    "design_review"
+  ],
+  "observations": [
+    "117sourceunits fully mapped;109spoken units include framing,8headings have explicit semantic disposition.",
+    "26decision sequences,81shots; units/quotes preserved byte-level against source. Pilot11shots across chair/room/kitchen/negotiation.",
+    "Economic distinctions/rights of parents and customers maintained; C01 read-scope correction consumed.",
+    "Full-film authoring timeline estimates only; shot-specific cue boundaries become precise after measured voice."
+  ],
+  "limitations": [
+    "Self-review, no independent reviewer execution.",
+    "Storyboards are written plans, not proof of acting or rendered quality.",
+    "G5upstream pending; user grants exact pilot exception, not final source or film acceptance.",
+    "Creative channel/format CANDIDATE retained; voice provenance USER_SELECTED."
+  ]
+}

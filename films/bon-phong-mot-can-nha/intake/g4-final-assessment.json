@@ -1,0 +1,69 @@
+{
+  "gate": "G4",
+  "result": "PASS",
+  "actor": "author",
+  "independence": "self-review after independent draft reviews",
+  "targets": {
+    "final": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+    },
+    "research-correction": {
+      "version": 1,
+      "sha256": "a4bb19e4d5dab08e27cf8333ae661ffd97187c166f5598f339defd5eeeeaff13"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+    },
+    "review-G3": {
+      "version": 1,
+      "sha256": "e43b176edb556099ccdb4195b21a5afac5b46e3ccb72fca70ba6c02b11ef431b"
+    },
+    "audit-draft": {
+      "version": 1,
+      "sha256": "a9cfc8efac7682899e0148a7a1070e6e52e3134cc2c2d4a4c4ca07164b9ee0e5"
+    },
+    "integrity-final": {
+      "version": 1,
+      "sha256": "be71f41fd693234e32dd0835a74ae8769c3dad38ad3ac0d32ba48276f28449fd"
+    },
+    "verification": {
+      "version": 1,
+      "sha256": "0eea2f8f02df963f9611db03b60b9726c6bcaa8809498791038c99664ac2804b"
+    },
+    "ledger-verification": {
+      "version": 1,
+      "sha256": "ae488d07838d1cbf71c936a2fa7b58e80bf0025c08432ebdf9bc47f735e8ae32"
+    },
+    "revision-log": {
+      "version": 1,
+      "sha256": "ea157aa2804698d4196e41bbfc3b066d6ccbad2feb2976ab6fbf8f563994ec00"
+    }
+  },
+  "details": {
+    "rechecks": "Read full seven-chapter final and diff; reviewed C1/C4/C7 targeted changes, 165 native arithmetic checks, exact packet and output hashes, all923baseline hashes and preserved original draft. C01 overrides unsupported legal read scope without changing narrative/ledger. See integrity-audit.md.",
+    "claims": "PASS in scope: simulated room-nights/capacity, operating cash versus earned revenue, tax envelope versus liability, receivable/payable/advance, owner draws, asset limits, chronology, fictional framing. No supported material error remains in actual claims.",
+    "limits": "Coordinator self-review on final; independent reviewers read draft only. No human/listening or practitioner data; no complete legal compliance, exact tax, daily liquidity, or empirical market profitability verdict."
+  }
+}

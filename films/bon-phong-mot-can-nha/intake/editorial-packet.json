@@ -1,0 +1,61 @@
+{
+  "task_id": "n015-editorial-1",
+  "packet_sha256": "35119245af9ff76dcb75500237de5af4e3511494f2f1ce52bd930b0feee8b9fb",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/brief-v2.json",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032",
+      "supplied_sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/brief.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059",
+      "supplied_sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    {
+      "path": "projects/FLAGSHIP-015/draft-v1.md",
+      "section": "FULL",
+      "reason": "Required assigned review context",
+      "required": true,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+      "supplied_sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+    }
+  ],
+  "excluded": [
+    "desired verdict",
+    "old scores",
+    "author revision intent",
+    "historical scripts"
+  ],
+  "reconstruction": "Full files listed in order with task instructions, exact bytes supplied; content reading must be separately attested"
+}

@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "value": "Kinh tế của một homestay ở Đà Lạt",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 20,
+    "origin": "user"
+  },
+  "geography": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "period": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Chốt địa phương/thời kỳ trước factual legal claims"
+  ],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "minimum_source_origins": 1
+}

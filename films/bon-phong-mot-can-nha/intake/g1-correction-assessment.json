@@ -1,0 +1,98 @@
+{
+  "gate": "G1",
+  "assessment": "PASS for narrowed fictional narration only",
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+    },
+    "research-correction": {
+      "version": 1,
+      "sha256": "a4bb19e4d5dab08e27cf8333ae661ffd97187c166f5598f339defd5eeeeaff13"
+    }
+  },
+  "details": {
+    "source_origins": [
+      "operator accounts (S01/S02 grouped)",
+      "VTV reporting",
+      "VTOS ESRT",
+      "Booking partner contract",
+      "Gio operator advertorial",
+      "official legal texts (grouped)"
+    ],
+    "coverage": [
+      {
+        "domain": "market",
+        "question": "Kinh tế đêm phòng không bán được?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Lịch theo tháng thay holiday extrapolation",
+        "gap": "Không mẫu công suất",
+        "locator": "research.md / Q1"
+      },
+      {
+        "domain": "business",
+        "question": "Lợi thế nhà sẵn có che gì?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Giữ công và riêng tư trong ending",
+        "gap": "Không giá thuê đại diện",
+        "locator": "research.md / Q2"
+      },
+      {
+        "domain": "occupation",
+        "question": "Phòng sẵn bán đòi hỏi gì?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Kiểm phòng và đồ vải",
+        "gap": "Không định mức thời gian",
+        "locator": "research.md / Q3"
+      },
+      {
+        "domain": "finance",
+        "question": "Giá thành tiền dùng được?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Tách phí, cọc, quỹ thuế",
+        "gap": "Hợp đồng và lượng là simulation",
+        "locator": "research.md / Q4"
+      },
+      {
+        "domain": "causality",
+        "question": "Phục hồi từ khách nào?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Phân khúc ở nhiều đêm, giới hạn cầu",
+        "gap": "Không đo hiệu quả",
+        "locator": "research.md / Q5"
+      },
+      {
+        "domain": "legal",
+        "question": "Nghĩa vụ được nói tới phạm vi nào?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Không miễn giấy phép/thuế; loại chi tiết chưa kiểm",
+        "gap": "L01 Article8 NOT READ; see correction. No full compliance or exact tax assertion in script.",
+        "locator": "research-correction.md / C01 and claim impact"
+      }
+    ],
+    "legal": {
+      "applicable": true,
+      "geography": "Đà Lạt, Việt Nam theo địa giới2024",
+      "period": "2024",
+      "model": "Nhà gia đình có4 phòng du lịch, chủ cùng sống; hộ kinh doanh",
+      "official_locator": "research.md L01–L03 read only through research-correction.md C01; Article8 read assertion withdrawn. No procedural/exemption/exact-tax verdict.",
+      "scope_checked": true
+    }
+  },
+  "correction": "Author withdraws unsupported Article8 read claim. Historical input remains frozen; correction overrides it for final. No new retrieval, added source count, law certification or change to financial assumptions.",
+  "downstream_recheck": "Read C1 legal sentence and rest of seven-chapter manuscript: no procedural/rate/exemption claim depending on Article8. Story architecture and ledger unaffected; final consumes correction explicitly."
+}

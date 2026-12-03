@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "value": "Kinh tế của một homestay ở Đà Lạt",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 20,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Thành phố Đà Lạt, Lâm Đồng theo địa giới năm2024",
+    "origin": "user"
+  },
+  "period": {
+    "value": "Chuẩn bị cuối2023; vận hành01–12/2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Không thay architecture/agents/skills/standards hoặc historical artifacts",
+    "Một tác giả; critic fresh context; human acceptance PENDING",
+    "Không push/publish; chỉ commission này"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Ngôi hai; nhà ở có bốn phòng cho khách du lịch thuê, chủ cùng cư trú; không khách sạn/thuê nguyên villa",
+    "Hộ kinh doanh nhỏ, quyền dùng nhà của gia đình được đồng ý; không phát sinh tiền thuê mô phỏng",
+    "Nhân vật/giá/sản lượng/diễn biến là SIMULATION, không báo giá đầu tư",
+    "Tối đa18 web batches kể cả failed fetch/retry; minimum6 distinct useful origins",
+    "Deep do tài chính và regulatory scope,1800giây delegated budget,450giây/lượt; không đo thời gian tác giả"
+  ],
+  "minimum_source_origins": 6
+}

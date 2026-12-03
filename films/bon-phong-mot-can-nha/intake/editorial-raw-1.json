@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE",
+  "full_read": true,
+  "read_scope": [
+    "Reviewer: A2; execution identity: n015-independent-editorial-1. Tác giả: author (parent coordinator). Đọc toàn bộ packet inline; áp dụng narrative-editorial-review và Editorial Standard EDR1–4; không truy cập dự án, nguồn hoặc development notes.",
+    "Bản được đánh giá: projects/FLAGSHIP-015/draft-v1.md, SHA256 e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837. Brief: brief-v2.json, SHA256 f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032; brief.md, SHA256 64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059. Đã đọc đủ core-identity.md, editorial-standard-v1.0.md và SKILL.md được cung cấp. Hash là snapshot do packet khai báo, chưa tự tính lại.",
+    "Chương 1 — Cửa nhà mở ra: năng lực đặt phòng có trước, nhưng quyền hứa dịch vụ bị giới hạn bởi người cùng cư trú. Việc bỏ bữa sáng, sửa ảnh và tự kéo vali tạo experience gap bằng hành động cụ thể.",
+    "Chương 2 — Những đêm sáng đèn: ba phòng trả cùng lúc biến ô lịch thành công việc vật chất; đồ vải đã mua nhưng chưa khô cho thấy tiền bỏ ra chưa đồng nghĩa với năng lực phục vụ sẵn có.",
+    "Chương 3 — Giá của ngày thường: mức giá 350 nghìn được đặt cạnh phần đóng góp khoảng 180 nghìn và nhu cầu đi lại của khách. Vy nhận ra giảm giá không giải quyết được mọi lý do từ chối.",
+    "Chương 4 — Người ở thêm: nhu cầu làm việc của Quỳnh va vào sinh hoạt hợp lệ của mẹ. Vy điều chỉnh ghế, vị trí bàn, thông tin và điều kiện bán; gói nhiều đêm có cơ chế tiết kiệm lượt làm phòng nhưng kết quả kinh tế còn kể khái quát.",
+    "Chương 5 — Phòng không thể bán: khóa một phòng 12 đêm, sửa 12 triệu và mua thiết bị 8 triệu nối chất lượng chỗ ở với công suất và tiền. Tự ngủ thử trước khi mở lại khiến trách nhiệm nghề nghiệp có hành động kiểm tra cụ thể.",
+    "Chương 6 — Phần nhà để lại: điều kiện hủy phân bổ rủi ro giữa chủ và khách; lời hỏi thuê nguyên căn buộc Vy đối diện quyền của bố mẹ và khách đã đặt. Từ chối không được bù ngay bằng một giao dịch tốt hơn.",
+    "Chương 7 — Qua một vòng lịch: tổng kết phân biệt doanh thu, khoản chưa thu, tiền khách ứng trước, tiền đệm và khoản rút sinh hoạt. Việc khóa ba ngày trả lời câu hỏi về quyền sống trong nhà bằng một quyết định; phần thu nhập mong muốn chưa có chuẩn riêng rõ như phần đời sống."
+  ],
+  "strengths": [
+    "Ambition và vision đủ cụ thể: Vy muốn tạo nơi khách ở lâu hơn, đồng thời xây một công việc tại quê nhà. Năm năm kinh nghiệm đặt phòng tạo năng lực đáng tin; khoảng trống nằm ở việc phải tự chịu toàn bộ lời hứa đến cuối lượt phục vụ.",
+    "Agency hiện diện qua những lựa chọn có giá: bỏ dịch vụ chưa được mẹ nhận làm, giới hạn quảng cáo, khóa phòng sửa, giữ điều kiện đã hứa và từ chối thuê nguyên căn. Không cần thêm sai lầm hoặc bi kịch để chứng minh nhân vật có chiều sâu.",
+    "Người phụ có lịch và quyền riêng. Chị Dung còn phục vụ những nhà khác; Quỳnh cần điều kiện làm việc cụ thể; mẹ không trở thành lao động miễn phí mặc định. Cảnh Vy dừng ở cửa bếp nên được giữ.",
+    "Chi tiết nghề không dễ thay tên ngành: đồ vải dự phòng, kiểm gầm giường, giờ vào dọn, đường kéo vali, tiếng sinh hoạt truyền lên phòng, nước thấm và đêm phòng hết hạn. Các chi tiết này vừa tạo immersion vừa đổi quyết định.",
+    "Kinh tế được trình bày có giới hạn hợp lý: giá bán khác phần đóng góp, công chủ chưa được trả đầy đủ, thiết bị khác chi vận hành, doanh thu khác tiền đã nhận, số dư có cả vốn đệm. Nhà gia đình không mất tiền thuê được công khai là điều kiện riêng của mô hình.",
+    "Ngôi hai giữ quyền biết nhất quán: Vy không biết chi phí đối thủ, khách có quay lại hay không hoặc phòng trống có bán được không. Nhịp cảnh nhìn chung gọn; kết ba ngày chỉ là nhà trả lại hình ảnh mở đầu với lựa chọn chủ động hơn, không áp một kết luận thành công."
+  ],
+  "findings": [
+    {
+      "id": "A2-MIN-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "draft-v1 / e394c234b655 — Chương 1, đoạn nêu mong muốn trở về; Chương 7: “Nhà chưa cho bạn mức thu nhập bạn mong”.",
+      "summary": "Chuẩn thu nhập riêng của Vy chỉ xuất hiện dưới dạng một kết luận cuối năm. Văn bản chưa cho biết mức sống hoặc nhu cầu nào khiến cô coi kết quả ấy là chưa đạt.",
+      "impact": "Phần đánh đổi đời sống đã rõ, nhưng nhận định về một công việc sống được khó đối chiếu với mục tiêu của chính nhân vật. Sáu mươi triệu rút sinh hoạt chưa tự nói được điều đó.",
+      "proposed_change": "Đề nghị sửa cục bộ: gieo một chuẩn cá nhân ngắn ở đầu hành trình, rồi đối chiếu ở cuối. Có thể là nhu cầu sinh hoạt cụ thể hoặc điều kiện không phải dùng thêm tiền riêng; không bắt buộc thêm một mục tiêu doanh thu hay bảng tính.",
+      "verification": "Đọc riêng phần đặt mục tiêu và tổng kết phải chỉ ra được Vy đã đáp ứng nhu cầu nào, còn thiếu điều gì và vì sao cô vẫn cân nhắc làm tiếp. Nếu thêm số, đối chiếu với các khoản vốn riêng và rút sinh hoạt hiện có.",
+      "limitation": "Counterevidence: ambition không thiếu; mong sống tại Đà Lạt, đón khách ở lâu và giữ đời sống gia đình đã hiện diện rõ. Finding chỉ αφορά chuẩn thu nhập cho câu kết, không yêu cầu đổi động cơ nhân vật."
+    },
+    {
+      "id": "A2-MIN-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "draft-v1 / e394c234b655 — Chương 4: “Chỉ dành một số phòng ngày thường cho gói ở lâu hơn”; Chương 5: “Những tháng khá trước đó giúp bạn qua được đợt này”.",
+      "summary": "Thử nghiệm gói nhiều đêm có lý do và cách vận hành, nhưng chưa có một kết quả cụ thể cho thấy nó đổi phần tiền giữ lại hoặc công của Vy ra sao.",
+      "impact": "Đây là thay đổi thương mại đáng kể nhất của hành trình, song phần trả lời về hiệu quả còn yếu hơn phần thiết kế dịch vụ. Cầu nối từ lựa chọn mới tới những tháng khá chủ yếu dựa vào lời tổng thuật.",
+      "proposed_change": "Đề nghị bổ sung hoặc thay một đoạn tổng thuật bằng một đối soát ngắn của lượt ở nhiều đêm đã có trong truyện: phần đóng góp hoặc số lượt làm phòng thực tế đổi thế nào, và giới hạn nào còn nguyên. Kết quả có thể chỉ tốt hơn chút ít; không cần biến gói này thành nguyên nhân cứu cả năm.",
+      "verification": "Từ ví dụ được chọn, truy được lựa chọn bán → công việc/chi phí thay đổi → hệ quả quan sát được. Không đồng nhất ít lượt thay khách với hết chi phí chăm phòng; số bổ sung phải khớp hồ sơ kinh tế của đúng phiên bản.",
+      "limitation": "Counterevidence: văn bản đã giải thích giảm lượt làm lại phòng, giữ giá cuối tuần và vẫn chịu nước, khăn, dọn phòng. Vì vậy đây là thiếu một điểm đối chiếu cụ thể, không phải phục hồi vô căn cứ hoặc số liệu được xác nhận sai. Ledger không có trong packet và chưa được kiểm."
+    },
+    {
+      "id": "A2-MIN-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "draft-v1 / e394c234b655 — Chương 7, từ “Bạn tổng hợp những đêm khách đã thực sự ở” đến “Nếu phải thuê cả căn nhà, nó còn khác nữa”.",
+      "summary": "Đoạn tổng kết liên tiếp đưa vào doanh thu, khoản chưa thu, ứng trước, phần còn lại, khoản rút sống, thiết bị, số dư, vốn đệm, tài sản còn lại và công lao động. Mật độ giải thích tăng rõ ngay trước cảnh quyết định cuối.",
+      "impact": "Trên văn bản, nhịp chuyển khá lâu từ trải nghiệm sang giải nghĩa kế toán. Một số cảnh báo cùng phục vụ việc bác cách hiểu căn nhà tự sinh lời, khiến trọng tâm lựa chọn năm sau đến muộn.",
+      "proposed_change": "Đề nghị một lượt gộp câu: đặt số dư cuối năm cạnh tiền đệm đầu năm ngay khi xuất hiện; gom phần công lao động với khoản rút sinh hoạt nhưng giữ rõ khác biệt; lược câu diễn giải trùng chức năng. Giữ các phân biệt tiền ứng trước, khoản chưa thu và vốn ban đầu.",
+      "verification": "Sau sửa, mỗi đoạn có một chức năng kinh tế rõ; các đại lượng vẫn truy được đúng ý nghĩa và không bị gọi thành lợi nhuận sau công hoặc hoàn vốn. Cảnh bàn với bố mẹ tiếp nối trực tiếp kết quả mà Vy vừa cân nhắc.",
+      "limitation": "Counterevidence: các phân biệt kế toán hiện tại phần lớn cần thiết và giúp tránh kết luận sai. Finding là nhận định nhịp văn bản; chưa đo tốc độ đọc, chỗ vấp hay mức hiểu của người nghe."
+    }
+  ],
+  "overall": "Critique A2 đã hoàn tất trên toàn bộ draft-v1. Bản thảo thực hiện rõ lời hứa hành trình kinh tế homestay bằng năng lực nghề, giới hạn căn nhà và các lựa chọn có hệ quả. Đề nghị một lượt sửa nhỏ theo ba finding; bảo vệ cảnh cửa bếp, phòng bị khóa và ba ngày cuối truyện. Không ghi nhận Critical, Major hoặc material HOLD trong phạm vi đọc văn bản này. COMPLETE là hoàn tất critique, không phải phê duyệt bản thảo hay human acceptance.",
+  "limitations": [
+    "Source verification: NOT RUN. Không xác minh pháp lý, thị trường, thuế hoặc dữ liệu ngoài packet; không có cơ sở tự đưa ra correction thực chứng.",
+    "Đối chiếu tài chính chỉ ở mức ý nghĩa và quan hệ nội tại được viết ra; chưa đối soát ledger, chứng từ hoặc công thức chi tiết.",
+    "Measured listening: NOT RUN. Chưa đếm độc lập đơn vị cách trắng hoặc đo thời lượng kể; chưa xác nhận đạt 20 phút và không suy phản ứng, mức hiểu hay retention của khán giả.",
+    "Nhận định chỉ áp dụng cho draft-v1 với snapshot đã nêu; không tự chuyển sang bản sửa hoặc final."
+  ]}

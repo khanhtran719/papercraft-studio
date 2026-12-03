@@ -1,0 +1,27 @@
+{
+  "task_id": "n015-editorial-1",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+    }
+  },
+  "outputs": {
+    "review-G3": {
+      "version": 1,
+      "sha256": "e43b176edb556099ccdb4195b21a5afac5b46e3ccb72fca70ba6c02b11ef431b"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read full actual raw output and execution receipt; confirmed distinct ephemeral thread, packet/input/output snapshots, complete chapter-specific scope, strengths/findings/limits and execution within reservation. COMPLETE is review delivery, not source/human or final approval."
+}

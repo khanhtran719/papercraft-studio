@@ -1,0 +1,1131 @@
+{
+  "cinematic_sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+  "beats": [
+    {
+      "id": "n015-promise-beat",
+      "scene_id": "n015-promise-scene",
+      "source_unit_ids": [
+        "u002",
+        "u004",
+        "u005",
+        "u006",
+        "u007",
+        "u008"
+      ],
+      "story_event": "Vy trả lời, đặt điện thoại xuống rồi chụp lại ảnh có dấu sinh hoạt",
+      "goal": "Làm rõ thứ đang cho thuê",
+      "emotion": "Háo hức → sửa mình",
+      "conflict": "Ảnh nhà vắng người tạo lời hứa quá quyền",
+      "new_information": "Mở bằng câu hỏi chưa có câu trả lời → Cho thấy người bị loại khỏi ảnh quảng cáo → Sửa lời hứa có giá",
+      "visual_representation": "Vy giữ điện thoại bên cửa, mẹ ngồi sâu trong nhà / Vy nhìn ảnh bàn ăn rồi nhìn mẹ ngồi đúng chỗ ấy / Vy trả lời, đặt điện thoại xuống rồi chụp lại ảnh có dấu sinh hoạt",
+      "required_facts": [
+        "*Câu chuyện hư cấu tại Đà Lạt, từ cuối năm 2023 đến hết năm 2024. Nhân vật, căn nhà, giao dịch và số tiền là mô phỏng; không phải báo giá, hồ sơ kinh doanh có thật hay lời khuyên đầu tư.*",
+        "Người khách đầu tiên muốn thuê cả căn nhà.",
+        "Anh đã xem ảnh bốn phòng, hỏi đường lên dốc, hỏi chỗ đậu xe rồi mới nhắn: “Vậy tối bọn em dùng hết phòng khách được không? Không có ai khác đúng không chị?”",
+        "Bạn đọc lại phần giới thiệu vừa đăng. Có vườn. Có bếp chung. Có một tấm ảnh bàn ăn, chụp lúc nắng đi qua cửa sổ. Nhưng không có tấm nào cho thấy mẹ bạn ngồi ở đó mỗi sáng.",
+        "Bạn trả lời rằng gia đình vẫn sống cùng nhà. Khách thuê phòng riêng, dùng chung một số không gian; đây không phải căn villa giao chìa khóa cho cả nhóm. Anh cảm ơn rồi đi tìm chỗ khác.",
+        "Tối ấy, bạn thay ảnh đầu tiên. Trong khung hình mới, căn nhà bớt giống một món đồ đang chờ được thuê trọn."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy trả lời, đặt điện thoại xuống rồi chụp lại ảnh có dấu sinh hoạt",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "n015-handover-beat",
+      "scene_id": "n015-handover-scene",
+      "source_unit_ids": [
+        "u009",
+        "u010",
+        "u011"
+      ],
+      "story_event": "Vy chuyển phiếu cho đồng nghiệp, cởi thẻ rồi đi khỏi quầy",
+      "goal": "Tư vấn chuyến đi phù hợp",
+      "emotion": "Thành thạo → khoảng trống kinh nghiệm",
+      "conflict": "Bàn giao cũ che công việc sau cuộc gọi",
+      "new_information": "Năng lực có trước khởi nghiệp → Giới hạn trách nhiệm ở nghề cũ",
+      "visual_representation": "Vy hỏi khách và đánh dấu phòng không cần cầu thang / Vy chuyển phiếu cho đồng nghiệp, cởi thẻ rồi đi khỏi quầy",
+      "required_facts": [
+        "Bạn tên Vy, hai mươi chín tuổi. Trước khi về Đà Lạt, bạn làm đặt phòng cho một khách sạn ở Nha Trang suốt năm năm. Bạn biết một câu hỏi “còn phòng không” có thể kéo theo bao nhiêu việc: ngày nào, mấy người, loại giường, giờ đến, tiền đã chuyển hay mới là ảnh chụp giao dịch. Bạn từng tìm được phòng phù hợp cho một gia đình chỉ bằng cách hỏi thêm xem bà cụ có lên cầu thang được không.",
+        "Bạn thích phần việc ấy. Khách bắt đầu bằng một cái giá, nhưng thứ họ cần thường cụ thể hơn.",
+        "Ở khách sạn, khi cuộc gọi kết thúc, yêu cầu chuyển sang người khác. Người dọn buồng. Người sửa vòi nước. Người trực đêm. Hết ca, bạn gửi bàn giao rồi đi về phòng trọ."
+      ],
+      "entry_state": {
+        "world.story_time": "Trước cuối2023",
+        "vy.location": "hotel",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Trước cuối2023",
+        "vy.location": "hotel",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chuyển phiếu cho đồng nghiệp, cởi thẻ rồi đi khỏi quầy",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-promise-beat"
+      ]
+    },
+    {
+      "id": "n015-family-terms-beat",
+      "scene_id": "n015-family-terms-scene",
+      "source_unit_ids": [
+        "u012",
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017"
+      ],
+      "story_event": "Mẹ chỉ gian bếp, cầm giỏ của mình; Vy gạch bữa sáng khỏi giấy",
+      "goal": "Sống và tự nuôi mình ở nhà",
+      "emotion": "Hy vọng → tôn trọng giới hạn",
+      "conflict": "Mẹ có đời sống và không nhận nấu ăn",
+      "new_information": "Trở về tài sản có người sống → Đặt mong muốn trước khả năng → Mẹ xác lập quyền",
+      "visual_representation": "Vy kéo vali qua hiên; phòng sau có thùng cũ, mẹ ở bếp / Vy kiểm phòng, nhìn góc đọc sách rồi để sổ chi riêng cạnh sổ phòng / Mẹ chỉ gian bếp, cầm giỏ của mình; Vy gạch bữa sáng khỏi giấy",
+      "required_facts": [
+        "Cuối năm 2023, bạn về căn nhà của bố mẹ ở Đà Lạt. Nhà nằm trong một con ngõ có dốc, cách khu chợ một quãng phải đi xe. Những người từng sống ở bốn phòng phía sau đã có chỗ ở riêng; hai phòng thành nơi cất đồ. Bố mẹ vẫn dùng phần nhà phía trước. Vườn còn mấy luống cây mẹ chăm mỗi chiều.",
+        "Bạn muốn người đến đây ở lâu hơn một đêm chụp ảnh. Có thể sáng đi bộ, chiều trở về đọc sách, hỏi một người sống tại chỗ xem nên đi đâu khi trời mưa. Bạn biết tiếp khách. Nhà có sẵn. Số tiền không phải dành cho việc thuê cả căn nhà có thể dùng để làm phòng cho tử tế.",
+        "Bạn muốn tự trả phần sinh hoạt của mình, rồi vẫn để dành được tiền riêng như hồi còn đi làm. Tiền để chăm nhà, thay đồ và đón lượt khách sau phải ở lại trong việc kinh doanh. Bạn không muốn vài tháng nữa lại xin bố mẹ bù vào.",
+        "Mẹ đồng ý thử một năm. Nhưng mẹ chỉ vào gian bếp:",
+        "“Khách dùng chung được. Đừng ghi là mẹ nấu ăn cho khách. Mẹ có hôm đi cả ngày.”",
+        "Bạn gật đầu, gạch bữa sáng khỏi danh sách dịch vụ dự định. Cái gạch ấy làm bảng giá kém hấp dẫn một chút, nhưng ít nhất đó là việc bạn có quyền hứa."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối2023",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ chỉ gian bếp, cầm giỏ của mình; Vy gạch bữa sáng khỏi giấy",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-handover-beat"
+      ]
+    },
+    {
+      "id": "n015-capital-beat",
+      "scene_id": "n015-capital-scene",
+      "source_unit_ids": [
+        "u018",
+        "u019",
+        "u020"
+      ],
+      "story_event": "Vy trao hồ sơ cho người hỗ trợ chuyên môn, cất vào ngăn",
+      "goal": "Làm phòng tử tế trong vốn có hạn",
+      "emotion": "Muốn đẹp → đầu tư việc kín",
+      "conflict": "Đồ lên ảnh cạnh tranh với hệ thống cần sửa",
+      "new_information": "Phân biệt tiền riêng và tiền kinh doanh → Bỏ bồn tắm để lo điện nước → Chuẩn bị trách nhiệm trước bán",
+      "visual_representation": "Vy tách hai hồ sơ vốn, kiểm khoản setup với người thợ / Thợ chỉ điểm kiểm; Vy bỏ ảnh bồn tắm khỏi danh sách mua / Vy trao hồ sơ cho người hỗ trợ chuyên môn, cất vào ngăn",
+      "required_facts": [
+        "Bạn có ba trăm bốn mươi triệu tích lũy. Hai trăm sáu mươi triệu dành cho việc kinh doanh; tám mươi triệu giữ riêng, không nhập chung vào tài khoản nhận tiền phòng. Trước ngày mở cửa, sửa chữa và sắm đồ đã lấy đi một trăm tám mươi triệu. Phần còn lại làm tiền đệm.",
+        "Ban đầu bạn muốn thay toàn bộ đèn và mua một chiếc bồn tắm đẹp. Người thợ tới kiểm lại đường điện, nước nóng và các chỗ cần sửa. Chiếc bồn biến mất khỏi danh sách. Tiền đi vào những thứ chụp lên ảnh gần như không thấy.",
+        "Bạn làm đăng ký kinh doanh, nhờ người có chuyên môn hỗ trợ các yêu cầu áp dụng cho căn nhà trước khi đón khách. Có nhà sẵn không có nghĩa chỉ cần treo biển là bắt đầu. Bạn cũng không nhận thêm những dịch vụ mình chưa chuẩn bị được."
+      ],
+      "entry_state": {
+        "world.story_time": "Trước mở cửa",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Trước mở cửa",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy trao hồ sơ cho người hỗ trợ chuyên môn, cất vào ngăn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-family-terms-beat"
+      ]
+    },
+    {
+      "id": "n015-test-stay-beat",
+      "scene_id": "n015-test-stay-scene",
+      "source_unit_ids": [
+        "u021",
+        "u022",
+        "u023"
+      ],
+      "story_event": "Vy sửa lời giới thiệu, đón khách rồi gom khăn sau trả phòng",
+      "goal": "Kiểm lời hứa bằng trải nghiệm thật",
+      "emotion": "Tin ảnh → quan sát người dùng",
+      "conflict": "Đường dốc và ổ cắm không như ảnh",
+      "new_information": "Một vali làm lộ đường vào → Phòng đẹp còn có bất tiện → Chịu trọn lời hứa",
+      "visual_representation": "Bạn thử kéo vali, Vy nhìn lực kéo thay vì xách giúp / Khách tìm ổ điện sau tủ; ánh hành lang lọt rèm / Vy sửa lời giới thiệu, đón khách rồi gom khăn sau trả phòng",
+      "required_facts": [
+        "Những ngày cuối cùng, bạn mời một người bạn ngủ thử. Cô ấy kéo vali từ ngoài ngõ vào, ngồi xuống giường rồi hỏi ổ cắm ở đâu. Bạn cúi xuống sau tủ đầu giường mới tìm thấy. Đêm ấy cô nhắn rằng đèn hành lang lọt qua rèm. Sáng ra, bạn đem chiếc vali kéo lại đoạn dốc, lần này không xách hộ.",
+        "Trang giới thiệu có thêm một đoạn chỉ đường, một bức ảnh lối vào. Bạn bỏ câu “thuận tiện cho mọi người”.",
+        "Tháng một, nhà bắt đầu có khách trả tiền. Bạn đón họ bằng những câu đã quen nói ở khách sạn. Sau đó, lần đầu tiên, bạn đi theo lời hứa ấy tới tận cuối: từ lúc mở cửa cho đến lúc gom chiếc khăn cuối cùng sau ngày khách về."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối2023 → tháng1/2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối2023 → tháng1/2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy sửa lời giới thiệu, đón khách rồi gom khăn sau trả phòng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-capital-beat"
+      ]
+    },
+    {
+      "id": "n015-tet-beat",
+      "scene_id": "n015-tet-scene",
+      "source_unit_ids": [
+        "u025",
+        "u026",
+        "u027"
+      ],
+      "story_event": "Đôi khách đặt cốc trà, hỏi Vy; cô lưu số",
+      "goal": "Nhà có người muốn trở lại",
+      "emotion": "Hào hứng → tin tưởng",
+      "conflict": "Niềm vui thật nhưng chưa cả năm",
+      "new_information": "Bốn phòng cùng sáng ở một số đêm → Có một người muốn quay về",
+      "visual_representation": "Vy đi hành lang nghe các hoạt động khác nhau / Đôi khách đặt cốc trà, hỏi Vy; cô lưu số",
+      "required_facts": [
+        "Tết đến, bốn phòng có những đêm cùng sáng đèn.",
+        "Buổi tối, bạn nghe tiếng người gọi nhau từ hành lang, tiếng dép để ngoài cửa, tiếng hỏi mượn dao cắt trái cây. Một đôi khách ngồi ngoài hiên tới khi tách trà nguội. Sáng hôm sau họ hỏi có thể đặt trước cho lần trở lại không.",
+        "Bạn lưu số của họ. Đây là điều bạn đã hình dung: một căn nhà người ta nhớ đường quay về."
+      ],
+      "entry_state": {
+        "world.story_time": "Tết2024",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tết2024",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Đôi khách đặt cốc trà, hỏi Vy; cô lưu số",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-test-stay-beat"
+      ]
+    },
+    {
+      "id": "n015-turnover-beat",
+      "scene_id": "n015-turnover-scene",
+      "source_unit_ids": [
+        "u028",
+        "u029",
+        "u030",
+        "u031",
+        "u032",
+        "u033"
+      ],
+      "story_event": "Vy rút bộ cuối trong tủ, nhìn ga còn phơi rồi kiểm nước nóng và gõ cửa",
+      "goal": "Sẵn phòng trước lượt tới",
+      "emotion": "Tự tin → hiểu công",
+      "conflict": "Ba phòng trả cùng lúc, đồ sạch hữu hạn",
+      "new_information": "Ô trên lịch là phòng thật → Phát hiện buộc kiểm lại → Dung có lịch riêng → Đồ đang phơi không là đồ sẵn dùng",
+      "visual_representation": "Vy tháo ga, kiểm phòng tắm, phát hiện cốc sau rèm / Vy cúi lấy nắp chai rồi thấy tất dưới giường / Hai người đếm khăn, Dung tách khăn dính màu / Vy rút bộ cuối trong tủ, nhìn ga còn phơi rồi kiểm nước nóng và gõ cửa",
+      "required_facts": [
+        "Nhưng đến gần trưa, ba phòng cùng trả. Khách tiếp theo báo đang trên đường tới. Bạn từng nhìn những ô phòng đổi màu trên màn hình rất nhanh. Bây giờ một ô màu là chiếc giường vừa tháo ga, phòng tắm còn ướt, thùng rác cần mang ra và cái cốc vẫn nằm sau rèm.",
+        "Bạn đã lau bàn, đổi khăn, bật đèn kiểm. Khi cúi nhặt chiếc nắp chai dưới gầm giường, bạn thấy một chiếc tất. Bạn kiểm lại cả những chỗ vừa cho là đã xong.",
+        "Chị Dung tới nhận đồ giặt. Chị đếm từng món cùng bạn, tách chiếc khăn dính màu sang một phía. Bạn hỏi có thể lấy lại tất cả ngay chiều nay không.",
+        "“Đồ khô mới giao được. Em cần giờ nào thì báo trước, chị còn đồ của mấy nhà nữa.”",
+        "Bạn lấy bộ dự phòng. Cuối ngày, số khăn sạch trong tủ thấp hơn bạn tưởng. Tấm ga đang phơi không thể thay cho tấm ga khách sắp nằm, dù cả hai đều đã được bạn trả tiền mua.",
+        "Những buổi sáng sau, bạn chuẩn bị đồ vải theo lượt trả phòng. Kiểm nước nóng trước khi khách lên. Chờ người trong phòng trả lời rồi mới vào. Cánh cửa mở ra cho công việc, nhưng phía bên kia vẫn là chỗ ở của người khác."
+      ],
+      "entry_state": {
+        "world.story_time": "Gần trưa Tết2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Gần trưa Tết2024",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy rút bộ cuối trong tủ, nhìn ga còn phơi rồi kiểm nước nóng và gõ cửa",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-tet-beat"
+      ]
+    },
+    {
+      "id": "n015-meals-beat",
+      "scene_id": "n015-meals-scene",
+      "source_unit_ids": [
+        "u034"
+      ],
+      "story_event": "Mẹ dọn bát của mình, Vy về tới bàn đã vắng một ghế",
+      "goal": "Ăn cùng mẹ",
+      "emotion": "Không giận → thiếu nhau",
+      "conflict": "Giờ đón khách tràn vào giờ cơm",
+      "new_information": "Mẹ không là nhân viên → Hai lượt cơm",
+      "visual_representation": "Mẹ cầm giỏ đi tiếp, Vy xuống nhận việc tìm máy sấy / Mẹ dọn bát của mình, Vy về tới bàn đã vắng một ghế",
+      "required_facts": [
+        "Mẹ mang giỏ đi chợ ngang qua. Một vị khách hỏi nhờ mẹ tìm giúp máy sấy tóc. Mẹ gọi bạn xuống rồi đi tiếp. Bạn nhìn đồng hồ; giờ đón khách và giờ nấu cơm bắt đầu chồng lên nhau. Tối ấy, hai mẹ con ăn riêng hai lượt, không ai giận ai. Chỉ là khi cơm chín, bạn còn ở phòng cuối."
+      ],
+      "entry_state": {
+        "world.story_time": "Tối Tết2024",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tối Tết2024",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ dọn bát của mình, Vy về tới bàn đã vắng một ghế",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-turnover-beat"
+      ]
+    },
+    {
+      "id": "n015-march-calendar-beat",
+      "scene_id": "n015-march-calendar-scene",
+      "source_unit_ids": [
+        "u035",
+        "u036",
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "story_event": "Vy dừng gửi ảnh bốn cửa sáng, mở tuần trắng tháng3",
+      "goal": "Hiểu kết quả đợt đông",
+      "emotion": "Tự hào → chững lại",
+      "conflict": "Doanh thu lớn che tuần chưa có khách",
+      "new_information": "Đếm đúng đêm phòng → Khoản thu vẫn còn nghĩa vụ → Tấm ảnh không dự đoán ngày thường",
+      "visual_representation": "Vy nối hai phòng qua hai ngày trên lịch, ghi bốn đêm phòng / Vy đối soát các phần phí/quỹ và phần rút sống / Vy dừng gửi ảnh bốn cửa sáng, mở tuần trắng tháng3",
+      "required_facts": [
+        "Hết tháng hai, doanh thu tiền phòng hơn bốn mươi lăm triệu. Bạn đã bán được bảy mươi sáu đêm phòng: một phòng có khách trong một đêm được tính một lần. Một gia đình ở hai phòng hai đêm chiếm bốn đêm phòng, dù họ chỉ đặt một chuyến đi.",
+        "Bạn thấy một con số đủ lớn để không còn ngại khi người quen hỏi việc mới ra sao. Bạn lấy một phần tiền cho sinh hoạt, giữ lại phần còn lại. Vẫn có phí bên nhận đặt phòng, điện nước, giặt dọn và tiền phải dành cho thuế. Chưa có khoản nào trả công những buổi tối bạn ở nhà chờ khách tới muộn.",
+        "Một người bạn nhắn hỏi: “Ngày nào cũng vậy thì ổn quá còn gì.”",
+        "Bạn định trả lời bằng tấm ảnh bốn cửa sổ sáng đèn. Rồi mở lịch tháng ba.",
+        "Có một tuần, từ thứ hai đến thứ năm, chưa phòng nào có khách."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối tháng2",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối tháng2",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy dừng gửi ảnh bốn cửa sáng, mở tuần trắng tháng3",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-meals-beat"
+      ]
+    },
+    {
+      "id": "n015-discount-beat",
+      "scene_id": "n015-discount-scene",
+      "source_unit_ids": [
+        "u041",
+        "u042",
+        "u043",
+        "u044",
+        "u045"
+      ],
+      "story_event": "Tay Vy đối soát350k với phí/quỹ/biến phí, còn khoảng180k",
+      "goal": "Lấp ngày trống",
+      "emotion": "Chủ động → nhận giới hạn",
+      "conflict": "Công dọn không giảm theo giá bán",
+      "new_information": "Giá thấp tạo một lượt thật → Cùng việc với giá thấp hơn → Phần đóng góp nhỏ hơn giá",
+      "visual_representation": "Vy thay giá500k→350k, đón đôi khách một đêm / Vy làm lại ga và phòng tắm sau khách / Tay Vy đối soát350k với phí/quỹ/biến phí, còn khoảng180k",
+      "required_facts": [
+        "Bạn bắt đầu hạ giá vào những ngày trống.",
+        "Một phòng từng để năm trăm nghìn được đưa xuống ba trăm năm mươi nghìn qua bên nhận đặt phòng. Bạn còn phòng, đồ đã mua, nhà không phải trả tiền thuê. Để trống thì cũng chẳng thu được gì.",
+        "Có thêm người hỏi. Một đôi khách đặt giữa tuần, ở một đêm rồi đi. Bạn vẫn phải đón, kiểm phòng, thay đồ vải, làm lại phòng tắm. Hôm ấy, sau khi họ rời nhà, thời gian bạn dành cho căn phòng không ngắn hơn một ngày bán giá thường.",
+        "Bạn mở khoản đối soát. Ba trăm năm mươi nghìn chưa phải số tiền mình được dùng hết. Trừ phí kênh đặt, tiền dành riêng cho thuế và phần giặt dọn, vật dụng, điện nước tăng thêm, bạn còn khoảng một trăm tám mươi nghìn để góp vào những khoản cả tháng vẫn phải chi—và công của mình.",
+        "Đón thêm lượt này vẫn tốt hơn để trống, nếu không mất một khách khác sẵn sàng trả cao hơn. Nhưng chỉ một lượt khách như thế không làm tháng ba giống tháng hai."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Tay Vy đối soát350k với phí/quỹ/biến phí, còn khoảng180k",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-march-calendar-beat"
+      ]
+    },
+    {
+      "id": "n015-fit-beat",
+      "scene_id": "n015-fit-scene",
+      "source_unit_ids": [
+        "u046",
+        "u047",
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "story_event": "Vy cất biển giảm, gọi từng người; vườn vẫn trống ghế",
+      "goal": "Biết chuyến đi nào phù hợp",
+      "emotion": "Bận → đặt câu hỏi tốt hơn",
+      "conflict": "Khách cần vị trí và đường đi khác",
+      "new_information": "Không phải mọi từ chối vì giá → Không biết chi phí đối thủ → Gỡ giảm giá và hỏi khách cũ",
+      "visual_representation": "Vy chụp lối dốc và gửi người hỏi đỗ ô tô / Vy xem nơi trung tâm rồi quay về sổ28đêm/12triệu / Vy cất biển giảm, gọi từng người; vườn vẫn trống ghế",
+      "required_facts": [
+        "Bạn thử giữ giá thấp thêm. Một khách nhắn hỏi có chỗ đỗ ô tô sát cửa không. Bạn gửi ảnh lối vào và giải thích. Người ấy chọn nơi khác. Một nhóm muốn đi bộ xuống chợ buổi tối. Một gia đình cần người lớn tuổi không phải leo dốc. Những cuộc hỏi giá không kết thúc ở giá.",
+        "Có buổi bạn nhìn một nhà gần trung tâm còn phòng, giá chỉ nhỉnh hơn mình một chút. Bạn không biết họ lời bao nhiêu, có những chi phí nào, hay đang chấp nhận rẻ trong bao lâu. Điều bạn biết là khách có quyền chọn sự tiện của họ.",
+        "Cuối tháng, nhà bán được hai mươi tám đêm phòng. Hơn mười hai triệu doanh thu không đủ bù hết chi vận hành cùng khoản trích dự phòng thuế của tháng ấy, dù còn chưa tính công bạn. Phần thiếu lấy từ tiền đệm để sẵn.",
+        "Không phải cảnh vỡ nợ. Bạn vẫn trả được người giặt, mua vật dụng và ăn cơm. Chính vì thế mà buổi kiểm lại số tiền khó chịu theo một cách khác: bạn đã bận gần như mỗi ngày, nhưng căn nhà chưa tạo được phần thu nhập bạn tưởng.",
+        "Buổi chiều, bạn cất tấm biển giảm giá bên bàn tiếp khách. Không phải vì đã tìm ra một mức giá đúng. Bạn cần biết mình đang giảm cho chuyến đi nào.",
+        "Bạn gọi lại vài người từng ở. Một người nhớ góc vườn. Một người nói phòng sạch nhưng hôm đó chỉ cần chỗ ngủ gần điểm đón xe. Một người chưa quay lại Đà Lạt, dù lần trước rất thích. Lời khen không tự biến thành lần đặt tiếp theo."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cất biển giảm, gọi từng người; vườn vẫn trống ghế",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-discount-beat"
+      ]
+    },
+    {
+      "id": "n015-desk-beat",
+      "scene_id": "n015-desk-scene",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054"
+      ],
+      "story_event": "Vy dời hoa, đặt hai tay lên bàn và đo khoảng trống",
+      "goal": "Đáp nhu cầu làm việc của Quỳnh",
+      "emotion": "Nhìn đẹp → nhìn người dùng",
+      "conflict": "Bàn đang phục vụ ảnh",
+      "new_information": "Câu hỏi chuyển đối tượng quan sát → Đo chỗ hai khuỷu tay",
+      "visual_representation": "Vy đọc tin, nhìn bàn có bình hoa / Vy dời hoa, đặt hai tay lên bàn và đo khoảng trống",
+      "required_facts": [
+        "Rồi có tin nhắn của Quỳnh. Chị làm biên tập, muốn ở vài ngày trong tuần, vẫn làm việc buổi sáng. Chị không hỏi căn phòng nào chụp ảnh đẹp nhất.",
+        "“Có bàn ngồi lâu được không? Ban ngày nhà có yên không em?”",
+        "Bạn nhìn chiếc bàn nhỏ đang đặt bình hoa. Lần đầu tiên, bạn đo khoảng trống cho hai khuỷu tay thay vì góc đặt máy chụp."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối tháng3",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy dời hoa, đặt hai tay lên bàn và đo khoảng trống",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-fit-beat"
+      ]
+    },
+    {
+      "id": "n015-threshold-beat",
+      "scene_id": "n015-threshold-scene",
+      "source_unit_ids": [
+        "u056",
+        "u057",
+        "u058",
+        "u059",
+        "u060"
+      ],
+      "story_event": "Vy và Quỳnh đóng cửa, nghe hành lang; dời bàn vào trong; Vy mở tay nói rõ",
+      "goal": "Giúp khách làm việc mà không tước nhà của mẹ",
+      "emotion": "Nhiệt tình → định can thiệp → tự dừng → thương lượng",
+      "conflict": "Tiếng sinh hoạt là quyền của người cùng nhà",
+      "new_information": "Đặt nhu cầu trong căn phòng thật → Thấy sự không phù hợp bằng cơ thể → Vy sửa phần thuộc quyền mình → Khách có phòng riêng → Gia đình đang sống, không gây rối → Hai hoạt động hợp lý xung đột → Đi xuống với ý định nhắc → Mẹ nhường lối mà không ngừng đời sống → Thấy ranh giới trước khi nói → Thương lượng điều có thể hứa → Cùng thử giới hạn căn phòng",
+      "visual_representation": "Quỳnh mở laptop, dịch ghế hai lần / Quỳnh ngả lưng rồi ngồi thẳng, hai tay chưa có chỗ nghỉ / Vy mang ghế chắc tới, đặt sát bàn; ghế mây rời vùng làm việc / Quỳnh thử ghế, Vy lùi ra rồi cửa khép / Mẹ tiếp hai bạn dưới bếp; chén ở bàn, lối cầu thang mở / Vy đang gấp khăn phòng bên, nhìn tin phản ánh / Vy xuống cầu thang, bước tới cửa bếp / Mẹ đứng lấy chén, lệch người nhường; Vy giơ tay rồi chậm lại / Vy dừng tay, nhìn mẹ trở lại bạn; không cất lời nhắc / Tối, Vy giải thích với Quỳnh, hai người chỉ vị trí bàn/cửa / Vy và Quỳnh đóng cửa, nghe hành lang; dời bàn vào trong; Vy mở tay nói rõ",
+      "required_facts": [
+        "Quỳnh đặt năm đêm trong tháng tư.",
+        "Buổi đầu, chị kê máy tính lên bàn rồi chuyển ghế hai lần. Cái ghế mây của bạn nhìn hợp với phòng nhưng tựa lưng không hợp với một buổi làm việc dài. Bạn đổi chiếc ghế chắc hơn từ dưới nhà. Chị ngồi thử, cảm ơn, đóng cửa lại.",
+        "Đến chiều, mẹ có hai người bạn tới chơi. Họ nói chuyện dưới bếp. Bạn đang làm phòng bên cạnh thì nhận tin của Quỳnh: tiếng nói vọng lên trong cuộc họp.",
+        "Bạn xuống cầu thang, định nhờ mọi người nói nhỏ. Mẹ đứng dậy lấy thêm chén, nhường lối cho bạn, rồi quay lại câu chuyện đang dở. Bạn dừng ở cửa bếp. Đây không phải ba vị khách đang làm ồn ở sảnh khách sạn.",
+        "Tối ấy, bạn giải thích với Quỳnh rằng nhà có sinh hoạt chung, không yên tuyệt đối cả ngày. Chị nói chỉ cần biết trước khoảng nào có tiếng động để thu xếp buổi gọi quan trọng. Bạn thử đóng cửa phòng cùng chị, nghe lại từ hành lang, đổi chỗ bàn sang phía trong. Phần nào không sửa được, bạn nói rõ."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng4: sáng → chiều → tối",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng4: sáng → chiều → tối",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy và Quỳnh đóng cửa, nghe hành lang; dời bàn vào trong; Vy mở tay nói rõ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-desk-beat"
+      ]
+    },
+    {
+      "id": "n015-long-stay-beat",
+      "scene_id": "n015-long-stay-scene",
+      "source_unit_ids": [
+        "u061",
+        "u062",
+        "u063",
+        "u064"
+      ],
+      "story_event": "Vy đọc referral không đặt và lượt3đêm; sửa mô tả phòng",
+      "goal": "Hiểu công việc của lượt dài",
+      "emotion": "Quan sát → lời hứa chính xác",
+      "conflict": "Vẫn có dọn và tiếng ồn",
+      "new_information": "Năm đêm không là năm lượt dọn toàn phòng → Thời gian trống cho việc trì hoãn → Giới thiệu không bảo đảm khách mới",
+      "visual_representation": "Vy tiễn Quỳnh, làm lại phòng, nhìn5ô liên tiếp đã qua / Vy sửa tay nắm, lấy đồ giặt; room service theo giờ hẹn / Vy đọc referral không đặt và lượt3đêm; sửa mô tả phòng",
+      "required_facts": [
+        "Quỳnh ở đủ năm đêm. Sáng chị rời đi, bạn làm lại toàn bộ phòng rồi nhìn năm ô liền nhau trên lịch. Suốt lượt ở, bạn vẫn dọn theo giờ đã hẹn, bổ sung đồ dùng, xử lý chuyện tiếng ồn. Nhưng chỉ một lần đón khách, một lần làm lại phòng sau khi khách trả. Hai buổi sáng không có lượt thay khách, bạn sửa được tay nắm phòng bên và đi lấy đồ giặt trước giờ đông. Bạn chưa bớt được việc chờ tin nhắn; ít nhất không phải ngày nào cũng bắt đầu bằng việc tháo ga.",
+        "Quỳnh gửi đường dẫn cho một người bạn, kèm lời nhắn riêng về con dốc và giờ sinh hoạt. Chị không giới thiệu nhà bạn như một văn phòng hoàn hảo giữa đồi thông.",
+        "Người ấy không đặt. Một người khác đặt ba đêm.",
+        "Bạn sửa phần giới thiệu lần nữa. Không dùng “yên tĩnh tuyệt đối”, không hứa nhìn thấy sương từ mọi phòng. Bạn ghi phòng nào sáng hơn, phòng nào gần lối sinh hoạt, nhà phù hợp với người không cần xuống chợ bằng cách đi bộ. Có người đọc xong sẽ bỏ qua. Bạn bắt đầu chấp nhận việc ấy trước khi họ chuyển tiền."
+      ],
+      "entry_state": {
+        "world.story_time": "Sau năm đêm tháng4",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Sau năm đêm tháng4",
+        "vy.location": "guestroom",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy đọc referral không đặt và lượt3đêm; sửa mô tả phòng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-threshold-beat"
+      ]
+    },
+    {
+      "id": "n015-packages-beat",
+      "scene_id": "n015-packages-scene",
+      "source_unit_ids": [
+        "u065",
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "story_event": "Vy cùng Dung ghi lịch nhận đồ/khu chung rồi kéo rèm kiểm ray",
+      "goal": "Thử gói ở lâu có giới hạn",
+      "emotion": "Tìm được nhịp → chưa mở rộng vội",
+      "conflict": "Khách có mục đích, điều kiện riêng",
+      "new_information": "Những chuyến đi không giống nhau → Không biến gói ngày thường thành lễ → Chăm nhà có lịch trả công",
+      "visual_representation": "Đôi khách đi bộ trở về trước mưa; hai bạn đọc sách / Vy giải thích chênh cuối tuần; khách rút ngắn; cô giữ ô chưa bán / Vy cùng Dung ghi lịch nhận đồ/khu chung rồi kéo rèm kiểm ray",
+      "required_facts": [
+        "Trong tháng năm và tháng sáu, nhà có thêm những lượt ở ba, bốn đêm. Không phải ai cũng tới để làm việc. Có một đôi vợ chồng đi bộ từ sáng sớm, về trước khi mưa. Có hai người bạn chỉ muốn đọc sách rồi đi ăn gần đó. Một gia đình hỏi thuê vào cuối tuần và chọn chỗ khác vì bạn không có sân cho cả nhóm nướng thịt.",
+        "Bạn vẫn bán những đêm cuối tuần như trước. Chỉ dành một số phòng ngày thường cho gói ở lâu hơn, với giá và điều kiện nói rõ. Không mở giá thấp ấy cho cả dịp lễ. Một lần khách muốn kéo gói qua cuối tuần, bạn giải thích phần chênh lệch trước khi xác nhận. Họ rút ngắn chuyến đi. Bạn để họ rút, không tự tính thêm hai đêm chưa ai mua.",
+        "Có khách ở lâu hơn, bạn vẫn phải mua đủ đồ dùng, giặt khăn, chăm khu chung. Những khoảng rảnh hơn không làm hóa đơn cuối tháng tự giảm theo. Bạn theo dõi thêm vài lượt, chưa mở gói này cho toàn bộ bốn phòng.",
+        "Chị Dung thống nhất với bạn lịch nhận đồ. Bạn phân biệt buổi làm khu chung đã hẹn với lượt dọn phòng phát sinh, để đến cuối tháng không bất ngờ vì mình đã gọi thêm bao nhiêu lần. Khi có khoảng trống, bạn làm những việc trước đây chỉ phát hiện lúc khách phàn nàn: thử tay nắm, kiểm vòi sen, kéo chiếc rèm tới hết đường ray."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng5–6",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng5–6",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cùng Dung ghi lịch nhận đồ/khu chung rồi kéo rèm kiểm ray",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-long-stay-beat"
+      ]
+    },
+    {
+      "id": "n015-stain-beat",
+      "scene_id": "n015-stain-scene",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071"
+      ],
+      "story_event": "Vy nâng chậu sang bóng râm, vệt tường sẫm lộ ra",
+      "goal": "Có khoảng sống cùng bố mẹ",
+      "emotion": "Dịu lại → chú ý",
+      "conflict": "Nhà còn vấn đề khuất ảnh",
+      "new_information": "Một buổi chiều không phải đón khách → Lộ hậu quả ở sau vật đẹp",
+      "visual_representation": "Ba người ngồi hiên, mẹ nhờ chuyển chậu / Vy nâng chậu sang bóng râm, vệt tường sẫm lộ ra",
+      "required_facts": [
+        "Có một chiều tháng sáu, bạn ngồi ngoài hiên cùng bố mẹ. Khách đã ra ngoài, phòng hôm sau đã chuẩn bị xong. Bạn không phải trở lại Nha Trang vào cuối kỳ nghỉ; đây là nơi mình đang làm việc và sống.",
+        "Mẹ nhờ bạn chuyển một chậu cây vào chỗ râm. Lúc cúi xuống, bạn thấy mặt tường phía sau sát đất đã sẫm hơn những chỗ khác.",
+        "Vệt ấy không nằm trong bất kỳ bức ảnh phòng nào bạn đăng."
+      ],
+      "entry_state": {
+        "world.story_time": "Chiều tháng6",
+        "vy.location": "garden",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Chiều tháng6",
+        "vy.location": "garden",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy nâng chậu sang bóng râm, vệt tường sẫm lộ ra",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-packages-beat"
+      ]
+    },
+    {
+      "id": "n015-damp-beat",
+      "scene_id": "n015-damp-scene",
+      "source_unit_ids": [
+        "u073",
+        "u074",
+        "u075",
+        "u076"
+      ],
+      "story_event": "Vy điều chỉnh giờ, khép cửa khu sửa khi người khác nghỉ",
+      "goal": "Giữ phòng có thể ở được",
+      "emotion": "Lo lắng → dừng bán",
+      "conflict": "Mùi còn sau thay đồ vải",
+      "new_information": "Làm sạch chưa giải quyết nguyên nhân → Nhờ chuyên môn và khóa inventory → Việc sửa phải tôn trọng khách còn ở",
+      "visual_representation": "Vy mở cửa, kéo tủ kiểm rồi nhận tin khách / Thợ kiểm, Vy khóa đúng1phòng12đêm / Vy điều chỉnh giờ, khép cửa khu sửa khi người khác nghỉ",
+      "required_facts": [
+        "Sang tháng bảy, mùi ẩm trong căn phòng sát vườn rõ hơn sau những ngày mưa.",
+        "Bạn mở cửa, thay đồ vải, kiểm phía sau tủ. Đến sáng hôm sau, mùi vẫn còn. Một khách vừa trả phòng nhắn lại rằng chăn khô nhưng căn phòng có mùi khó chịu. Bạn gọi người thợ tới xem, dừng nhận lượt mới cho phòng ấy.",
+        "Bạn đã sửa phần nhìn thấy trước khi mở cửa. Bây giờ người thợ phải tìm và xử lý đường nước thấm, kiểm lại những chỗ bị che. Không thể hẹn khách rằng chỉ cần xịt thơm rồi đến tối sẽ ổn.",
+        "Lịch có thêm những ô bị khóa. Một phòng không nhận khách trong mười hai đêm. Ba phòng còn lại vẫn hoạt động, nhưng bạn đổi cả giờ làm việc để việc sửa không chen vào lúc khách đang nghỉ. Những ngày trước còn cố tìm người lấp chỗ trống, bây giờ bạn phải tự giữ một phòng trống."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng7 mưa",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng7 mưa",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy điều chỉnh giờ, khép cửa khu sửa khi người khác nghỉ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-stain-beat"
+      ]
+    },
+    {
+      "id": "n015-repair-beat",
+      "scene_id": "n015-repair-scene",
+      "source_unit_ids": [
+        "u077",
+        "u078",
+        "u079",
+        "u080",
+        "u081"
+      ],
+      "story_event": "Vy báo đã sửa cho khách cũ, cất phone khi nhận cảm ơn",
+      "goal": "Sửa chỗ ở và theo dõi trước bán lại",
+      "emotion": "Tiếc trang trí → chăm nhà",
+      "conflict": "Vốn không còn ở dạng tiền tiêu",
+      "new_information": "Hai loại tiền ra khác nhau → Mẹ và con theo đường nước → Tự ngủ trước khi hứa lại → Cập nhật không mua lời khen",
+      "visual_representation": "Vy nhận giấy sửa12triệu và thiết bị8triệu, xóa bàn ghế vườn / Hai người dời cây, Vy ngồi thấp nhìn nước chảy / Vy kiểm cửa, nằm nghe mái hai đêm khác nhau / Vy báo đã sửa cho khách cũ, cất phone khi nhận cảm ơn",
+      "required_facts": [
+        "Khoản sửa lần này là mười hai triệu. Bạn mua thêm thiết bị kiểm soát ẩm và đồ cần cho việc chăm phòng, hết tám triệu nữa. Tiền ở tài khoản không cạn. Nó chỉ trở lại thành dây điện, vật liệu, thiết bị—những thứ không thể dùng để trả bữa ăn tối của bạn.",
+        "Đầu năm, có người hỏi sao không đầu tư thêm góc chụp ngoài vườn. Bạn đã lưu một mẫu bàn ghế đẹp. Tháng này, bạn xóa nó khỏi danh sách sẽ mua.",
+        "Mẹ ra nhìn chỗ tường đang mở. Bà không hỏi khi nào hoàn vốn. Bà hỏi mấy ngày tới có cần chuyển chậu cây không. Bạn cùng mẹ dời chúng sang bên. Sau mấy tháng tiếp khách, đây là lần đầu bạn chịu ngồi xem nước chảy về đâu lúc trời mưa lớn, thay vì chỉ nhìn xem ảnh ngoài vườn có còn đẹp không.",
+        "Khi người thợ xong việc, bạn chưa bán ngay căn phòng trở lại. Bạn dành thời gian theo dõi, kiểm và tự ngủ ở đó. Đêm đầu, bạn nghe tiếng nước từ mái; đêm sau, để ý chỗ cửa khó khép. Những điều trước kia là một dòng “cơ sở vật chất” bây giờ nằm ngay cạnh giường mình.",
+        "Phòng mở lại. Bạn báo đúng những gì đã làm cho người khách từng phản ánh, không nhờ họ đổi lời nhận xét. Người ấy trả lời ngắn rằng cảm ơn. Bạn không biết họ có trở lại không."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng7",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng7",
+        "vy.location": "garden-room",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy báo đã sửa cho khách cũ, cất phone khi nhận cảm ơn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-damp-beat"
+      ]
+    },
+    {
+      "id": "n015-refill-beat",
+      "scene_id": "n015-refill-scene",
+      "source_unit_ids": [
+        "u082",
+        "u083",
+        "u084",
+        "u085"
+      ],
+      "story_event": "Vy kiểm phòng kỹ, nhận tin thuê trọn và chưa trả lời",
+      "goal": "Đưa tiền trở lại quỹ",
+      "emotion": "Qua được → cân nhắc lời mời lớn",
+      "conflict": "Đêm đã khóa không bán bù được",
+      "new_information": "Giữ hậu quả của tháng sửa → Từng lượt phục hồi vừa phải",
+      "visual_representation": "Vy đối soát quỹ giảm, nhìn tủ cũ vẫn ở chỗ / Vy kiểm phòng kỹ, nhận tin thuê trọn và chưa trả lời",
+      "required_facts": [
+        "Tháng bảy, dù vẫn có khách mùa hè, phần còn lại từ kinh doanh không đủ bù chi vận hành, sửa chữa và khoản dành cho thuế. Thiết bị mua thêm lại lấy một phần tiền khác. Những tháng khá trước đó giúp bạn qua được đợt này. Không phải mỗi tháng xấu đều có một khoản dự phòng mới xuất hiện.",
+        "Đến tháng tám, khách khá hơn. Bạn đưa tiền trở lại quỹ, từng lượt một. Chiếc tủ mới không xuất hiện. Phòng được kiểm kỹ hơn. Những đêm đã khóa trong tháng bảy cũng không trở lại để bán bù.",
+        "Một chiều, bạn nhận được lời hỏi từ một nhóm muốn thuê trọn nhà trong mùa cuối năm. Họ thích khoảng sân, muốn dùng chung bếp, có thể trả cao hơn việc thuê lẻ bốn phòng.",
+        "Bạn chưa trả lời ngay."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng7→8",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng7→8",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy kiểm phòng kỹ, nhận tin thuê trọn và chưa trả lời",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-repair-beat"
+      ]
+    },
+    {
+      "id": "n015-cancel-beat",
+      "scene_id": "n015-cancel-scene",
+      "source_unit_ids": [
+        "u087",
+        "u088",
+        "u089",
+        "u090",
+        "u091",
+        "u092",
+        "u093"
+      ],
+      "story_event": "Vy viết hai điều kiện, giữ booking cũ nguyên trạng",
+      "goal": "Giữ điều kiện đã hứa",
+      "emotion": "Khó chịu → hiểu rủi ro hai phía",
+      "conflict": "Đêm bỏ trống không để dành",
+      "new_information": "Hoàn đúng hẹn không tranh cãi → Ngày trôi không quay lại → Hai lựa chọn minh bạch",
+      "visual_representation": "Vy xác nhận hoàn tiền, trả lịch phòng trống / Vy kéo rèm phòng không ai tới; lật ngày sau / Vy viết hai điều kiện, giữ booking cũ nguyên trạng",
+      "required_facts": [
+        "Tháng chín, một đôi khách hủy chuyến đúng thời hạn được hoàn tiền.",
+        "Bạn trả lại khoản họ đã chuyển. Không có tranh cãi. Bạn đã chọn điều kiện linh hoạt này vì muốn người chưa biết tới nhà mình dễ đặt hơn.",
+        "Đêm ấy không có người khác mua lại.",
+        "Bạn nhìn điều khoản từng gửi ở khách sạn cũ. Có thời gian bạn thấy những mức giá ít được đổi ngày thật khó chịu. Chỗ ở vẫn còn đó, khách có việc thì thay ngày thôi. Bây giờ, ngày cũ đã đi qua và một đêm khác lại phải giữ chỗ cho người khách ấy nếu bạn đồng ý đổi miễn phí.",
+        "Bạn hiểu thêm cái giá của lời đồng ý. Nhưng chưa muốn biến mọi trường hợp thay đổi thành lỗi của khách.",
+        "Bạn thử hai lựa chọn cho một số ngày: giá thấp hơn khi khách chốt kế hoạch với điều kiện hủy chặt hơn; giá cao hơn nếu cần linh hoạt. Bạn viết rõ trước khi họ thanh toán, vẫn giữ phần điều kiện đã hứa với những người đặt từ trước. Có người chọn linh hoạt. Có người nói vậy thà đợi sát ngày rồi tính.",
+        "Bạn không có cách nào vừa chắc khách sẽ đến, vừa khiến họ không phải chịu rủi ro khi chuyến đi đổi khác. Khi khách chưa chốt, bạn cũng chưa có quyền tính tiền ấy vào tháng tới."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng9",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng9",
+        "vy.location": "house",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy viết hai điều kiện, giữ booking cũ nguyên trạng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-refill-beat"
+      ]
+    },
+    {
+      "id": "n015-whole-house-beat",
+      "scene_id": "n015-whole-house-scene",
+      "source_unit_ids": [
+        "u094",
+        "u095",
+        "u096",
+        "u097",
+        "u098",
+        "u099"
+      ],
+      "story_event": "Mẹ tự mang trái cây khi muốn; Vy bỏ lời hứa bữa chung",
+      "goal": "Chọn thứ mình có quyền bán",
+      "emotion": "Do dự → từ chối có mất mát",
+      "conflict": "Giá tốt đòi bố mẹ rời nhà",
+      "new_information": "Lời mời yêu cầu căn nhà không người khác → Câu hỏi làm dừng câu trả lời → Không đổi quyền lấy giá → Quà của mẹ vẫn là lựa chọn",
+      "visual_representation": "Vy nghe cuộc gọi, nhìn bốn chìa và cửa cha mẹ / Mẹ chia cành, hỏi Bố mẹ đi đâu; Vy định nói rồi dừng / Vy từ chối, giữ khách thuê lẻ, một ô tối vẫn trống / Mẹ tự mang trái cây khi muốn; Vy bỏ lời hứa bữa chung",
+      "required_facts": [
+        "Nhóm muốn thuê trọn nhà gọi lại. Họ nói cả đoàn sẽ tự lo ăn uống, chủ nhà có thể đi chơi hai đêm. Bạn hỏi cụ thể giờ sinh hoạt, số người và phần không gian họ muốn dùng. Họ cần đúng thứ bạn không bán: một căn nhà không có người khác.",
+        "Bạn đem chuyện xuống bếp. Mẹ đang chia những cành cây vừa tỉa để mang cho bạn. Nghe xong, bà hỏi:",
+        "“Bố mẹ đi đâu?”",
+        "Bạn định nói có thể ở nhờ nhà cô một hôm. Câu ấy ra đến miệng thì bạn nhìn phần lịch gia đình vẫn để trống từ đầu. Hai đêm giá tốt không làm bạn có thêm quyền với căn phòng của bố mẹ. Những vị khách thuê lẻ đã nhận trước cũng không thể bị chuyển đi chỉ vì có một khoản cao hơn.",
+        "Bạn trả lời nhóm rằng nhà không nhận nguyên căn, gửi lại phạm vi bốn phòng. Họ chọn nơi khác. Đây không phải quyết định được bù ngay bằng một người khách tốt hơn. Có đêm trong khoảng ấy, nhà bạn vẫn trống phòng.",
+        "Bạn bắt đầu kiểm lại cả những lời mời nhỏ hơn. Cùng ăn tối, cùng đi chợ, ngồi trò chuyện đến khuya—bạn có thể làm khi muốn, nhưng không ghi chúng như một phần chắc chắn đi kèm giá phòng. Mẹ có hôm vẫn mang ra ít trái cây cho khách. Bạn để đó là việc mẹ chọn làm."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối năm, sau tháng9",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối năm, sau tháng9",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Mẹ tự mang trái cây khi muốn; Vy bỏ lời hứa bữa chung",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-cancel-beat"
+      ]
+    },
+    {
+      "id": "n015-agency-beat",
+      "scene_id": "n015-agency-scene",
+      "source_unit_ids": [
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "story_event": "Vy kiểm việc xong, tới quán với bạn, cất phone sau1lần nhìn",
+      "goal": "Làm việc để còn sống ở Đà Lạt",
+      "emotion": "Có nhịp → ra ngoài được",
+      "conflict": "Tự tìm khách cũng tốn công",
+      "new_information": "Kênh bán khác nhau cùng có giá → Hai tiếng thuộc đời mình",
+      "visual_representation": "Vy đối soát khách cũ/kênh/trực tiếp, không xóa đối tác / Vy kiểm việc xong, tới quán với bạn, cất phone sau1lần nhìn",
+      "required_facts": [
+        "Tháng mười rồi tháng mười một, các lượt ở ngày thường trở lại chậm. Một số đến từ người đã từng ở, một số qua kênh đặt, một số hỏi trực tiếp rồi mới quyết. Bạn không bỏ bên nhận đặt phòng chỉ vì phải trả phí. Họ vẫn đưa tới những người chưa từng nghe tên căn nhà. Bạn chỉ đối chiếu xem mỗi lượt đặt thực sự để lại bao nhiêu, kể cả thời gian tự tìm khách.",
+        "Một buổi chiều, bạn rời nhà đi gặp bạn cũ. Việc kiểm phòng đã xong; khách tới sau giờ bạn về; chị Dung làm phần khu chung đúng lịch đã hẹn. Bạn kiểm điện thoại một lần ở quán, rồi cất đi.",
+        "Hai tiếng ra ngoài ấy không làm doanh thu tăng. Chúng giúp bạn nhận ra mình đã mở homestay để sống ở Đà Lạt, nhưng có những tuần chưa đi xa hơn chỗ giao đồ giặt."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng10–11",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng10–11",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy kiểm việc xong, tới quán với bạn, cất phone sau1lần nhìn",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-whole-house-beat"
+      ]
+    },
+    {
+      "id": "n015-ordinary-beat",
+      "scene_id": "n015-ordinary-scene",
+      "source_unit_ids": [
+        "u104",
+        "u105",
+        "u106"
+      ],
+      "story_event": "Vy chỉ phòng, khách ngồi hiên rồi đi chơi",
+      "goal": "Đón một lượt bình thường",
+      "emotion": "Bình thản → thấy tiến bộ",
+      "conflict": "Từng chi tiết cần cả năm để rõ",
+      "new_information": "Lời hứa khớp đường tới → Bình thường là kết quả lao động",
+      "visual_representation": "Đôi khách đỗ đúng, kéo vali và hỏi phía phòng / Vy chỉ phòng, khách ngồi hiên rồi đi chơi",
+      "required_facts": [
+        "Cuối năm, lịch đặt lại dày hơn.",
+        "Một đôi khách tới đã đọc kỹ đường vào. Họ dựng xe đúng chỗ, kéo vali lên dốc và hỏi phòng của mình ở phía nào. Bạn không phải giải thích lại rằng nhà này có bố mẹ đang sống. Buổi sáng, họ ngồi ngoài hiên, đi chơi rồi trở về. Không có chuyện gì đặc biệt xảy ra với chuyến ở ấy.",
+        "Đó là một phần công việc bạn đã mất cả năm để làm cho bình thường."
+      ],
+      "entry_state": {
+        "world.story_time": "Tháng12",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Tháng12",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chỉ phòng, khách ngồi hiên rồi đi chơi",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-agency-beat"
+      ]
+    },
+    {
+      "id": "n015-accounts-beat",
+      "scene_id": "n015-accounts-scene",
+      "source_unit_ids": [
+        "u107",
+        "u108",
+        "u109",
+        "u110"
+      ],
+      "story_event": "Vy nhìn giường/rèm/thiết bị rồi phần nhà cha mẹ",
+      "goal": "Thấy tiền còn lại đúng bản chất",
+      "emotion": "Thực tế → không tô thắng lợi",
+      "conflict": "Doanh thu, quỹ và đồ không là một",
+      "new_information": "Đếm những đêm đã ở → Rút sống không tính lại thành hoàn vốn → Số dư có nghĩa vụ và vốn ban đầu → Đồ còn không là giá bán biết trước",
+      "visual_representation": "Vy gạch stay đã hoàn tất, để phần chờ chuyển ở cột riêng / Vy đối chiếu hơn90còn trước công/hao mòn với60đã sống / Vy giữ phong bì ứng/phải trả, đặt gần100dùng được cạnh80đệm / Vy nhìn giường/rèm/thiết bị rồi phần nhà cha mẹ",
+      "required_facts": [
+        "Bạn tổng hợp những đêm khách đã thực sự ở. Cả năm, tiền phòng gần ba trăm triệu. Một phần còn chờ bên đặt phòng chuyển về. Tiền khách gửi cho tháng một năm sau không nằm trong con số ấy; bạn còn nợ họ những đêm ở.",
+        "Sau chi vận hành, đợt sửa phòng và tiền tách riêng dự phòng thuế, còn hơn chín mươi triệu. Khoản này chưa trừ công bạn hay hao mòn của đồ đã mua. Bạn đã rút sáu mươi triệu để sống—vừa đủ phần sinh hoạt cả năm, chưa để dành thêm được tiền riêng như dự định. Thiết bị mua thêm cũng phải trả từ tiền kinh doanh.",
+        "Bạn giữ lại tiền khách ứng trước và khoản còn phải trả người cung cấp dịch vụ. Phần dùng được trong tài khoản vận hành còn gần một trăm triệu, so với tám mươi triệu tiền đệm lúc mở cửa. Đó vẫn là tiền để căn nhà đón những lượt khách tiếp theo. Sáu mươi triệu đã dùng để sống cũng không thể tính thêm một lần thành vốn thu hồi.",
+        "Bốn phòng còn giường, đệm, rèm, thiết bị. Tiền sửa đã nằm một phần trong nhà của bố mẹ; nếu dừng, bạn chưa biết bán lại đồ được bao nhiêu. Nhà chưa bao giờ là tài sản bạn mua bằng vốn kinh doanh."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối tháng12",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối tháng12",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy nhìn giường/rèm/thiết bị rồi phần nhà cha mẹ",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-ordinary-beat"
+      ]
+    },
+    {
+      "id": "n015-time-beat",
+      "scene_id": "n015-time-scene",
+      "source_unit_ids": [
+        "u111",
+        "u112",
+        "u113"
+      ],
+      "story_event": "Vy cùng bố mẹ xem lịch/sổ, ba người cùng chỗ ngồi",
+      "goal": "Nói đủ một năm với bố mẹ",
+      "emotion": "Nhìn công → nhìn giá trị có giới hạn",
+      "conflict": "Công không miễn phí, tình thân không quy thành tiền",
+      "new_information": "Những ngày không khách vẫn có việc → Báo cáo cả Tết và tháng sửa",
+      "visual_representation": "Vy đánh dấu tin nhắn/thợ/đối soát, dừng bút / Vy cùng bố mẹ xem lịch/sổ, ba người cùng chỗ ngồi",
+      "required_facts": [
+        "Bạn thử đánh dấu những buổi nhận tin, kiểm phòng, chờ khách, gọi thợ, đi mua đồ và đối soát. Có ngày không đón ai mà vẫn phải chăm nhà. Nếu thuê người làm thay, hoặc phải trả tiền thuê cả căn nhà, số tiền còn lại sẽ khác.",
+        "Không có dòng tính nào trả lại một buổi tối đã dùng. Nhưng cũng không có dòng nào ghi được lần một người khách cũ gọi đúng tên mẹ, hay những buổi bạn được ăn cơm cùng bố sau nhiều năm ở xa.",
+        "Bạn đem kết quả nói với bố mẹ. Không dùng tháng Tết để thuyết phục, cũng không chỉ kể tháng phải sửa phòng. Một năm có cả hai. Tiền sinh hoạt đã tự lo được, khoản tiết kiệm riêng vẫn chưa có thêm. Nhà đã có những người tìm đến vì chính cách nó vận hành. Muốn làm tiếp, bạn còn phải giữ được điều ấy mà không lấy thời gian của mọi người làm phần chi phí bằng không."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối năm",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối năm",
+        "vy.location": "porch",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy cùng bố mẹ xem lịch/sổ, ba người cùng chỗ ngồi",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-accounts-beat"
+      ]
+    },
+    {
+      "id": "n015-family-days-beat",
+      "scene_id": "n015-family-days-scene",
+      "source_unit_ids": [
+        "u114",
+        "u115",
+        "u116",
+        "u117"
+      ],
+      "story_event": "Vy chỉ đường khách qua cổng; trở lại hiên với khoảng lịch giữ riêng",
+      "goal": "Cả nhà đi cùng nhau",
+      "emotion": "Cân nhắc → nhẹ nhõm có giới hạn",
+      "conflict": "Booking đã nhận phải giữ",
+      "new_information": "Mẹ đề nghị ngày gia đình → Khóa bốn phòng chủ động → Nhà vẫn đón khách và vẫn là nhà",
+      "visual_representation": "Mẹ chỉ lịch năm sau, Vy tìm3ngày chưa bán / Vy khóa cả4phòng trong3ngày, hẹn Dung lịch riêng / Vy chỉ đường khách qua cổng; trở lại hiên với khoảng lịch giữ riêng",
+      "required_facts": [
+        "Mẹ hỏi năm sau có ngày nào cả nhà đi thăm cô được không. Bạn mở lịch. Những ngày đã nhận khách thì phải giữ. Còn một khoảng ba ngày chưa bán, nằm giữa tuần.",
+        "Bạn khóa bốn phòng trong khoảng đó trước khi nhận thêm đặt chỗ. Chị Dung được hẹn lịch chăm khu chung riêng. Bạn chưa biết mình vừa bỏ qua bao nhiêu tiền, hoặc nếu mở bán thì có ai mua không. Chỉ biết lần này cả nhà sẽ đi cùng nhau, không phải một người ở lại vì điện thoại có thể reo.",
+        "Ngoài hiên, khách đang hỏi đường về. Bạn chỉ chỗ rẽ, nhắc đoạn dốc, rồi nhìn họ đi qua cổng.",
+        "Căn nhà vẫn có khách. Ba ngày trên lịch năm sau, nó sẽ chỉ là nhà."
+      ],
+      "entry_state": {
+        "world.story_time": "Cuối2024, chọn lịch2025",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "entry",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "exit_state": {
+        "world.story_time": "Cuối2024, chọn lịch2025",
+        "vy.location": "kitchen",
+        "vy.costume": "terracotta-2024",
+        "world.action": "Vy chỉ đường khách qua cổng; trở lại hiên với khoảng lịch giữ riêng",
+        "chair-solid.owner": "guestroom",
+        "desk.owner": "guestroom",
+        "cup.owner": "kitchen"
+      },
+      "dependencies": [
+        "n015-time-beat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2516 @@
+{
+  "cinematic_sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+  "actions": [
+    {
+      "id": "n015-promise-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mở bằng câu hỏi chưa có câu trả lời"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy giữ điện thoại bên cửa, mẹ ngồi sâu trong nhà"
+        },
+        {
+          "phase": "reaction",
+          "description": "Háo hức → sửa mình"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-promise-s01"
+      ]
+    },
+    {
+      "id": "n015-promise-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Cho thấy người bị loại khỏi ảnh quảng cáo"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nhìn ảnh bàn ăn rồi nhìn mẹ ngồi đúng chỗ ấy"
+        },
+        {
+          "phase": "reaction",
+          "description": "Háo hức → sửa mình"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-promise-s02"
+      ]
+    },
+    {
+      "id": "n015-promise-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Sửa lời hứa có giá"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy trả lời, đặt điện thoại xuống rồi chụp lại ảnh có dấu sinh hoạt"
+        },
+        {
+          "phase": "reaction",
+          "description": "Háo hức → sửa mình"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-promise-s03"
+      ]
+    },
+    {
+      "id": "n015-handover-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Năng lực có trước khởi nghiệp"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy hỏi khách và đánh dấu phòng không cần cầu thang"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thành thạo → khoảng trống kinh nghiệm"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-handover-s01"
+      ]
+    },
+    {
+      "id": "n015-handover-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Giới hạn trách nhiệm ở nghề cũ"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy chuyển phiếu cho đồng nghiệp, cởi thẻ rồi đi khỏi quầy"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thành thạo → khoảng trống kinh nghiệm"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-handover-s02"
+      ]
+    },
+    {
+      "id": "n015-family-terms-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Trở về tài sản có người sống"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kéo vali qua hiên; phòng sau có thùng cũ, mẹ ở bếp"
+        },
+        {
+          "phase": "reaction",
+          "description": "Hy vọng → tôn trọng giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-terms-s01"
+      ]
+    },
+    {
+      "id": "n015-family-terms-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đặt mong muốn trước khả năng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kiểm phòng, nhìn góc đọc sách rồi để sổ chi riêng cạnh sổ phòng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Hy vọng → tôn trọng giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-terms-s02"
+      ]
+    },
+    {
+      "id": "n015-family-terms-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mẹ xác lập quyền"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ chỉ gian bếp, cầm giỏ của mình; Vy gạch bữa sáng khỏi giấy"
+        },
+        {
+          "phase": "reaction",
+          "description": "Hy vọng → tôn trọng giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-terms-s03"
+      ]
+    },
+    {
+      "id": "n015-capital-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Phân biệt tiền riêng và tiền kinh doanh"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy tách hai hồ sơ vốn, kiểm khoản setup với người thợ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Muốn đẹp → đầu tư việc kín"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-capital-s01"
+      ]
+    },
+    {
+      "id": "n015-capital-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Bỏ bồn tắm để lo điện nước"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Thợ chỉ điểm kiểm; Vy bỏ ảnh bồn tắm khỏi danh sách mua"
+        },
+        {
+          "phase": "reaction",
+          "description": "Muốn đẹp → đầu tư việc kín"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-capital-s02"
+      ]
+    },
+    {
+      "id": "n015-capital-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Chuẩn bị trách nhiệm trước bán"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy trao hồ sơ cho người hỗ trợ chuyên môn, cất vào ngăn"
+        },
+        {
+          "phase": "reaction",
+          "description": "Muốn đẹp → đầu tư việc kín"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-capital-s03"
+      ]
+    },
+    {
+      "id": "n015-test-stay-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Một vali làm lộ đường vào"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Bạn thử kéo vali, Vy nhìn lực kéo thay vì xách giúp"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tin ảnh → quan sát người dùng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-test-stay-s01"
+      ]
+    },
+    {
+      "id": "n015-test-stay-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Phòng đẹp còn có bất tiện"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Khách tìm ổ điện sau tủ; ánh hành lang lọt rèm"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tin ảnh → quan sát người dùng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-test-stay-s02"
+      ]
+    },
+    {
+      "id": "n015-test-stay-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Chịu trọn lời hứa"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy sửa lời giới thiệu, đón khách rồi gom khăn sau trả phòng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tin ảnh → quan sát người dùng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-test-stay-s03"
+      ]
+    },
+    {
+      "id": "n015-tet-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Bốn phòng cùng sáng ở một số đêm"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đi hành lang nghe các hoạt động khác nhau"
+        },
+        {
+          "phase": "reaction",
+          "description": "Hào hứng → tin tưởng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-tet-s01"
+      ]
+    },
+    {
+      "id": "n015-tet-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Có một người muốn quay về"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Đôi khách đặt cốc trà, hỏi Vy; cô lưu số"
+        },
+        {
+          "phase": "reaction",
+          "description": "Hào hứng → tin tưởng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-tet-s02"
+      ]
+    },
+    {
+      "id": "n015-turnover-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Ô trên lịch là phòng thật"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy tháo ga, kiểm phòng tắm, phát hiện cốc sau rèm"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự tin → hiểu công"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-turnover-s01"
+      ]
+    },
+    {
+      "id": "n015-turnover-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Phát hiện buộc kiểm lại"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy cúi lấy nắp chai rồi thấy tất dưới giường"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự tin → hiểu công"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-turnover-s02"
+      ]
+    },
+    {
+      "id": "n015-turnover-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Dung có lịch riêng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Hai người đếm khăn, Dung tách khăn dính màu"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự tin → hiểu công"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-turnover-s03"
+      ]
+    },
+    {
+      "id": "n015-turnover-a04",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đồ đang phơi không là đồ sẵn dùng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy rút bộ cuối trong tủ, nhìn ga còn phơi rồi kiểm nước nóng và gõ cửa"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự tin → hiểu công"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-turnover-s04"
+      ]
+    },
+    {
+      "id": "n015-meals-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mẹ không là nhân viên"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ cầm giỏ đi tiếp, Vy xuống nhận việc tìm máy sấy"
+        },
+        {
+          "phase": "reaction",
+          "description": "Không giận → thiếu nhau"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-meals-s01"
+      ]
+    },
+    {
+      "id": "n015-meals-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hai lượt cơm"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ dọn bát của mình, Vy về tới bàn đã vắng một ghế"
+        },
+        {
+          "phase": "reaction",
+          "description": "Không giận → thiếu nhau"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-meals-s02"
+      ]
+    },
+    {
+      "id": "n015-march-calendar-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đếm đúng đêm phòng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nối hai phòng qua hai ngày trên lịch, ghi bốn đêm phòng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự hào → chững lại"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-march-calendar-s01"
+      ]
+    },
+    {
+      "id": "n015-march-calendar-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Khoản thu vẫn còn nghĩa vụ"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đối soát các phần phí/quỹ và phần rút sống"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự hào → chững lại"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-march-calendar-s02"
+      ]
+    },
+    {
+      "id": "n015-march-calendar-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Tấm ảnh không dự đoán ngày thường"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy dừng gửi ảnh bốn cửa sáng, mở tuần trắng tháng3"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tự hào → chững lại"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-march-calendar-s03"
+      ]
+    },
+    {
+      "id": "n015-discount-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Giá thấp tạo một lượt thật"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy thay giá500k→350k, đón đôi khách một đêm"
+        },
+        {
+          "phase": "reaction",
+          "description": "Chủ động → nhận giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-discount-s01"
+      ]
+    },
+    {
+      "id": "n015-discount-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Cùng việc với giá thấp hơn"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy làm lại ga và phòng tắm sau khách"
+        },
+        {
+          "phase": "reaction",
+          "description": "Chủ động → nhận giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-discount-s02"
+      ]
+    },
+    {
+      "id": "n015-discount-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Phần đóng góp nhỏ hơn giá"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Tay Vy đối soát350k với phí/quỹ/biến phí, còn khoảng180k"
+        },
+        {
+          "phase": "reaction",
+          "description": "Chủ động → nhận giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-discount-s03"
+      ]
+    },
+    {
+      "id": "n015-fit-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Không phải mọi từ chối vì giá"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy chụp lối dốc và gửi người hỏi đỗ ô tô"
+        },
+        {
+          "phase": "reaction",
+          "description": "Bận → đặt câu hỏi tốt hơn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-fit-s01"
+      ]
+    },
+    {
+      "id": "n015-fit-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Không biết chi phí đối thủ"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy xem nơi trung tâm rồi quay về sổ28đêm/12triệu"
+        },
+        {
+          "phase": "reaction",
+          "description": "Bận → đặt câu hỏi tốt hơn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-fit-s02"
+      ]
+    },
+    {
+      "id": "n015-fit-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Gỡ giảm giá và hỏi khách cũ"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy cất biển giảm, gọi từng người; vườn vẫn trống ghế"
+        },
+        {
+          "phase": "reaction",
+          "description": "Bận → đặt câu hỏi tốt hơn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-fit-s03"
+      ]
+    },
+    {
+      "id": "n015-desk-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Câu hỏi chuyển đối tượng quan sát"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đọc tin, nhìn bàn có bình hoa"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhìn đẹp → nhìn người dùng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-desk-s01"
+      ]
+    },
+    {
+      "id": "n015-desk-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đo chỗ hai khuỷu tay"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy dời hoa, đặt hai tay lên bàn và đo khoảng trống"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhìn đẹp → nhìn người dùng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-desk-s02"
+      ]
+    },
+    {
+      "id": "n015-threshold-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đặt nhu cầu trong căn phòng thật"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Quỳnh mở laptop, dịch ghế hai lần"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s01"
+      ]
+    },
+    {
+      "id": "n015-threshold-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Thấy sự không phù hợp bằng cơ thể"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Quỳnh ngả lưng rồi ngồi thẳng, hai tay chưa có chỗ nghỉ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s02"
+      ]
+    },
+    {
+      "id": "n015-threshold-a03",
+      "actor_id": "vy",
+      "prop_id": "chair-solid",
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Vy sửa phần thuộc quyền mình"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy mang ghế chắc tới, đặt sát bàn; ghế mây rời vùng làm việc"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s03"
+      ]
+    },
+    {
+      "id": "n015-threshold-a04",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Khách có phòng riêng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Quỳnh thử ghế, Vy lùi ra rồi cửa khép"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s04"
+      ]
+    },
+    {
+      "id": "n015-threshold-a05",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Gia đình đang sống, không gây rối"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ tiếp hai bạn dưới bếp; chén ở bàn, lối cầu thang mở"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s05"
+      ]
+    },
+    {
+      "id": "n015-threshold-a06",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hai hoạt động hợp lý xung đột"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đang gấp khăn phòng bên, nhìn tin phản ánh"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s06"
+      ]
+    },
+    {
+      "id": "n015-threshold-a07",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đi xuống với ý định nhắc"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy xuống cầu thang, bước tới cửa bếp"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s07"
+      ]
+    },
+    {
+      "id": "n015-threshold-a08",
+      "actor_id": "vy",
+      "prop_id": "cup",
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mẹ nhường lối mà không ngừng đời sống"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ đứng lấy chén, lệch người nhường; Vy giơ tay rồi chậm lại"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s08"
+      ]
+    },
+    {
+      "id": "n015-threshold-a09",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Thấy ranh giới trước khi nói"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy dừng tay, nhìn mẹ trở lại bạn; không cất lời nhắc"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s09"
+      ]
+    },
+    {
+      "id": "n015-threshold-a10",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Thương lượng điều có thể hứa"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Tối, Vy giải thích với Quỳnh, hai người chỉ vị trí bàn/cửa"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s10"
+      ]
+    },
+    {
+      "id": "n015-threshold-a11",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Cùng thử giới hạn căn phòng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy và Quỳnh đóng cửa, nghe hành lang; dời bàn vào trong; Vy mở tay nói rõ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhiệt tình → định can thiệp → tự dừng → thương lượng"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-threshold-s11"
+      ]
+    },
+    {
+      "id": "n015-long-stay-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Năm đêm không là năm lượt dọn toàn phòng"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy tiễn Quỳnh, làm lại phòng, nhìn5ô liên tiếp đã qua"
+        },
+        {
+          "phase": "reaction",
+          "description": "Quan sát → lời hứa chính xác"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-long-stay-s01"
+      ]
+    },
+    {
+      "id": "n015-long-stay-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Thời gian trống cho việc trì hoãn"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy sửa tay nắm, lấy đồ giặt; room service theo giờ hẹn"
+        },
+        {
+          "phase": "reaction",
+          "description": "Quan sát → lời hứa chính xác"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-long-stay-s02"
+      ]
+    },
+    {
+      "id": "n015-long-stay-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Giới thiệu không bảo đảm khách mới"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đọc referral không đặt và lượt3đêm; sửa mô tả phòng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Quan sát → lời hứa chính xác"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-long-stay-s03"
+      ]
+    },
+    {
+      "id": "n015-packages-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Những chuyến đi không giống nhau"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Đôi khách đi bộ trở về trước mưa; hai bạn đọc sách"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tìm được nhịp → chưa mở rộng vội"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-packages-s01"
+      ]
+    },
+    {
+      "id": "n015-packages-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Không biến gói ngày thường thành lễ"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy giải thích chênh cuối tuần; khách rút ngắn; cô giữ ô chưa bán"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tìm được nhịp → chưa mở rộng vội"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-packages-s02"
+      ]
+    },
+    {
+      "id": "n015-packages-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Chăm nhà có lịch trả công"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy cùng Dung ghi lịch nhận đồ/khu chung rồi kéo rèm kiểm ray"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tìm được nhịp → chưa mở rộng vội"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-packages-s03"
+      ]
+    },
+    {
+      "id": "n015-stain-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Một buổi chiều không phải đón khách"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Ba người ngồi hiên, mẹ nhờ chuyển chậu"
+        },
+        {
+          "phase": "reaction",
+          "description": "Dịu lại → chú ý"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-stain-s01"
+      ]
+    },
+    {
+      "id": "n015-stain-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Lộ hậu quả ở sau vật đẹp"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nâng chậu sang bóng râm, vệt tường sẫm lộ ra"
+        },
+        {
+          "phase": "reaction",
+          "description": "Dịu lại → chú ý"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-stain-s02"
+      ]
+    },
+    {
+      "id": "n015-damp-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Làm sạch chưa giải quyết nguyên nhân"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy mở cửa, kéo tủ kiểm rồi nhận tin khách"
+        },
+        {
+          "phase": "reaction",
+          "description": "Lo lắng → dừng bán"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-damp-s01"
+      ]
+    },
+    {
+      "id": "n015-damp-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Nhờ chuyên môn và khóa inventory"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Thợ kiểm, Vy khóa đúng1phòng12đêm"
+        },
+        {
+          "phase": "reaction",
+          "description": "Lo lắng → dừng bán"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-damp-s02"
+      ]
+    },
+    {
+      "id": "n015-damp-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Việc sửa phải tôn trọng khách còn ở"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy điều chỉnh giờ, khép cửa khu sửa khi người khác nghỉ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Lo lắng → dừng bán"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-damp-s03"
+      ]
+    },
+    {
+      "id": "n015-repair-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hai loại tiền ra khác nhau"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nhận giấy sửa12triệu và thiết bị8triệu, xóa bàn ghế vườn"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tiếc trang trí → chăm nhà"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-repair-s01"
+      ]
+    },
+    {
+      "id": "n015-repair-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mẹ và con theo đường nước"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Hai người dời cây, Vy ngồi thấp nhìn nước chảy"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tiếc trang trí → chăm nhà"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-repair-s02"
+      ]
+    },
+    {
+      "id": "n015-repair-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Tự ngủ trước khi hứa lại"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kiểm cửa, nằm nghe mái hai đêm khác nhau"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tiếc trang trí → chăm nhà"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-repair-s03"
+      ]
+    },
+    {
+      "id": "n015-repair-a04",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Cập nhật không mua lời khen"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy báo đã sửa cho khách cũ, cất phone khi nhận cảm ơn"
+        },
+        {
+          "phase": "reaction",
+          "description": "Tiếc trang trí → chăm nhà"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-repair-s04"
+      ]
+    },
+    {
+      "id": "n015-refill-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Giữ hậu quả của tháng sửa"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đối soát quỹ giảm, nhìn tủ cũ vẫn ở chỗ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Qua được → cân nhắc lời mời lớn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-refill-s01"
+      ]
+    },
+    {
+      "id": "n015-refill-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Từng lượt phục hồi vừa phải"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kiểm phòng kỹ, nhận tin thuê trọn và chưa trả lời"
+        },
+        {
+          "phase": "reaction",
+          "description": "Qua được → cân nhắc lời mời lớn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-refill-s02"
+      ]
+    },
+    {
+      "id": "n015-cancel-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hoàn đúng hẹn không tranh cãi"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy xác nhận hoàn tiền, trả lịch phòng trống"
+        },
+        {
+          "phase": "reaction",
+          "description": "Khó chịu → hiểu rủi ro hai phía"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-cancel-s01"
+      ]
+    },
+    {
+      "id": "n015-cancel-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Ngày trôi không quay lại"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kéo rèm phòng không ai tới; lật ngày sau"
+        },
+        {
+          "phase": "reaction",
+          "description": "Khó chịu → hiểu rủi ro hai phía"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-cancel-s02"
+      ]
+    },
+    {
+      "id": "n015-cancel-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hai lựa chọn minh bạch"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy viết hai điều kiện, giữ booking cũ nguyên trạng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Khó chịu → hiểu rủi ro hai phía"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-cancel-s03"
+      ]
+    },
+    {
+      "id": "n015-whole-house-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Lời mời yêu cầu căn nhà không người khác"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nghe cuộc gọi, nhìn bốn chìa và cửa cha mẹ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Do dự → từ chối có mất mát"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-whole-house-s01"
+      ]
+    },
+    {
+      "id": "n015-whole-house-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Câu hỏi làm dừng câu trả lời"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ chia cành, hỏi Bố mẹ đi đâu; Vy định nói rồi dừng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Do dự → từ chối có mất mát"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-whole-house-s02"
+      ]
+    },
+    {
+      "id": "n015-whole-house-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Không đổi quyền lấy giá"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy từ chối, giữ khách thuê lẻ, một ô tối vẫn trống"
+        },
+        {
+          "phase": "reaction",
+          "description": "Do dự → từ chối có mất mát"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-whole-house-s03"
+      ]
+    },
+    {
+      "id": "n015-whole-house-a04",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Quà của mẹ vẫn là lựa chọn"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ tự mang trái cây khi muốn; Vy bỏ lời hứa bữa chung"
+        },
+        {
+          "phase": "reaction",
+          "description": "Do dự → từ chối có mất mát"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-whole-house-s04"
+      ]
+    },
+    {
+      "id": "n015-agency-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Kênh bán khác nhau cùng có giá"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đối soát khách cũ/kênh/trực tiếp, không xóa đối tác"
+        },
+        {
+          "phase": "reaction",
+          "description": "Có nhịp → ra ngoài được"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-agency-s01"
+      ]
+    },
+    {
+      "id": "n015-agency-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Hai tiếng thuộc đời mình"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy kiểm việc xong, tới quán với bạn, cất phone sau1lần nhìn"
+        },
+        {
+          "phase": "reaction",
+          "description": "Có nhịp → ra ngoài được"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-agency-s02"
+      ]
+    },
+    {
+      "id": "n015-ordinary-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Lời hứa khớp đường tới"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Đôi khách đỗ đúng, kéo vali và hỏi phía phòng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Bình thản → thấy tiến bộ"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-ordinary-s01"
+      ]
+    },
+    {
+      "id": "n015-ordinary-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Bình thường là kết quả lao động"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy chỉ phòng, khách ngồi hiên rồi đi chơi"
+        },
+        {
+          "phase": "reaction",
+          "description": "Bình thản → thấy tiến bộ"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-ordinary-s02"
+      ]
+    },
+    {
+      "id": "n015-accounts-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đếm những đêm đã ở"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy gạch stay đã hoàn tất, để phần chờ chuyển ở cột riêng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thực tế → không tô thắng lợi"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-accounts-s01"
+      ]
+    },
+    {
+      "id": "n015-accounts-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Rút sống không tính lại thành hoàn vốn"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đối chiếu hơn90còn trước công/hao mòn với60đã sống"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thực tế → không tô thắng lợi"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-accounts-s02"
+      ]
+    },
+    {
+      "id": "n015-accounts-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Số dư có nghĩa vụ và vốn ban đầu"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy giữ phong bì ứng/phải trả, đặt gần100dùng được cạnh80đệm"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thực tế → không tô thắng lợi"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-accounts-s03"
+      ]
+    },
+    {
+      "id": "n015-accounts-a04",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Đồ còn không là giá bán biết trước"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy nhìn giường/rèm/thiết bị rồi phần nhà cha mẹ"
+        },
+        {
+          "phase": "reaction",
+          "description": "Thực tế → không tô thắng lợi"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-accounts-s04"
+      ]
+    },
+    {
+      "id": "n015-time-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Những ngày không khách vẫn có việc"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy đánh dấu tin nhắn/thợ/đối soát, dừng bút"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhìn công → nhìn giá trị có giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-time-s01"
+      ]
+    },
+    {
+      "id": "n015-time-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Báo cáo cả Tết và tháng sửa"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy cùng bố mẹ xem lịch/sổ, ba người cùng chỗ ngồi"
+        },
+        {
+          "phase": "reaction",
+          "description": "Nhìn công → nhìn giá trị có giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-time-s02"
+      ]
+    },
+    {
+      "id": "n015-family-days-a01",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Mẹ đề nghị ngày gia đình"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Mẹ chỉ lịch năm sau, Vy tìm3ngày chưa bán"
+        },
+        {
+          "phase": "reaction",
+          "description": "Cân nhắc → nhẹ nhõm có giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-days-s01"
+      ]
+    },
+    {
+      "id": "n015-family-days-a02",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Khóa bốn phòng chủ động"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy khóa cả4phòng trong3ngày, hẹn Dung lịch riêng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Cân nhắc → nhẹ nhõm có giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-days-s02"
+      ]
+    },
+    {
+      "id": "n015-family-days-a03",
+      "actor_id": "vy",
+      "prop_id": null,
+      "clock": "sequence-absolute",
+      "phases": [
+        {
+          "phase": "intent",
+          "description": "Nhà vẫn đón khách và vẫn là nhà"
+        },
+        {
+          "phase": "anticipation",
+          "description": "Gaze dẫn thân, đặt trọng tâm trước thao tác."
+        },
+        {
+          "phase": "action",
+          "description": "Vy chỉ đường khách qua cổng; trở lại hiên với khoảng lịch giữ riêng"
+        },
+        {
+          "phase": "reaction",
+          "description": "Cân nhắc → nhẹ nhõm có giới hạn"
+        },
+        {
+          "phase": "settle",
+          "description": "Giữ hệ quả; không reset khi cut."
+        }
+      ],
+      "shot_ids": [
+        "n015-family-days-s03"
+      ]
+    }
+  ]
+}
