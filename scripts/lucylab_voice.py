@@ -68,7 +68,9 @@ def digest(value):
                                     separators=(',', ':'), allow_nan=False).encode()).hexdigest()
 
 
-def make_plan(source, *, voice_id=DEFAULT_VOICE, speed=1, limit=3):
+def make_plan(source, *, voice_id=DEFAULT_VOICE, speed=1, limit=3, language='vi'):
+    if language not in ('vi', 'en'):
+        raise TrialError('INPUT', 'Language metadata phải là vi hoặc en.')
     if not isinstance(voice_id, str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,128}', voice_id):
         raise TrialError('INPUT', 'Voice ID không hợp lệ.')
     if type(speed) not in (float, int) or not math.isfinite(speed) or speed <= 0:
@@ -80,12 +82,16 @@ def make_plan(source, *, voice_id=DEFAULT_VOICE, speed=1, limit=3):
         raise TrialError('INPUT', 'Không có câu để đọc.')
     cues = sentences[:limit]
     for cue in cues:
-        cue['key'] = voice_key(dict(text=cue['text'], language='vi', provider='lucylab',
+        cue['key'] = voice_key(dict(text=cue['text'], language=language, provider='lucylab',
             voice_id=voice_id, model_version=MODEL, rate=speed, pitch=0,
             processing={'blockVersion': 0}, pronunciation={}, output={'format': 'wav', 'encoding': 'provider-native'}))
     plan = dict(schema='lucylab-trial-v1', endpoint=ENDPOINT, model=MODEL, block_version=0,
                 voice_id=voice_id, speed=speed, source_sha256=hashlib.sha256(source.encode()).hexdigest(),
                 total_sentences=len(sentences), cues=cues)
+    # Keep historical Vietnamese plan/cache identity byte-for-byte compatible.
+    # English is explicit cache metadata; the existing provider API autodetects text.
+    if language != 'vi':
+        plan['language'] = language
     plan['identity'] = digest(plan)
     return plan
 
@@ -329,6 +335,8 @@ def main(argv=None):
     parser.add_argument('--page', type=int, help='Trang giọng, mặc định 1; chỉ dùng với --list-voices.')
     parser.add_argument('--page-size', type=int, help='Số giọng/trang, mặc định 10; chỉ dùng với --list-voices.')
     parser.add_argument('--voice-id', default=DEFAULT_VOICE)
+    parser.add_argument('--language', choices=['vi', 'en'], default='vi',
+                        help='Ngôn ngữ nội dung/cache; không thêm field chưa được provider hỗ trợ.')
     parser.add_argument('--speed', type=float, default=1)
     parser.add_argument('--limit', type=int, help='Số câu đầu tối đa; mặc định 3.')
     parser.add_argument('--output', type=Path, help='Thư mục riêng; chạy lại cùng input để resume.')
@@ -336,7 +344,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         if args.list_voices:
-            if args.limit is not None or args.output is not None or args.voice_id != DEFAULT_VOICE or args.speed != 1:
+            if args.limit is not None or args.output is not None or args.voice_id != DEFAULT_VOICE or args.speed != 1 or args.language != 'vi':
                 raise TrialError('INPUT', '--list-voices không dùng limit/output/voice-id/speed của TTS.')
             request = voice_list_request(limit=10 if args.page_size is None else args.page_size,
                                          page=1 if args.page is None else args.page)
@@ -355,7 +363,7 @@ def main(argv=None):
                 text = stream.read()
         else:
             text = args.text
-        plan = make_plan(text, voice_id=args.voice_id, speed=args.speed, limit=3 if args.limit is None else args.limit)
+        plan = make_plan(text, voice_id=args.voice_id, speed=args.speed, limit=3 if args.limit is None else args.limit, language=args.language)
         if not args.run:
             print(json.dumps(plan, ensure_ascii=False, indent=2))
             return 0

@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "record_id": "391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2",
+  "check_id": "package",
+  "attempt_id": "4fb8cd323f40499e9d7cfcc39e8ba20d",
+  "command": [
+    "python3",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T09:56:48.358807+00:00",
+  "finished": "2026-12-03T09:56:48.725453+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/kids_portfolio.py": "ed70199c5f85f0b67c88aaff3368614a5aa18420621b3ca3df61c4ec38bb8699",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/kids_scene_check.py": "5bea87ed86b0902aed3c3ac6bd26946a866f8a6b021fede43a558d75ab01877d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/lucylab_voice.py": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_portfolio.py": "a95a456a3d49f3a050076bdda2e05921d528fc64da7bf524d1a5a03fd9348fdb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_language.py": "ea084950d5572ba2241249b415c15a631e854359cc574674968d7c43fc60c445"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS package: 167 pinned files, 77 local links; no copied large media",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

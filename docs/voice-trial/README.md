@@ -42,6 +42,8 @@ Nhập token ở prompt ẩn, chỉ nhập giá trị, không thêm `Bearer`. C�
 
 Mặc định: tối đa **3 câu**, voice ID `vobfq29MDccJJPpsVLHZxV`, `model=lucyV1`, `blockVersion=0`, `speed=1`, endpoint `https://api.lucylab.io/json-rpc` theo ảnh người dùng. Không suy ra tên giọng từ ID. Đổi `--voice-id`, `--speed`, `--limit` khi cần; mỗi cấu hình mới dùng thư mục trial riêng. `--text 'Một câu. Câu tiếp theo.'` dành cho mẫu ngắn.
 
+`--language en` khai báo nội dung/cache English cho casting được user giao. Mặc định `vi` giữ nguyên identity của cache lịch sử. Cờ này không thêm trường chưa biết vào API và không chứng minh voice đã hỗ trợ/phát âm English tốt; cần mẫu nghe thật trước khóa timeline. Không áp voice Narrative làm default Kids.
+
 ## Output và resume
 
 - `c0001.wav`, `c0002.wav`…: mỗi câu một WAV nguyên bản từ provider. Không cắt silence, đổi tốc độ hoặc trộn nhạc.

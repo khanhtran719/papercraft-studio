@@ -1,0 +1,24 @@
+{
+  "scope": "Full AV01, AV02, AV03 production candidates and portfolio handoff",
+  "user_authorization": [
+    "Oke, triển khai full luôn đi",
+    "Tiếp tục đi"
+  ],
+  "recorded_utc": "2026-12-03T09:07:01.752492+00:00",
+  "source_head": "c6bd645",
+  "historical_ledgers": "Part1 and Part2 CLOSED, unchanged; no historical slot resets",
+  "media_root": "/Users/trankhanh/Movies/Papercraft/phase-01.3.2-full-20261203",
+  "working_limits": {
+    "full_launches_per_probe": 3,
+    "development_capture_launches_per_probe": 2,
+    "development_clip_max_seconds": 8,
+    "media_bytes": 4294967296,
+    "render_wall_seconds": 3600,
+    "agent_elapsed_seconds": 14400,
+    "paid_services": 0
+  },
+  "limits_basis": "New bounded execution allocation within full-production authorization; conservative ceilings, not historical slot resets; failures count, no automatic extension",
+  "human_effort": "UNKNOWN",
+  "acceptance": "Current pilot provisionally retained by user; no full-film or two-reader acceptance",
+  "gates": "Material blockers fixed and rechecked before dependent render; AV limitations never fabricated"
+}

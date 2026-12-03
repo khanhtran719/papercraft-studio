@@ -1,0 +1,158 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local film adapter can misplace PCM, overwrite immutable output or bypass bounded writer allocation; no production/cloud mutations.",
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/kids_portfolio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/kids_scene_check.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/lucylab_voice.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_kids_portfolio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_lucylab_language.py"
+  ],
+  "invariants": {
+    "pcm": "Measured PCM exact source/hash, rational frame placement, no fabricated silence or time stretch",
+    "budget": "Exclusive writer; failure consumes allocation and UNKNOWN blocks retry",
+    "cache": "English metadata separates cache identity; historical vi defaults unchanged",
+    "package": "Pinned vendor and local links intact; no large copied media"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "pcm-placement",
+      "invariants": [
+        "pcm",
+        "cache"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Cue metadata lacks start_sample or changes old cache identity",
+      "technique": "integration",
+      "oracle": "Known 24000-sample PCM fixture at frame15, raw sample equality; vi plan identity",
+      "check_ids": [
+        "python-suite"
+      ]
+    },
+    {
+      "id": "writer-failure",
+      "invariants": [
+        "budget"
+      ],
+      "category": "boundary",
+      "failure_mode": "Second real process enters lock; failed capture allows extra launch",
+      "technique": "concurrency",
+      "oracle": "OS flock denial; cap1 fixture with first failed operation",
+      "check_ids": [
+        "python-suite"
+      ]
+    },
+    {
+      "id": "unknown-missing-input",
+      "invariants": [
+        "budget",
+        "pcm",
+        "cache"
+      ],
+      "category": "failure",
+      "failure_mode": "Unfinished operation or missing/wrong voice proceeds",
+      "technique": "unit",
+      "oracle": "Unpaired start record and missing measured-dialogue are rejected before writing",
+      "check_ids": [
+        "python-suite"
+      ]
+    },
+    {
+      "id": "package-integrity",
+      "invariants": [
+        "package"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Vendor drift, missing local link, large media in source",
+      "technique": "contract",
+      "oracle": "Pinned vendor hash manifest and project link/media checks",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python-suite",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "Ran .* tests in .*",
+        "OK",
+        "PASS package:.*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2",
+      "attempt_id": "605e4d23ad8249b694d2ed2751f0f0ca",
+      "artifact": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/605e4d23ad8249b694d2ed2751f0f0ca/receipt.json",
+      "artifact_sha256": "69047545f43de427d125d464c31fbd723d7a7ea5c8bd0255e2b7d450b587758f",
+      "attempts": [
+        {
+          "attempt_id": "605e4d23ad8249b694d2ed2751f0f0ca",
+          "intent": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/605e4d23ad8249b694d2ed2751f0f0ca/intent.json",
+          "intent_sha256": "a811a1c85b279b050a86b565705ef6fbc69a8076ed9815e6449f8351e3ea19b6",
+          "artifact": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/605e4d23ad8249b694d2ed2751f0f0ca/receipt.json",
+          "artifact_sha256": "69047545f43de427d125d464c31fbd723d7a7ea5c8bd0255e2b7d450b587758f",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "Ran .* tests in .*",
+        "OK",
+        "PASS package:.*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2",
+      "attempt_id": "4fb8cd323f40499e9d7cfcc39e8ba20d",
+      "artifact": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/4fb8cd323f40499e9d7cfcc39e8ba20d/receipt.json",
+      "artifact_sha256": "6b988764b88e8febd97f84689235ff1328bdabbf5a6083d918de6b41790ca510",
+      "attempts": [
+        {
+          "attempt_id": "4fb8cd323f40499e9d7cfcc39e8ba20d",
+          "intent": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/4fb8cd323f40499e9d7cfcc39e8ba20d/intent.json",
+          "intent_sha256": "a781aacf26c0e0967d60feb1bd452074fd2c61a7e71e2844a450e45a3c0fa75b",
+          "artifact": "check-evidence/391dae467099e5af1b8e0c2fb1d4c90d9da4ddfd4779dc862943bbabe0fc4ae2/4fb8cd323f40499e9d7cfcc39e8ba20d/receipt.json",
+          "artifact_sha256": "6b988764b88e8febd97f84689235ff1328bdabbf5a6083d918de6b41790ca510",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Creative AV acceptance and full films are separate; numeric/automated tests do not establish film quality."
+  ]
+}
