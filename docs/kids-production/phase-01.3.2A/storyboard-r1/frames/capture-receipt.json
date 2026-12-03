@@ -1,0 +1,780 @@
+{
+  "scope": "AV01 static storyboard r1, no animation; timer polling, 60s readiness limit",
+  "status": "COMPLETE",
+  "source_hashes": {
+    "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+    "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+    "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+    "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+  },
+  "frames": [
+    {
+      "path": "AV01-B01.png",
+      "sha256": "27217cda081ed06421a91610a848990f784886f5f721f569cc790d173d423cc7",
+      "seconds": 15.027,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B01",
+        "beat": "A1",
+        "shot": "S01",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "held",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B02.png",
+      "sha256": "d2fe217c04191591669697f8c758d0efb9d5bf821ffb6992e9e5c63ec63dfa38",
+      "seconds": 13.584,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B02",
+        "beat": "A2",
+        "shot": "S01",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "held",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B03.png",
+      "sha256": "a38359bfc59afd797e8be29a280dd2bc6206569843fd5d37d9fd7751dea84307",
+      "seconds": 13.746,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B03",
+        "beat": "A3",
+        "shot": "S01",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "held",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B04.png",
+      "sha256": "bc06c84c5f7ca6948f6ed8dbbeb09a6a68f85e805eeea6ee62cede603c5e6568",
+      "seconds": 13.877,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B04",
+        "beat": "A3",
+        "shot": "S01",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "held",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B05.png",
+      "sha256": "42fce70635f17d8db0d475e9571be483e827b3e93c18aff6093443916207efd7",
+      "seconds": 13.613,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B05",
+        "beat": "A4",
+        "shot": "S02",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "held",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B06.png",
+      "sha256": "22db910f3eab241394558f59afd138411e12823fcc9dcf69d6a17256408fd8b7",
+      "seconds": 13.611,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B06",
+        "beat": "A5",
+        "shot": "S03",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "behind",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B07.png",
+      "sha256": "728a3b9b6d0bfbfd8d0c828252d37999189f1a40f16a175887ed3a0199ef5236",
+      "seconds": 13.789,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B07",
+        "beat": "A6",
+        "shot": "S03",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B08.png",
+      "sha256": "bc5a2d64bd069925917bd1db8e873102520b63f1b665f05c151158e1ecd4b1ce",
+      "seconds": 13.815,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B08",
+        "beat": "A7",
+        "shot": "S04",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B09.png",
+      "sha256": "fe7883d69df23414007bb611d4560196cbd5eab7a1abd0d1491af07a77d924f4",
+      "seconds": 13.563,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B09",
+        "beat": "A8",
+        "shot": "S04",
+        "meshes": 801,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "basket",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B10.png",
+      "sha256": "804557f5a3a2ea2e26c8d6aea6013915cd1d78eeccfddbc924e6a630daa58172",
+      "seconds": 13.672,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B10",
+        "beat": "A8",
+        "shot": "S05",
+        "meshes": 802,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -0.3,
+            3.3,
+            7.4
+          ],
+          "target": [
+            0.3,
+            1.25,
+            0.2
+          ],
+          "fov": 29
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "mouth",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B11.png",
+      "sha256": "9fcbaba0e292d32eb8ce041e640f59243237466e27de7bdc7326f94a187c7077",
+      "seconds": 14.045,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B11",
+        "beat": "A9",
+        "shot": "S06",
+        "meshes": 802,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -1.5,
+            2.5,
+            8
+          ],
+          "target": [
+            0.3,
+            0.6,
+            0.7
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "mouth",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B12.png",
+      "sha256": "6eb81394d387ee623792b9f329a4d8104a0c3e0a34bbcfaee56b8be71d0f45ea",
+      "seconds": 13.625,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B12",
+        "beat": "A9",
+        "shot": "S07",
+        "meshes": 802,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.2,
+            3.8,
+            10.3
+          ],
+          "target": [
+            0,
+            1.4,
+            0.3
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "mouth",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B13.png",
+      "sha256": "56ea152c5e8563d23580f93879bc9199545137c86c836dcaf381eb0f5eb7d1f3",
+      "seconds": 13.843,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B13",
+        "beat": "A10",
+        "shot": "S07",
+        "meshes": 800,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "shell",
+          "leaf": "mouth",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B14.png",
+      "sha256": "b85058189bb96c43fb9feeeaf2e886b04998b807a0b671891995bc75d56a437e",
+      "seconds": 13.516,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B14",
+        "beat": "A10",
+        "shot": "S08",
+        "meshes": 802,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "grass",
+          "leaf": "mouth",
+          "picnic": "shell",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B15.png",
+      "sha256": "d101ed4dddbed3bfa7524fc1ca317c6916474137f760013b3c3d213dc2340b1d",
+      "seconds": 14.312,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B15",
+        "beat": "A10",
+        "shot": "S08",
+        "meshes": 802,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "grass",
+          "leaf": "mouth",
+          "picnic": "grass",
+          "cloth": "shell"
+        },
+        "contact_verified": false
+      }
+    },
+    {
+      "path": "AV01-B16.png",
+      "sha256": "4a00707a44b7fcfab3d79d16198b615ffe8adff178e6e46031c87ce12bd6dea0",
+      "seconds": 14.098,
+      "browser": "158.0.8127.89",
+      "page_errors": [],
+      "console": [
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        },
+        {
+          "type": "warning",
+          "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+        }
+      ],
+      "state": {
+        "ready": true,
+        "panel": "AV01-B16",
+        "beat": "A10",
+        "shot": "S08",
+        "meshes": 803,
+        "finite_vertices": true,
+        "tortoise_feet": 4,
+        "three_revision": "187",
+        "camera": {
+          "pos": [
+            -2.4,
+            5.9,
+            13.4
+          ],
+          "target": [
+            0,
+            1.55,
+            0.1
+          ],
+          "fov": 30
+        },
+        "scope": "STATIC_STORYBOARD_R1_ONLY",
+        "authored_owners": {
+          "basket": "grass",
+          "leaf": "mouth",
+          "picnic": "grass",
+          "cloth": "grass"
+        },
+        "contact_verified": false
+      }
+    }
+  ]
+}

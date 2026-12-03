@@ -1,0 +1,3 @@
+# Representative layout check — preserved intermediate
+
+Four stills were opened: B01, B07, B12, B16. Findings: B01 basket overlapped the audience head cue; B07 arms spread rather than crossed; B12 lowering the entire body group put the shoes below ground; B16 cloth underneath cups could imply P15 picnic setup, beyond the selected adaptation. Source snapshot in `source/` matches the original capture receipt input hashes. These are superseded check images, not delivery. Final source offsets basket, crosses arms, lowers only torso/head/shoulders for a static crouch and leaves the removed cloth separate from picnic props. No animation or contact proof inferred.

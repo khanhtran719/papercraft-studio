@@ -1,0 +1,245 @@
+{
+  "scope": "Selected static storyboard delivery; mixed capture batches with exact source snapshots",
+  "panels": [
+    {
+      "id": "AV01-B01",
+      "image": "frames/AV01-B01.png",
+      "sha256": "27217cda081ed06421a91610a848990f784886f5f721f569cc790d173d423cc7",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B02",
+      "image": "corrections/AV01-B02.png",
+      "sha256": "e32f2e612217412333e3f34e7fac9c2662df3d4f5a0d5805022bbaef0d12cc7e",
+      "receipt": "corrections/capture-receipt.json",
+      "receipt_sha256": "4943bce5ae8ff7c6a617fe5f091d0fd81b6aaee2e0ac703f33bbd200d2fb5817",
+      "source_snapshot": "corrections/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "20ad3ee4bc26f1bd13016fbb7a028c12c76a829a8b7998c17fa7411c0730c600",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Bố cục trước tiếp xúc; chưa thể hiện cốc chạm bụng."
+    },
+    {
+      "id": "AV01-B03",
+      "image": "corrections/AV01-B03.png",
+      "sha256": "e9ac3141f12dc9e02e74e0fe5296cfb9ab86d3f1456b7eb0f92b659facac2f2e",
+      "receipt": "corrections/capture-receipt.json",
+      "receipt_sha256": "4943bce5ae8ff7c6a617fe5f091d0fd81b6aaee2e0ac703f33bbd200d2fb5817",
+      "source_snapshot": "corrections/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "20ad3ee4bc26f1bd13016fbb7a028c12c76a829a8b7998c17fa7411c0730c600",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B04",
+      "image": "corrections/AV01-B04.png",
+      "sha256": "656bbe545e4200bbde2e17791b480ed28482d0a738395f2ccd2d9c3f50fa25b3",
+      "receipt": "corrections/capture-receipt.json",
+      "receipt_sha256": "4943bce5ae8ff7c6a617fe5f091d0fd81b6aaee2e0ac703f33bbd200d2fb5817",
+      "source_snapshot": "corrections/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "20ad3ee4bc26f1bd13016fbb7a028c12c76a829a8b7998c17fa7411c0730c600",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B05",
+      "image": "frames/AV01-B05.png",
+      "sha256": "42fce70635f17d8db0d475e9571be483e827b3e93c18aff6093443916207efd7",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B06",
+      "image": "corrections/AV01-B06.png",
+      "sha256": "c0b4af3562051c8c24204e5a38bf59520da95e959393452f60d970c8361ff976",
+      "receipt": "corrections/capture-receipt.json",
+      "receipt_sha256": "4943bce5ae8ff7c6a617fe5f091d0fd81b6aaee2e0ac703f33bbd200d2fb5817",
+      "source_snapshot": "corrections/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "20ad3ee4bc26f1bd13016fbb7a028c12c76a829a8b7998c17fa7411c0730c600",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Vị trí giỏ đã rõ; tay giữ và hướng ngoái đầu còn cần chỉnh khi dựng chuyển động."
+    },
+    {
+      "id": "AV01-B07",
+      "image": "frames/AV01-B07.png",
+      "sha256": "728a3b9b6d0bfbfd8d0c828252d37999189f1a40f16a175887ed3a0199ef5236",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B08",
+      "image": "frames/AV01-B08.png",
+      "sha256": "bc5a2d64bd069925917bd1db8e873102520b63f1b665f05c151158e1ecd4b1ce",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B09",
+      "image": "frames/AV01-B09.png",
+      "sha256": "fe7883d69df23414007bb611d4560196cbd5eab7a1abd0d1491af07a77d924f4",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B10",
+      "image": "frames/AV01-B10.png",
+      "sha256": "804557f5a3a2ea2e26c8d6aea6013915cd1d78eeccfddbc924e6a630daa58172",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Tư thế sau cú cắn; chưa có khung lá nghiêng và bắt mép."
+    },
+    {
+      "id": "AV01-B11",
+      "image": "frames/AV01-B11.png",
+      "sha256": "9fcbaba0e292d32eb8ce041e640f59243237466e27de7bdc7326f94a187c7077",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Chi tiết vị trí chân; chưa xác nhận tiếp xúc vật lý."
+    },
+    {
+      "id": "AV01-B12",
+      "image": "frames/AV01-B12.png",
+      "sha256": "6eb81394d387ee623792b9f329a4d8104a0c3e0a34bbcfaee56b8be71d0f45ea",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Tư thế cúi đề xuất; chưa xác nhận bốn chân cùng đọc rõ."
+    },
+    {
+      "id": "AV01-B13",
+      "image": "frames/AV01-B13.png",
+      "sha256": "56ea152c5e8563d23580f93879bc9199545137c86c836dcaf381eb0f5eb7d1f3",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B14",
+      "image": "frames/AV01-B14.png",
+      "sha256": "b85058189bb96c43fb9feeeaf2e886b04998b807a0b671891995bc75d56a437e",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Key pose; chuyển động và contact chưa được kiểm."
+    },
+    {
+      "id": "AV01-B15",
+      "image": "frames/AV01-B15.png",
+      "sha256": "d101ed4dddbed3bfa7524fc1ca317c6916474137f760013b3c3d213dc2340b1d",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Trạng thái sau dỡ đồ; chưa thể hiện ba lần chuyển qua tay."
+    },
+    {
+      "id": "AV01-B16",
+      "image": "frames/AV01-B16.png",
+      "sha256": "4a00707a44b7fcfab3d79d16198b615ffe8adff178e6e46031c87ce12bd6dea0",
+      "receipt": "frames/capture-receipt.json",
+      "receipt_sha256": "62f4706fe21e2f5ca853985479831d8d8ebb6a6cf584918614066d8ae0587fe1",
+      "source_snapshot": "frames/source",
+      "source_hashes": {
+        "index.html": "8881235b9d1922825fab39026665efdc7cd68f070f7a18e0555272824fdf241b",
+        "scene.js": "99a2d5ad57b492c540ffd9b468da66a287ca5a6ebcf7779ebc137628108b7990",
+        "storyboard.json": "f518afe775ec2e3391239ef8c2d891b4fcb99a90d756213afc6a4a441e64705e",
+        "capture_boards.py": "5afa15a5ec2ef0940a7a957fa3eedcb0332c954a6ba26b31aef2a8c55723e13a"
+      },
+      "observation_note": "Trạng thái kết; khăn để riêng, chưa có diễn biến tháo khăn."
+    }
+  ]
+}

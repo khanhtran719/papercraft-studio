@@ -1,0 +1,316 @@
+{
+  "scope": "Static storyboard proposal, A1–A10; not animatic, approved shots, rigs or motion trial",
+  "art_working_candidate": "A/C1 r5; not official selection or canon species",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "handoff_commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83",
+  "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+  "adaptation_sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+  "parent_art_commit": "5d06df9e36714d6395b4d1e02f61766863063c86",
+  "timing": {
+    "kind": "estimate",
+    "seconds": 56,
+    "basis": "Frozen adaptation per-beat hypotheses; no measured timeline or frames"
+  },
+  "beats": [
+    {
+      "id": "A1",
+      "source_paragraphs": [
+        "P02",
+        "P03"
+      ],
+      "estimate_seconds": 4
+    },
+    {
+      "id": "A2",
+      "source_paragraphs": [
+        "P04"
+      ],
+      "estimate_seconds": 4
+    },
+    {
+      "id": "A3",
+      "source_paragraphs": [
+        "P05"
+      ],
+      "estimate_seconds": 6
+    },
+    {
+      "id": "A4",
+      "source_paragraphs": [
+        "P06"
+      ],
+      "estimate_seconds": 5
+    },
+    {
+      "id": "A5",
+      "source_paragraphs": [
+        "P07"
+      ],
+      "estimate_seconds": 7
+    },
+    {
+      "id": "A6",
+      "source_paragraphs": [
+        "P08",
+        "P09"
+      ],
+      "estimate_seconds": 4
+    },
+    {
+      "id": "A7",
+      "source_paragraphs": [
+        "P10"
+      ],
+      "estimate_seconds": 5
+    },
+    {
+      "id": "A8",
+      "source_paragraphs": [
+        "P11",
+        "P12"
+      ],
+      "estimate_seconds": 7
+    },
+    {
+      "id": "A9",
+      "source_paragraphs": [
+        "P12"
+      ],
+      "estimate_seconds": 6
+    },
+    {
+      "id": "A10",
+      "source_paragraphs": [
+        "P13",
+        "P14"
+      ],
+      "estimate_seconds": 8
+    }
+  ],
+  "panels": [
+    {
+      "id": "AV01-B01",
+      "beat_id": "A1",
+      "shot_id": "S01",
+      "title": "Bí mật dưới khăn",
+      "action": "Clover chỉnh hoa, nhìn lên; đầu rùa hướng về giỏ rau.",
+      "information": "Audience thấy đầu rùa; Clover chưa biết.",
+      "pose": "head",
+      "expression": 0,
+      "basket_owner": "held",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B02",
+      "beat_id": "A2",
+      "shot_id": "S01",
+      "title": "Chiếc bàn đi theo",
+      "action": "Clover lùi; cup chạm bụng nhẹ, không rời mặt khăn.",
+      "information": "Giỏ theo Clover → rùa theo rau; blink, không đau.",
+      "pose": "bump",
+      "expression": 2,
+      "basket_owner": "held",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B03",
+      "beat_id": "A3",
+      "shot_id": "S01",
+      "title": "Dời ghế ra xa",
+      "action": "Clover mang ghế dọc đường; giỏ vẫn trên tay.",
+      "information": "Bàn theo giỏ, không theo ghế riêng lẻ.",
+      "pose": "out",
+      "expression": 1,
+      "basket_owner": "held",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B04",
+      "beat_id": "A3",
+      "shot_id": "S01",
+      "title": "Mang ghế quay lại",
+      "action": "Clover đưa ghế trở về; bàn lại theo; hoa lắc nhẹ.",
+      "information": "Đảo chiều trong cùng trục; gag lặp có biến đổi.",
+      "pose": "back",
+      "expression": 1,
+      "basket_owner": "held",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B05",
+      "beat_id": "A4",
+      "shot_id": "S02",
+      "title": "Cùng dừng lại",
+      "action": "Sau vòng quanh ghế: Clover dừng, rùa dừng; hai cặp mắt nheo.",
+      "information": "Mắt rùa là cue chỉ audience; Clover không nhìn xuống.",
+      "pose": "stop",
+      "expression": 1,
+      "basket_owner": "held",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B06",
+      "beat_id": "A5",
+      "shot_id": "S03",
+      "title": "Giấu rau sau lưng",
+      "action": "Giỏ sau lưng; Clover ngoái nhìn; rùa theo giỏ thành vòng nhỏ.",
+      "information": "Clover tự duy trì vòng đuổi; không ngã, không spin vô cớ.",
+      "pose": "circle",
+      "expression": 1,
+      "basket_owner": "behind",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B07",
+      "beat_id": "A6",
+      "shot_id": "S03",
+      "title": "Tưởng đã giải quyết",
+      "action": "Đặt giỏ giữa khăn, bàn dừng; Clover khoanh tay và gật.",
+      "information": "Giữ khoảng dừng false success; không chèn/ghì rùa.",
+      "pose": "satisfied",
+      "expression": 0,
+      "basket_owner": "shell",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B08",
+      "beat_id": "A7",
+      "shot_id": "S04",
+      "title": "Rau vẫn ngoài tầm",
+      "action": "Mũi vươn cạnh giỏ nhưng chưa chạm lá; mai bắt đầu quay.",
+      "information": "Rau chưa ở miệng; Clover nhìn sandwich đi xa.",
+      "pose": "stretch",
+      "expression": 1,
+      "basket_owner": "shell",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B09",
+      "beat_id": "A8",
+      "shot_id": "S04",
+      "title": "Đuổi theo sandwich",
+      "action": "Cốc → đĩa sandwich → hoa đi qua; Clover với hụt rồi đi theo.",
+      "information": "Đồ cùng quay với mai; giữ đúng thứ tự, không camera orbit giả.",
+      "pose": "chase",
+      "expression": 1,
+      "basket_owner": "shell",
+      "leaf_owner": "basket",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B10",
+      "beat_id": "A8",
+      "shot_id": "S05",
+      "title": "Lá nghiêng và cú cắn",
+      "action": "Lá rời mép giỏ; rùa bắt mép lá dưới khăn, Clover vẫn theo đĩa.",
+      "information": "Insert phải thấy đường lá đến miệng; cả bó rau vẫn trong giỏ.",
+      "pose": "bite",
+      "expression": 1,
+      "basket_owner": "shell",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B11",
+      "beat_id": "A9",
+      "shot_id": "S06",
+      "title": "Một cái chạm nhẹ",
+      "action": "Chân nhăn chạm chân Clover; cô dừng và nhìn xuống.",
+      "information": "Contact là trigger phát hiện; không giẫm đau.",
+      "pose": "touch",
+      "expression": 2,
+      "basket_owner": "shell",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B12",
+      "beat_id": "A9",
+      "shot_id": "S07",
+      "title": "À, thì ra là rùa",
+      "action": "Clover cúi xuống; thấy đầu, bốn chân và lá trong miệng.",
+      "information": "Cùng một rùa dưới khăn; gaze từ mặt lên picnic.",
+      "pose": "reveal",
+      "expression": 2,
+      "basket_owner": "shell",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B13",
+      "beat_id": "A10",
+      "shot_id": "S07",
+      "title": "Tai che mặt",
+      "action": "Clover nhận ra hiểu nhầm, tai gập qua mắt.",
+      "information": "Phản ứng nhỏ, không xấu hổ kéo dài hoặc distress.",
+      "pose": "ears",
+      "expression": 3,
+      "basket_owner": "shell",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B14",
+      "beat_id": "A10",
+      "shot_id": "S08",
+      "title": "Giỏ xuống trước",
+      "action": "Clover đặt giỏ lên cỏ; rùa quay về phía rau.",
+      "information": "Owner giỏ: shell → hand → grass; không còn giỏ trên mai.",
+      "pose": "basketdown",
+      "expression": 0,
+      "basket_owner": "grass",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "shell"
+    },
+    {
+      "id": "AV01-B15",
+      "beat_id": "A10",
+      "shot_id": "S08",
+      "title": "Dỡ đồ lần lượt",
+      "action": "Sau giỏ: cốc → đĩa và sandwiches → bình cùng hoa; khăn còn trên mai.",
+      "information": "Hình là endpoint sau dỡ props; ba transfer phải được thấy khi dựng.",
+      "pose": "unload",
+      "expression": 0,
+      "basket_owner": "grass",
+      "leaf_owner": "mouth",
+      "cloth": "shell",
+      "picnic_owner": "grass"
+    },
+    {
+      "id": "AV01-B16",
+      "beat_id": "A10",
+      "shot_id": "S08",
+      "title": "Khăn xuống sau cùng",
+      "action": "Lấy khăn vàng sau cùng; rùa tự do bên giỏ rau.",
+      "information": "Dừng ở P14; chưa picnic lại/napkin/ending P15–P17.",
+      "pose": "clear",
+      "expression": 0,
+      "basket_owner": "grass",
+      "leaf_owner": "mouth",
+      "cloth": "grass",
+      "picnic_owner": "grass"
+    }
+  ]
+}

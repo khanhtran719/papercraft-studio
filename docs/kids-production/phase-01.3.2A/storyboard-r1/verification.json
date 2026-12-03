@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-03",
+  "scope": "Static storyboard delivery integrity only; no motion/contact or independent creative approval",
+  "baseline_commit": "5d06df9e36714d6395b4d1e02f61766863063c86",
+  "checks": [
+    {
+      "check": "frozen_source_and_package",
+      "status": "PASS",
+      "details": [
+        {
+          "path": "research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+          "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+          "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/README.md",
+          "sha256": "6d9e649b757475ad2a67ad4587bff39a4b8736458d74d5062368b175bb98f6af",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+          "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/beat-map.json",
+          "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+          "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+          "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+          "sha256": "5623c2ba4e20d61ffcaf57e8784fec554b67a36e9c78e1523ffd1987c3d13ac2",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+          "sha256": "841d5571200276b45feb5b201c79c508cb6df50f6f0a17514f2dae421cb91909",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+          "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/requirements-index.json",
+          "sha256": "c81379b0c06106e1a1c8f15491e7a35cea442b45d9dfe3beec62fcd2520a7d26",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/source-reference.json",
+          "sha256": "76d2d69255bbad14bb38d463c2376fa4bbc6439867188dbd953ed7e8f2b43da7",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        },
+        {
+          "path": "research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+          "sha256": "494cc20502dce44d96de5496fbc413982d59dbd3ef88028b9278f29aa8d8e3cc",
+          "commit": "953888f3f4a8b16de459935e8ef7d916e9c67c83"
+        }
+      ]
+    },
+    {
+      "check": "coverage_and_estimate",
+      "status": "PASS",
+      "details": {
+        "panels": 16,
+        "beats": 10,
+        "coverage_groups": 8,
+        "seconds": 56,
+        "measured": false
+      }
+    },
+    {
+      "check": "all_capture_receipts_and_source_snapshots",
+      "status": "PASS",
+      "details": {
+        "check-01": 4,
+        "frames": 16,
+        "corrections": 4,
+        "sheets": 4
+      }
+    },
+    {
+      "check": "selected_delivery_binding",
+      "status": "PASS",
+      "details": {
+        "corrections": 4,
+        "frames": 12,
+        "mixed_batches": true
+      }
+    },
+    {
+      "check": "viewer_and_local_asset_links",
+      "status": "PASS",
+      "details": "Embedded book/selection match JSON; active HTML, scene imports, image paths and root capture sources resolve/match"
+    },
+    {
+      "check": "syntax",
+      "status": "PASS",
+      "details": {
+        "python_files_compiled_without_writes": 6,
+        "scene_and_viewer_javascript": "PASS"
+      }
+    },
+    {
+      "check": "package_check",
+      "status": "PASS",
+      "details": "PASS package: 167 pinned files, 74 local links; no copied large media"
+    }
+  ],
+  "not_run": [
+    "Full behavioral suites: no shared code changes",
+    "Animation/contact/gait/audio/child audience validation",
+    "Independent storyboard review"
+  ]
+}
