@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_runtime_finish.py",
+    "-v"
+  ],
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "exit_code": 1,
+  "files": {
+    "runtime/capture/finish.py": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6",
+    "runtime/validation/media.py": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194",
+    "tests/test_runtime_finish.py": "f29363af81817262c8b799b9ff64db2421ba2335b1f90103f36144d82f33084c"
+  },
+  "log": "nonverbal-red.txt",
+  "note": "Test temporary root normalized before this run; no runtime change yet."
+}

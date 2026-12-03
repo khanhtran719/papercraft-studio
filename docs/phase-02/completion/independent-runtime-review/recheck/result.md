@@ -1,0 +1,8 @@
+**RESOLVED — finding MEDIUM về numeric ID đã được sửa. Không có finding actionable mới trong phạm vi recheck.**
+
+- [finish.py:22](/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/capture/finish.py:22) dùng chung `validate_shots()`, bỏ hạn chế ký tự đầu riêng. [Regression test:13](/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_concat.py:13) xác nhận `001` và `02-opening` được giữ nguyên trong concat list. `numeric-id-red.json/.txt` lưu đúng lỗi trước sửa.
+- Probe trực tiếp bằng `python3 -B -c` **PASS**: numeric IDs được chấp nhận, IDs nguy hiểm bị từ chối, tổng duration khớp endpoint rational ở 24/25/30/60 fps.
+- Đã chạy ba unit tests thuần của `ConcatTests` bằng `PYTHONPATH=tests python3 -B -m unittest … -v`: **3/3 PASS**; `git diff --check`: **PASS**; `verify-evidence.py check docs/phase-02/completion/pipeline-evidence.json`: **PASS**.
+- Receipts mới khớp hash source hiện tại, ghi nhận finish **3**, concat **4**, regression **176** tests PASS; Node/package exit code **0**. Đây là kết quả receipts đã đọc, không phải các suite tôi chạy lại.
+
+Baseline vẫn là `8385df40e45476739214125a6ab08955484faee2`. Tôi chỉ recheck bản sửa và ngữ cảnh liên quan; không chạy lại FFmpeg integration/full suite, không dùng graph/PDG, không sửa repository hoặc render phim. Khuyến nghị đóng finding numeric ID; kết luận này không cấp release approval hay nghiệm thu nghệ thuật/human acceptance.

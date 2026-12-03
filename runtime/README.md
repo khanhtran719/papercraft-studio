@@ -40,6 +40,12 @@ python scripts/verify_runtime_pilots.py --revision revision-moi
 - Font `sans-serif` của hệ điều hành chưa portable; same-machine regression không chứng minh raster giống trên OS khác.
 - Technical checks không thay real-speed watching/listening, independent review hoặc human acceptance. Kids production đang hoãn.
 
+## Nonverbal finish và nối đoạn — bổ sung Phase 02
+
+`finish(..., subtitle=None, ..., language='eng')` xuất phim có sound nhưng không phụ đề khi timeline không có cues. Timeline có cues bắt buộc có SRT; không truyền SRT rỗng hoặc chèn thoại giả cho phim nonverbal. Media validator từ chối subtitle stream ngoài ý muốn khi không có cues và vẫn kiểm đúng text/order/timing khi có cues. Metadata ngôn ngữ audio/subtitle được truyền tường minh; mặc định Narrative vẫn `vie`.
+
+Concat dùng hiệu hai endpoint frame tuyệt đối đã làm tròn microseconds để tránh tích lũy sai số ở phim nhiều shot. Phép tính được chuyển từ adapter sửa timestamp FLAGSHIP-014, giữ nguyên adapter và receipts lịch sử. Post outputs tồn tại bị từ chối trước khi bắt đầu; chưa có automatic post recovery. Xem bằng chứng mới tại `docs/phase-02/completion/`; không lấy các thay đổi này làm mới historical capture manifests.
+
 Xem [báo cáo hiện hành](../docs/phase-02/README.md).
 
 Sau F13/F14, manifest runtime-r3 lịch sử bị stale vì freeze có studio.py. Giữ nguyên media/receipts; không sửa hash cũ để PASS. Muốn verification hiện tại cần revision render mới hoặc dependency proof được review riêng.

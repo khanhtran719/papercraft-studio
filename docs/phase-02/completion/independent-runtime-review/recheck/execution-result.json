@@ -1,0 +1,16 @@
+{
+  "task": "phase02_runtime_numeric_id_recheck",
+  "thread_id": "01a23a7f-f96c-7412-a717-efd88ec66547",
+  "cli_exit_code": 0,
+  "fresh_context": true,
+  "sandbox": "read-only",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "served_model": "NOT_ATTESTED_BY_EVENT_STREAM",
+  "artifacts": {
+    "request.md": "28c353ee994be1c43163aa145dac339b89d9a711a976f1da67f4e15d12ad2fcb",
+    "execution-request.json": "e5ee15044028ba270b06a2c86ffc8ebf688e7be8677ffdc2f62445d83d895524",
+    "events.jsonl": "6679c8f4e44c5fc42845372f6b9fc35994e625aba23fdd118d9026b5c17c118c",
+    "result.md": "737d9a47fef18d450937c65d3548edef1b3c9103582bab29bc1368553de2c2ab"
+  }
+}

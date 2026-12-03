@@ -1,0 +1,19 @@
+test_121_fractional_segments_keep_every_pts_on_frame_grid (test_runtime_concat.ConcatTests) ... ok
+test_invalid_rate_gaps_and_unsafe_names_rejected (test_runtime_concat.ConcatTests) ... ok
+test_microsecond_budget_matches_absolute_boundaries (test_runtime_concat.ConcatTests) ... ok
+test_numeric_shot_ids_remain_compatible (test_runtime_concat.ConcatTests) ... ERROR
+
+======================================================================
+ERROR: test_numeric_shot_ids_remain_compatible (test_runtime_concat.ConcatTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_concat.py", line 14, in test_numeric_shot_ids_remain_compatible
+    self.assertEqual(concat_text([
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/capture/finish.py", line 26, in concat_text
+    raise ValueError('unsafe segment ID')
+ValueError: unsafe segment ID
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.282s
+
+FAILED (errors=1)

@@ -31,6 +31,11 @@ def verify_media(movie,timeline,master=None):
         result.update(audio_content=quality,master_sha256=sha(master))
         result.update(master_samples=m['samples'],decoded_samples=samples,aac_tail_samples=samples-expected)
     cues=timeline.get('cues',[])
+    subtitle_streams=[s for s in probe['streams'] if s['codec_type']=='subtitle']
+    if not cues and subtitle_streams:raise ValueError('unexpected subtitle stream for cue-free timeline')
+    if cues and len(subtitle_streams)!=1:raise ValueError('exactly one subtitle stream required')
+    result['subtitle_policy']='required' if cues else 'absent'
+    result['subtitle_cues']=len(cues)
     if cues:
         text=run(['ffmpeg','-v','error','-i',str(path),'-map','0:s:0','-f','srt','-']).stdout.decode()
         rows=[x.splitlines() for x in text.strip().split('\n\n')]

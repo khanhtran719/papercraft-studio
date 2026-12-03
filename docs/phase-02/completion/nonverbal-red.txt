@@ -1,0 +1,52 @@
+test_missing_required_or_unwanted_subtitle_rejected_before_writes (test_runtime_finish.FinishTests) ... ERROR
+test_narrative_subtitle_preserved_and_unexpected_track_rejected (test_runtime_finish.FinishTests) ... FAIL
+test_nonverbal_sound_without_subtitle_and_no_overwrite (test_runtime_finish.FinishTests) ... ERROR
+
+======================================================================
+ERROR: test_missing_required_or_unwanted_subtitle_rejected_before_writes (test_runtime_finish.FinishTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_finish.py", line 92, in test_missing_required_or_unwanted_subtitle_rejected_before_writes
+    self.export(None)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_finish.py", line 61, in export
+    return finish(self.root,self.out,self.timeline,self.stems,subtitle,self.binding,
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/capture/finish.py", line 20, in finish
+    dependencies=list(inputs)+[Path(v) for v in stems.values()]+[Path(subtitle),out/'input-manifest.json',out/'segment-receipts.json',out/'browser-checks.json']
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 1082, in __new__
+    self = cls._from_parts(args, init=False)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 707, in _from_parts
+    drv, root, parts = self._parse_args(args)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 691, in _parse_args
+    a = os.fspath(a)
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+======================================================================
+ERROR: test_nonverbal_sound_without_subtitle_and_no_overwrite (test_runtime_finish.FinishTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_finish.py", line 66, in test_nonverbal_sound_without_subtitle_and_no_overwrite
+    report = self.export(None)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_finish.py", line 61, in export
+    return finish(self.root,self.out,self.timeline,self.stems,subtitle,self.binding,
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/capture/finish.py", line 20, in finish
+    dependencies=list(inputs)+[Path(v) for v in stems.values()]+[Path(subtitle),out/'input-manifest.json',out/'segment-receipts.json',out/'browser-checks.json']
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 1082, in __new__
+    self = cls._from_parts(args, init=False)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 707, in _from_parts
+    drv, root, parts = self._parse_args(args)
+  File "/Users/trankhanh/.pyenv/versions/3.9.13/lib/python3.9/pathlib.py", line 691, in _parse_args
+    a = os.fspath(a)
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+
+======================================================================
+FAIL: test_narrative_subtitle_preserved_and_unexpected_track_rejected (test_runtime_finish.FinishTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_runtime_finish.py", line 87, in test_narrative_subtitle_preserved_and_unexpected_track_rejected
+    verify_media(self.out/'pilot.mp4',bad,self.out/'master.wav')
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.967s
+
+FAILED (failures=1, errors=2)

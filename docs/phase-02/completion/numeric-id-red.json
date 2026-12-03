@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_runtime_concat.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "hashes": {
+    "runtime/capture/finish.py": "0e45e8825a1d06bf8efe71090be6396ecc93b2349d1edc9d3b092d57916e0470",
+    "tests/test_runtime_concat.py": "b69524e345934133e52132a3b07da1fd08a74833c9ca70c46162e528193baf88"
+  },
+  "expected_failure": "numeric valid shot ID rejected by concat_text"
+}
