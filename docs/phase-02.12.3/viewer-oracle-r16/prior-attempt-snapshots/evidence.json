@@ -1,0 +1,109 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Binding camera context to shadow/postprocess may silently render stale state; isolated read-only candidate verification.",
+  "invariants": {
+    "I1": "Exact pinned candidate and inputs; root unchanged.",
+    "I2": "Production frames 1000 and 1770 use true shadow fitting and focus/postprocess; survey recovery is deterministic.",
+    "I3": "Independent oracle rejects disabled shadow and wrong focus; cleanup leaves no owned browser/server."
+  },
+  "scope_files": [
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/packet.json",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/oracle-r16-finish/oracle.mjs",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/oracle-r16-finish/verify-inputs.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "binding",
+      "invariants": [
+        "I2"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Shadow/focus silently left stale by no-op adapter shims",
+      "technique": "integration",
+      "oracle": "Original pilot-r2 options, real harness camCtx, independently computed texel snapping and lens distance; direct renderer post/light observation",
+      "check_ids": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "pins",
+      "invariants": [
+        "I1"
+      ],
+      "category": "boundary",
+      "failure_mode": "Stale source/candidate or root mutation",
+      "technique": "contract",
+      "oracle": "Packet hashes, TEAM receipts and before/after root hashes",
+      "check_ids": [
+        "inputs",
+        "integrity"
+      ]
+    },
+    {
+      "id": "mutation",
+      "invariants": [
+        "I2",
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Oracle accepts broken shadow/focus callback or browser remains running",
+      "technique": "mutation",
+      "oracle": "Two intentionally broken callbacks must yield RED at both frames; owned PID liveness after close",
+      "check_ids": [
+        "oracle"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "inputs",
+      "required": true,
+      "status": "not-run",
+      "reason": "Pending execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ]
+    },
+    {
+      "id": "oracle",
+      "required": true,
+      "status": "not-run",
+      "reason": "Pending execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ]
+    },
+    {
+      "id": "integrity",
+      "required": true,
+      "status": "not-run",
+      "reason": "Pending execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ]
+    }
+  ],
+  "claim": "not-verified",
+  "unverified": [
+    "Image/visual/contact/geometry acceptance and G2-G4 not run.",
+    "Existing six-mode test is inherited director evidence on pinned bytes; not rerun without code changes.",
+    "Full unit suite not run: no canonical/runtime/helper changes.",
+    "No independent reviewer or gate promotion."
+  ]
+}

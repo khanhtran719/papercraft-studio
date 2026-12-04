@@ -1,0 +1,37 @@
+{
+  "observed_at": "2026-12-04T10:26:40.865898+00:00",
+  "checks": [
+    {
+      "id": "engineering-receipt-validator",
+      "status": "PASS",
+      "exit_code": 0,
+      "claim": "mechanical evidence contract only",
+      "record_original_path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/oracle-r16-finish/evidence.json"
+    },
+    {
+      "id": "package",
+      "status": "PASS",
+      "exit_code": 0,
+      "pinned_files": 167,
+      "local_links": 79
+    },
+    {
+      "id": "state-contract-vs-rev15",
+      "status": "PASS",
+      "exit_code": 0,
+      "artifacts": 39,
+      "claim": "mechanical-contract-only"
+    },
+    {
+      "id": "archive-hashes-json",
+      "status": "PASS",
+      "exit_code": 0,
+      "snapshot_hashes": 36
+    },
+    {
+      "id": "full-unit-suite",
+      "status": "NOT_RUN",
+      "reason": "Evidence/docs-only change; no shared helper, runtime or canonical film logic changes."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "actor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+  "fresh_actual_cli_execution": true,
+  "fresh_production_resume": "NOT_TESTED",
+  "prompt_utf8_bytes": 9294,
+  "encoded_image_bytes": 0,
+  "screenshots": 0,
+  "active_context": "NOT_MEASURED",
+  "transport_bytes": "NOT_MEASURED",
+  "authoring_time": "NOT_MEASURED",
+  "rework_time": "NOT_MEASURED",
+  "frames_wasted": "NOT_MEASURED",
+  "original_viewer_bytes": 10244,
+  "policy": {
+    "soft_checkpoint": 60000,
+    "stop_large_reads": 80000,
+    "qa_supervisor_interrupt": 60000,
+    "qa_target": 35000,
+    "qa_checkpoint": 45000
+  },
+  "tool_output_payload_utf8_bytes": 0,
+  "tool_output_count": 0,
+  "last_token_usage": {
+    "input_tokens": 52228,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 910,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 53138
+  },
+  "cumulative_usage_not_context": {
+    "input_tokens": 625944,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16720,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 642664
+  },
+  "max_input_proxy": 52228,
+  "tool_bytes_definition": "UTF-8 bytes of function_call_output.output; object outputs serialized with ensure_ascii=False. Not transport bytes.",
+  "director_last_observed_input_proxy": 93858,
+  "director_cap_compliance": false,
+  "overall_cap_compliance": false,
+  "limitations": [
+    "Fresh QA exceeded target35k/checkpoint45k; completed below60k supervisor threshold.",
+    "Primary had already exceeded80k; no overall context-cap compliance claim."
+  ]
+}

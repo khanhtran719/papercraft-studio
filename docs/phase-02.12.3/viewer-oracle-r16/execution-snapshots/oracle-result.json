@@ -1,0 +1,1377 @@
+{
+  "actor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+  "scope": "production frames 1000/1770 shadow and postprocess binding",
+  "checks": [
+    {
+      "id": "production-1000",
+      "status": "PASS"
+    },
+    {
+      "id": "production-1770",
+      "status": "PASS"
+    },
+    {
+      "id": "restore-shadow-post-after-cast",
+      "status": "PASS"
+    },
+    {
+      "id": "mutation-shadow",
+      "status": "PASS",
+      "evidence": [
+        {
+          "frame": 1000,
+          "status": "RED_REJECTED",
+          "differences": [
+            {
+              "path": "root.lights.0.world.0",
+              "actual": -57.07721540920443,
+              "expected": -32.97955915920443
+            },
+            {
+              "path": "root.lights.0.world.1",
+              "actual": 72.90038003196577,
+              "expected": 74.90038003196577
+            },
+            {
+              "path": "root.lights.0.world.2",
+              "actual": 27.254050786443095,
+              "expected": 40.361472661443095
+            },
+            {
+              "path": "root.lights.0.target.0",
+              "actual": -1,
+              "expected": 23.09765625
+            },
+            {
+              "path": "root.lights.0.target.1",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "path": "root.lights.0.target.2",
+              "actual": -12,
+              "expected": 1.107421875
+            },
+            {
+              "path": "root.lights.1.world.0",
+              "actual": 36.338291614026005,
+              "expected": 60.435947864026005
+            },
+            {
+              "path": "root.lights.1.world.1",
+              "actual": 41.48699068225111,
+              "expected": 43.48699068225111
+            },
+            {
+              "path": "root.lights.1.world.2",
+              "actual": 70.97398136450222,
+              "expected": 84.08140323950222
+            },
+            {
+              "path": "root.lights.1.target.0",
+              "actual": -1,
+              "expected": 23.09765625
+            },
+            {
+              "path": "root.lights.1.target.1",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "path": "root.lights.1.target.2",
+              "actual": -12,
+              "expected": 1.107421875
+            }
+          ]
+        },
+        {
+          "frame": 1770,
+          "status": "RED_REJECTED",
+          "differences": [
+            {
+              "path": "root.lights.0.world.0",
+              "actual": -57.07721540920443,
+              "expected": -26.071356034204427
+            },
+            {
+              "path": "root.lights.0.world.1",
+              "actual": 72.90038003196577,
+              "expected": 80.46038003196577
+            },
+            {
+              "path": "root.lights.0.world.2",
+              "actual": 27.254050786443095,
+              "expected": 39.746238286443095
+            },
+            {
+              "path": "root.lights.0.target.0",
+              "actual": -1,
+              "expected": 30.005859375
+            },
+            {
+              "path": "root.lights.0.target.1",
+              "actual": 0,
+              "expected": 7.5600000000000005
+            },
+            {
+              "path": "root.lights.0.target.2",
+              "actual": -12,
+              "expected": 0.4921875
+            },
+            {
+              "path": "root.lights.1.world.0",
+              "actual": 36.338291614026005,
+              "expected": 67.344150989026
+            },
+            {
+              "path": "root.lights.1.world.1",
+              "actual": 41.48699068225111,
+              "expected": 49.04699068225111
+            },
+            {
+              "path": "root.lights.1.world.2",
+              "actual": 70.97398136450222,
+              "expected": 83.46616886450222
+            },
+            {
+              "path": "root.lights.1.target.0",
+              "actual": -1,
+              "expected": 30.005859375
+            },
+            {
+              "path": "root.lights.1.target.1",
+              "actual": 0,
+              "expected": 7.5600000000000005
+            },
+            {
+              "path": "root.lights.1.target.2",
+              "actual": -12,
+              "expected": 0.4921875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutation-focus",
+      "status": "PASS",
+      "evidence": [
+        {
+          "frame": 1000,
+          "status": "RED_REJECTED",
+          "differences": [
+            {
+              "path": "root.focus.0",
+              "actual": 0,
+              "expected": 23.1
+            },
+            {
+              "path": "root.focus.1",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "path": "root.focus.2",
+              "actual": 0,
+              "expected": 1.1
+            },
+            {
+              "path": "root.dof.0",
+              "actual": 0.43213321645928204,
+              "expected": 0.5000000000000001
+            },
+            {
+              "path": "root.dof.1",
+              "actual": 16.014620639716078,
+              "expected": 9.159653422230122
+            },
+            {
+              "path": "root.grade.fallR",
+              "actual": 11.907593577000657,
+              "expected": 6.810615918531878
+            }
+          ]
+        },
+        {
+          "frame": 1770,
+          "status": "RED_REJECTED",
+          "differences": [
+            {
+              "path": "root.focus.0",
+              "actual": 0,
+              "expected": 30
+            },
+            {
+              "path": "root.focus.1",
+              "actual": 0,
+              "expected": 7.5600000000000005
+            },
+            {
+              "path": "root.focus.2",
+              "actual": 0,
+              "expected": 0.5
+            },
+            {
+              "path": "root.dof.0",
+              "actual": 0.20596121304888765,
+              "expected": 0.4999999999999999
+            },
+            {
+              "path": "root.dof.1",
+              "actual": 27.005728070956373,
+              "expected": 13.762358082828682
+            },
+            {
+              "path": "root.grade.fallR",
+              "actual": 20.66403975960472,
+              "expected": 10.53057758199585
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    {
+      "path": "/runtime/camera/shot.mjs",
+      "sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+      "sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    {
+      "path": "/runtime/animation/math.mjs",
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/motion.mjs",
+      "sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/assets.js",
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "/runtime/assets/registry.mjs",
+      "sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+    },
+    {
+      "path": "/runtime/assets/paper.mjs",
+      "sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+    },
+    {
+      "path": "/runtime/characters/layered-rig.mjs",
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/effective-profile.json",
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/scene.js",
+      "sha256": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "/runtime/camera/shot.mjs",
+      "sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+      "sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c"
+    },
+    {
+      "path": "/runtime/animation/math.mjs",
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/assets.js",
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/motion.mjs",
+      "sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+    },
+    {
+      "path": "/runtime/assets/paper.mjs",
+      "sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+    },
+    {
+      "path": "/runtime/characters/layered-rig.mjs",
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    },
+    {
+      "path": "/runtime/assets/registry.mjs",
+      "sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/effective-profile.json",
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    {
+      "path": "/runtime/camera/shot.mjs",
+      "sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+      "sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "/runtime/animation/math.mjs",
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/assets.js",
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/motion.mjs",
+      "sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+    },
+    {
+      "path": "/runtime/assets/paper.mjs",
+      "sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+    },
+    {
+      "path": "/runtime/characters/layered-rig.mjs",
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    },
+    {
+      "path": "/runtime/assets/registry.mjs",
+      "sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/effective-profile.json",
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    }
+  ],
+  "errors": [],
+  "encoded_image_bytes": 0,
+  "pids": {
+    "server": 61079,
+    "browser": [
+      {
+        "pid": 61080,
+        "type": "browser"
+      },
+      {
+        "pid": 61086,
+        "type": "GPU"
+      },
+      {
+        "pid": 61087,
+        "type": "network.mojom.NetworkService"
+      },
+      {
+        "pid": 61088,
+        "type": "storage.mojom.StorageService"
+      },
+      {
+        "pid": 61089,
+        "type": "mac_notifications.mojom.MacNotificationProvider"
+      }
+    ]
+  },
+  "candidate_sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+  "port": 65518,
+  "reference": {
+    "1000": {
+      "snapshot": {
+        "camera": {
+          "pos": [
+            25.253433629915126,
+            3.7178112099717087,
+            9.835622419943418
+          ],
+          "quaternion": [
+            -0.0935023445622277,
+            0.12001660054741066,
+            0.011354755951477832,
+            0.9882936793644348
+          ],
+          "fov": 37,
+          "near": 0.1,
+          "far": 600
+        },
+        "target": [
+          23.1,
+          2,
+          1.1
+        ],
+        "lights": [
+          {
+            "type": "DirectionalLight",
+            "color": [
+              1,
+              0.775822218312646,
+              0.508881320845802
+            ],
+            "intensity": 1.45,
+            "world": [
+              -32.97955915920443,
+              74.90038003196577,
+              40.361472661443095
+            ],
+            "target": [
+              23.09765625,
+              2,
+              1.107421875
+            ],
+            "ground": null,
+            "shadow": {
+              "left": -18,
+              "right": 18,
+              "top": 18,
+              "bottom": -18,
+              "near": 40,
+              "far": 160,
+              "mapSize": [
+                2048,
+                2048
+              ]
+            }
+          },
+          {
+            "type": "DirectionalLight",
+            "color": [
+              0.5775804404214573,
+              0.6375968739867731,
+              0.5647115056965487
+            ],
+            "intensity": 0.56,
+            "world": [
+              60.435947864026005,
+              43.48699068225111,
+              84.08140323950222
+            ],
+            "target": [
+              23.09765625,
+              2,
+              1.107421875
+            ],
+            "ground": null,
+            "shadow": {
+              "left": -5,
+              "right": 5,
+              "top": 5,
+              "bottom": -5,
+              "near": 0.5,
+              "far": 500,
+              "mapSize": [
+                512,
+                512
+              ]
+            }
+          },
+          {
+            "type": "HemisphereLight",
+            "color": [
+              0.6724431569510133,
+              0.6866853124288864,
+              0.5775804404214573
+            ],
+            "intensity": 0.4,
+            "world": [
+              0,
+              1,
+              0
+            ],
+            "target": null,
+            "ground": [
+              0.3277780980458375,
+              0.3139887133649649,
+              0.22322795730611386
+            ],
+            "shadow": null
+          }
+        ],
+        "focus": [
+          23.1,
+          2,
+          1.1
+        ],
+        "post": {
+          "focusBand": 0.75,
+          "ramp": 0.5,
+          "maxBlur": 2,
+          "nearGain": 1.6,
+          "farGain": 1,
+          "depthWeight": 0.35,
+          "taps": 40,
+          "highlightBoost": 0.35,
+          "falloff": 0.12,
+          "falloffTint": 0.07,
+          "edgeLine": 0.025,
+          "edgeLineColor": "#c2aa94",
+          "edgeLinePx": 1.1,
+          "ao": 0.24,
+          "aoRadius": 0.4,
+          "aoBias": 0.035,
+          "aoTint": "#5a3214",
+          "exposure": 1.15,
+          "tint": [
+            1,
+            1,
+            1
+          ],
+          "saturation": 0.91,
+          "contrast": 1.02,
+          "greenDesat": 0.3,
+          "shadowTint": "#748075",
+          "shadowLift": 0.03,
+          "haze": "#d8bf8e",
+          "hazeStart": 34,
+          "hazeEnd": 95,
+          "hazeAmount": 0,
+          "vignette": 0.1,
+          "vignetteColor": "#2a170b",
+          "grain": 0.002,
+          "grainSize": 1.3,
+          "chroma": 0.55,
+          "sharpen": 0.3
+        },
+        "dof": [
+          0.5000000000000001,
+          9.159653422230122,
+          0.75,
+          0.5
+        ],
+        "dof2": [
+          1,
+          1.6,
+          1,
+          0.35
+        ],
+        "grade": {
+          "camera": [
+            0.9709341702206513,
+            6.938893903907228e-18,
+            -0.2393466880864144,
+            0,
+            -0.04488733415028495,
+            0.9822567621572976,
+            -0.18209003385452663,
+            0,
+            0.23509990287283405,
+            0.18754107069189405,
+            0.9537066543088194,
+            0,
+            25.253433629915126,
+            3.7178112099717087,
+            9.835622419943418,
+            1
+          ],
+          "fallR": 6.810615918531878
+        }
+      },
+      "arithmetic": {
+        "texel": 0.017578125,
+        "target": [
+          23.1,
+          2,
+          1.1
+        ],
+        "snapped": [
+          23.09765625,
+          2,
+          1.107421875
+        ],
+        "lightWorld": [
+          [
+            -32.97955915920443,
+            74.90038003196577,
+            40.361472661443095
+          ],
+          [
+            60.435947864026005,
+            43.48699068225111,
+            84.08140323950222
+          ]
+        ],
+        "focusDistance": 9.159653422230123,
+        "dofBand": 0.75,
+        "dofRamp": 0.5
+      },
+      "context": {
+        "fitShadow": "function",
+        "setFocus": "function",
+        "postIdentity": true
+      },
+      "evening": false
+    },
+    "1770": {
+      "snapshot": {
+        "camera": {
+          "pos": [
+            35.3,
+            9.81,
+            13
+          ],
+          "quaternion": [
+            -0.08037776547881342,
+            0.19849968536192186,
+            0.016336200723968335,
+            0.976662898995225
+          ],
+          "fov": 38,
+          "near": 0.1,
+          "far": 600
+        },
+        "target": [
+          30,
+          7.5600000000000005,
+          0.5
+        ],
+        "lights": [
+          {
+            "type": "DirectionalLight",
+            "color": [
+              1,
+              0.6038273388475408,
+              0.28314874041918053
+            ],
+            "intensity": 1.2,
+            "world": [
+              -26.071356034204427,
+              80.46038003196577,
+              39.746238286443095
+            ],
+            "target": [
+              30.005859375,
+              7.5600000000000005,
+              0.4921875
+            ],
+            "ground": null,
+            "shadow": {
+              "left": -18,
+              "right": 18,
+              "top": 18,
+              "bottom": -18,
+              "near": 40,
+              "far": 160,
+              "mapSize": [
+                2048,
+                2048
+              ]
+            }
+          },
+          {
+            "type": "DirectionalLight",
+            "color": [
+              0.3813260114221238,
+              0.46778379610254284,
+              0.6104955708001716
+            ],
+            "intensity": 0.48,
+            "world": [
+              67.344150989026,
+              49.04699068225111,
+              83.46616886450222
+            ],
+            "target": [
+              30.005859375,
+              7.5600000000000005,
+              0.4921875
+            ],
+            "ground": null,
+            "shadow": {
+              "left": -5,
+              "right": 5,
+              "top": 5,
+              "bottom": -5,
+              "near": 0.5,
+              "far": 500,
+              "mapSize": [
+                512,
+                512
+              ]
+            }
+          },
+          {
+            "type": "HemisphereLight",
+            "color": [
+              0.33245153633549385,
+              0.4286904966038916,
+              0.5647115056965487
+            ],
+            "intensity": 0.25,
+            "world": [
+              0,
+              1,
+              0
+            ],
+            "target": null,
+            "ground": [
+              0.3277780980458375,
+              0.3139887133649649,
+              0.22322795730611386
+            ],
+            "shadow": null
+          }
+        ],
+        "focus": [
+          30,
+          7.5600000000000005,
+          0.5
+        ],
+        "post": {
+          "focusBand": 0.75,
+          "ramp": 0.5,
+          "maxBlur": 2,
+          "nearGain": 1.6,
+          "farGain": 1,
+          "depthWeight": 0.35,
+          "taps": 40,
+          "highlightBoost": 0.35,
+          "falloff": 0.12,
+          "falloffTint": 0.07,
+          "edgeLine": 0.025,
+          "edgeLineColor": "#c2aa94",
+          "edgeLinePx": 1.1,
+          "ao": 0.24,
+          "aoRadius": 0.4,
+          "aoBias": 0.035,
+          "aoTint": "#5a3214",
+          "exposure": 1.18,
+          "tint": [
+            1,
+            1,
+            1
+          ],
+          "saturation": 0.9,
+          "contrast": 1.02,
+          "greenDesat": 0.3,
+          "shadowTint": "#748075",
+          "shadowLift": 0.03,
+          "haze": "#d8bf8e",
+          "hazeStart": 34,
+          "hazeEnd": 95,
+          "hazeAmount": 0,
+          "vignette": 0.1,
+          "vignetteColor": "#2a170b",
+          "grain": 0.002,
+          "grainSize": 1.3,
+          "chroma": 0.55,
+          "sharpen": 0.3
+        },
+        "dof": [
+          0.4999999999999999,
+          13.762358082828682,
+          0.75,
+          0.5
+        ],
+        "dof2": [
+          1,
+          1.6,
+          1,
+          0.35
+        ],
+        "grade": {
+          "camera": [
+            0.9206620069142485,
+            0,
+            -0.39036069093164116,
+            0,
+            -0.06381984463055523,
+            0.9865450867250781,
+            -0.15051850148715865,
+            0,
+            0.38510842168921733,
+            0.16348942430202631,
+            0.9082745794557018,
+            0,
+            35.3,
+            9.81,
+            13,
+            1
+          ],
+          "fallR": 10.53057758199585
+        }
+      },
+      "arithmetic": {
+        "texel": 0.017578125,
+        "target": [
+          30,
+          7.5600000000000005,
+          0.5
+        ],
+        "snapped": [
+          30.005859375,
+          7.5600000000000005,
+          0.4921875
+        ],
+        "lightWorld": [
+          [
+            -26.071356034204427,
+            80.46038003196577,
+            39.746238286443095
+          ],
+          [
+            67.344150989026,
+            49.04699068225111,
+            83.46616886450222
+          ]
+        ],
+        "focusDistance": 13.762358082828682,
+        "dofBand": 0.75,
+        "dofRamp": 0.5
+      },
+      "context": {
+        "fitShadow": "function",
+        "setFocus": "function",
+        "postIdentity": true
+      },
+      "evening": true
+    }
+  },
+  "actual": {
+    "1000": {
+      "camera": {
+        "pos": [
+          25.253433629915126,
+          3.7178112099717087,
+          9.835622419943418
+        ],
+        "quaternion": [
+          -0.0935023445622277,
+          0.12001660054741066,
+          0.011354755951477832,
+          0.9882936793644348
+        ],
+        "fov": 37,
+        "near": 0.1,
+        "far": 600
+      },
+      "target": [
+        23.1,
+        2,
+        1.1
+      ],
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "color": [
+            1,
+            0.775822218312646,
+            0.508881320845802
+          ],
+          "intensity": 1.45,
+          "world": [
+            -32.97955915920443,
+            74.90038003196577,
+            40.361472661443095
+          ],
+          "target": [
+            23.09765625,
+            2,
+            1.107421875
+          ],
+          "ground": null,
+          "shadow": {
+            "left": -18,
+            "right": 18,
+            "top": 18,
+            "bottom": -18,
+            "near": 40,
+            "far": 160,
+            "mapSize": [
+              2048,
+              2048
+            ]
+          }
+        },
+        {
+          "type": "DirectionalLight",
+          "color": [
+            0.5775804404214573,
+            0.6375968739867731,
+            0.5647115056965487
+          ],
+          "intensity": 0.56,
+          "world": [
+            60.435947864026005,
+            43.48699068225111,
+            84.08140323950222
+          ],
+          "target": [
+            23.09765625,
+            2,
+            1.107421875
+          ],
+          "ground": null,
+          "shadow": {
+            "left": -5,
+            "right": 5,
+            "top": 5,
+            "bottom": -5,
+            "near": 0.5,
+            "far": 500,
+            "mapSize": [
+              512,
+              512
+            ]
+          }
+        },
+        {
+          "type": "HemisphereLight",
+          "color": [
+            0.6724431569510133,
+            0.6866853124288864,
+            0.5775804404214573
+          ],
+          "intensity": 0.4,
+          "world": [
+            0,
+            1,
+            0
+          ],
+          "target": null,
+          "ground": [
+            0.3277780980458375,
+            0.3139887133649649,
+            0.22322795730611386
+          ],
+          "shadow": null
+        }
+      ],
+      "focus": [
+        23.1,
+        2,
+        1.1
+      ],
+      "post": {
+        "focusBand": 0.75,
+        "ramp": 0.5,
+        "maxBlur": 2,
+        "nearGain": 1.6,
+        "farGain": 1,
+        "depthWeight": 0.35,
+        "taps": 40,
+        "highlightBoost": 0.35,
+        "falloff": 0.12,
+        "falloffTint": 0.07,
+        "edgeLine": 0.025,
+        "edgeLineColor": "#c2aa94",
+        "edgeLinePx": 1.1,
+        "ao": 0.24,
+        "aoRadius": 0.4,
+        "aoBias": 0.035,
+        "aoTint": "#5a3214",
+        "exposure": 1.15,
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "saturation": 0.91,
+        "contrast": 1.02,
+        "greenDesat": 0.3,
+        "shadowTint": "#748075",
+        "shadowLift": 0.03,
+        "haze": "#d8bf8e",
+        "hazeStart": 34,
+        "hazeEnd": 95,
+        "hazeAmount": 0,
+        "vignette": 0.1,
+        "vignetteColor": "#2a170b",
+        "grain": 0.002,
+        "grainSize": 1.3,
+        "chroma": 0.55,
+        "sharpen": 0.3
+      },
+      "dof": [
+        0.5000000000000001,
+        9.159653422230122,
+        0.75,
+        0.5
+      ],
+      "dof2": [
+        1,
+        1.6,
+        1,
+        0.35
+      ],
+      "grade": {
+        "camera": [
+          0.9709341702206513,
+          6.938893903907228e-18,
+          -0.2393466880864144,
+          0,
+          -0.04488733415028495,
+          0.9822567621572976,
+          -0.18209003385452663,
+          0,
+          0.23509990287283405,
+          0.18754107069189405,
+          0.9537066543088194,
+          0,
+          25.253433629915126,
+          3.7178112099717087,
+          9.835622419943418,
+          1
+        ],
+        "fallR": 6.810615918531878
+      }
+    },
+    "1770": {
+      "camera": {
+        "pos": [
+          35.3,
+          9.81,
+          13
+        ],
+        "quaternion": [
+          -0.08037776547881342,
+          0.19849968536192186,
+          0.016336200723968335,
+          0.976662898995225
+        ],
+        "fov": 38,
+        "near": 0.1,
+        "far": 600
+      },
+      "target": [
+        30,
+        7.5600000000000005,
+        0.5
+      ],
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "color": [
+            1,
+            0.6038273388475408,
+            0.28314874041918053
+          ],
+          "intensity": 1.2,
+          "world": [
+            -26.071356034204427,
+            80.46038003196577,
+            39.746238286443095
+          ],
+          "target": [
+            30.005859375,
+            7.5600000000000005,
+            0.4921875
+          ],
+          "ground": null,
+          "shadow": {
+            "left": -18,
+            "right": 18,
+            "top": 18,
+            "bottom": -18,
+            "near": 40,
+            "far": 160,
+            "mapSize": [
+              2048,
+              2048
+            ]
+          }
+        },
+        {
+          "type": "DirectionalLight",
+          "color": [
+            0.3813260114221238,
+            0.46778379610254284,
+            0.6104955708001716
+          ],
+          "intensity": 0.48,
+          "world": [
+            67.344150989026,
+            49.04699068225111,
+            83.46616886450222
+          ],
+          "target": [
+            30.005859375,
+            7.5600000000000005,
+            0.4921875
+          ],
+          "ground": null,
+          "shadow": {
+            "left": -5,
+            "right": 5,
+            "top": 5,
+            "bottom": -5,
+            "near": 0.5,
+            "far": 500,
+            "mapSize": [
+              512,
+              512
+            ]
+          }
+        },
+        {
+          "type": "HemisphereLight",
+          "color": [
+            0.33245153633549385,
+            0.4286904966038916,
+            0.5647115056965487
+          ],
+          "intensity": 0.25,
+          "world": [
+            0,
+            1,
+            0
+          ],
+          "target": null,
+          "ground": [
+            0.3277780980458375,
+            0.3139887133649649,
+            0.22322795730611386
+          ],
+          "shadow": null
+        }
+      ],
+      "focus": [
+        30,
+        7.5600000000000005,
+        0.5
+      ],
+      "post": {
+        "focusBand": 0.75,
+        "ramp": 0.5,
+        "maxBlur": 2,
+        "nearGain": 1.6,
+        "farGain": 1,
+        "depthWeight": 0.35,
+        "taps": 40,
+        "highlightBoost": 0.35,
+        "falloff": 0.12,
+        "falloffTint": 0.07,
+        "edgeLine": 0.025,
+        "edgeLineColor": "#c2aa94",
+        "edgeLinePx": 1.1,
+        "ao": 0.24,
+        "aoRadius": 0.4,
+        "aoBias": 0.035,
+        "aoTint": "#5a3214",
+        "exposure": 1.18,
+        "tint": [
+          1,
+          1,
+          1
+        ],
+        "saturation": 0.9,
+        "contrast": 1.02,
+        "greenDesat": 0.3,
+        "shadowTint": "#748075",
+        "shadowLift": 0.03,
+        "haze": "#d8bf8e",
+        "hazeStart": 34,
+        "hazeEnd": 95,
+        "hazeAmount": 0,
+        "vignette": 0.1,
+        "vignetteColor": "#2a170b",
+        "grain": 0.002,
+        "grainSize": 1.3,
+        "chroma": 0.55,
+        "sharpen": 0.3
+      },
+      "dof": [
+        0.4999999999999999,
+        13.762358082828682,
+        0.75,
+        0.5
+      ],
+      "dof2": [
+        1,
+        1.6,
+        1,
+        0.35
+      ],
+      "grade": {
+        "camera": [
+          0.9206620069142485,
+          0,
+          -0.39036069093164116,
+          0,
+          -0.06381984463055523,
+          0.9865450867250781,
+          -0.15051850148715865,
+          0,
+          0.38510842168921733,
+          0.16348942430202631,
+          0.9082745794557018,
+          0,
+          35.3,
+          9.81,
+          13,
+          1
+        ],
+        "fallR": 10.53057758199585
+      }
+    }
+  },
+  "shadow_mutant_sha256": "4c52d1b3d57235c925854c5fb1313dce92527e1591497893e840d0a17111fe7a",
+  "focus_mutant_sha256": "fed34972cac580e9f326541b66ae2c4a6b4d4f5d43d7aa4732f54456634e0a1e",
+  "status": "PASS",
+  "cleanup": {
+    "browser_closed": true,
+    "server_closed": true,
+    "browser_pids_alive": []
+  }
+}

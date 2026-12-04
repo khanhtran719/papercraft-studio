@@ -1,0 +1,30 @@
+{
+  "observed_at": "2026-12-04T10:20:41.341808+00:00",
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "head": "f421abe84cafd34f3e07534ec153b215b329329a",
+  "state_sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+  "baseline_files_checked": 2443,
+  "baseline_changes": [],
+  "previous_cli_exit": {
+    "exit_code": 1,
+    "finished_at": 1796378442.370396
+  },
+  "known_orphan": {
+    "pid": 53856,
+    "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2",
+    "headless": true,
+    "isolated_profile": "playwright_chromiumdev_profile-YJQ3Xa",
+    "argv_sha256": "27334a9a12387328ad5f23c34f206e1cb33ed54582e730ec4a1bd684021d2f33",
+    "owned_descendants": [
+      53856,
+      53863,
+      53866,
+      53875
+    ]
+  },
+  "old_lock_preserved": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r2/oracle-r16-finish/.evidence-cc9458e3c303978f1287b28a3a325b9aec3d84ee0744506f318f8f584cd5756e.lock",
+  "cleanup": {
+    "signal": "SIGTERM",
+    "survivors": []
+  }
+}

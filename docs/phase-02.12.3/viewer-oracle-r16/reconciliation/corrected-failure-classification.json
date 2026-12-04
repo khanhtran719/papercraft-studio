@@ -1,0 +1,13 @@
+{
+  "classification": "CONNECTION_INTERRUPTED_AFTER_ACCEPTANCE",
+  "provider_code": "invalid_prompt",
+  "http_status": "NOT_MEASURED",
+  "is_confirmed_413": false,
+  "is_confirmed_429": false,
+  "request_id": "7c35f8e4-ebb6-4a9a-ba6c-d9636622fd06",
+  "error_sha256_sorted_json": "eeaab93ce52566c10f8181b65a9876975250293d60ea94aec4a164d2b11585b1",
+  "actor": "01a2406e-5119-73a1-85da-321a12c501b1",
+  "event_timestamp": "2026-12-04T09:46:57.304Z",
+  "meaning": "Connection interrupted after request acceptance; quota may have been used; manual retry advised. Distinct from historical HTTP429 and background413.",
+  "historical_report_preserved": true
+}

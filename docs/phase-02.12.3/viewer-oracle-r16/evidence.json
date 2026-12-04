@@ -1,0 +1,150 @@
+{
+  "status": "TECHNICAL_PASS_PHASE_HOLD",
+  "case": "FLAGSHIP-015",
+  "scope": "sequence:n015-threshold; static viewer shadow/focus bindings at1000/1770",
+  "actor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+  "director": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "parent_state": {
+    "revision": 16,
+    "sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9"
+  },
+  "head_before_report_commit": "f421abe84cafd34f3e07534ec153b215b329329a",
+  "candidate_outputs": [
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+      "bytes": 1070,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+      "bytes": 9174,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    }
+  ],
+  "source_inputs": {
+    "source": {
+      "path": "source.txt",
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "profile": {
+      "path": "effective-profile.json",
+      "version": 1,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    "classification": {
+      "path": "source-classification.json",
+      "version": 1,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    "pilot-authority": {
+      "path": "pilot/authorization.json",
+      "version": 1,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    },
+    "cinematic": {
+      "path": "cinematic.json",
+      "version": 1,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+    },
+    "p02123-canonical-layout": {
+      "path": "design-r1/layout.mjs",
+      "version": 1,
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    "p02123-canonical-assembly": {
+      "path": "design-r1/assembly.mjs",
+      "version": 1,
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    "p02123-canonical-adapters": {
+      "path": "design-r1/adapters.mjs",
+      "version": 1,
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    "p02123-layout-inputs": {
+      "path": "production/phase-02.12.3/r6/layout-inputs.json",
+      "version": 1,
+      "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+    }
+  },
+  "runtime_oracle_sha256": "13631a8b7741c48525efa8452da0dd812a0d3560b6ba5bac8d63ea4c7a85b7ec",
+  "checks": [
+    {
+      "id": "inputs",
+      "status": "pass",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/receipt.json",
+      "artifact_sha256": "4c3905079865bf600d26d473e81f1d55e5452ca051c8f51614854726dedce0a3"
+    },
+    {
+      "id": "oracle",
+      "status": "pass",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/receipt.json",
+      "artifact_sha256": "9885d1af45253e60a9ec0d1826cab546879f5f15dc911c19dcfe1df4c047222b"
+    },
+    {
+      "id": "integrity",
+      "status": "pass",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/receipt.json",
+      "artifact_sha256": "0763fab1912c44b5f1addb0f3fbe875353b22762dbcf1441932fbb0d127f4b15"
+    }
+  ],
+  "oracle_checks": [
+    {
+      "id": "production-1000",
+      "status": "PASS",
+      "frames": []
+    },
+    {
+      "id": "production-1770",
+      "status": "PASS",
+      "frames": []
+    },
+    {
+      "id": "restore-shadow-post-after-cast",
+      "status": "PASS",
+      "frames": []
+    },
+    {
+      "id": "mutation-shadow",
+      "status": "PASS",
+      "frames": [
+        1000,
+        1770
+      ]
+    },
+    {
+      "id": "mutation-focus",
+      "status": "PASS",
+      "frames": [
+        1000,
+        1770
+      ]
+    }
+  ],
+  "validator": {
+    "status": "PASS",
+    "scope": "mechanical engineering evidence contract",
+    "live_record": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/oracle-r16-finish/evidence.json"
+  },
+  "independence": {
+    "fresh_executor": true,
+    "same_oracle_as_prior_author": true,
+    "self_review_by_executor": true,
+    "independent_visual_reviewer": false
+  },
+  "archive_semantics": "Exact snapshots preserve original cwd and execution paths. They are not relocated live receipts or film registrations. Manifest hashes bind actual copied bytes.",
+  "limitations": [
+    "GPU/WebGL runtime state, shadow/focus and postprocess uniform checks only; no pixel screenshot comparison or visual approval.",
+    "Existing six-mode checks inherited from pinned viewer-staging-r16; not rerun.",
+    "Full suite NOT_RUN: no helper/runtime/canonical source behavior changes.",
+    "Operational finding p02123-required-context-budget stays OPEN pending director CAS reconciliation.",
+    "Source PENDING; G1 HOLD; G2-G4 NOT_RUN; viewer UNREGISTERED_STAGING_ONLY."
+  ]
+}

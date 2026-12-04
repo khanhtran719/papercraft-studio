@@ -1,0 +1,114 @@
+{
+  "observed_at": "2026-12-04T10:23:45.909304+00:00",
+  "tracked_pids": [
+    61079,
+    61080,
+    61086,
+    61087,
+    61088,
+    61089,
+    61090,
+    61092,
+    61093
+  ],
+  "tracked_survivors": [],
+  "scope_cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution",
+  "scope_processes": [
+    {
+      "pid": 60232,
+      "command": "codex",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60249,
+      "command": "node_repl",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60250,
+      "command": "node",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60261,
+      "command": "node",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60886,
+      "command": "codex-code-mode-host",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 61644,
+      "command": "zsh",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 61645,
+      "command": "python3.9",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 61668,
+      "command": "lsof",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    }
+  ],
+  "observer_pids": [
+    61644,
+    61645
+  ],
+  "scope_non_observer_processes": [
+    {
+      "pid": 60232,
+      "command": "codex",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60249,
+      "command": "node_repl",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60250,
+      "command": "node",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60261,
+      "command": "node",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 60886,
+      "command": "codex-code-mode-host",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    },
+    {
+      "pid": 61668,
+      "command": "lsof",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution"
+    }
+  ],
+  "lsof_scan_exit": 0,
+  "listener_port": 65518,
+  "listener_output": "",
+  "listener_exit": 1,
+  "oracle_cleanup": {
+    "browser_closed": true,
+    "server_closed": true,
+    "browser_pids_alive": []
+  },
+  "zero_owned_orphans": true,
+  "preexisting_runtime_evidence": "60232 60172 codex            02:37\n60249 60232 /Applications/Ch 02:36\n60250 60232 /Users/trankhanh 02:36\n60261 60250 /Users/trankhanh 02:36\n60886 60232 /Users/trankhanh 02:24\n",
+  "runtime_pids": [
+    60232,
+    60249,
+    60250,
+    60261,
+    60886
+  ],
+  "runtime_classification": "Existing Codex host 60232 and its runtime descendants; elapsed predates oracle. Scope cwd alone does not identify test ownership. Observer lsof was also present during scan.",
+  "ownership_scope": "Only positively identified oracle/server/browser descendants recorded during this run; no claim that cwd is empty of live host processes."
+}

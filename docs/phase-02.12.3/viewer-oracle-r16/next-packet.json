@@ -1,0 +1,29 @@
+{
+  "status": "AWAIT_DIRECTOR_RECONCILIATION",
+  "one_next_action": "Director: inspect the pinned successful fresh execution and validate a fixture revision resolving only p02123-required-context-budget; then CAS the resolution if valid. Do not publish viewer before a separately registered reservation and actual producer write_reserved receipt.",
+  "scope": "sequence:n015-threshold",
+  "parent_state": {
+    "revision": 16,
+    "sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9"
+  },
+  "read_actual_head": true,
+  "evidence": "docs/phase-02.12.3/viewer-oracle-r16/evidence.json",
+  "candidate_reference": "docs/phase-02.12.3/viewer-staging-r16/output-hashes.json",
+  "blocker": "p02123-required-context-budget",
+  "next_owner": "director",
+  "director_context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "constraints": [
+    "Fresh bounded context; no full-chat fork. At most one external task.",
+    "Preserve source/classification/profile/authority, state history, cancelled reservations, media and voice lock.",
+    "Recheck hashes/processes/locks; observations expire after300seconds.",
+    "Do not impersonate old producer or copy staged bytes directly into film paths.",
+    "No screenshots in this technical packet; stills and visual/user design review follow valid registration/publication.",
+    "No .4-.6, Phase03, push or merge."
+  ],
+  "budgets": {
+    "checkpoint": 60000,
+    "stop_new_large_reads": 80000,
+    "encoded_images": 0
+  },
+  "active_external_tasks": 0
+}

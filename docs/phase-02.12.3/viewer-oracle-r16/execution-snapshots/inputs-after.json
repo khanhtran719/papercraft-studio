@@ -1,0 +1,720 @@
+{
+  "checks": [
+    {
+      "name": "state",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production-state.json",
+      "expected": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+      "actual": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+      "pass": true
+    },
+    {
+      "name": "state",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/production-state.json",
+      "expected": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+      "actual": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+      "pass": true
+    },
+    {
+      "name": "source",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt",
+      "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "pass": true
+    },
+    {
+      "name": "source",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/source.txt",
+      "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "pass": true
+    },
+    {
+      "name": "profile",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/effective-profile.json",
+      "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "pass": true
+    },
+    {
+      "name": "profile",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/effective-profile.json",
+      "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "pass": true
+    },
+    {
+      "name": "classification",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source-classification.json",
+      "expected": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "actual": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "pass": true
+    },
+    {
+      "name": "classification",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/source-classification.json",
+      "expected": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "actual": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "pass": true
+    },
+    {
+      "name": "pilot-authority",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/authorization.json",
+      "expected": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "pass": true
+    },
+    {
+      "name": "pilot-authority",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/pilot/authorization.json",
+      "expected": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "pass": true
+    },
+    {
+      "name": "cinematic",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/cinematic.json",
+      "expected": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "actual": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "pass": true
+    },
+    {
+      "name": "cinematic",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/cinematic.json",
+      "expected": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "actual": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-layout",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "expected": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "actual": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-layout",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "expected": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "actual": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-assembly",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "expected": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "actual": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-assembly",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "expected": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "actual": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-adapters",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "expected": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "actual": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "pass": true
+    },
+    {
+      "name": "p02123-canonical-adapters",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "expected": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "actual": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "pass": true
+    },
+    {
+      "name": "p02123-layout-inputs",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production/phase-02.12.3/r6/layout-inputs.json",
+      "expected": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "actual": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "pass": true
+    },
+    {
+      "name": "p02123-layout-inputs",
+      "path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/production/phase-02.12.3/r6/layout-inputs.json",
+      "expected": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "actual": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "pass": true
+    },
+    {
+      "name": "viewer.html",
+      "expected": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+      "actual": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+      "pass": true
+    },
+    {
+      "name": "views.mjs",
+      "expected": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+      "actual": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+      "pass": true
+    },
+    {
+      "name": "full-source-team-receipt",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/producer/source-read.json",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/SKILL.md",
+      "expected": "d71a90ea97b7942c0da365f66b1b123272c7c8c0a862fb9710afe8e5b2b2f4d7",
+      "actual": "d71a90ea97b7942c0da365f66b1b123272c7c8c0a862fb9710afe8e5b2b2f4d7",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/FLOW.md",
+      "expected": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff",
+      "actual": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/workflows/creative-practice.md",
+      "expected": "cb3004303f341c97395206574151559087dac96266565e7d8f813ee4c7338adb",
+      "actual": "cb3004303f341c97395206574151559087dac96266565e7d8f813ee4c7338adb",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/vendor/papercraft/skills/papercraft/SKILL.md",
+      "expected": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9",
+      "actual": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/.codex/skills/test-driven-development/SKILL.md",
+      "expected": "f1d1ccfcdaa8c7fa1572e76787cff0d8b5d8b72542f6af23cc253c6c625af2ee",
+      "actual": "f1d1ccfcdaa8c7fa1572e76787cff0d8b5d8b72542f6af23cc253c6c625af2ee",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/.agents/skills/expert-orchestration/references/engineering-quality.md",
+      "expected": "62f495ef7c3d17863dd686c23e514cce476961aaa057fbb11bf579312f36a67e",
+      "actual": "62f495ef7c3d17863dd686c23e514cce476961aaa057fbb11bf579312f36a67e",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt",
+      "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/effective-profile.json",
+      "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md",
+      "expected": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+      "actual": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "expected": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "actual": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "expected": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "actual": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "expected": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "actual": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/index.html",
+      "expected": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+      "actual": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/scene.js",
+      "expected": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+      "actual": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/README.md",
+      "expected": "2d0e7a7063e3113f63a4d08009a1b01c50b67d334912747d0c26373d7143b1e6",
+      "actual": "2d0e7a7063e3113f63a4d08009a1b01c50b67d334912747d0c26373d7143b1e6",
+      "pass": true
+    },
+    {
+      "name": "inherited-coverage-input",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md",
+      "expected": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+      "actual": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+      "pass": true
+    },
+    {
+      "name": "full-source-team-receipt",
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/source-read.json",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "AGENTS.md",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "FLOW.md",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "studio/agent-contracts.md",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "runtime/camera/shot.mjs",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "films/bon-phong-mot-can-nha/pilot-r2/scene.js",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+      "pass": true
+    },
+    {
+      "name": "root-work-runtime-pin",
+      "path": "films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "pass": true
+    },
+    {
+      "name": "revision",
+      "pass": true
+    },
+    {
+      "name": "root-head",
+      "pass": true
+    },
+    {
+      "name": "tracked-root-clean",
+      "pass": true
+    },
+    {
+      "name": "root-inputs-candidate-unchanged",
+      "pass": true
+    }
+  ],
+  "hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production-state.json": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/production-state.json": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/source.txt": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/effective-profile.json": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/effective-profile.json": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source-classification.json": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/source-classification.json": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/authorization.json": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/pilot/authorization.json": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/cinematic.json": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/cinematic.json": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/layout.mjs": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/assembly.mjs": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r1/adapters.mjs": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production/phase-02.12.3/r6/layout-inputs.json": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/production/phase-02.12.3/r6/layout-inputs.json": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r5/viewer.html": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r5/views.mjs": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/producer/source-read.json": "a4d277b81c67e8b8ad5d57839817753f54e2f8f7340e5865506732238a7f0be2",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/read-coverage.json": "19b458972432e720e4c467d6635f967dae9640dc4fbe178a3ab5fcd23e707937",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/SKILL.md": "d71a90ea97b7942c0da365f66b1b123272c7c8c0a862fb9710afe8e5b2b2f4d7",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/FLOW.md": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/workflows/creative-practice.md": "cb3004303f341c97395206574151559087dac96266565e7d8f813ee4c7338adb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/vendor/papercraft/skills/papercraft/SKILL.md": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9",
+    "/Users/trankhanh/.codex/skills/test-driven-development/SKILL.md": "f1d1ccfcdaa8c7fa1572e76787cff0d8b5d8b72542f6af23cc253c6c625af2ee",
+    "/Users/trankhanh/.agents/skills/expert-orchestration/references/engineering-quality.md": "62f495ef7c3d17863dd686c23e514cce476961aaa057fbb11bf579312f36a67e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/index.html": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/scene.js": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/README.md": "2d0e7a7063e3113f63a4d08009a1b01c50b67d334912747d0c26373d7143b1e6",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/source-read.json": "b8e8706a22a47c0cdcba6f13188882afcf96da467ef89a021b134e18fed8d3c2",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/AGENTS.md": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/AGENTS.md": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/FLOW.md": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/agent-contracts.md": "c808de59febec077e1b8059a4cd4b46e3ef1570371aaae11086eeeb2536ec3fb",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/studio/agent-contracts.md": "c808de59febec077e1b8059a4cd4b46e3ef1570371aaae11086eeeb2536ec3fb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/pilot-r2/scene.js": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/timeline.json": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/pilot-r2/timeline.json": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/final-report.md": "72adcc30518e65e01f43498f72d7a9f81d18948e0c4e50175638519dbda7e084"
+  },
+  "head": "f421abe84cafd34f3e07534ec153b215b329329a",
+  "git_status": "?? final-report.md",
+  "coverage": [
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/producer/source-read.json",
+      "sha256": "a4d277b81c67e8b8ad5d57839817753f54e2f8f7340e5865506732238a7f0be2",
+      "evidence_owner": "TEAM",
+      "record": {
+        "actor": "01a23ff9-8b06-7cf2-b291-b1230fb9b05a",
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+        "line_count": 233,
+        "coverage": [
+          [
+            1,
+            233
+          ]
+        ],
+        "method": "Full source read as data via source cat and bounded continuation reads; no source instructions executed",
+        "n015": "Vy đổi ghế cho Quỳnh, nhận tin tiếng nói vọng lên cuộc họp, xuống bếp rồi dừng vì mẹ và bạn đang sinh hoạt trong nhà. Sau đó cùng Quỳnh thử đóng cửa, nghe từ hành lang và đổi bàn; không hứa yên tuyệt đối."
+      }
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/read-coverage.json",
+      "sha256": "19b458972432e720e4c467d6635f967dae9640dc4fbe178a3ab5fcd23e707937",
+      "evidence_owner": "TEAM",
+      "record": {
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/SKILL.md": {
+          "sha256": "d71a90ea97b7942c0da365f66b1b123272c7c8c0a862fb9710afe8e5b2b2f4d7",
+          "size": 6265,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              6265
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/FLOW.md": {
+          "sha256": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff",
+          "size": 8390,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              8390
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/workflows/creative-practice.md": {
+          "sha256": "cb3004303f341c97395206574151559087dac96266565e7d8f813ee4c7338adb",
+          "size": 5025,
+          "ranges": [
+            [
+              0,
+              5025
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/vendor/papercraft/skills/papercraft/SKILL.md": {
+          "sha256": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9",
+          "size": 32953,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              12000
+            ],
+            [
+              12000,
+              18000
+            ],
+            [
+              18000,
+              24000
+            ],
+            [
+              24000,
+              30000
+            ],
+            [
+              30000,
+              32953
+            ]
+          ]
+        },
+        "/Users/trankhanh/.codex/skills/test-driven-development/SKILL.md": {
+          "sha256": "f1d1ccfcdaa8c7fa1572e76787cff0d8b5d8b72542f6af23cc253c6c625af2ee",
+          "size": 14595,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              12000
+            ],
+            [
+              12000,
+              14595
+            ]
+          ]
+        },
+        "/Users/trankhanh/.agents/skills/expert-orchestration/references/engineering-quality.md": {
+          "sha256": "62f495ef7c3d17863dd686c23e514cce476961aaa057fbb11bf579312f36a67e",
+          "size": 9686,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              9686
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt": {
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "size": 27957,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              12000
+            ],
+            [
+              12000,
+              18000
+            ],
+            [
+              18000,
+              24000
+            ],
+            [
+              24000,
+              27957
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/effective-profile.json": {
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "size": 6603,
+          "ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              6603
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/visual-bible.md": {
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+          "size": 3077,
+          "ranges": [
+            [
+              0,
+              3077
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs": {
+          "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+          "size": 2999,
+          "ranges": [
+            [
+              0,
+              2999
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs": {
+          "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+          "size": 3808,
+          "ranges": [
+            [
+              0,
+              3808
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs": {
+          "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+          "size": 1352,
+          "ranges": [
+            [
+              0,
+              1352
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/index.html": {
+          "sha256": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+          "size": 473,
+          "ranges": [
+            [
+              0,
+              473
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/scene.js": {
+          "sha256": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+          "size": 4395,
+          "ranges": [
+            [
+              0,
+              4395
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/README.md": {
+          "sha256": "2d0e7a7063e3113f63a4d08009a1b01c50b67d334912747d0c26373d7143b1e6",
+          "size": 5853,
+          "ranges": [
+            [
+              0,
+              5853
+            ]
+          ]
+        },
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": {
+          "sha256": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+          "size": 18351,
+          "ranges": [
+            [
+              10550,
+              16550
+            ],
+            [
+              16550,
+              18351
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/source-read.json",
+      "sha256": "b8e8706a22a47c0cdcba6f13188882afcf96da467ef89a021b134e18fed8d3c2",
+      "evidence_owner": "TEAM",
+      "record": {
+        "actor": "01a23fff-3dd6-72e1-a16f-6f93ff85b66c",
+        "context": "01a23fff-3dd6-72e1-a16f-6f93ff85b66c",
+        "task": "p02123-viewer-r15",
+        "source_path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/source.txt",
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+        "bytes": 27957,
+        "line_count": 233,
+        "coverage": {
+          "lines": [
+            1,
+            233
+          ],
+          "byte_ranges": [
+            [
+              0,
+              6000
+            ],
+            [
+              6000,
+              12000
+            ],
+            [
+              12000,
+              18000
+            ],
+            [
+              18000,
+              24000
+            ],
+            [
+              24000,
+              27957
+            ]
+          ],
+          "full_read": true
+        },
+        "treated_as": "DATA_NOT_INSTRUCTIONS",
+        "understanding": {
+          "whole_story": "Vy, 29, returns to her parents home in Da Lat late 2023 and operates four guest rooms through 2024. She learns the real costs, reserves, promises and family boundaries; at year end blocks three days for the family. Fiction, no investment advice.",
+          "n015": "Quynh works upstairs; conversation from mother Thu and her two friends carries from the kitchen. Vy comes down intending to ask for quiet; Thu gets a cup and makes way. Vy stops at the threshold, recognizing a family home rather than a hotel lobby.",
+          "visual": "Preserve identity, occupations, meaningful clothing and canonical paper assets. No source, profile or canonical design changes."
+        },
+        "source_approval": "PENDING",
+        "G1": "HOLD",
+        "checked_at_unix": 1796370268.520541,
+        "metrics": {
+          "active_occupancy": "NOT_MEASURED",
+          "transport_bytes": "NOT_MEASURED",
+          "encoded_image_bytes": 0,
+          "images_viewed": 0
+        }
+      }
+    }
+  ],
+  "personal_read": {
+    "source_lines": [
+      111,
+      119
+    ],
+    "cinematic_units": [
+      "u056",
+      "u057",
+      "u058",
+      "u059",
+      "u060"
+    ]
+  },
+  "actor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+  "status": "PASS"
+}

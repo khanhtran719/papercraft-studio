@@ -1,0 +1,171 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Binding camera context to shadow/postprocess may silently render stale state; isolated read-only candidate verification.",
+  "invariants": {
+    "I1": "Exact pinned candidate and inputs; root unchanged.",
+    "I2": "Production frames 1000 and 1770 use true shadow fitting and focus/postprocess; survey recovery is deterministic.",
+    "I3": "Independent oracle rejects disabled shadow and wrong focus; cleanup leaves no owned browser/server."
+  },
+  "scope_files": [
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/packet.json",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/oracle-r16-finish/oracle.mjs",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution/oracle-r16-finish/verify-inputs.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "binding",
+      "invariants": [
+        "I2"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Shadow/focus silently left stale by no-op adapter shims",
+      "technique": "integration",
+      "oracle": "Original pilot-r2 options, real harness camCtx, independently computed texel snapping and lens distance; direct renderer post/light observation",
+      "check_ids": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "pins",
+      "invariants": [
+        "I1"
+      ],
+      "category": "boundary",
+      "failure_mode": "Stale source/candidate or root mutation",
+      "technique": "contract",
+      "oracle": "Packet hashes, TEAM receipts and before/after root hashes",
+      "check_ids": [
+        "inputs",
+        "integrity"
+      ]
+    },
+    {
+      "id": "mutation",
+      "invariants": [
+        "I2",
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Oracle accepts broken shadow/focus callback or browser remains running",
+      "technique": "mutation",
+      "oracle": "Two intentionally broken callbacks must yield RED at both frames; owned PID liveness after close",
+      "check_ids": [
+        "oracle"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "inputs",
+      "required": true,
+      "status": "pass",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a",
+      "attempt_id": "fb30bec62d4d4831a4357f471ca12dfb",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/receipt.json",
+      "artifact_sha256": "4c3905079865bf600d26d473e81f1d55e5452ca051c8f51614854726dedce0a3",
+      "attempts": [
+        {
+          "attempt_id": "fb30bec62d4d4831a4357f471ca12dfb",
+          "intent": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/intent.json",
+          "intent_sha256": "e3ec461353f2ba9e02e352b2a131427f899ca0a55f385c912e2f4d0335b6ec3b",
+          "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/receipt.json",
+          "artifact_sha256": "4c3905079865bf600d26d473e81f1d55e5452ca051c8f51614854726dedce0a3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "oracle",
+      "required": true,
+      "status": "pass",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a",
+      "attempt_id": "1e89174e940b4d309bd23a59497219dc",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/receipt.json",
+      "artifact_sha256": "9885d1af45253e60a9ec0d1826cab546879f5f15dc911c19dcfe1df4c047222b",
+      "attempts": [
+        {
+          "attempt_id": "1e89174e940b4d309bd23a59497219dc",
+          "intent": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/intent.json",
+          "intent_sha256": "d1a38b3b35a1bd6f31fd0bb18500aaef4c4a2cc59a4b541376676f10e8b2f2b3",
+          "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/receipt.json",
+          "artifact_sha256": "9885d1af45253e60a9ec0d1826cab546879f5f15dc911c19dcfe1df4c047222b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "integrity",
+      "required": true,
+      "status": "pass",
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-oracle-r16/execution",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^FAIL .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]",
+        "--finish"
+      ],
+      "record_id": "34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a",
+      "attempt_id": "0373d8a4c9924bb99e861b948d954c46",
+      "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/receipt.json",
+      "artifact_sha256": "0763fab1912c44b5f1addb0f3fbe875353b22762dbcf1441932fbb0d127f4b15",
+      "attempts": [
+        {
+          "attempt_id": "0373d8a4c9924bb99e861b948d954c46",
+          "intent": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/intent.json",
+          "intent_sha256": "313f29028f2bba875f48f75c0f4fc66ad43a18a30a4f6bc5f2204f90d69bd213",
+          "artifact": "check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/receipt.json",
+          "artifact_sha256": "0763fab1912c44b5f1addb0f3fbe875353b22762dbcf1441932fbb0d127f4b15",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "integration-verified",
+  "unverified": [
+    "Image/visual/contact/geometry acceptance and G2-G4 not run.",
+    "Existing six-mode test is inherited director evidence on pinned bytes; not rerun without code changes.",
+    "Full unit suite not run: no canonical/runtime/helper changes.",
+    "No independent reviewer or gate promotion.",
+    "Prior oracle attempt e466064d36bd4763857ca90f16f01d55 remains UNKNOWN; its lock and files are preserved. New namespace and exclusive output paths; known orphan Chrome terminated with pinned reconciliation."
+  ]
+}

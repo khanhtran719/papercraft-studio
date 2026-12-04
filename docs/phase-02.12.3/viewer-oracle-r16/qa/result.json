@@ -1,0 +1,183 @@
+{
+  "task": "qa_n015_existing_oracle",
+  "completed_at": "2026-12-04T10:24:46.338582+00:00",
+  "verdict": "PASS",
+  "claim": "integration-verified",
+  "actor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+  "identity": {
+    "executor": "01a24092-d6f1-7b91-bd29-cbed5cac39ca",
+    "prior_oracle_author_context": "01a2406e-5119-73a1-85da-321a12c501b1",
+    "relationship": "Fresh executor of preexisting byte-identical oracle; different context from prior author. No independent reviewer used.",
+    "self_review": true,
+    "independent_review": false
+  },
+  "production_status": {
+    "stage": "preproduction Stage A",
+    "source": "PENDING",
+    "G1": "HOLD",
+    "G2": "NOT_RUN",
+    "G3": "NOT_RUN",
+    "G4": "NOT_RUN",
+    "viewer": "UNREGISTERED_STAGING_ONLY"
+  },
+  "pins": {
+    "revision": 16,
+    "canonical_sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+    "root_head": "f421abe84cafd34f3e07534ec153b215b329329a",
+    "viewer_html_sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+    "views_mjs_sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+    "before_checks": 52,
+    "after_checks": 53,
+    "unchanged_pinned_hashes": true
+  },
+  "checks": [
+    {
+      "id": "inputs",
+      "status": "pass",
+      "outcome": "COMPLETED",
+      "attempt_id": "fb30bec62d4d4831a4357f471ca12dfb",
+      "receipt": "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/receipt.json",
+      "receipt_sha256": "4c3905079865bf600d26d473e81f1d55e5452ca051c8f51614854726dedce0a3",
+      "exit_code": 0
+    },
+    {
+      "id": "oracle",
+      "status": "pass",
+      "outcome": "COMPLETED",
+      "attempt_id": "1e89174e940b4d309bd23a59497219dc",
+      "receipt": "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/receipt.json",
+      "receipt_sha256": "9885d1af45253e60a9ec0d1826cab546879f5f15dc911c19dcfe1df4c047222b",
+      "exit_code": 0
+    },
+    {
+      "id": "integrity",
+      "status": "pass",
+      "outcome": "COMPLETED",
+      "attempt_id": "0373d8a4c9924bb99e861b948d954c46",
+      "receipt": "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/receipt.json",
+      "receipt_sha256": "0763fab1912c44b5f1addb0f3fbe875353b22762dbcf1441932fbb0d127f4b15",
+      "exit_code": 0
+    }
+  ],
+  "scripts": {
+    "oracle-r16-finish/oracle.mjs": {
+      "before_sha256": "13631a8b7741c48525efa8452da0dd812a0d3560b6ba5bac8d63ea4c7a85b7ec",
+      "after_sha256": "13631a8b7741c48525efa8452da0dd812a0d3560b6ba5bac8d63ea4c7a85b7ec",
+      "unchanged": true
+    },
+    "oracle-r16-finish/verify-inputs.py": {
+      "before_sha256": "a19ee3e8a577719346608f368cd5c2cf7c94deb54bacdc0e29131227bf3d823c",
+      "after_sha256": "a19ee3e8a577719346608f368cd5c2cf7c94deb54bacdc0e29131227bf3d823c",
+      "unchanged": true
+    },
+    "/Users/trankhanh/.agents/skills/expert-orchestration/scripts/verify-evidence.py": {
+      "before_sha256": "4bd57870a4fa06d0aeb3fcce9b18d1fc9673e4ac20686973643d55087812b056",
+      "after_sha256": "4bd57870a4fa06d0aeb3fcce9b18d1fc9673e4ac20686973643d55087812b056",
+      "unchanged": true
+    }
+  },
+  "validator": {
+    "status": "pass",
+    "errors": [],
+    "scope": "mechanical evidence contract; not semantic correctness or release approval"
+  },
+  "positive_coverage": [
+    "production-1000",
+    "production-1770",
+    "restore-shadow-post-after-cast"
+  ],
+  "negative_coverage": [
+    {
+      "id": "mutation-shadow",
+      "frames": [
+        {
+          "frame": 1000,
+          "status": "RED_REJECTED",
+          "differences": 12
+        },
+        {
+          "frame": 1770,
+          "status": "RED_REJECTED",
+          "differences": 12
+        }
+      ]
+    },
+    {
+      "id": "mutation-focus",
+      "frames": [
+        {
+          "frame": 1000,
+          "status": "RED_REJECTED",
+          "differences": 6
+        },
+        {
+          "frame": 1770,
+          "status": "RED_REJECTED",
+          "differences": 6
+        }
+      ]
+    }
+  ],
+  "cleanup": {
+    "zero_owned_orphans": true,
+    "tracked_pids": [
+      61079,
+      61080,
+      61086,
+      61087,
+      61088,
+      61089,
+      61090,
+      61092,
+      61093
+    ],
+    "survivors": [],
+    "server_listener_absent": true,
+    "evidence": "oracle-r16-finish/process-cleanup.json",
+    "timeout": {
+      "target": 61079,
+      "timeout_seconds": 90,
+      "timed_out": false,
+      "actions": [],
+      "target_exited": true
+    }
+  },
+  "old_attempt": {
+    "id": "e466064d36bd4763857ca90f16f01d55",
+    "outcome": "UNKNOWN",
+    "preserved": true,
+    "rerun": false,
+    "reconciliation": "../reconciliation.json",
+    "note": "Prior attempt and lock untouched; inherited director reconciliation reports prior known orphan cleanup."
+  },
+  "limits": [
+    "Only static technical state at production frames 1000 and 1770, plus cast-to-production-threshold recovery; no complete timeline or six-mode rerun.",
+    "Expected state uses original pilot options and real harness camCtx, with independent snapping/focus arithmetic; shared harness and motion mapping retain common-mode risk.",
+    "No images, screenshots, uploads, encoded image output, visual/geometry/contact acceptance or user acceptance.",
+    "No independent reviewer or release approval. Existing viewer remains UNREGISTERED_STAGING_ONLY.",
+    "Full-source reading receipts are inherited TEAM evidence. personal_read fields emitted by unchanged verify-inputs.py are inherited author metadata, not an attestation that this executor personally read those sources.",
+    "Root integrity result covers the pinned input/runtime hashes, root HEAD and captured git status; it does not claim a new full-filesystem baseline scan."
+  ],
+  "artifact_sha256": {
+    "oracle-r16-finish/inputs-after.json": "fbfc33cd5f21f134faf4920cbe84768943ef27e99378957f4168f960de647de9",
+    "oracle-r16-finish/evidence.json": "f4fe59a41970633d52f47a6690573e087718139f88b74d5835d61c425b2c50c8",
+    "oracle-r16-finish/validator-check.json": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8",
+    "oracle-r16-finish/mutant-shadow.mjs": "4c52d1b3d57235c925854c5fb1313dce92527e1591497893e840d0a17111fe7a",
+    "oracle-r16-finish/verify-inputs.py": "a19ee3e8a577719346608f368cd5c2cf7c94deb54bacdc0e29131227bf3d823c",
+    "oracle-r16-finish/process-running.json": "085a8904f9a87f1a33bd074bc3f40696b5c89d88fddd93227628eda3d3ba970c",
+    "oracle-r16-finish/inputs-before.json": "196f0a7f85b78abee9ce78ff230ec535bacf0a6dcb3a2a372a8358597c518dee",
+    "oracle-r16-finish/execution-identity.json": "8e7a46b566755cab2b1557da3342ad08f5861992e87386194548bc4eb2472c77",
+    "oracle-r16-finish/validator-before-promotion.json": "0af82124f55e88f0e68d2466087722838323ad1756cfc2f82e78df788c71cbc8",
+    "oracle-r16-finish/timeout-monitor.json": "0ae2e49faa291417efe4f77df1b2d3f38cfdc381a9322d96cd0fba801b1933b5",
+    "oracle-r16-finish/oracle.mjs": "13631a8b7741c48525efa8452da0dd812a0d3560b6ba5bac8d63ea4c7a85b7ec",
+    "oracle-r16-finish/process-cleanup.json": "f731c51dd442f5273d4401e1f038d3f15473f87cf434e3a6a6690b56bdbbf65b",
+    "oracle-r16-finish/mutant-focus.mjs": "fed34972cac580e9f326541b66ae2c4a6b4d4f5d43d7aa4732f54456634e0a1e",
+    "oracle-r16-finish/oracle-result.json": "845f1fad686273e6993a2060b9c96b52d52e05dc3ed360f0fd998afb53e80c6b",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/intent.json": "e3ec461353f2ba9e02e352b2a131427f899ca0a55f385c912e2f4d0335b6ec3b",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/fb30bec62d4d4831a4357f471ca12dfb/receipt.json": "4c3905079865bf600d26d473e81f1d55e5452ca051c8f51614854726dedce0a3",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/intent.json": "313f29028f2bba875f48f75c0f4fc66ad43a18a30a4f6bc5f2204f90d69bd213",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/0373d8a4c9924bb99e861b948d954c46/receipt.json": "0763fab1912c44b5f1addb0f3fbe875353b22762dbcf1441932fbb0d127f4b15",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/intent.json": "d1a38b3b35a1bd6f31fd0bb18500aaef4c4a2cc59a4b541376676f10e8b2f2b3",
+    "oracle-r16-finish/check-evidence/34a15788ac70ad6ef96225e24977f057cf55d5604bb2927de70d3ef16af4039a/1e89174e940b4d309bd23a59497219dc/receipt.json": "9885d1af45253e60a9ec0d1826cab546879f5f15dc911c19dcfe1df4c047222b"
+  }
+}
