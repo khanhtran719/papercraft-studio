@@ -1,0 +1,273 @@
+{
+  "risk": "HIGH",
+  "risk_reason": "Small admission change at cooperative filesystem/state/authority boundary; incorrect reuse can strand written outputs and corrupt historical attribution.",
+  "invariants": {
+    "identity": "New reservation only for unregistered immutable artifact ID + absent path + version 1.",
+    "history": "Fresh publication preserves old COMPLETE task, accepted output, receipt, acceptance and file bytes.",
+    "strict": "Exact source/profile/scope/revision, hash/actor/context/process and gates remain strict.",
+    "transaction": "CAS/exclusive writer and interrupted outcome remain fail-closed.",
+    "legacy": "Existing legacy packets remain compatible; extension omission is not an adoption bypass.",
+    "package": "Pinned source/provenance and existing local package links remain valid.",
+    "ownership": "Exact actor/context/source/profile/scope/input snapshots bind reservation; unpublished outputs are not input or gate proof.",
+    "hashes": "All bound files keep exact hashes; publication requires exact expected bytes and successful local outcome."
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "registered-id-denial",
+      "invariants": [
+        "identity"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Same/new owner reuses registered ID, versions 1/2 including COMPLETE history; no producer file or state changes",
+      "technique": "integration",
+      "oracle": "Director decision: reject reuse during reserve, before producer write",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "two-publications",
+      "invariants": [
+        "history",
+        "strict"
+      ],
+      "category": "boundary",
+      "failure_mode": "Accept old task then fresh ID/path/version1 publish by same/new producer",
+      "technique": "integration",
+      "oracle": "Old terminal task/receipt/artifact/evidence byte equality; exact new bytes and validate PASS; no acceptance reset",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "invalid-intent-and-stale",
+      "invariants": [
+        "identity",
+        "strict"
+      ],
+      "category": "failure",
+      "failure_mode": "Existing/overlap paths, version not 1, stale inputs/scope/revision, unknown receipt/process",
+      "technique": "integration",
+      "oracle": "Contract denial without state adoption or output overwrite",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "authority",
+      "invariants": [
+        "strict"
+      ],
+      "category": "authorization",
+      "failure_mode": "Wrong owner/context/hash/director or unknown process",
+      "technique": "security",
+      "oracle": "Fixture rejection with exact state and immutable output bytes",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "races",
+      "invariants": [
+        "transaction"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Two producers or publications race",
+      "technique": "concurrency",
+      "oracle": "Exactly one success, one output, coherent canonical state",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "interruption",
+      "invariants": [
+        "transaction"
+      ],
+      "category": "recovery",
+      "failure_mode": "Interrupted write/atomic state commit leaves unknown/partial outcome",
+      "technique": "recovery",
+      "oracle": "Preserve lock/partial and state; reconcile required, no automatic retry",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "legacy-contract",
+      "invariants": [
+        "legacy"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Unreserved legacy artifact task unchanged; omission must not authorize new publication",
+      "technique": "contract",
+      "oracle": "Existing packet API tests + explicit no-reservation bypass regression",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "package-contract",
+      "invariants": [
+        "package"
+      ],
+      "category": "boundary",
+      "failure_mode": "Pinned source altered or local package links broken",
+      "technique": "integration",
+      "oracle": "Existing provenance SHA/bytes and link check without imports/servers",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "reservation-authority",
+      "invariants": [
+        "ownership",
+        "hashes"
+      ],
+      "category": "authorization",
+      "failure_mode": "wrong actor/path/receipt/source/profile/scope or stale input obtains write/publication",
+      "technique": "integration",
+      "oracle": "Canonical task contract requires exact snapshots/identity and only prior reserved output may publish",
+      "check_ids": [
+        "full-suite"
+      ]
+    },
+    {
+      "id": "legacy-package",
+      "invariants": [
+        "identity"
+      ],
+      "category": "compatibility",
+      "failure_mode": "legacy source/classification/gates or package contracts regress",
+      "technique": "integration",
+      "oracle": "Existing project test cases and pinned package manifest, no historical server execution",
+      "check_ids": [
+        "full-suite",
+        "package"
+      ]
+    }
+  ],
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_output_reservations.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md"
+  ],
+  "checks": [
+    {
+      "id": "full-suite",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 120,
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests in [0-9.]+s$",
+        "^OK$",
+        "^FAILED .*$",
+        "^PASS package: [0-9]+ pinned files, [0-9]+ local links; no copied large media$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "record_id": "1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a",
+      "attempt_id": "920fd5ed8464461a97f86cb162efe7f5",
+      "artifact": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/920fd5ed8464461a97f86cb162efe7f5/receipt.json",
+      "artifact_sha256": "5b7dafca078822330bd3ec17d79d5a5047db88ce322901e7b49205af7289479d",
+      "attempts": [
+        {
+          "attempt_id": "920fd5ed8464461a97f86cb162efe7f5",
+          "intent": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/920fd5ed8464461a97f86cb162efe7f5/intent.json",
+          "intent_sha256": "651fb65cba4b19790b750b9a2835d6cd5a1072342850e29e7b9e0aae3169f045",
+          "artifact": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/920fd5ed8464461a97f86cb162efe7f5/receipt.json",
+          "artifact_sha256": "5b7dafca078822330bd3ec17d79d5a5047db88ce322901e7b49205af7289479d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "timeout_seconds": 60,
+      "safe_argv_indices": [
+        1,
+        2
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests in [0-9.]+s$",
+        "^OK$",
+        "^FAILED .*$",
+        "^PASS package: [0-9]+ pinned files, [0-9]+ local links; no copied large media$"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_package.py"
+      ],
+      "record_id": "1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a",
+      "attempt_id": "58ef62a1120143158560e5c143f136f3",
+      "artifact": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/58ef62a1120143158560e5c143f136f3/receipt.json",
+      "artifact_sha256": "dcaab5810712392f68ed5eb74bb5e42cdd11685ab8e10c0dd408f7ea88798319",
+      "attempts": [
+        {
+          "attempt_id": "58ef62a1120143158560e5c143f136f3",
+          "intent": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/58ef62a1120143158560e5c143f136f3/intent.json",
+          "intent_sha256": "806458298cc4a924eaf41f4d93aa02aef721fabd97efbec3b36be9cb2aceafdc",
+          "artifact": "check-evidence/1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a/58ef62a1120143158560e5c143f136f3/receipt.json",
+          "artifact_sha256": "dcaab5810712392f68ed5eb74bb5e42cdd11685ab8e10c0dd408f7ea88798319",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Cooperative process/actor contract is not OS authentication or global surveillance.",
+    "Film layout/geometry/art/user design approval and G1-G4 remain unverified.",
+    "Original full review plus independent P2 delta review are separate scopes; this run is primary verification."
+  ]
+}

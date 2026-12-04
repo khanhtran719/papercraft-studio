@@ -1,0 +1,6 @@
+{
+  "cause": "safe_argv_indices out of command range",
+  "execution": "NOT_STARTED: no intent, receipt, check-evidence directory or UNKNOWN attempt created; checks remain not-run",
+  "fix": "correct explicit non-program indices; commands unchanged",
+  "retry_safe": true
+}

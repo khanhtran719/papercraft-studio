@@ -1,0 +1,109 @@
+{
+  "purpose": "Immutable current-byte inputs for staged .3 layout work; no approval/reuse proof. Original code ownership is not reassigned.",
+  "film_id": "bon-phong-mot-can-nha",
+  "scope": "sequence:n015-threshold",
+  "parent_state_revision": 5,
+  "parent_state_sha256": "3bfbe0d517e8f46bbd780e376aa117050b1e39f6168fe1ced017aed19ba2ae5a",
+  "files": [
+    {
+      "path": "source.txt",
+      "bytes": 27957,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    {
+      "path": "pilot/architecture.mjs",
+      "bytes": 16653,
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "pilot/assets.js",
+      "bytes": 13493,
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "pilot/scene.js",
+      "bytes": 4388,
+      "sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9"
+    },
+    {
+      "path": "pilot/motion.mjs",
+      "bytes": 8776,
+      "sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+    },
+    {
+      "path": "pilot/timeline.json",
+      "bytes": 12925,
+      "sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66"
+    },
+    {
+      "path": "pilot-r2/scene.js",
+      "bytes": 4395,
+      "sha256": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169"
+    },
+    {
+      "path": "pilot-r2/motion.mjs",
+      "bytes": 699,
+      "sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c"
+    },
+    {
+      "path": "pilot-r2/timeline.json",
+      "bytes": 12925,
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    },
+    {
+      "path": "background-preview/scene.js",
+      "bytes": 2267,
+      "sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546"
+    },
+    {
+      "path": "background-preview/capture.mjs",
+      "bytes": 8053,
+      "sha256": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a"
+    },
+    {
+      "path": "background-preview/index.html",
+      "bytes": 461,
+      "sha256": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6"
+    },
+    {
+      "path": "effective-profile.json",
+      "bytes": 6603,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "path": "cinematic.json",
+      "bytes": 492221,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+    },
+    {
+      "path": "source-classification.json",
+      "bytes": 20204,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    {
+      "path": "characters.json",
+      "bytes": 1404,
+      "sha256": "ef1ef415892eaab2a20d4eeb5ed48311270dacaa4116151b25a96273b396f042"
+    },
+    {
+      "path": "environments.json",
+      "bytes": 839,
+      "sha256": "e40675abb709458b41807b5e2e13c74e3a7461a6521ef12117234ba3b08cd09c"
+    },
+    {
+      "path": "props.json",
+      "bytes": 1839,
+      "sha256": "24fb2b05a645397abf6ba2e27cba12ed4b015beb24057a92e1db666380998bd9"
+    },
+    {
+      "path": "visual-bible.md",
+      "bytes": 3077,
+      "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+    },
+    {
+      "path": "pilot/authorization.json",
+      "bytes": 678,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    }
+  ]
+}

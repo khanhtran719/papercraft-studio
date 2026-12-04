@@ -1,0 +1,15 @@
+# Phase 02.12.3 prerequisite — output reservation
+
+Implemented and tested on the full primary workspace. A producer can receive exact ownership of a new absent output path before writing, then the director publishes the exact bytes through the existing revision/hash CAS, shared lock, immutable previous snapshot and atomic state replace. All previously bound artifact/evidence hashes remain mandatory. The optional reservation stays in canonical state; it is never an input, acceptance or gate proof.
+
+The independently reproduced P2 is addressed by admitting only new artifact IDs, absent new revision paths and version 1. Both same-owner and new-owner ID reuse are rejected before write authorization. Subsequent content revisions use new task/artifact/path identities; COMPLETE task history and receipts stay unchanged. This intentionally does not add generalized rewriting of terminal history.
+
+Evidence: initial lifecycle RED; 20 new reservation tests (including reused ID denial, two valid publication cycles, exact authority/scope/hash, unknown processes, interrupted producer and concurrent publication); existing packet/CAS tests; primary baseline 216 tests PASS; primary integrated full suite 236 tests PASS; package PASS (167 pinned files, 79 local links); executable engineering receipt validator PASS. Primary scope hashes are in primary-verification/evidence.json and its immutable receipts.
+
+Independent full candidate review found one P2. Independent narrow delta review found no actionable findings and ran 20/20 reservation tests. Reports preserve actual separate reviewer identities and scope limits; no film design/release/gate approval is inferred.
+
+Earlier isolated full-suite failures (sandbox localhost and missing historical WAV) and candidate-v2 package failure (omitted pinned vendor images) remain in their original receipts. Primary full-workspace checks resolved the environmental verification gap without copying media, installing dependencies or changing permissions/configuration. One connection interruption was reconciled before a single continuation; the preceding 429 recovered within its CLI run. Neither is classified as the historical 413.
+
+Limits: cooperative identities/process attestations are not OS authentication or protection against arbitrary external editors. New output reservations are append-only, not a general artifact mutation API. No production layout, parity, geometry, visual freeze or user design acceptance is claimed. Full-film source remains PENDING, G1 HOLD and G2–G4 NOT_RUN. No renders/TTS/uploads/push/merge or Phase .4–.6.
+
+Context: fresh CLI tasks ran sequentially (at most one active). Several last-input proxies crossed 60k/80k; each retained a checkpoint and stopped large reads, so a strict active-context cap is NOT_VERIFIED. Primary was already over budget on continuation and initially performed reconciliation reads before measuring 90,487; this is a policy limitation, not compliance proof. Exact active occupancy/transport remain NOT_MEASURED. All these packets ingested zero images.

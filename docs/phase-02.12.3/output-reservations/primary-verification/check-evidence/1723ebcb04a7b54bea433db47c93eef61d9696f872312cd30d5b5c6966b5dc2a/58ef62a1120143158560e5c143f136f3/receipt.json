@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "record_id": "1723ebcb04a7b54bea433db47c93eef61d9696f872312cd30d5b5c6966b5dc2a",
+  "check_id": "package",
+  "attempt_id": "58ef62a1120143158560e5c143f136f3",
+  "command": [
+    "python3",
+    "-B",
+    "scripts/check_package.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-04T05:22:34.463281+00:00",
+  "finished": "2026-12-04T05:22:34.787144+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py": "6fd4a37fe9254f7282411c56de7502f12dd005374ffc536676c60294f5e18fec",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py": "58dbca937c202ca9d50dfc19eb32760a96b8f0d392ec29b5bee2422cb71851bb",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_output_reservations.py": "42357381762bbddf405da9fa1e85f04652345d873cd66f6656a1292d611a8289",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "a7bc2ee716d41050fce8d92bacdf6fcd1215e9c5b4a3f0b006fcc51aa9197fcb"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS package: 167 pinned files, 79 local links; no copied large media",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}

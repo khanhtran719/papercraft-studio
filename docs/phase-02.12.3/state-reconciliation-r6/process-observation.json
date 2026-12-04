@@ -1,0 +1,14 @@
+{
+  "state_sha256": "3bfbe0d517e8f46bbd780e376aa117050b1e39f6168fe1ced017aed19ba2ae5a",
+  "scope": "sequence:n015-threshold",
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "checked_at_unix": 1796362229.781292,
+  "status": "QUIESCENT",
+  "processes": [],
+  "checks": [
+    "exact film open-files empty",
+    "voice flock acquired/released without inode/byte change",
+    "relevant process signatures empty",
+    "review CLI terminated"
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "case": "unassessed-draft",
+    "result": "REJECTED",
+    "reason": "finding resolution evidence missing/stale"
+  },
+  {
+    "case": "wrong-resolution-target",
+    "result": "REJECTED",
+    "reason": "finding resolution incomplete"
+  },
+  {
+    "case": "false-task-complete",
+    "result": "REJECTED",
+    "reason": "task missing acceptance evidence"
+  }
+]

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "film_id": "bon-phong-mot-can-nha",
-  "revision": 5,
+  "revision": 6,
   "mode": "pilot-only",
   "stage": "A",
   "source_id": "source",
@@ -338,7 +338,7 @@
       "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
       "version": 1,
       "sha256": "3983ebf810c1fca4d53d9eb9b4fea375cf07a4df6596aea0849de999f8cb1d3f",
-      "status": "DRAFT",
+      "status": "READY",
       "dependencies": [
         {
           "id": "source",
@@ -376,6 +376,162 @@
       "sha256": "a91d34401bfdca07fc48647176762056fa67597dfb12c91612acc2e6b6babde0",
       "status": "READY",
       "dependencies": []
+    },
+    {
+      "id": "p02123-helper-report",
+      "path": "production/phase-02.12.3/r6/report.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-checks",
+      "path": "production/phase-02.12.3/r6/primary-verification-evidence.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "56cc5deb692d8ab26a0b289393c00769c4c8f0ba3f0723f93a1f94565a13478f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-review-original",
+      "path": "production/phase-02.12.3/r6/review-original.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f6d-9298-7e83-9926-a27032d40da3",
+      "version": 1,
+      "sha256": "cc13487a4d01295f0c02480bb5e4def033e1bd552195584b0f7972c0d7b3770b",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-review-delta",
+      "path": "production/phase-02.12.3/r6/review-p2-delta.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f7d-7f76-79c2-ab69-10afdeb11e91",
+      "version": 1,
+      "sha256": "d77dc9b929458fb03cbac579c7384207d38bf6d4f05014a68d4fc32c25c3ba0e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-reconcile-review",
+      "path": "production/phase-02.12.3/r6/reconciliation-review.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f85-1952-7143-a6f7-bef9f1eab093",
+      "version": 1,
+      "sha256": "8f990014fcc940b6030afc656ce7b13fd66a13d3e23c797b061b749042acdaff",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-layout-inputs",
+      "path": "production/phase-02.12.3/r6/layout-inputs.json",
+      "kind": "input_inventory",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
     }
   ],
   "tasks": [
@@ -384,7 +540,7 @@
       "role": "director",
       "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
       "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
-      "status": "BLOCKED",
+      "status": "CANCELLED",
       "inputs": {
         "source": {
           "version": 1,
@@ -450,7 +606,7 @@
       "evidence_ids": [],
       "packet": {
         "objective": "Complete director-owned handoff and assign one real sequential producer for the next bounded Phase 02.12.3 canonical-layout pre-production task before any producer write.",
-        "revision": 5,
+        "revision": 6,
         "film_id": "bon-phong-mot-can-nha",
         "scope": "sequence:n015-threshold",
         "source_spans": [
@@ -648,6 +804,57 @@
           "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
         }
       }
+    },
+    {
+      "id": "p02123-lifecycle-resolution",
+      "path": "production/phase-02.12.3/r6/lifecycle-resolution.json",
+      "sha256": "cb7eebfa2d6077ba71d6d0c4f1d6d0455adcd45e080a9d0043953c2459bbf13f",
+      "kind": "assessment",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "p02123-owner-assignment": {
+          "version": 1,
+          "sha256": "3983ebf810c1fca4d53d9eb9b4fea375cf07a4df6596aea0849de999f8cb1d3f"
+        },
+        "p02123-lifecycle-diagnosis": {
+          "version": 1,
+          "sha256": "a91d34401bfdca07fc48647176762056fa67597dfb12c91612acc2e6b6babde0"
+        },
+        "p02123-helper-report": {
+          "version": 1,
+          "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+        },
+        "p02123-helper-checks": {
+          "version": 1,
+          "sha256": "56cc5deb692d8ab26a0b289393c00769c4c8f0ba3f0723f93a1f94565a13478f"
+        },
+        "p02123-helper-review-original": {
+          "version": 1,
+          "sha256": "cc13487a4d01295f0c02480bb5e4def033e1bd552195584b0f7972c0d7b3770b"
+        },
+        "p02123-helper-review-delta": {
+          "version": 1,
+          "sha256": "d77dc9b929458fb03cbac579c7384207d38bf6d4f05014a68d4fc32c25c3ba0e"
+        },
+        "p02123-reconcile-review": {
+          "version": 1,
+          "sha256": "8f990014fcc940b6030afc656ce7b13fd66a13d3e23c797b061b749042acdaff"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "Exact integrated helper hashes match previously tested scope",
+        "236 tests/package/engineering receipt validator passed in recorded full-workspace verification",
+        "Independent P2 delta review and narrow state reconciliation review retained",
+        "Candidate transaction exercised on isolated fixture before production CAS"
+      ],
+      "limitations": [
+        "No layout exists yet",
+        "No G1-G4 promotion or source approval",
+        "No narration reuse proof",
+        "No external identity authentication"
+      ]
     }
   ],
   "findings": [
@@ -655,11 +862,14 @@
       "id": "p02123-draft-publication",
       "severity": "MAJOR",
       "blocking": true,
-      "status": "OPEN",
+      "status": "RESOLVED",
       "summary": "Registered DRAFT edits invalidate old-state hash; a new revision path lacks pre-registered producer write ownership. Actual fixture RED; fix explicit output reservation/publication before layout writes.",
       "locator": "production/phase-02.12.3/r5/lifecycle-diagnosis.md",
       "affected": [
         "p02123-owner-assignment"
+      ],
+      "resolution_evidence_ids": [
+        "p02123-lifecycle-resolution"
       ]
     }
   ],
@@ -691,6 +901,13 @@
       "stage": "A",
       "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
       "next_action": "Repair and verify output ownership/publication lifecycle on an isolated candidate; director alone adopts tested helper and records resolution before registering one layout producer."
+    },
+    {
+      "id": "p02123-lifecycle-resolved-r6",
+      "revision": 6,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Obtain one real fresh producer identity, register exact new output reservations and bounded layout packet before production writes. G1 HOLD; no animation or gate approval."
     }
   ],
   "outstanding_decisions": [
@@ -737,5 +954,5 @@
     "scope": "sequence:n015-threshold"
   },
   "director_actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
-  "revision_reason": "Record actual DRAFT lifecycle blocker reproduced in fresh CLI; no layout dispatch until exact ownership/publication contract is valid."
+  "revision_reason": "Record tested output-reservation lifecycle repair; archive unchanged unassigned proposal as assessed historical input and cancel old task. No layout assignment or approval."
 }

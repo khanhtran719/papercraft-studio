@@ -309,6 +309,8 @@ def validate(state, root, previous=None):
         if e['kind']=='human_acceptance':
             need(e['actor']==state['designated_human'] and text(e.get('external_provenance')),'human acceptance provenance missing')
             need(any(artifacts[k]['kind']=='delivery' for k in e['targets']),'human acceptance missing delivery')
+    from .state_io import validate_reservations
+    reserved = validate_reservations(state, root, artifacts, tasks)
     writers={};stale_tasks=[]
     for t in tasks.values():
         fields(t,['role','actor','context','status','inputs','outputs','write_scope','acceptance_criteria','limits','retry_conditions','stop_conditions','evidence_ids'],'task')
@@ -319,9 +321,10 @@ def validate(state, root, previous=None):
             need(isinstance(t[k],list) and t[k],'task missing '+k)
         fields(t['limits'],['seconds','max_retries'],'limits')
         need(integer(t['limits']['seconds']) and integer(t['limits']['max_retries'],0),'invalid limits')
-        need(all(k in artifacts for k in t['outputs']),'task output reference')
-        need(set(t['write_scope'])=={artifacts[k]['path'] for k in t['outputs']},'task write scope mismatch')
-        need(all(artifacts[k]['owner']==t['actor'] for k in t['outputs']),'task owner mismatch')
+        outputs = dict(artifacts, **reserved.get(t['id'], {}))
+        need(all(k in outputs for k in t['outputs']),'task output reference')
+        need(set(t['write_scope'])=={outputs[k]['path'] for k in t['outputs']},'task write scope mismatch')
+        need(all(outputs[k]['owner']==t['actor'] for k in t['outputs']),'task owner mismatch')
         need(all(e in evidence for e in t['evidence_ids']),'task evidence reference')
         if 'packet' in t:
             from .state_io import validate_packet
@@ -329,7 +332,7 @@ def validate(state, root, previous=None):
         if t['status']=='RUNNING':
             need(current(t['inputs'],artifacts),'stale task inputs')
             for k in t['outputs']:
-                p=artifacts[k]['path'];need(p not in writers,'writer collision: '+p);writers[p]=t['id']
+                p=outputs[k]['path'];need(p not in writers,'writer collision: '+p);writers[p]=t['id']
         if t['status']=='COMPLETE':
             expected=dict(t['inputs'],**{k:snapshot(artifacts[k]) for k in t['outputs']})
             valid=[evidence[e] for e in t['evidence_ids'] if evidence[e]['kind']=='task_acceptance' and evidence[e]['result'] in PASS]

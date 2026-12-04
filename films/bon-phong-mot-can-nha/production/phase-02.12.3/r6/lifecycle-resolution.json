@@ -1,0 +1,55 @@
+{
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "result": "PASS",
+  "scope": "Only the reproduced DRAFT publication helper defect; no completed assignment or design approval.",
+  "targets": {
+    "p02123-owner-assignment": {
+      "version": 1,
+      "sha256": "3983ebf810c1fca4d53d9eb9b4fea375cf07a4df6596aea0849de999f8cb1d3f"
+    },
+    "p02123-lifecycle-diagnosis": {
+      "version": 1,
+      "sha256": "a91d34401bfdca07fc48647176762056fa67597dfb12c91612acc2e6b6babde0"
+    },
+    "p02123-helper-report": {
+      "version": 1,
+      "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+    },
+    "p02123-helper-checks": {
+      "version": 1,
+      "sha256": "56cc5deb692d8ab26a0b289393c00769c4c8f0ba3f0723f93a1f94565a13478f"
+    },
+    "p02123-helper-review-original": {
+      "version": 1,
+      "sha256": "cc13487a4d01295f0c02480bb5e4def033e1bd552195584b0f7972c0d7b3770b"
+    },
+    "p02123-helper-review-delta": {
+      "version": 1,
+      "sha256": "d77dc9b929458fb03cbac579c7384207d38bf6d4f05014a68d4fc32c25c3ba0e"
+    },
+    "p02123-reconcile-review": {
+      "version": 1,
+      "sha256": "8f990014fcc940b6030afc656ce7b13fd66a13d3e23c797b061b749042acdaff"
+    }
+  },
+  "meaning_of_ready": "Unchanged DRAFT_NOT_ASSIGNED bytes are reviewed as a superseded historical proposal only. Null producer remains truthful. Old assignment task is CANCELLED, not accepted. New assignment must register a real producer and prior output reservations.",
+  "checks": [
+    "Exact integrated helper hashes match previously tested scope",
+    "236 tests/package/engineering receipt validator passed in recorded full-workspace verification",
+    "Independent P2 delta review and narrow state reconciliation review retained",
+    "Candidate transaction exercised on isolated fixture before production CAS"
+  ],
+  "limits": [
+    "No layout exists yet",
+    "No G1-G4 promotion or source approval",
+    "No narration reuse proof",
+    "No external identity authentication"
+  ],
+  "helper_hashes": {
+    "runtime/validation/studio.py": "6fd4a37fe9254f7282411c56de7502f12dd005374ffc536676c60294f5e18fec",
+    "runtime/validation/state_io.py": "58dbca937c202ca9d50dfc19eb32760a96b8f0d392ec29b5bee2422cb71851bb",
+    "tests/test_output_reservations.py": "42357381762bbddf405da9fa1e85f04652345d873cd66f6656a1292d611a8289",
+    "studio/contracts/production-state.md": "a7bc2ee716d41050fce8d92bacdf6fcd1215e9c5b4a3f0b006fcc51aa9197fcb"
+  }
+}

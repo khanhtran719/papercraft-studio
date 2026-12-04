@@ -1,0 +1,31 @@
+{
+  "director": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "independent_reviewer": "01a23f85-1952-7143-a6f7-bef9f1eab093",
+  "review_runtime": "fresh codex exec, configured code_reviewer remit; no custom role runtime claim",
+  "reviewer_exit_code": 0,
+  "state_revision": 6,
+  "state_sha256": "762984b9988fbf81dcf68676827a866feb5603c4423d261bd9d53aa44007a5c9",
+  "checks": {
+    "isolated_full_candidate_transaction": "PASS",
+    "negative_controls": "3 REJECTED",
+    "actual_CAS": "COMMITTED",
+    "immutable_r5_snapshot": "PASS",
+    "production_state_previous_validation": "PASS mechanical only",
+    "helper_receipt_validator": "PASS exact current helper scope",
+    "diff_check": "PASS"
+  },
+  "context_metrics": {
+    "primary_last_input_proxy": 85005,
+    "active_context_tokens": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "encoded_image_bytes": 0,
+    "policy_limit": "Primary already above stop-read threshold; no further large reads after measurement. Independent reviewer stopped expanding at ~20k reading checkpoint."
+  },
+  "limits": [
+    "READY old proposal means assessed historical record only; DRAFT_NOT_ASSIGNED bytes unchanged",
+    "Task CANCELLED not COMPLETE; no producer assigned yet",
+    "G1 HOLD; G2-G4 NOT_RUN; source PENDING",
+    "No layout/render/narration reuse/design approval",
+    "Single external task finished before any next assignment"
+  ]
+}
