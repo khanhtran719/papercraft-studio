@@ -1,0 +1,61 @@
+{
+  "task": "p02123-static-views-r14",
+  "revision": 14,
+  "state_sha256": "eca500db0ef78803f6023e6f406f6d2ffc30bce5917120e87120e83da5565abc",
+  "actor": "01a23ff9-8b06-7cf2-b291-b1230fb9b05a",
+  "context": "01a23ff9-8b06-7cf2-b291-b1230fb9b05a",
+  "root": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha",
+  "outputs": [
+    [
+      "p02123-static3-entry",
+      "design-r3/viewer.html",
+      "design_view_source"
+    ],
+    [
+      "p02123-static3-views",
+      "design-r3/views.mjs",
+      "design_view_source"
+    ],
+    [
+      "p02123-static3-floorplan",
+      "design-r3/floorplan.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-greybox",
+      "design-r3/greybox.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-cast",
+      "design-r3/cast.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-lookdev",
+      "design-r3/lookdev.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-production-kitchen",
+      "design-r3/production-kitchen.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-production-threshold",
+      "design-r3/production-threshold.jpg",
+      "design_view"
+    ],
+    [
+      "p02123-static3-overview",
+      "design-r3/overview.jpg",
+      "review_sheet"
+    ],
+    [
+      "p02123-static3-manifest",
+      "design-r3/manifest.json",
+      "design_review_manifest"
+    ]
+  ],
+  "baseline": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/continue-zjqjkw3i/registered-manifest.json"
+}

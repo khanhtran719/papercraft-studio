@@ -1,0 +1,11 @@
+{
+  "transaction": {
+    "status": "COMMITTED",
+    "revision": 16,
+    "sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+    "previous": "history/production-state.r15.85db4ab62bcd602bfcf2be90f8d34a49914bedc31f591ca6d06338d32caeace4.json"
+  },
+  "wrong_revision_rejected": "revision/hash CAS mismatch",
+  "action": "RESOLVE_FINDINGS",
+  "packet_bytes": 3339
+}

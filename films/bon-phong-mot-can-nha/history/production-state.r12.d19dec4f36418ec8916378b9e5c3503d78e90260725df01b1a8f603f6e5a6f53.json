@@ -1,0 +1,1919 @@
+{
+  "schema_version": 2,
+  "film_id": "bon-phong-mot-can-nha",
+  "revision": 12,
+  "mode": "pilot-only",
+  "stage": "A",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "delegated",
+  "source_approval": "PENDING",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "provenance",
+      "path": "script-provenance.json",
+      "kind": "provenance",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "path": "context-manifest.json",
+      "kind": "context",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "path": "creative-direction.md",
+      "kind": "direction",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "path": "effective-profile.json",
+      "kind": "profile",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "direction",
+          "version": 1,
+          "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        }
+      ]
+    },
+    {
+      "id": "cinematic",
+      "path": "cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "classification",
+      "path": "source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+        }
+      ]
+    },
+    {
+      "id": "visual-bible",
+      "path": "visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "path": "narration-direction.md",
+      "kind": "narration",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "path": "editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "path": "technical-production-plan.md",
+      "kind": "technical",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "pilot-authority",
+      "path": "pilot/authorization.json",
+      "kind": "authorization",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ]
+    },
+    {
+      "id": "r2-index",
+      "path": "production/phase-02.12.3/r4/adopted-r2/index.json",
+      "kind": "review_pack_manifest",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        }
+      ]
+    },
+    {
+      "id": "r2-spec",
+      "path": "production/phase-02.12.3/r4/adopted-r2/spec.json",
+      "kind": "historical_review_spec",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        }
+      ]
+    },
+    {
+      "id": "r2-producer-provenance",
+      "path": "production/phase-02.12.3/r4/adopted-r2/producer-evidence.json",
+      "kind": "historical_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "a8e660bdeb63dc72d7fd3d004b4c87d8f4c40c729e8a9cfa3364240037d636b7",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "r2-index",
+          "version": 1,
+          "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+        },
+        {
+          "id": "r2-spec",
+          "version": 1,
+          "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+        }
+      ]
+    },
+    {
+      "id": "r2-reviewer-provenance",
+      "path": "production/phase-02.12.3/r4/adopted-r2/reviewer-evidence.json",
+      "kind": "historical_review_provenance",
+      "owner": "01a23f43-cc88-7022-b3db-922e1d75da31",
+      "version": 1,
+      "sha256": "48443b2a2a6e7c772b957e3ed8c5d159d0ee767f730dffa9ae4ac925b63797ce",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "r2-index",
+          "version": 1,
+          "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+        },
+        {
+          "id": "r2-spec",
+          "version": 1,
+          "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+        }
+      ]
+    },
+    {
+      "id": "r2-reviewer-report",
+      "path": "production/phase-02.12.3/r4/adopted-r2/reviewer-report.md",
+      "kind": "historical_review_report",
+      "owner": "01a23f43-cc88-7022-b3db-922e1d75da31",
+      "version": 1,
+      "sha256": "0829a0fa1f92f1866da5731525c91a6bec071cb98ab44ae79009740c30801311",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "r2-index",
+          "version": 1,
+          "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+        },
+        {
+          "id": "r2-spec",
+          "version": 1,
+          "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+        }
+      ]
+    },
+    {
+      "id": "r2-resolution",
+      "path": "production/phase-02.12.3/r4/adopted-r2/resolution.json",
+      "kind": "historical_resolution",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "6eda3467cd41bc5e913f657f0436a2ae58cfb254732ccc776ff41f870c719b6a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "r2-index",
+          "version": 1,
+          "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+        },
+        {
+          "id": "r2-spec",
+          "version": 1,
+          "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+        }
+      ]
+    },
+    {
+      "id": "p02123-owner-assignment",
+      "path": "production/phase-02.12.3/r4/owner-assignment.json",
+      "kind": "task_handoff",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "3983ebf810c1fca4d53d9eb9b4fea375cf07a4df6596aea0849de999f8cb1d3f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "r2-reviewer-provenance",
+          "version": 1,
+          "sha256": "48443b2a2a6e7c772b957e3ed8c5d159d0ee767f730dffa9ae4ac925b63797ce"
+        }
+      ]
+    },
+    {
+      "id": "p02123-lock-reconciliation",
+      "path": "production/phase-02.12.3/r4/lock-reconciliation.json",
+      "kind": "metadata",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "fca4a426ced946862e7c1840e7a4d1f6b0fe5b9b7204e34e4784b7678078dcdf",
+      "status": "READY",
+      "dependencies": []
+    },
+    {
+      "id": "p02123-lifecycle-diagnosis",
+      "path": "production/phase-02.12.3/r5/lifecycle-diagnosis.md",
+      "kind": "engineering_diagnosis",
+      "owner": "01a23f5b-5345-7441-be3a-a1b5031a8c37",
+      "version": 1,
+      "sha256": "a91d34401bfdca07fc48647176762056fa67597dfb12c91612acc2e6b6babde0",
+      "status": "READY",
+      "dependencies": []
+    },
+    {
+      "id": "p02123-helper-report",
+      "path": "production/phase-02.12.3/r6/report.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-checks",
+      "path": "production/phase-02.12.3/r6/primary-verification-evidence.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "56cc5deb692d8ab26a0b289393c00769c4c8f0ba3f0723f93a1f94565a13478f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-review-original",
+      "path": "production/phase-02.12.3/r6/review-original.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f6d-9298-7e83-9926-a27032d40da3",
+      "version": 1,
+      "sha256": "cc13487a4d01295f0c02480bb5e4def033e1bd552195584b0f7972c0d7b3770b",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-helper-review-delta",
+      "path": "production/phase-02.12.3/r6/review-p2-delta.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f7d-7f76-79c2-ab69-10afdeb11e91",
+      "version": 1,
+      "sha256": "d77dc9b929458fb03cbac579c7384207d38bf6d4f05014a68d4fc32c25c3ba0e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-reconcile-review",
+      "path": "production/phase-02.12.3/r6/reconciliation-review.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f85-1952-7143-a6f7-bef9f1eab093",
+      "version": 1,
+      "sha256": "8f990014fcc940b6030afc656ce7b13fd66a13d3e23c797b061b749042acdaff",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-layout-inputs",
+      "path": "production/phase-02.12.3/r6/layout-inputs.json",
+      "kind": "input_inventory",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      ]
+    },
+    {
+      "id": "p02123-coordinate-measure",
+      "path": "production/phase-02.12.3/r7/coordinate-measure.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23f8c-847a-7f73-9b88-b02088caf709",
+      "version": 1,
+      "sha256": "681bfcac2ae09107b82335a6100e11d60e0d89c63d757743b240f9d42d16adeb",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-coordinate-inputs",
+      "path": "production/phase-02.12.3/r7/coordinate-inputs.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23f8c-847a-7f73-9b88-b02088caf709",
+      "version": 1,
+      "sha256": "99162ff6c2d4978bd60efa74aed729d70575cbe33191abc9aeea20837598b05d",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-author-result",
+      "path": "production/phase-02.12.3/r7/author-result.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-review",
+      "path": "production/phase-02.12.3/r7/result.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+      "version": 1,
+      "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-review-report",
+      "path": "production/phase-02.12.3/r7/report.md",
+      "kind": "engineering_provenance",
+      "owner": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+      "version": 1,
+      "sha256": "f02e00276032bb82649572d87ad2a742a38e9fc8199fe894a58e5fe6eedcab98",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-review-green",
+      "path": "production/phase-02.12.3/r7/review-green-evidence.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+      "version": 1,
+      "sha256": "33e08cff2e189cdf2cbcd772b2d47ab6184e57780cd3579fe2a932aff02c23b5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-review-incident",
+      "path": "production/phase-02.12.3/r7/read-only-incident.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+      "version": 1,
+      "sha256": "7b50be9d2089b6ec2de55708dbff3955770ec94ad47d6f2a1d35a4966f61cd04",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-publisher-identity",
+      "path": "production/phase-02.12.3/r7/publisher-identity.json",
+      "kind": "engineering_provenance",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "version": 1,
+      "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-candidate",
+      "path": "production/phase-02.12.3/r7/candidate-input.json",
+      "kind": "input_inventory",
+      "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "version": 1,
+      "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-layout",
+      "path": "design-r1/layout.mjs",
+      "kind": "scene_layout",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "version": 1,
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        {
+          "id": "p02123-canonical-candidate",
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        {
+          "id": "p02123-canonical-author-result",
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        {
+          "id": "p02123-canonical-review",
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        {
+          "id": "p02123-canonical-publisher-identity",
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-assembly",
+      "path": "design-r1/assembly.mjs",
+      "kind": "scene_module",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "version": 1,
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        {
+          "id": "p02123-canonical-candidate",
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        {
+          "id": "p02123-canonical-author-result",
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        {
+          "id": "p02123-canonical-review",
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        {
+          "id": "p02123-canonical-publisher-identity",
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      ]
+    },
+    {
+      "id": "p02123-canonical-adapters",
+      "path": "design-r1/adapters.mjs",
+      "kind": "scene_module",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "version": 1,
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "profile",
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "id": "classification",
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        {
+          "id": "pilot-authority",
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "id": "p02123-layout-inputs",
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        {
+          "id": "p02123-canonical-candidate",
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        {
+          "id": "p02123-canonical-author-result",
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        {
+          "id": "p02123-canonical-review",
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        {
+          "id": "p02123-canonical-publisher-identity",
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "p02123-director-assign-r4",
+      "role": "director",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "status": "CANCELLED",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "r2-index": {
+          "version": 1,
+          "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+        },
+        "r2-spec": {
+          "version": 1,
+          "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+        },
+        "r2-producer-provenance": {
+          "version": 1,
+          "sha256": "a8e660bdeb63dc72d7fd3d004b4c87d8f4c40c729e8a9cfa3364240037d636b7"
+        },
+        "r2-reviewer-provenance": {
+          "version": 1,
+          "sha256": "48443b2a2a6e7c772b957e3ed8c5d159d0ee767f730dffa9ae4ac925b63797ce"
+        },
+        "r2-reviewer-report": {
+          "version": 1,
+          "sha256": "0829a0fa1f92f1866da5731525c91a6bec071cb98ab44ae79009740c30801311"
+        },
+        "r2-resolution": {
+          "version": 1,
+          "sha256": "6eda3467cd41bc5e913f657f0436a2ae58cfb254732ccc776ff41f870c719b6a"
+        }
+      },
+      "outputs": [
+        "p02123-owner-assignment"
+      ],
+      "write_scope": [
+        "production/phase-02.12.3/r4/owner-assignment.json"
+      ],
+      "acceptance_criteria": [
+        "Actual next producer execution identity/context observed and recorded, never invented.",
+        "Exact output paths and DRAFT artifact ownership registered via canonical state CAS before the next producer writes.",
+        "One sequential producer at a time; layout implementation requires its own assigned packet and current source/profile snapshots.",
+        "Preserve original source, profile, pilot authority, all raw evidence and no G1-G4 promotion."
+      ],
+      "limits": {
+        "seconds": 1800,
+        "max_retries": 0
+      },
+      "retry_conditions": [
+        "No automatic retry; reconcile previous state/process outcome first."
+      ],
+      "stop_conditions": [
+        "Unknown process/lock outcome; independent workspace change; stale hash/revision; unidentified owner; scope or authority conflict.",
+        "At 60000 last-input proxy checkpoint; at 80000 stop new large reads; active occupancy NOT_MEASURED.",
+        "No layout/images/render/TTS/upload/global configuration or dependency changes in this director assignment packet."
+      ],
+      "evidence_ids": [],
+      "packet": {
+        "objective": "Complete director-owned handoff and assign one real sequential producer for the next bounded Phase 02.12.3 canonical-layout pre-production task before any producer write.",
+        "revision": 6,
+        "film_id": "bon-phong-mot-can-nha",
+        "scope": "sequence:n015-threshold",
+        "source_spans": [
+          {
+            "artifact": "source",
+            "line_start": 1,
+            "line_end": 233,
+            "parent_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+          }
+        ],
+        "invariants": [
+          "Full source is an input authority boundary; no source edit or creative decisions in this assignment packet.",
+          "Canonical production-state remains sole truth; source approval PENDING and exact pilot-only scope unchanged.",
+          "Historical r2 review covers visible crop framing only; no geometry/parity/design/human approval.",
+          "Actual future execution identity is required before output ownership is assigned; child preparation is not primary execution.",
+          "Layout changes later require explicit dependency impact and stale marking before downstream claims."
+        ],
+        "budgets": {
+          "soft_tokens": 60000,
+          "stop_tokens": 80000,
+          "encoded_image_bytes": 1,
+          "handoff_bytes": 16000
+        },
+        "next_owner": "01a23ee4-a039-7390-bc6d-3b9951e53238"
+      }
+    },
+    {
+      "id": "p02123-publish-canonical-r8",
+      "role": "pipeline",
+      "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "status": "COMPLETE",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "outputs": [
+        "p02123-canonical-layout",
+        "p02123-canonical-assembly",
+        "p02123-canonical-adapters"
+      ],
+      "write_scope": [
+        "design-r1/layout.mjs",
+        "design-r1/assembly.mjs",
+        "design-r1/adapters.mjs"
+      ],
+      "acceptance_criteria": [
+        "Exact bytes match measured, author-tested and independently reviewed hashes.",
+        "Actual write_reserved receipts retained with source/profile/scope/revision/owner binding; no overwrite.",
+        "No approval or G1-G4 promotion; only technical module publication."
+      ],
+      "limits": {
+        "seconds": 600,
+        "max_retries": 0
+      },
+      "retry_conditions": [
+        "No retry; reconcile outcome first."
+      ],
+      "stop_conditions": [
+        "Unknown writer/lock/outcome; changed workspace/input/hash/revision; receipt missing.",
+        "At 60000 input proxy checkpoint, at 80000 stop large reads; no images/history."
+      ],
+      "evidence_ids": [
+        "p02123-technical-publication-acceptance"
+      ],
+      "packet": {
+        "objective": "Publish exactly three reviewed canonical modules; preserve source/profile/authority and author identity.",
+        "revision": 10,
+        "film_id": "bon-phong-mot-can-nha",
+        "scope": "sequence:n015-threshold",
+        "source_spans": [
+          {
+            "artifact": "source",
+            "line_start": 1,
+            "line_end": 233,
+            "parent_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+          }
+        ],
+        "invariants": [
+          "Papercraft/PaperKit/Three/shared runtime; exact canonical frame clock.",
+          "Source PENDING, stage A/G1 HOLD; no creative change, render, TTS, dependency, global config or history edits.",
+          "Single external task; no subagents; only owned absent paths.",
+          "Publisher differs from original author and reviewer; no impersonation."
+        ],
+        "budgets": {
+          "soft_tokens": 60000,
+          "stop_tokens": 80000,
+          "encoded_image_bytes": 1,
+          "handoff_bytes": 16000
+        },
+        "next_owner": "01a23ee4-a039-7390-bc6d-3b9951e53238"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "g1-self-review-r1",
+      "path": "g1-design-review.json",
+      "sha256": "583f0cb34653e9b5bdfc1e6be5b60a9de6a040ca534efdb5e0ea606142146728",
+      "kind": "assessment",
+      "actor": "coordinator-n015",
+      "context": "current-chat-n015-production",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "provenance": {
+          "version": 1,
+          "sha256": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13"
+        },
+        "context": {
+          "version": 1,
+          "sha256": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02"
+        },
+        "direction": {
+          "version": 1,
+          "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "visual-bible": {
+          "version": 1,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      },
+      "result": "PASS_WITH_NOTES",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Self-review, no independent reviewer execution.",
+        "Storyboards are written plans, not proof of acting or rendered quality.",
+        "G5upstream pending; user grants exact pilot exception, not final source or film acceptance.",
+        "Creative channel/format CANDIDATE retained; voice provenance USER_SELECTED."
+      ],
+      "binding": {
+        "film_id": "bon-phong-mot-can-nha",
+        "revision": 2,
+        "production_scope": "sequence:n015-threshold",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      }
+    },
+    {
+      "id": "g1-self-review-r3",
+      "path": "g1-design-review-r3.json",
+      "sha256": "d0948f7c8304ec69fa386de164fa1da529293bc6c97732378e44950f255f4571",
+      "kind": "assessment",
+      "actor": "coordinator-n015",
+      "context": "current-chat-n015-production",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "provenance": {
+          "version": 1,
+          "sha256": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13"
+        },
+        "context": {
+          "version": 1,
+          "sha256": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02"
+        },
+        "direction": {
+          "version": 1,
+          "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "visual-bible": {
+          "version": 1,
+          "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        }
+      },
+      "result": "PASS_WITH_NOTES",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Self-review, no independent reviewer execution.",
+        "Storyboards are written plans, not proof of acting or rendered quality.",
+        "G5upstream pending; user grants exact pilot exception, not final source or film acceptance.",
+        "Creative channel/format CANDIDATE retained; voice provenance USER_SELECTED."
+      ],
+      "binding": {
+        "film_id": "bon-phong-mot-can-nha",
+        "revision": 3,
+        "production_scope": "sequence:n015-threshold",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      }
+    },
+    {
+      "id": "p02123-lifecycle-resolution",
+      "path": "production/phase-02.12.3/r6/lifecycle-resolution.json",
+      "sha256": "cb7eebfa2d6077ba71d6d0c4f1d6d0455adcd45e080a9d0043953c2459bbf13f",
+      "kind": "assessment",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "p02123-owner-assignment": {
+          "version": 1,
+          "sha256": "3983ebf810c1fca4d53d9eb9b4fea375cf07a4df6596aea0849de999f8cb1d3f"
+        },
+        "p02123-lifecycle-diagnosis": {
+          "version": 1,
+          "sha256": "a91d34401bfdca07fc48647176762056fa67597dfb12c91612acc2e6b6babde0"
+        },
+        "p02123-helper-report": {
+          "version": 1,
+          "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+        },
+        "p02123-helper-checks": {
+          "version": 1,
+          "sha256": "56cc5deb692d8ab26a0b289393c00769c4c8f0ba3f0723f93a1f94565a13478f"
+        },
+        "p02123-helper-review-original": {
+          "version": 1,
+          "sha256": "cc13487a4d01295f0c02480bb5e4def033e1bd552195584b0f7972c0d7b3770b"
+        },
+        "p02123-helper-review-delta": {
+          "version": 1,
+          "sha256": "d77dc9b929458fb03cbac579c7384207d38bf6d4f05014a68d4fc32c25c3ba0e"
+        },
+        "p02123-reconcile-review": {
+          "version": 1,
+          "sha256": "8f990014fcc940b6030afc656ce7b13fd66a13d3e23c797b061b749042acdaff"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "Exact integrated helper hashes match previously tested scope",
+        "236 tests/package/engineering receipt validator passed in recorded full-workspace verification",
+        "Independent P2 delta review and narrow state reconciliation review retained",
+        "Candidate transaction exercised on isolated fixture before production CAS"
+      ],
+      "limitations": [
+        "No layout exists yet",
+        "No G1-G4 promotion or source approval",
+        "No narration reuse proof",
+        "No external identity authentication"
+      ]
+    },
+    {
+      "id": "p02123-technical-publication-acceptance",
+      "path": "production/phase-02.12.3/r9/technical-publication-acceptance.json",
+      "sha256": "70d59c6ee88b905ff986ba0814890bb3dfcd410743e8d2e05b61567c7d702679",
+      "kind": "task_acceptance",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        },
+        "p02123-canonical-layout": {
+          "version": 1,
+          "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+        },
+        "p02123-canonical-assembly": {
+          "version": 1,
+          "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+        },
+        "p02123-canonical-adapters": {
+          "version": 1,
+          "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "Publisher actual CLI identity differs from author/reviewer.",
+        "All three published bytes match author and independent reviewer hashes.",
+        "Inputs and state/gates unchanged except explicit registration and publication.",
+        "Independent real-rig review: 1881 mapped frames; 52 runtime frames; no renderer."
+      ],
+      "limitations": [
+        "G1 HOLD, source approval PENDING.",
+        "Original mutable author GREEN file overwritten in disclosed review incident; preserved receipt and separate review rerun used.",
+        "No static rendered views, animation, geometry clearance, narration reuse or user design approval."
+      ]
+    },
+    {
+      "id": "p02123-handoff-cap-assessment",
+      "path": "production/phase-02.12.3/r11/handoff-cap-assessment.json",
+      "sha256": "348d327603d163d2b85257a064428764db903121ed18ac12a03e76480f09d1c1",
+      "kind": "assessment",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "p02123-helper-report": {
+          "version": 1,
+          "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+        }
+      },
+      "result": "HOLD",
+      "checks": [
+        "Actual handoff invoked on current rev10; wrapper counted bytes then delegated to original compact, which rejected >16000."
+      ],
+      "limitations": [
+        "Standard fresh automatic handoff NOT_VERIFIED; manual continuation is not a PASS for it.",
+        "Source PENDING, G1 HOLD; no visual freeze/render/geometry clearance/user acceptance.",
+        "CLI turn failure cause UNKNOWN; no confirmed 413."
+      ]
+    },
+    {
+      "id": "p02123-handoff-resolution",
+      "path": "production/phase-02.12.3/r12/handoff-resolution-assessment.json",
+      "sha256": "1586d72fce1960cff8db841b3d95eab61a5f2e3a0a615c8118941fce108b2b2d",
+      "kind": "assessment",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "p02123-helper-report": {
+          "version": 1,
+          "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "Real rev11 standard handoff <=16000 with same blockers/source/authority/gates.",
+        "243 project tests, package check and engineering receipt validator pass on exact integrated bytes.",
+        "Independent review found two P2 defects; regression RED/GREEN and independent follow-up retained."
+      ],
+      "limitations": [
+        "Assessment resolves helper byte-cap finding only; not visual/source/G1 approval.",
+        "Fresh actual CLI consumer after reconciliation recorded separately, not assumed here.",
+        "Source PENDING; G1 HOLD; no renders/images/animation/TTS/full film; no Phase .4–.6."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "p02123-draft-publication",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "RESOLVED",
+      "summary": "Registered DRAFT edits invalidate old-state hash; a new revision path lacks pre-registered producer write ownership. Actual fixture RED; fix explicit output reservation/publication before layout writes.",
+      "locator": "production/phase-02.12.3/r5/lifecycle-diagnosis.md",
+      "affected": [
+        "p02123-owner-assignment"
+      ],
+      "resolution_evidence_ids": [
+        "p02123-lifecycle-resolution"
+      ]
+    },
+    {
+      "id": "p02123-handoff-whole-registry-cap",
+      "severity": "MAJOR",
+      "blocking": true,
+      "status": "RESOLVED",
+      "summary": "Standard handoff includes full artifact inventory plus duplicated reservations and exceeds 16000 UTF-8 JSON bytes on actual current state. Fix task-bounded projection while preserving all blockers/authority; no cap increase.",
+      "locator": "production/phase-02.12.3/r11/handoff-cap-assessment.json",
+      "affected": [
+        "p02123-helper-report"
+      ],
+      "resolution_evidence_ids": [
+        "p02123-handoff-resolution"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "stage-a-r1",
+      "revision": 2,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "StageB exact pilot n015-threshold using measured LucyLab; stop at G2 for human viewing; never start whole-film rendering."
+    },
+    {
+      "id": "stage-b-r1",
+      "revision": 3,
+      "stage": "B",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Verify continuous performance and audiovisual pilot. G2 human acceptance pending; no full-film render."
+    },
+    {
+      "id": "p02123-register-r4",
+      "revision": 4,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Director completes actual sequential producer ownership assignment in canonical state before next .3 producer writes. Lock carrier reconciled; r2 review provenance only; source/design/G2-G4 remain unapproved."
+    },
+    {
+      "id": "p02123-lifecycle-blocker-r5",
+      "revision": 5,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Repair and verify output ownership/publication lifecycle on an isolated candidate; director alone adopts tested helper and records resolution before registering one layout producer."
+    },
+    {
+      "id": "p02123-lifecycle-resolved-r6",
+      "revision": 6,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Obtain one real fresh producer identity, register exact new output reservations and bounded layout packet before production writes. G1 HOLD; no animation or gate approval."
+    },
+    {
+      "id": "p02123-canonical-r7",
+      "revision": 7,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Register three absent output paths for observed fresh CLI publisher before any write."
+    },
+    {
+      "id": "p02123-canonical-r8",
+      "revision": 8,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Fresh publisher reads exact revision/hash packet and writes only three reserved outputs using write_reserved."
+    },
+    {
+      "id": "p02123-canonical-r9",
+      "revision": 9,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Implement bounded static floorplan/greybox/cast/lookdev/camera-light views using canonical assembly; register fresh output ownership first."
+    },
+    {
+      "id": "p02123-canonical-r10",
+      "revision": 10,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Create bounded static floorplan/greybox/cast/lookdev/camera-light candidate views, registering new ownership first."
+    },
+    {
+      "id": "p02123-canonical-r11",
+      "revision": 11,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Repair only bounded handoff projection using this exact state in a fresh CLI context; reproduce oversize RED, preserve all blockers/authority, test ≤16000-byte GREEN before assigning visual outputs."
+    },
+    {
+      "id": "p02123-handoff-r12",
+      "revision": 12,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Director registers ONE fresh visual producer and absent output reservations for N015 floorplan → greybox → cast/lookdev → production camera/light stills using design-r1. Source remains PENDING, G1 HOLD; no .4–.6 or full-film render."
+    }
+  ],
+  "outstanding_decisions": [
+    {
+      "id": "p02123-lock-reconciliation",
+      "blocking": false,
+      "summary": "RESOLVED_LOCK_CARRIER_ONLY: fresh OS holder check empty, nonblocking flock acquired/released without file change, 16 local COMPLETE WAV hashes match trial. See production/phase-02.12.3/r4/lock-reconciliation.json. Narration reuse remains NOT_VERIFIED.",
+      "scope": [
+        "p02123-owner-assignment"
+      ]
+    }
+  ],
+  "gates": {
+    "G1": {
+      "status": "HOLD",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    }
+  },
+  "production_scope": "sequence:n015-threshold",
+  "pilot_authorization": {
+    "actor": "user",
+    "external_provenance": "Current chat 2026-12-03: “Dùng FLAGSHIP-015, cho phép đến pilot G2”; details pilot/authorization.json.",
+    "film_id": "bon-phong-mot-can-nha",
+    "source": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "scope": "sequence:n015-threshold"
+  },
+  "director_actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "revision_reason": "Resolve independently reviewed bounded handoff projection after exact integrated tests; no design/source/gate approval.",
+  "output_reservations": [
+    {
+      "id": "reserve-p02123-canonical-layout",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-layout",
+      "path": "design-r1/layout.mjs",
+      "kind": "scene_layout",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "PUBLISHED",
+      "publication": {
+        "reservation_id": "reserve-p02123-canonical-layout",
+        "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "path": "design-r1/layout.mjs",
+        "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+        "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+        "revision": 8,
+        "outcome": "COMPLETE"
+      }
+    },
+    {
+      "id": "reserve-p02123-canonical-assembly",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-assembly",
+      "path": "design-r1/assembly.mjs",
+      "kind": "scene_module",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "PUBLISHED",
+      "publication": {
+        "reservation_id": "reserve-p02123-canonical-assembly",
+        "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "path": "design-r1/assembly.mjs",
+        "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+        "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+        "revision": 8,
+        "outcome": "COMPLETE"
+      }
+    },
+    {
+      "id": "reserve-p02123-canonical-adapters",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-adapters",
+      "path": "design-r1/adapters.mjs",
+      "kind": "scene_module",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "PUBLISHED",
+      "publication": {
+        "reservation_id": "reserve-p02123-canonical-adapters",
+        "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+        "path": "design-r1/adapters.mjs",
+        "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+        "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+        "revision": 8,
+        "outcome": "COMPLETE"
+      }
+    }
+  ]
+}

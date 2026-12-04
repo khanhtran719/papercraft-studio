@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "scripts/studio.py",
+    "check",
+    "films/bon-phong-mot-can-nha",
+    "--previous",
+    "films/bon-phong-mot-can-nha/history/production-state.r15.85db4ab62bcd602bfcf2be90f8d34a49914bedc31f591ca6d06338d32caeace4.json"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 0.13662314414978027,
+  "stdout": "{\"status\":\"PASS\",\"claim\":\"mechanical-contract-only\",\"artifacts\":39,\"stale_tasks\":[],\"limitations\":[\"No artistic quality, execution authenticity, OS writer lock or render validation\"]}\n",
+  "stderr": ""
+}

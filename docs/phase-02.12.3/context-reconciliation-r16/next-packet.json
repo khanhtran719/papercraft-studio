@@ -1,0 +1,25 @@
+{
+  "status": "PLAN_ONLY_BLOCKED",
+  "parent_state": {
+    "revision": 16,
+    "sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9"
+  },
+  "scope": "sequence:n015-threshold",
+  "one_next_step": "Preflight a technical implementation packet for the two-file viewer: account for required instruction/source/API reads and prove implementation headroom before assigning a new producer.",
+  "owner": "director/pipeline",
+  "blocker": "p02123-required-context-budget",
+  "requirements": [
+    "Retain full source233-line coverage and exact source/profile/classification/authority; determine actual per-sequence spans before proposing narrower context.",
+    "No permission to omit binding guidance, raise caps, resume exhausted sessions or fabricate accepted design.",
+    "Use existing canonical modules; clarify technical execution role without creative reauthoring; no capture until viewer exists.",
+    "Fresh actual identity, new task/reservations and paths after fixture-tested state transition; at most one task at a time."
+  ],
+  "budgets": {
+    "soft_tokens": 60000,
+    "stop_tokens": 80000,
+    "encoded_image_bytes": 2000000,
+    "handoff_bytes": 16000
+  },
+  "stop": "No new production dispatch until a measured read plan leaves adequate implementation headroom.",
+  "acceptance": "Fresh bounded actual viewer execution with receipts/browser evidence; simulations/preflight alone are not production success."
+}

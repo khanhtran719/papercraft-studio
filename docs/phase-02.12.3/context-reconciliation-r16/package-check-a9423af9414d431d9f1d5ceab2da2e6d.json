@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python3",
+    "scripts/check_package.py"
+  ],
+  "exit_code": 0,
+  "duration_seconds": 0.34463000297546387,
+  "stdout": "PASS package: 167 pinned files, 79 local links; no copied large media\n",
+  "stderr": ""
+}

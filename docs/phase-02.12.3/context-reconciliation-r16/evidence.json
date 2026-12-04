@@ -1,0 +1,92 @@
+{
+  "status": "HOLD",
+  "phase": "02.12.3",
+  "head_before": "ef3299f8df2b2ad4b7da8aa37ed7b88ddf1dca50",
+  "state_revision": 16,
+  "state_sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+  "source_approval": "PENDING",
+  "gates": {
+    "G1": {
+      "status": "HOLD",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    }
+  },
+  "reconciliation": {
+    "baseline_files": 2377,
+    "initial_mismatches": 0,
+    "outputs_present": 0,
+    "prior_stopped_actor": "01a23ff1-dbf4-7930-b05d-cb9aa51a9398",
+    "new_attempts": [
+      "producer",
+      "viewer-producer"
+    ],
+    "max_delegated_tasks_at_once": 1
+  },
+  "immutable_snapshots": [
+    {
+      "revision": 12,
+      "path": "films/bon-phong-mot-can-nha/history/production-state.r12.d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53.json",
+      "sha256": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+      "read_only": true
+    },
+    {
+      "revision": 13,
+      "path": "films/bon-phong-mot-can-nha/history/production-state.r13.84cf00cfd19424f1d0d3c95eceee6ac7fb7bd52d9676f5443486d3bacc8c4f00.json",
+      "sha256": "84cf00cfd19424f1d0d3c95eceee6ac7fb7bd52d9676f5443486d3bacc8c4f00",
+      "read_only": true
+    },
+    {
+      "revision": 14,
+      "path": "films/bon-phong-mot-can-nha/history/production-state.r14.eca500db0ef78803f6023e6f406f6d2ffc30bce5917120e87120e83da5565abc.json",
+      "sha256": "eca500db0ef78803f6023e6f406f6d2ffc30bce5917120e87120e83da5565abc",
+      "read_only": true
+    },
+    {
+      "revision": 15,
+      "path": "films/bon-phong-mot-can-nha/history/production-state.r15.85db4ab62bcd602bfcf2be90f8d34a49914bedc31f591ca6d06338d32caeace4.json",
+      "sha256": "85db4ab62bcd602bfcf2be90f8d34a49914bedc31f591ca6d06338d32caeace4",
+      "read_only": true
+    }
+  ],
+  "blocking_finding": "p02123-required-context-budget",
+  "checks": {
+    "registration_fixtures": "PASS",
+    "wrong_owner_rejected": "PASS",
+    "stale_revision_rejected": "PASS",
+    "handoff_blocker_projection": "PASS",
+    "browser": "NOT_RUN",
+    "visual_review": "NOT_RUN",
+    "design_acceptance": "NOT_RUN",
+    "helper_test_suite": "NOT_RUN_NO_HELPER_CHANGE",
+    "state_current_revision": "PASS_MECHANICAL_CONTRACT_ONLY",
+    "package": "PASS_167_PINNED_79_LOCAL_LINKS"
+  },
+  "limitations": [
+    "No viewer implementation or captured images; no geometry or rendered parity proof.",
+    "Role/context overhead remains unresolved; read-once attempt still budget-stopped.",
+    "Token proxies are not active occupancy; no cap-compliance claim.",
+    "No gateway/413 failure established for these monitor SIGINT stops.",
+    "No raw rollout/process logs copied; no push or global configuration change."
+  ],
+  "staging": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/continue-zjqjkw3i",
+  "check_receipts": [
+    "state-check-5db1548e57b54eb4afbe20917ff86ef3.json",
+    "package-check-a9423af9414d431d9f1d5ceab2da2e6d.json"
+  ]
+}

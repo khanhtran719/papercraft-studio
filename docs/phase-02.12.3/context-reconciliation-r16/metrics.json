@@ -1,0 +1,76 @@
+{
+  "producer": {
+    "actor": "01a23ff9-8b06-7cf2-b291-b1230fb9b05a",
+    "last_input_proxy_samples": [
+      18101,
+      18424,
+      18661,
+      19374,
+      21872,
+      22405,
+      30513,
+      41513,
+      50671,
+      61526,
+      71815,
+      78286
+    ],
+    "tool_result_json_utf8_bytes": 226585,
+    "tool_result_count": 11,
+    "tool_image_call_mentions": 0,
+    "active_context": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "event_counts": {
+      "task_started": 2,
+      "thread_settings_applied": 2,
+      "item_completed": 30,
+      "token_count": 12,
+      "task_complete": 1,
+      "turn_aborted": 1
+    },
+    "outcome": "BUDGET_STOP_ZERO_OUTPUTS"
+  },
+  "viewer-producer": {
+    "actor": "01a23fff-3dd6-72e1-a16f-6f93ff85b66c",
+    "last_input_proxy_samples": [
+      18110,
+      18346,
+      20644,
+      21079,
+      23900,
+      26846,
+      29547,
+      32056,
+      34447,
+      37752,
+      41559,
+      47044,
+      51052,
+      55152,
+      59528,
+      63035,
+      66628,
+      69139,
+      72293,
+      77404,
+      77404
+    ],
+    "tool_result_json_utf8_bytes": 190377,
+    "tool_result_count": 19,
+    "tool_image_call_mentions": 0,
+    "active_context": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "event_counts": {
+      "task_started": 2,
+      "thread_settings_applied": 2,
+      "item_completed": 70,
+      "token_count": 21,
+      "task_complete": 1,
+      "turn_aborted": 1
+    },
+    "outcome": "BUDGET_STOP_ZERO_OUTPUTS",
+    "read_ledger_bytes": 141232,
+    "read_ledger_files": 16,
+    "read_ledger_overlaps": 0
+  }
+}
