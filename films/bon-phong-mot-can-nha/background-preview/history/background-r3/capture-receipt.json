@@ -1,0 +1,693 @@
+{
+  "revision": "background-r3",
+  "scope": "static-background-only",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "browser": "158.0.8127.89",
+  "errors": [],
+  "frames": [
+    {
+      "view": "overview",
+      "camera": {
+        "pos": [
+          3,
+          17,
+          31
+        ],
+        "target": [
+          24.5,
+          5.3,
+          1
+        ],
+        "fov": 43
+      },
+      "storyTime": "2024-04",
+      "cutaway": [],
+      "wallsPresent": [
+        {
+          "name": "room-right",
+          "visible": true
+        },
+        {
+          "name": "room-front",
+          "visible": true
+        },
+        {
+          "name": "hall-end-wall",
+          "visible": true
+        },
+        {
+          "name": "kitchen-right",
+          "visible": true
+        }
+      ],
+      "envelopeVisible": true,
+      "lighting": "original daylight",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/overview.png",
+      "sha256": "92489eba24fbd58f8f2ffb91f5aabda65ced5402b3e9dda11f4d73f1850197f6"
+    },
+    {
+      "view": "door",
+      "camera": {
+        "pos": [
+          21.4,
+          8.45,
+          6.1
+        ],
+        "target": [
+          24.65,
+          8.2,
+          2.25
+        ],
+        "fov": 60
+      },
+      "storyTime": "2024-04",
+      "cutaway": [],
+      "wallsPresent": [
+        {
+          "name": "room-right",
+          "visible": true
+        },
+        {
+          "name": "room-front",
+          "visible": true
+        },
+        {
+          "name": "hall-end-wall",
+          "visible": true
+        },
+        {
+          "name": "kitchen-right",
+          "visible": true
+        }
+      ],
+      "envelopeVisible": true,
+      "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/door.png",
+      "sha256": "134e5643be97c6403c12d588f4ee38978f89107564eb1f99c4a5b1f9e5aba8d5"
+    },
+    {
+      "view": "stairs",
+      "camera": {
+        "pos": [
+          13.6,
+          7.6,
+          5.8
+        ],
+        "target": [
+          23.8,
+          7.2,
+          3.4
+        ],
+        "fov": 59
+      },
+      "storyTime": "2024-04",
+      "cutaway": [],
+      "wallsPresent": [
+        {
+          "name": "room-right",
+          "visible": true
+        },
+        {
+          "name": "room-front",
+          "visible": true
+        },
+        {
+          "name": "hall-end-wall",
+          "visible": true
+        },
+        {
+          "name": "kitchen-right",
+          "visible": true
+        }
+      ],
+      "envelopeVisible": true,
+      "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/stairs.png",
+      "sha256": "cf9a6886f22525d18c1da90f032f8a811226017b4152d1c23cacbbb41b803553"
+    },
+    {
+      "view": "kitchen",
+      "camera": {
+        "pos": [
+          21.3,
+          3.1,
+          3.05
+        ],
+        "target": [
+          26.1,
+          2,
+          0.4
+        ],
+        "fov": 66
+      },
+      "storyTime": "2024-04",
+      "cutaway": [],
+      "wallsPresent": [
+        {
+          "name": "room-right",
+          "visible": true
+        },
+        {
+          "name": "room-front",
+          "visible": true
+        },
+        {
+          "name": "hall-end-wall",
+          "visible": true
+        },
+        {
+          "name": "kitchen-right",
+          "visible": true
+        }
+      ],
+      "envelopeVisible": true,
+      "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+      "file": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/pass02/kitchen.png",
+      "sha256": "0b4e0b5eaf0a138fbbe4552883c6f2fc21aa8f2cea89b00d365f1b2dc0886825"
+    }
+  ],
+  "inputs": {
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "films/bon-phong-mot-can-nha/background-preview/capture.mjs": "2b5595a04117559607c85c2a889def8397111051c2da49c4af89ced93164e2eb",
+    "films/bon-phong-mot-can-nha/background-preview/index.html": "80410452f1bdedab091369734f20193416c425109b6955424906311a8a6c0dd2",
+    "films/bon-phong-mot-can-nha/background-preview/scene.js": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f",
+    "films/bon-phong-mot-can-nha/effective-profile.json": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "films/bon-phong-mot-can-nha/pilot/architecture.mjs": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508",
+    "films/bon-phong-mot-can-nha/pilot/assets.js": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068",
+    "films/bon-phong-mot-can-nha/pilot/motion.mjs": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+    "films/bon-phong-mot-can-nha/pilot/scene.js": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+    "films/bon-phong-mot-can-nha/pilot/timeline.json": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+    "runtime/animation/math.mjs": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+    "runtime/assets/paper.mjs": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+    "runtime/assets/registry.mjs": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+    "runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "runtime/characters/layered-rig.mjs": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+    "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+    "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+    "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+    "vendor/papercraft/skills/papercraft/scripts/capture.py": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b"
+  },
+  "geometry": {
+    "door-left-wall": {
+      "min": [
+        22.682499999925493,
+        5.61,
+        2.0624999999254943
+      ],
+      "max": [
+        23.867500000074504,
+        11.077500000074506,
+        2.337500000074506
+      ]
+    },
+    "door-right-wall": {
+      "min": [
+        25.512499999925495,
+        5.61,
+        2.0624999999254943
+      ],
+      "max": [
+        27.017500000074506,
+        11.077500000074506,
+        2.337500000074506
+      ]
+    },
+    "door-lintel": {
+      "min": [
+        23.832499999925492,
+        9.760000000000002,
+        2.0624999999254943
+      ],
+      "max": [
+        25.547500000074503,
+        11.077500000074508,
+        2.337500000074506
+      ]
+    },
+    "door-reveal-return": {
+      "min": [
+        26.892499999925494,
+        5.61,
+        2.182499999925494
+      ],
+      "max": [
+        27.107500000074506,
+        11.077500000074508,
+        6.417500000074506
+      ]
+    },
+    "room-number": {
+      "min": [
+        23.94749999992549,
+        9.96,
+        2.302499999925494
+      ],
+      "max": [
+        25.432500000074505,
+        10.497500000074506,
+        2.4425000000745056
+      ]
+    },
+    "april-2024-calendar": {
+      "min": [
+        25.732499999925494,
+        8.11,
+        2.3124999999254947
+      ],
+      "max": [
+        26.767500000074506,
+        9.517500000074504,
+        2.487500000074506
+      ]
+    },
+    "stair-head-landing": {
+      "min": [
+        20.972499999925493,
+        5.45,
+        3.332499999925494
+      ],
+      "max": [
+        22.637500000074507,
+        5.627500000074507,
+        6.417500000074506
+      ]
+    },
+    "upper-floor": {
+      "min": [
+        22.60249999992549,
+        5.45,
+        -3.6975000000745064
+      ],
+      "max": [
+        36.79750000007451,
+        5.627500000074508,
+        5.807500000074505
+      ]
+    },
+    "half-landing": {
+      "min": [
+        13.182499999925493,
+        2.57,
+        1.032499999925494
+      ],
+      "max": [
+        14.627500000074505,
+        2.7475000000745067,
+        4.8675000000745055
+      ]
+    },
+    "north-pier": {
+      "min": [
+        22.762499999925492,
+        0,
+        -0.4675000000745058
+      ],
+      "max": [
+        23.037500000074505,
+        5.467500000074506,
+        0.4675000000745058
+      ]
+    },
+    "south-pier": {
+      "min": [
+        22.762499999925492,
+        0,
+        3.7824999999254945
+      ],
+      "max": [
+        23.037500000074505,
+        5.467500000074507,
+        7.017500000074506
+      ]
+    },
+    "door-jamb": {
+      "min": [
+        23.69249999992549,
+        5.61,
+        2.0574999999254944
+      ],
+      "max": [
+        25.687500000074504,
+        9.777500000074506,
+        2.342500000074506
+      ]
+    },
+    "door": {
+      "min": [
+        23.882499999925493,
+        5.61,
+        2.1224999999254943
+      ],
+      "max": [
+        25.4675000000745,
+        9.477500000074507,
+        2.427500000074506
+      ]
+    },
+    "lower-0": {
+      "min": [
+        20.392499999925494,
+        0,
+        1.0324999999254942
+      ],
+      "max": [
+        21.007500000074504,
+        0.10750000007450614,
+        2.5675000000745056
+      ]
+    },
+    "upper-10": {
+      "min": [
+        20.392499999925494,
+        5.28,
+        3.332499999925494
+      ],
+      "max": [
+        21.007500000074504,
+        5.387500000074506,
+        4.8675000000745055
+      ]
+    },
+    "room-left": {
+      "min": [
+        22.592499999925494,
+        5.61,
+        -3.6175000000745055
+      ],
+      "max": [
+        22.807500000074505,
+        11.077500000074508,
+        2.217500000074506
+      ]
+    },
+    "service": {
+      "min": [
+        25.032499999925495,
+        5.61,
+        3.5824999999254943
+      ],
+      "max": [
+        26.367500000074504,
+        6.977500000074506,
+        4.417500000074506
+      ]
+    }
+  },
+  "enclosure": [
+    {
+      "id": "kitchen-right",
+      "origin": [
+        31,
+        3,
+        2
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected": "kitchen-right",
+      "ancestors": [
+        "kitchen-right",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 5.692499999925488
+    },
+    {
+      "id": "kitchen-back",
+      "origin": [
+        32,
+        3,
+        -2
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": "kitchen-back",
+      "ancestors": [
+        "kitchen-back",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 2.492499999925494
+    },
+    {
+      "id": "kitchen-front",
+      "origin": [
+        31,
+        3,
+        3
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": "house-front-ground",
+      "ancestors": [
+        "house-front-ground-pier",
+        "house-front-ground",
+        "house-envelope",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 3.8924999999254943
+    },
+    {
+      "id": "kitchen-ceiling",
+      "origin": [
+        31,
+        3,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": "upper-floor",
+      "ancestors": [
+        "upper-floor",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 2.5924999999254954
+    },
+    {
+      "id": "ceiling-wall-joint",
+      "origin": [
+        31,
+        5.4,
+        2
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected": "kitchen-right",
+      "ancestors": [
+        "kitchen-right",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 5.692499999925488
+    },
+    {
+      "id": "hall-return",
+      "origin": [
+        26.5,
+        8,
+        6
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected": "door-reveal-return",
+      "ancestors": [
+        "door-reveal-return",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 0.39249999992549434
+    },
+    {
+      "id": "hall-end",
+      "origin": [
+        24.6,
+        8,
+        5.8
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": "hall-end-wall",
+      "ancestors": [
+        "hall-end-wall",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 0.49249999992549487
+    },
+    {
+      "id": "stairwell-west",
+      "origin": [
+        15,
+        6,
+        0
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "expected": "stairwell-left-upper",
+      "ancestors": [
+        "stairwell-left-upper",
+        "house-envelope",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 1.8924999999254943
+    },
+    {
+      "id": "stairwell-back",
+      "origin": [
+        18,
+        8,
+        0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": "stairwell-back-upper",
+      "ancestors": [
+        "stairwell-back-upper",
+        "house-envelope",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 3.4924999999254944
+    },
+    {
+      "id": "stairwell-front",
+      "origin": [
+        21,
+        8,
+        4.5
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": "stairwell-front-upper",
+      "ancestors": [
+        "stairwell-front-upper-pier",
+        "stairwell-front-upper",
+        "house-envelope",
+        "kitchen-architecture",
+        "kitchen"
+      ],
+      "distance": 1.7924999999254947
+    },
+    {
+      "id": "room-right",
+      "origin": [
+        33,
+        8,
+        0
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected": "room-right",
+      "ancestors": [
+        "room-right",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 3.5924999999254936
+    },
+    {
+      "id": "room-back",
+      "origin": [
+        35.5,
+        8,
+        0
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "expected": "room-back",
+      "ancestors": [
+        "room-back",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 3.4924999999254935
+    },
+    {
+      "id": "room-front",
+      "origin": [
+        35,
+        8,
+        3
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": "room-front",
+      "ancestors": [
+        "room-front-pier",
+        "room-front",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 2.5924999999254945
+    },
+    {
+      "id": "room-ceiling",
+      "origin": [
+        33,
+        9,
+        0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": "room-ceiling",
+      "ancestors": [
+        "room-ceiling",
+        "room-architecture",
+        "guestroom"
+      ],
+      "distance": 2.1624999999254957
+    }
+  ],
+  "review_type": "self-review",
+  "production_gates": "UNCHANGED / NOT_RUN"
+}

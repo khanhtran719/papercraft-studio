@@ -1,0 +1,90 @@
+{
+  "schema_version": "0.1",
+  "classification": "Story specification; not runtime or physical model",
+  "states": [
+    "SOCK_BLUE",
+    "SCARF_BLUE",
+    "CROSSING",
+    "OCEAN_ENTERED",
+    "OCEAN_ALIVE"
+  ],
+  "initial": "SOCK_BLUE",
+  "transitions": [
+    {
+      "id": "W-T1",
+      "beat": "W2",
+      "source": "P07",
+      "from_state": "SOCK_BLUE",
+      "to_state": "SOCK_BLUE",
+      "event": "red ribbon contact; attempted crossing blocked"
+    },
+    {
+      "id": "W-T2",
+      "beat": "W3",
+      "source": "P08",
+      "from_state": "SOCK_BLUE",
+      "to_state": "SOCK_BLUE",
+      "event": "white wool boundary observed"
+    },
+    {
+      "id": "W-T3",
+      "beat": "W4",
+      "source": "P09",
+      "from_state": "SOCK_BLUE",
+      "to_state": "SCARF_BLUE",
+      "event": "continuous blue scarf contact; nose→fins→tail"
+    },
+    {
+      "id": "W-T4",
+      "beat": "W5",
+      "source": "P10",
+      "from_state": "SCARF_BLUE",
+      "to_state": "SCARF_BLUE",
+      "event": "white page margin blocks"
+    },
+    {
+      "id": "W-T5",
+      "beat": "W6",
+      "source": "P11",
+      "from_state": "SCARF_BLUE",
+      "to_state": "SCARF_BLUE",
+      "event": "W6 scarf overlaps margin and touches painted wave; route ready, whale remains on scarf"
+    },
+    {
+      "id": "W-T6",
+      "beat": "W7",
+      "source": "P11",
+      "from_state": "SCARF_BLUE",
+      "to_state": "CROSSING",
+      "event": "nose on wave while tail remains wool"
+    },
+    {
+      "id": "W-T6b",
+      "beat": "W7",
+      "source": "P11",
+      "from_state": "CROSSING",
+      "to_state": "OCEAN_ENTERED",
+      "event": "same whale completes dive into painted sea within W7; scarf remains connected"
+    },
+    {
+      "id": "W-T7",
+      "beat": "W8",
+      "source": "P12",
+      "from_state": "OCEAN_ENTERED",
+      "to_state": "OCEAN_ALIVE",
+      "event": "ocean waves/ship/circle respond after W7 completed dive; no second dive"
+    }
+  ],
+  "invariants": [
+    "one whale identity",
+    "no invalid-surface traversal",
+    "causal contact precedes successful crossing",
+    "ocean payoff retained"
+  ],
+  "unspecified": [
+    "global palette rule",
+    "maximum air gap",
+    "all blue objects",
+    "return route after P12"
+  ]
+}

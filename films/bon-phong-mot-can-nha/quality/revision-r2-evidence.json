@@ -1,0 +1,269 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Scoped reversible film choreography plus explicit segment reuse; wrong reuse or contact could hide stale output. No shared runtime changes.",
+  "invariants": {
+    "I1": "First ten shots, canonical narration and measured timing remain unchanged.",
+    "I2": "Corrected desk does not intersect chair back and hand contacts persist.",
+    "I3": "Stale evidence or segment content cannot be reused.",
+    "I4": "Repository and media contracts remain valid."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-browser.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/index.html",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/review.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-motion.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/revision.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "rendered-clearance",
+      "invariants": [
+        "I1",
+        "I2"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Repair changes unrelated shots or does not remove collision",
+      "technique": "integration",
+      "oracle": "Baseline collision reproduces with actual world bounds; revised gap >=0.15. Old/new rendered prefix pixels match.",
+      "check_ids": [
+        "browser"
+      ]
+    },
+    {
+      "id": "frame-boundaries",
+      "invariants": [
+        "I1",
+        "I2"
+      ],
+      "category": "boundary",
+      "failure_mode": "Cut or reverse seeking changes world or contact",
+      "technique": "property",
+      "oracle": "All 1881 reverse evaluations; first1561 equal immutable baseline; prop anchor oracle",
+      "check_ids": [
+        "motion",
+        "browser"
+      ]
+    },
+    {
+      "id": "stale-rejection",
+      "invariants": [
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Stale dependency or segment accepted as reusable",
+      "technique": "contract",
+      "oracle": "Tampered proof, wrong segment digest and wrong manifest must reject",
+      "check_ids": [
+        "reuse"
+      ]
+    },
+    {
+      "id": "packaging",
+      "invariants": [
+        "I4"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Film helper violates package/runtime contracts",
+      "technique": "contract",
+      "oracle": "Existing independent fixtures and pinned package manifest",
+      "check_ids": [
+        "unit-suite",
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "motion",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-motion.mjs"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/9013e03f1c754944aeaae4d20ae75e70/receipt.json",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^Ran .*",
+        "^OK$",
+        "^FAIL.*",
+        "^ERROR.*"
+      ],
+      "safe_argv_indices": [
+        1
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab",
+      "attempt_id": "9013e03f1c754944aeaae4d20ae75e70",
+      "artifact_sha256": "12736f1cb6639ce22045a15e1ec77eaab771107903a5d1bdeb004993dec4d1eb",
+      "attempts": [
+        {
+          "attempt_id": "9013e03f1c754944aeaae4d20ae75e70",
+          "intent": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/9013e03f1c754944aeaae4d20ae75e70/intent.json",
+          "intent_sha256": "7270dd51398a052b001b5e60a6da3c7d5293fba2a45c1685342d75c21ad0c064",
+          "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/9013e03f1c754944aeaae4d20ae75e70/receipt.json",
+          "artifact_sha256": "12736f1cb6639ce22045a15e1ec77eaab771107903a5d1bdeb004993dec4d1eb",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-browser.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/2a1def9b7a9041908cd157ad86fe9807/receipt.json",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^Ran .*",
+        "^OK$",
+        "^FAIL.*",
+        "^ERROR.*",
+        "^CHECK .*"
+      ],
+      "safe_argv_indices": [
+        1
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab",
+      "attempt_id": "2a1def9b7a9041908cd157ad86fe9807",
+      "artifact_sha256": "c20b4f65d28375ce869c91a6018a0d6f55c0693e9535bc05dd12342b8f2233a7",
+      "attempts": [
+        {
+          "attempt_id": "a1af6edde3634c46916ce3a644345e32",
+          "intent": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/a1af6edde3634c46916ce3a644345e32/intent.json",
+          "intent_sha256": "0bb0c34325342c9ef1a18de7238cbf3e86ddde863f873a637c4af1d0eecb4021",
+          "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/a1af6edde3634c46916ce3a644345e32/receipt.json",
+          "artifact_sha256": "c192b2f874bfcfe881ac3762e6fe4ca9af0ee0c7aeac64b56e45458ea02eff55",
+          "status": "blocked",
+          "outcome": "UNKNOWN"
+        },
+        {
+          "attempt_id": "c9526bc862a5452b954681442bf2d23b",
+          "intent": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/c9526bc862a5452b954681442bf2d23b/intent.json",
+          "intent_sha256": "f2500183164284b3314af1ed4b9189ac8856c0a36b3846dab78c7b4eba7e5127",
+          "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/c9526bc862a5452b954681442bf2d23b/receipt.json",
+          "artifact_sha256": "ec9b923e339ab24cabf1c8739dc353270a6e31ac57c6eee5f99260adff0c3d89",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "2a1def9b7a9041908cd157ad86fe9807",
+          "intent": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/2a1def9b7a9041908cd157ad86fe9807/intent.json",
+          "intent_sha256": "a4690a81f00b7cee2bdf5d348114ccaf2b8c53696ba7059b3cbd9c6827dd61bb",
+          "artifact": "check-evidence/15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab/2a1def9b7a9041908cd157ad86fe9807/receipt.json",
+          "artifact_sha256": "c20b4f65d28375ce869c91a6018a0d6f55c0693e9535bc05dd12342b8f2233a7",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "timeout_seconds": 600,
+      "reconciliation": {
+        "attempt_id": "a1af6edde3634c46916ce3a644345e32",
+        "retry_safe": true,
+        "reason": "Prior runner stopped at its default 60s timeout. Process listing confirms no check-browser.py child; pilot-r2 has no output files or proof. Read-only baseline verification had not produced a capture. Retry with 600s check deadline."
+      }
+    },
+    {
+      "id": "reuse",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "/Users/trankhanh/Movies/Papercraft/work/venv/bin/python",
+        "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/revision.py",
+        "check"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^Ran .*",
+        "^OK$",
+        "^FAIL.*",
+        "^ERROR.*"
+      ],
+      "safe_argv_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "unit-suite",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^Ran .*",
+        "^OK$",
+        "^FAIL.*",
+        "^ERROR.*"
+      ],
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "not-run",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "",
+      "safe_output_patterns": [
+        "^PASS .*",
+        "^Ran .*",
+        "^OK$",
+        "^FAIL.*",
+        "^ERROR.*"
+      ],
+      "safe_argv_indices": [
+        1
+      ]
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "Real-speed audiovisual perception",
+    "Independent reviewer",
+    "G2 human acceptance"
+  ]
+}

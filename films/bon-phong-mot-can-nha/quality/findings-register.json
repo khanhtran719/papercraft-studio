@@ -1,0 +1,92 @@
+{
+  "revision": "pilot-r1",
+  "execution": "coordinator-direct",
+  "review_type": "self-review",
+  "independent_review": "NOT_VERIFIED",
+  "preflight_review": {
+    "path": "media/pilot-r1/preflight-r5",
+    "viewed": [
+      "contact-sheet.jpg",
+      "f00850.png",
+      "f01721.png"
+    ],
+    "method": "visual inspection of sampled rendered frames, not real-speed viewing"
+  },
+  "resolved_findings": [
+    {
+      "id": "N015-F01",
+      "severity": "MAJOR",
+      "locator": "morning / door",
+      "observed": "Initial plan moved Vy to close a door that source says Quỳnh closes.",
+      "resolution": "Quỳnh now tests chair, stands, walks to door and grasps actual handle.",
+      "evidence": [
+        "pilot/motion.mjs",
+        "pilot/check-motion.mjs"
+      ]
+    },
+    {
+      "id": "N015-F02",
+      "severity": "MAJOR",
+      "locator": "frames 438, 1015, 1565, 1625",
+      "observed": "Actor/prop paths discontinuous inside action runs.",
+      "resolution": "Continuous chair return, cup placement and walking; edited corridor ellipsis occurs only at cut 1561.",
+      "evidence": [
+        "pilot/check-motion.mjs",
+        "quality/adapter-evidence.json"
+      ]
+    },
+    {
+      "id": "N015-F03",
+      "severity": "MAJOR",
+      "locator": "stair flight / contact oracle",
+      "observed": "Old diagnostics only compared hands to their requested targets; stair foot placement unproven.",
+      "resolution": "Browser checks compare hand against actual prop anchors; local paper leg IK follows authored foot targets.",
+      "evidence": [
+        "pilot/assets.js",
+        "pilot/check-production.py",
+        "quality/adapter-evidence.json"
+      ]
+    },
+    {
+      "id": "N015-F04",
+      "severity": "MINOR",
+      "locator": "preflight r2 room/kitchen",
+      "observed": "Right wall occluded room composition; kitchen sparse.",
+      "resolution": "Motivated camera moved inside clear sightline; kitchen set extended, family orientation adjusted.",
+      "evidence": [
+        "media/pilot-r1/preflight-r5/contact-sheet.jpg"
+      ]
+    },
+    {
+      "id": "N015-F05",
+      "severity": "MAJOR",
+      "locator": "preflight r4 initialization",
+      "observed": "Lighting called before shared harness start.",
+      "resolution": "Apply mood only after harness initialized; successful r5 preview and browser run.",
+      "evidence": [
+        "pilot/scene.js",
+        "quality/adapter-evidence.json"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "id": "N015-L01",
+      "status": "NOT_VERIFIED",
+      "scope": "real-speed acting/pacing, pronunciation/listening, sound balance and emotional effect",
+      "reason": "Available evidence is decoded/preview frames and numerical audio/media tests, not a perceptual AV review."
+    },
+    {
+      "id": "N015-L02",
+      "status": "NOT_VERIFIED",
+      "scope": "independent reviewer",
+      "reason": "No native dispatch tool available; coordinator self-review only."
+    },
+    {
+      "id": "N015-L03",
+      "status": "PENDING",
+      "scope": "G2 human acceptance",
+      "reason": "User must view exact delivered pilot revision before any full-film render."
+    }
+  ]
+}

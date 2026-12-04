@@ -1,0 +1,487 @@
+{
+  "task_id": "av01-full-performance",
+  "schema_version": 1,
+  "status": "EXPERIMENTAL_IMPLEMENTATION_MEDIA_NOT_VERIFIED",
+  "owner_execution": "Current Codex CLI execution, supplied art/performance remit; direct implementation and self-check, no subagent/model or independent-review claim",
+  "definitions": [
+    {
+      "id": "clover",
+      "version": "0.1.0",
+      "kind": "character",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "tortoise",
+      "version": "0.1.0",
+      "kind": "character",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "garden",
+      "version": "0.1.0",
+      "kind": "environment",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "basket",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "cup-1",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "cup-2",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "plate",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "jug",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "stool",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "cloth-yellow",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    },
+    {
+      "id": "loose-leaf",
+      "version": "0.1.0",
+      "kind": "prop",
+      "provenance": {
+        "source": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+        "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15",
+        "disposition": "Safe film-local adaptation, experimental A/C1; no canonical or human art acceptance",
+        "rights": "Local historical study; no new imagery; code dependency licenses remain upstream"
+      },
+      "coordinates": "Y_UP_RIGHT_HANDED",
+      "scale": 1,
+      "dependencies": [],
+      "variants": [
+        "experimental-A-C1"
+      ],
+      "material_ref": "effective-profile.json#values.materials",
+      "geometry_ref": "assets.js",
+      "compatibility": "Papercraft 0.7.0 / pinned Three / film-local absolute motion",
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "promotion": "NOT_PROMOTED",
+      "owner": "av01-full-performance"
+    }
+  ],
+  "input_snapshots": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f"
+    },
+    {
+      "path": "FLOW.md",
+      "sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026"
+    },
+    {
+      "path": "studio/agent-contracts.md",
+      "sha256": "c808de59febec077e1b8059a4cd4b46e3ef1570371aaae11086eeeb2536ec3fb"
+    },
+    {
+      "path": "films/exp-av01/effective-profile.json",
+      "sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals-r5/scene.js",
+      "sha256": "55c68275fc2a752b5e333f7a3364b806bd86444f1e05be45d05c7490e9e13e15"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/visuals-r5/A-scene.png",
+      "sha256": "aaf6e4816263d928137ee7bad3048de07b06d026d24e0efa21c442a41cf91eec"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-production-plan.md",
+      "sha256": "60d3186dcc5b619cf1ad1e4500e51b7b90491b66326b1d19f9566ae22a378ef1"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-character-and-asset-plan.md",
+      "sha256": "d12556989aeef73908be5a2e4bcadad8cfa7c68de542f29a5b06a31b495729d4"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/storyboard-r1/README.md",
+      "sha256": "2af90a27a2ea7b6c7bddd736ae85370ebb6099cb536526fb7576cda716d7bacf"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "sha256": "841d5571200276b45feb5b201c79c508cb6df50f6f0a17514f2dae421cb91909"
+    },
+    {
+      "path": "/Users/trankhanh/MyFolder/labs/kids-animation-lab/research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b"
+    }
+  ],
+  "profile_content_hash": "7bc1632bc9ba66115067a677b68099d1b1d6ad8190ba8559ed166c2c9ea77178",
+  "source_scope": "C01 P02 opening, P03-P14; no P15-P17",
+  "single_leaf": "loose-leaf",
+  "nested_props": {
+    "lettuce-bunch": "basket (four attached leaves, distinct from loose-leaf)",
+    "sandwiches": "plate",
+    "daisies": "jug"
+  },
+  "limits": [
+    "No browser or media evidence in this specialist task",
+    "No G1/G2/G3/G4 claim",
+    "Full sequence draft pending microtrials"
+  ],
+  "full_integration_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f"
+    },
+    {
+      "path": "FLOW.md",
+      "sha256": "b40c3f995fe70bb12781d24fad9087fdc764d6b28e992933de54c397ea6254ff"
+    },
+    {
+      "path": "studio/agent-contracts.md",
+      "sha256": "c808de59febec077e1b8059a4cd4b46e3ef1570371aaae11086eeeb2536ec3fb"
+    },
+    {
+      "path": "runtime/README.md",
+      "sha256": "868e0146fa7a06a5ffdd2c9c5a0e11b70a3b3809ea5ebc3f8c8365c9e5ad10d6"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2-full/authorization.json",
+      "sha256": "cc559af37dee11c3f086f539c32597680504d86678f23e6caaed05e1f9486502"
+    },
+    {
+      "path": "docs/kids-production/phase-01.3.2A/AV01-character-and-asset-plan.md",
+      "sha256": "d12556989aeef73908be5a2e4bcadad8cfa7c68de542f29a5b06a31b495729d4"
+    },
+    {
+      "path": "films/exp-av01-part2/source.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d"
+    },
+    {
+      "path": "films/exp-av01-part2/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+    },
+    {
+      "path": "films/exp-av01-part2/source-beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b"
+    },
+    {
+      "path": "films/exp-av01-part2/profile.json",
+      "sha256": "ab4f7202cedec39497dd6ec3a3a4879de361b617f99968e65eac6acaf7b79589"
+    },
+    {
+      "path": "films/exp-av01-part2/effective-profile.json",
+      "sha256": "e1526ddd693b63b7f24804c8944dd16abdc8878a2750e83c4730acc09a6d8f98"
+    },
+    {
+      "path": "films/exp-av01-part2/asset-registry.json",
+      "sha256": "06747fd9aa1a537373a6325e33db6799fe327dfab4751f62d0759ed19ef2e1e4"
+    },
+    {
+      "path": "films/exp-av01-part2/assets.js",
+      "sha256": "853c2e39063638b41ae52bf504f11aa99f66dce09b85c8f3b1bd15a6bd377210"
+    },
+    {
+      "path": "films/exp-av01-part2/scene.js",
+      "sha256": "b77adce42cf3409430b4793c6199b45f9aa9e151106b9a13e92ccd96ec8ec368"
+    },
+    {
+      "path": "films/exp-av01-part2/motion.mjs",
+      "sha256": "ebe0049b98a8018d822c7ecd30798d63ec3a3511168288eccd26cf39d22db46e"
+    },
+    {
+      "path": "films/exp-av01-part2/visual-r2/motion.mjs",
+      "sha256": "aece7c8495c441c7d9cec64be16bb13b357b6abd43c79f170134a2b36c4aba46"
+    },
+    {
+      "path": "films/exp-av01-part2/visual-r2/check_motion.mjs",
+      "sha256": "fa48565c27b237b80e4c67b4c55f6e27646012852ac328576782ea4942191880"
+    },
+    {
+      "path": "films/exp-av01/motion.mjs",
+      "sha256": "5214b3cd0ab50675bfbf68d0177a809333c11f9227e58ffb2475c93cf14fa311"
+    },
+    {
+      "path": "runtime/animation/math.mjs",
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "runtime/characters/layered-rig.mjs",
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    }
+  ],
+  "full_integration_decisions": [
+    "Direction A / Clover C1 R5 / Part1R2 artwork and proportions retained; no asset promotion",
+    "Film-local copies of Part2 factories and scene; no imports of mutable historical motion",
+    "Jug shell slot moved once in initial blocking to allow A1 physical daisy-stem grip; then shell-relative fixed until A10",
+    "Shoe world yaw, small torso hinge for low pickups, actual geometry diagnostics added; AV01-R2-LEG-STRETCH remains deferred",
+    "1950 frames / 65 seconds absolute authored candidate; full media validation and acceptance pending"
+  ]
+}

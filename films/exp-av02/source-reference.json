@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-AV02",
+  "story_id": "C06",
+  "source_repository": "https://github.com/khanhtran719/kids-animation-lab",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "source_path": "research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+  "source_revision": "Round02 edited candidate frozen before comparative and Red Team",
+  "source_sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b",
+  "primary_range": [
+    "P17",
+    "P20"
+  ],
+  "reading_context": "Full story read; C01 includes P03 setup and P13–P14 exit safeguard, C06 requires prior-context card, C05 includes P02–P06 visual opening context",
+  "approval": "ADAPTATION_AUTHORIZED_BY_USER; PRODUCTION_AND_HUMAN_ACCEPTANCE_PENDING",
+  "adaptation_revision": "1.0.0",
+  "sequence_scope": "C06 P17–P20 continuously; preceding P01–P16 context only, no freezer image/whole melt timeline",
+  "necessary_context": "Neutral context card (English, đọc trước clip, ngoài 45 s): “Em made a snow dragon for Kit and kept it cold while he was away. They have been playing with it outside.” Không nói Em sẽ chọn gì, không mô tả buồn/chấp nhận. Record card exposure khi hỏi readers; không chấm inference lặp lại card như evidence acting.",
+  "known_limitations": "No AV or human validation. Exact source is immutable; staging details classified separately in creative-intent and continuity/safety documents."
+}

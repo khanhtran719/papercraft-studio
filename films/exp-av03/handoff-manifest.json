@@ -1,0 +1,150 @@
+{
+  "package_id": "EXP-AV03-HANDOFF-1.0.2",
+  "schema_version": "0.1",
+  "experiment_id": "EXP-AV03",
+  "source": {
+    "repository": "https://github.com/khanhtran719/kids-animation-lab",
+    "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+    "story_id": "C05",
+    "revision": "Round02 edited candidate frozen before comparative and Red Team",
+    "path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+    "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692"
+  },
+  "adaptation": {
+    "revision": "1.0.2",
+    "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+    "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
+  },
+  "target_production_profile": {
+    "repository": "https://github.com/khanhtran719/papercraft-studio",
+    "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+    "channel": "kids-animation (CANDIDATE)",
+    "format": "kids-story (CANDIDATE)",
+    "audience": "User brief: 5–7; understands everyday English; unvalidated",
+    "status": "BLOCKED_AGE_INTERVAL_5_7",
+    "effective_profile": null
+  },
+  "sequence_scope": "C05 P07–P12 primary; visual opening from P02–P06; no P13–P14 ending",
+  "estimated_seconds": 54,
+  "timing_status": "HYPOTHESIS_NOT_MEASURED",
+  "creative_invariants": [
+    "Red/white boundaries có nghĩa; Etta discovery trước blue thử",
+    "Contact precedes crossing; one whale identity",
+    "Wool-tail/ocean-nose và ocean waves/ship/circle giữ nguyên",
+    "Không mở rộng local source observations thành mọi blue surface; không bỏ mechanic"
+  ],
+  "flexible_decisions": [
+    "Visual designs pending; framing/layout/lighting under information and safety invariants",
+    "Film-local rig/material/animation representation; no mandate for physics/fluid engine"
+  ],
+  "required_assets": [
+    "Etta/whale, blue-striped sock, red ribbon, blue scarf, book/white margin/painted sea/cliffs/ship; floor/table"
+  ],
+  "performance_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+    "sha256": "19dc54109953bb1b7045711b364abbf67a8cd198ff6055974fab0f88e6ed0df1"
+  },
+  "continuity_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+    "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
+  },
+  "safety_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+    "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
+  },
+  "technical_uncertainties": [
+    "Surface transfer/material/scale identity chưa matching proof",
+    "Living ocean payoff và colour cues chưa evaluated",
+    "Profile5–7 chưa resolve"
+  ],
+  "acceptance_criteria": {
+    "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+    "sha256": "52b34a1146ac93297d4ffac425a41915dfb2fc91cdc2652d6594e6c1a778c4b4"
+  },
+  "approval_status": {
+    "adaptation_authoring": "AUTHORIZED",
+    "human_acceptance": "PENDING",
+    "production": "NOT_AUTHORIZED",
+    "audience_validation": "NOT_RUN"
+  },
+  "artifacts": [
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/README.md",
+      "sha256": "6234af8c2adf0c3ff4e55642dd504b3ebfe0122b92091c0e309dd7cc1d1fe3bd"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "sha256": "e6cf5888e4a14e2e2ca2e19692f926854c47e39c857df9ac55f82a86ab125702"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "sha256": "b694f586b6174c93c440a303c52200346ac2d58da0171b0db8cd32cd913f3309"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "sha256": "52b34a1146ac93297d4ffac425a41915dfb2fc91cdc2652d6594e6c1a778c4b4"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "sha256": "19dc54109953bb1b7045711b364abbf67a8cd198ff6055974fab0f88e6ed0df1"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "sha256": "ee1e5277ea1a741b0b1334a663aad750ff2c3a51e87847366951c20d872478d2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/requirements-index.json",
+      "sha256": "fdf03726c994273d6eed265e26c1dafc278589620b4eb897e7068a9230ca078c"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "sha256": "40d0a24c6fcc77650defd5170feb75cc24e41c197b4aa4964c332b5c2a98a2ab"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "sha256": "8d582ba242c1016afbd070f5bad1e3709d7331f5da2ed9d5a412a1d35c3d01f9"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "77187e629c93cdce7a3df0efa5e095aea3f30014aa0aa664361c3406b87570c2"
+    }
+  ],
+  "shared_artifacts": [
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6"
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c"
+    },
+    {
+      "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+      "sha256": "f8a7a00b98452d4c428f72aea2771a5a07830fc96a3629e8c4e355885f7aef19"
+    },
+    {
+      "path": "research/phase-01.3/experiment-portfolio.md",
+      "sha256": "bc73a6496b6581b212636134f5b9e634ee5a33482c6b3b10fadbcde922a8f4b7"
+    }
+  ]
+}

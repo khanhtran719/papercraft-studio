@@ -7,27 +7,28 @@ await import('../pilot/scene.js');
 window.fetch=originalFetch;
 const {applyCamera}=await import('/runtime/camera/shot.mjs');
 const a=window.pilotAssets,H=window.pilotHarness;
-const offset=a.architecture.roomAssemblyOffset;
-a.room.position.set(24+offset[0],offset[1],offset[2]);
+a.architecture.assemble();
 const views={
-  overview:{pos:[3,17,31],target:[24.5,5.3,1.0],fov:43},
-  door:{pos:[21.4,8.45,6.1],target:[24.65,8.2,2.25],fov:60},
-  stairs:{pos:[13.6,7.6,5.8],target:[23.8,7.2,3.4],fov:59},
-  kitchen:{pos:[21.3,3.1,3.05],target:[26.1,2.0,.4],fov:66}
+  overview:{pos:[62,46,39],target:[24,1,-2],fov:42},
+  door:{pos:[16.9,8.3,6.0],target:[24.6,7.9,2.4],fov:40},
+  stairs:{pos:[13.6,6.7,-2.6],target:[18.0,3.7,3.3],fov:46},
+  kitchen:{pos:[22.0,3.4,3.1],target:[28,2.2,-1.3],fov:42}
 };
 let current=views.overview;
 H.setCameraController((t,dt,ctx)=>applyCamera(ctx,current));
-window.backgroundPreview={ready:true,revision:'background-r3',views,
+window.backgroundPreview={ready:true,revision:'background-r4',views,
   show(name){
     if(!views[name])throw new Error('Unknown background view '+name);
     current=views[name];a.room.visible=true;a.kitchen.visible=true;
     // Every architectural wall stays present. Interior views use physical camera positions.
     for(const o of a.architecture.cutaway)o.visible=true;
-    a.door.rotation.y=name==='stairs'?-Math.PI/2:0;
+    a.door.rotation.y=name==='door'?0:a.architecture.doorOpenAngle;
+    for(const c of Object.values(a.characters))c.g.visible=false;
+    if(name==='door'){const c=a.characters.vy;c.g.visible=true;c.g.position.set(25.5,5.61,3.6);c.g.rotation.y=-.8;c.pose({});}
     window.__papercraft.restart();
-    if(name!=='overview')H.mixMood({key:'#FFE4BD',ki:1.45,fill:'#C8D1C6',fi:.9,sky:'#D6D8C8',si:.7,post:{exposure:1.2}});
+    H.mixMood({key:'#FFF0D3',ki:1.45,fill:'#DEE2D2',fi:name==='overview'?.6:1.05,sky:'#E8E6D6',si:.85,post:{exposure:1.3,ao:.14,grain:.001,edgeLine:.012,vignette:.07}});
     window.__papercraft.step(0);
-    return {view:name,camera:current,storyTime:a.architecture.storyTime,cutaway:[],wallsPresent:a.architecture.cutaway.map(x=>({name:x.name,visible:x.visible})),envelopeVisible:a.architecture.envelope.visible,lighting:name==='overview'?'original daylight':'enclosed interior fill .9 / sky .7 / exposure 1.2'};
+    return {view:name,camera:current,storyTime:a.architecture.storyTime,cutaway:[],wallsPresent:a.architecture.cutaway.map(x=>({name:x.name,visible:x.visible})),envelopeVisible:a.architecture.envelope.visible,lighting:'R4 warm daylight / soft interior fill; exposure 1.3',scaleReference:name==='door'?'Vy static 3.55 units':null};
   }
 };
 window.backgroundPreview.show(url.searchParams.get('view')||'overview');

@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "record_id": "15fa1e79091c94a3d41882f27f967858a3a973dcd03bef9745ed615d56fe0cab",
+  "check_id": "motion",
+  "attempt_id": "9013e03f1c754944aeaae4d20ae75e70",
+  "command": [
+    "node",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-motion.mjs"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T14:18:49.482122+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-browser.py": "334698d2d8e73f0cafe955c320cf021781fdc51e45498406e8c68a790742628e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/index.html": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/scene.js": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/review.py": "7f3ead5c931d823e15891134d9bea2b3a38d7a4150ebbdf204891e1cfca7a905",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/timeline.json": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/check-motion.mjs": "cb41cc2e6f764bc0a12d2604d10e0ad11e6d0e8f42d73d221a656becd8ffdad6",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot-r2/revision.py": "4a57e28cd39866d6d818e1eb1a2daacf29ad1de6f466b8e5783b7a79c7b1a993"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

@@ -1,0 +1,199 @@
+{
+  "layers": [
+    {
+      "id": "studio",
+      "kind": "studio",
+      "provenance": {
+        "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59",
+        "source": "docs/phase-02/brief.md"
+      },
+      "sha256": "454bdc51c0cc528ebc231ee5c0818d3621bbe3c24dc96b5c98d6a4ee2c6fa860",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kids-animation",
+      "kind": "channel",
+      "provenance": {
+        "sha256": "19a6157b2e37539ce63e45b5c0b1cd47359478826536db71eaf6ae61aabd57d1",
+        "source": "docs/phase-02/baseline/upstream-inputs.json"
+      },
+      "sha256": "6bff1f84ba6916d88c5fe256e90d8ce8b14d0dada8f152fdcb52bd3a7e44c05e",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    },
+    {
+      "id": "kids-story",
+      "kind": "format",
+      "provenance": {
+        "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59",
+        "source": "docs/phase-02/brief.md"
+      },
+      "sha256": "071615580c9b4380b4811ef2e716fb5c87f8422f72615b4bc67f1fec54bf20ca",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    },
+    {
+      "id": "EXP-AV03",
+      "kind": "film",
+      "provenance": {
+        "sha256": "79c6e7210ce1019e2eb25759f9a21610d3eb1de6da99d4234c0a116619090ffd",
+        "source": "docs/kids-production/phase-01.3.2-full/voice-decision.json"
+      },
+      "sha256": "c98dbe5df16890e6ad6d206bd6268396502bcd600c9684c22a8beeb8ff346b75",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    }
+  ],
+  "locks": {
+    "identity.channel_id": "channel:kids-animation@1.0.0",
+    "identity.format_id": "format:kids-story@1.0.0",
+    "language": "channel:kids-animation@1.0.0",
+    "safety": "channel:kids-animation@1.0.0",
+    "technical.deterministic": "studio:studio@1.0.0",
+    "technical.source_fidelity": "studio:studio@1.0.0",
+    "visual.style": "channel:kids-animation@1.0.0"
+  },
+  "origins": {
+    "animation.intensity": "channel:kids-animation@1.0.0",
+    "animation.style": "channel:kids-animation@1.0.0",
+    "audience.age_band": "channel:kids-animation@1.0.0",
+    "audience.max_age": "film:EXP-AV03@1.0.0",
+    "audience.min_age": "film:EXP-AV03@1.0.0",
+    "camera.max_speed": "channel:kids-animation@1.0.0",
+    "camera.style": "channel:kids-animation@1.0.0",
+    "character.design": "channel:kids-animation@1.0.0",
+    "color.palette": "channel:kids-animation@1.0.0",
+    "editing.principles": "channel:kids-animation@1.0.0",
+    "environment.design": "channel:kids-animation@1.0.0",
+    "identity.channel_id": "channel:kids-animation@1.0.0",
+    "identity.film_id": "film:EXP-AV03@1.0.0",
+    "identity.format_id": "format:kids-story@1.0.0",
+    "language": "channel:kids-animation@1.0.0",
+    "lighting.style": "channel:kids-animation@1.0.0",
+    "materials.style": "channel:kids-animation@1.0.0",
+    "narration.mode": "film:EXP-AV03@1.0.0",
+    "narration.voice_id": "film:EXP-AV03@1.0.0",
+    "quality.checks": "channel:kids-animation@1.0.0",
+    "references": "channel:kids-animation@1.0.0",
+    "safety.constraints": "channel:kids-animation@1.0.0",
+    "sound.identity": "channel:kids-animation@1.0.0",
+    "storytelling": "channel:kids-animation@1.0.0",
+    "technical.deterministic": "studio:studio@1.0.0",
+    "technical.fps": "studio:studio@1.0.0",
+    "technical.height": "studio:studio@1.0.0",
+    "technical.sample_rate": "studio:studio@1.0.0",
+    "technical.source_fidelity": "studio:studio@1.0.0",
+    "technical.width": "studio:studio@1.0.0",
+    "typography.family": "channel:kids-animation@1.0.0",
+    "variations": "channel:kids-animation@1.0.0",
+    "visual.style": "channel:kids-animation@1.0.0"
+  },
+  "resolver_version": "1.1.0",
+  "schema_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+  "schema_version": 1,
+  "sha256": "088cf009c34230e30131ab3a107cde6c2e116eea2a1917123bafd9d26bc531c3",
+  "status": "CANDIDATE",
+  "values": {
+    "animation": {
+      "intensity": 1.25,
+      "style": "Readable anticipation, action, reaction and follow-through; intensity by beat, never constant exaggeration."
+    },
+    "audience": {
+      "age_band": "4-6",
+      "max_age": 7,
+      "min_age": 5
+    },
+    "camera": {
+      "max_speed": 1.5,
+      "style": "Clear action staging and spatial orientation; limited motion and purposeful cuts."
+    },
+    "character": {
+      "design": "Distinct rounded silhouettes and legible expressions; species, proportions and recurring cast belong to approved series bible."
+    },
+    "color": {
+      "palette": [
+        "#F0D892",
+        "#729F97",
+        "#C87964"
+      ]
+    },
+    "editing": {
+      "principles": [
+        "Allow action comprehension",
+        "Keep quiet beats",
+        "Repeat only with purpose",
+        "Make the payoff visible"
+      ]
+    },
+    "environment": {
+      "design": "Whimsical paper spaces, clear foreground/background and character-friendly scale."
+    },
+    "identity": {
+      "channel_id": "kids-animation",
+      "film_id": "EXP-AV03",
+      "format_id": "kids-story"
+    },
+    "language": "en",
+    "lighting": {
+      "style": "Soft readable facial light; controlled contrast and clear action."
+    },
+    "materials": {
+      "style": "Soft matte paper grain, readable layered shapes and distinct front/rear prints."
+    },
+    "narration": {
+      "mode": "dialogue-led",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV"
+    },
+    "quality": {
+      "checks": [
+        "Age suitability",
+        "Visual comprehension",
+        "Emotional clarity",
+        "Friendly character treatment",
+        "Series continuity",
+        "Natural English",
+        "Safe behavior portrayal"
+      ]
+    },
+    "references": [
+      "docs/phase-02/baseline/upstream-inputs.json",
+      "docs/phase-02/baseline/upstream-research-mapping.md"
+    ],
+    "safety": {
+      "constraints": [
+        "No dangerous imitation",
+        "No inappropriate fear",
+        "No sexualized content",
+        "No exploitative manipulation",
+        "No sensory overload",
+        "No inappropriate advertising",
+        "Respect originality and rights"
+      ]
+    },
+    "sound": {
+      "identity": "Natural English or nonverbal storytelling; series voices, playful sparse effects, intelligibility before volume."
+    },
+    "storytelling": "Visible goal, understandable cause and effect, cooperation and gentle comic payoff; narrator optional.",
+    "technical": {
+      "deterministic": true,
+      "fps": 30,
+      "height": 1080,
+      "sample_rate": 48000,
+      "source_fidelity": true,
+      "width": 1920
+    },
+    "typography": {
+      "family": "sans-serif"
+    },
+    "variations": [
+      "Approved series characters and world",
+      "Explicit episode age interval",
+      "Dialogue or nonverbal story",
+      "Series palette and music motifs"
+    ],
+    "visual": {
+      "style": "Playful Paper Storybook"
+    }
+  }
+}

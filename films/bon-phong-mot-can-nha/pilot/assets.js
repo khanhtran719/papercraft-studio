@@ -65,10 +65,10 @@ export function buildAssets(H,profile){
  }
  const characters={vy:character('vy',vyColor,'#C99C7D','tied'),quynh:character('quynh','#B59B69','#D5AF91','bob'),thu:character('thu','#74816A','#BA9276','grey'),friend1:character('friend1','#9B7C6D','#C49D82','bob'),friend2:character('friend2','#71868E','#C8A487','tied')};
  const room=group(root,'guestroom'),kitchen=group(root,'kitchen',24,0,0);
- const architecture=buildArchitecture({THREE,group,box,panel,card,label},room,kitchen,{cream,ink,sage,wall});
+ const architecturePaper=createPaperTools({THREE,makeCard,paperTextures,shade},{renderer:H.renderer,paper:{}},{seed:1501504,texture:{color:'#FFFCF4',seed:1501504,unitsPerTile:6,normalStrength:.06,fibres:.035,mottle:.002},thickness:.025,edgeWidth:.002,pxPerUnit:80,normalScale:.018,tone:.003,labelColor:cream,labelInk:ink});
+ const architecture=buildArchitecture({THREE,group,...architecturePaper},room,kitchen,{cream:'#EFE7D5',ink,sage:'#819483',wall:'#E8DFCC'});
  function plant(parent,x,y,z,scale=1){const pot=group(parent,'plant',x,y,z);pot.scale.setScalar(scale);box(pot,.5,.49,.5,'#A97C60',0,0,0);for(let i=0;i<6;i++){const l=card(pot,[[-.08,0],[-.22,.28],[-.14,.57],[0,.68],[.19,.42],[.09,.12]],i%2?'#718872':'#526E5D',Math.cos(i*2.4)*.12,.4,Math.sin(i*2.4)*.12);l.rotation.z=Math.sin(i*2.4)*.65;l.rotation.y=i*.7;}return pot;}
- function windowSet(parent,x,y,z,w=3){box(parent,w+.3,2.65,.2,sage,x,y,z);panel(parent,w,2.35,'#A8B3AA',x,y+.14,z+.12);for(const s of [-1,1])box(parent,.10,2.5,.12,cream,x+s*w/2,y+.09,z+.20);box(parent,w,.10,.12,cream,x,y+1.3,z+.2);box(parent,.08,2.5,.12,cream,x,y+.09,z+.2);for(let i=0;i<3;i++){const tree=card(parent,[[-.4,0],[.4,0],[.3,.6],[0,1.8],[-.3,.65]],['#879C8C','#778B7D','#9BA797'][i],x-1+i*.9,y+.17,z+.15);tree.scale.setScalar(.65+i*.1);}box(parent,w+.7,.12,.48,'#917B62',x,y-.08,z+.13);}
- windowSet(room,2.8,1.65,-4.55,3.4);for(const x of [.75,4.75]){const c=panel(room,.65,3.9,'#E3D9C2',x,1.35,-4.23);c.rotation.y=x<2?.12:-.12;}
+ for(const x of [.75,4.75]){const c=panel(room,.65,3.9,'#E3D9C2',x,1.35,-4.23);c.rotation.y=x<2?.12:-.12;}
  // Bed and linen occupy the left/rear layer; room is complete at oblique camera angles.
  box(room,2.5,.7,3.4,'#897665',-3.4,0,-1.9);box(room,2.55,.27,3.45,cream,-3.4,.7,-1.9);box(room,2.58,.06,1.55,sage,-3.4,.98,-.85);box(room,2.6,1.5,.12,'#82745E',-3.4,0,-3.6);box(room,1.7,.22,.65,'#E9E1CD',-3.4,1,-3.03);
  box(room,1.05,1.15,.85,'#A08B6F',-5.35,0,-2.8);plant(room,-5.3,1.16,-2.8,.7);
@@ -82,10 +82,10 @@ export function buildAssets(H,profile){
  function chair(parent,id,color){const g=group(parent,id);box(g,.9,.1,.86,color,0,1.01,0);for(const a of [-1,1])for(const b of [-1,1])box(g,.075,1.02,.075,shade(color,-.1),a*.36,0,b*.33);for(const x of [-.37,.37])box(g,.07,1.25,.075,color,x,1,-.35);box(g,.82,.5,.10,color,0,1.7,-.35);panel(g,.68,.3,shade(color,.13),0,1.8,-.29);return g;}
  const solid=chair(room,'chair-solid','#867A62'),wicker=chair(room,'chair-wicker','#C1A47C');for(const x of [-.26,-.09,.09,.26])panel(wicker,.025,.45,'#E0CC9F',x,1.73,-.28);
  // A service tray and neatly folded towel belong to the adjacent-room job.
- const service=group(room,'service',-4,0,2.8);box(service,1.3,1.25,.8,sage,0,0,0);const towel=box(service,.76,.1,.5,cream,0,1.25,0);
+ const service=group(room,'service',-3.55,0,4.55);box(service,1.3,1.25,.8,sage,0,0,0);const towel=box(service,.76,.1,.5,cream,0,1.25,0);
  const phone=group(root,'phone');box(phone,.27,.46,.045,ink,0,-.23,0);panel(phone,.23,.36,'#B7C9B9',0,-.18,.027);
  // Kitchen: stairs, doorway and family table share one spatial layout.
- windowSet(kitchen,3.5,2,-4.45,3.2);box(kitchen,3.3,1.65,1.2,'#8E9A81',-3.8,0,-3.5);for(const x of [-4.6,-3.2])panel(kitchen,1.23,1.3,'#A0AA93',x,.18,-2.87);
+ box(kitchen,3.3,1.65,1.2,'#8E9A81',-3.8,0,-3.5);for(const x of [-4.6,-3.2])panel(kitchen,1.23,1.3,'#A0AA93',x,.18,-2.87);
  for(const y of [2.25,3.3]){box(kitchen,3.4,.12,.7,'#A28D71',-3.8,y,-3.6);for(let i=0;i<4;i++)box(kitchen,.25,.3,.23,['#E3DAC6','#B5986F','#9BA38C','#C4B395'][i],-4.95+i*.7,y+.12,-3.4);}
  const table=group(kitchen,'family-table',1.9,0,.5);box(table,3.4,.14,1.7,'#B39C78',0,1.55,0);for(const a of [-1,1])for(const b of [-1,1])box(table,.14,1.55,.14,'#7E6B53',a*1.4,0,b*.65);
  const familyChairs=[chair(kitchen,'thu-chair','#7C8C76'),chair(kitchen,'friend1-chair','#8E846F'),chair(kitchen,'friend2-chair','#8D8677')];familyChairs[0].position.set(.4,0,-.4);familyChairs[1].position.set(2.35,0,-.6);familyChairs[2].position.set(4,0,.3);familyChairs[2].rotation.y=-.5;

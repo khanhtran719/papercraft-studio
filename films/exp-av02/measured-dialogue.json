@@ -1,0 +1,44 @@
+{
+  "provider": "LucyLab",
+  "voice_id": "4cVrzyhHkh4Bxy16qtZcNv",
+  "trial_manifest_sha256": "f79181c9b99e66a09834ad414566d4dea2f897d7ce9de508a904d451bef4ae49",
+  "language": "en",
+  "listening": "NOT_VERIFIED",
+  "audio_stretch": false,
+  "cues": [
+    {
+      "trial_cue_id": "c0001",
+      "beat": "E3",
+      "speaker": "Em",
+      "source_paragraph": "P18",
+      "text": "One more slide,",
+      "voice_id": "4cVrzyhHkh4Bxy16qtZcNv",
+      "timing": "MEASURED_PCM",
+      "samples": 38987,
+      "audio_path": "/Users/trankhanh/Movies/Papercraft/phase-01.3.2-full-20261203/dialogue-pcm-r2/c0001.wav",
+      "audio_sha256": "3d6905034364665218ee163c1c27c5d69ac71dc17ac65fafe8955f8cfbf9ccbb",
+      "raw_sha256": "789d46d8bd514fa25d85531fcfc2183d6d85008ffa06ca70f54c74bc99793509",
+      "raw_cache_key": "727efcc3dc25fa5ea7bd906ae2507b1e6ac2b5bdd9151dd48c37ccb4fb9d966c",
+      "id": "exp-av02-c0001",
+      "start_frame": 363,
+      "pause_after_frames": 0
+    },
+    {
+      "trial_cue_id": "c0002",
+      "beat": "E6",
+      "speaker": "Kit",
+      "source_paragraph": "P20",
+      "text": "Your go.",
+      "voice_id": "4cVrzyhHkh4Bxy16qtZcNv",
+      "timing": "MEASURED_PCM",
+      "samples": 27838,
+      "audio_path": "/Users/trankhanh/Movies/Papercraft/phase-01.3.2-full-20261203/dialogue-pcm-r2/c0002.wav",
+      "audio_sha256": "da325598ef61aedb49d8bf57ae57f92dcd68ad84068f960224437e14ef0e43b5",
+      "raw_sha256": "cdf161bd5ddc47d84939413a99b66bced576abec271a38289c7777659c8e6668",
+      "raw_cache_key": "464d8fe6d259e39e0dd25bff59881636bef80b39bd27ed4bf949560d2383e5d8",
+      "id": "exp-av02-c0002",
+      "start_frame": 1113,
+      "pause_after_frames": 0
+    }
+  ]
+}

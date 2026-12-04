@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+  "check_id": "receipt",
+  "attempt_id": "95bf69431fe6455fa184c14363cb3898",
+  "command": [
+    "python3",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-03T17:45:57.670748+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.mjs": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.py": "0c2da25bebded8b0e82098930a79c3c6db114ad22a34c021c68b349b9a67951b",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs": "b731648a6ef5842393800f66a29a24be33db3bdb449f12a96eded30f3a227f39",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/check-preview.py": "42e6113a57ce6ae30a534041bca061cd17abff1020218d920a74ad633123daaa"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}

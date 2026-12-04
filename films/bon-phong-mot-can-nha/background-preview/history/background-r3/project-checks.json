@@ -1,0 +1,25 @@
+{
+  "revision": "background-r3",
+  "checked_on": "2026-12-04",
+  "checks": [
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "status": "pass",
+      "exit_code": 0,
+      "log": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/unit-tests.log",
+      "sha256": "b284dda714ae216f4d22f5f3b8751a32798246f3287d55c9e7291c453d657b4e",
+      "result": "186 tests; OK"
+    },
+    {
+      "command": "python3 scripts/check_package.py",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "status": "pass",
+      "exit_code": 0,
+      "log": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/background-r3/package-check.log",
+      "sha256": "7b4d806fec7b62890e163cf062db0d671c3454bb10e24c30d2d17f63cf6f5743",
+      "result": "167 pinned files, 77 local links; no copied large media"
+    }
+  ],
+  "limits": "Project helper suite; static layout evidence is background-r3/pass02. No AV/production acceptance checks."
+}

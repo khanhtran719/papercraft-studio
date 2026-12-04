@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.1",
+  "sequence_id": "EXP-AV03-SEQ01",
+  "adaptation_revision": "1.0.2",
+  "source_sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692",
+  "sequence_scope": "C05 P07–P12 primary; visual opening from P02–P06; no P13–P14 ending",
+  "necessary_context": "Không context card. Opening W1 dùng trạng thái đã có P02–P06: tiny whale trong blue sock và open book gần đó. Không thêm quy tắc cấm Etta di chuyển sách; river là lựa chọn chơi của Etta, không khoảng cách bắt buộc.",
+  "target_seconds": 54,
+  "clock": "Ordered creative beats; not a render frame timeline",
+  "beats": [
+    {
+      "beat_id": "W1",
+      "source_paragraphs": [
+        "P02",
+        "P03",
+        "P05",
+        "P06"
+      ],
+      "proposed_seconds": 4,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Whale muốn có thêm biển",
+      "character_intention": "Etta nhận ra một đích đến",
+      "visible_action": "The tiny whale circles the blue stripe of Etta’s sock. An open picture book lies nearby: a painted blue ocean, cliffs and a distant ship. The whale stops and lifts its head towards the painted sea. Etta follows its gaze from the small stripe to the wide ocean.",
+      "observable_reaction": "Whale dừng và hướng đầu về painted sea; Etta nhìn theo gaze từ stripe tới ocean.",
+      "information_and_function": "Cho thấy whale quan tâm tới đích biển rộng và Etta đáp lại; mở source→destination trước thử nghiệm.",
+      "ending_state": "Whale ở stripe; book đứng yên; white margin thấy được.",
+      "continuity_dependency": "Same tiny identity; không đưa whale sang sách trước discovery.",
+      "failure_condition": "Không đọc được whale hướng tới biển hoặc Etta đang đáp lại; whale bị hiểu chỉ là hình in bất động.",
+      "suggested_framing": "Một khung có source/destination, không bắt camera move.",
+      "audio_intent": "Soft tiny splash, room tone; không narration.",
+      "estimate_start_seconds": 0,
+      "estimate_end_seconds": 4
+    },
+    {
+      "beat_id": "W2",
+      "source_paragraphs": [
+        "P07"
+      ],
+      "proposed_seconds": 9,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Etta muốn tạo một con sông",
+      "character_intention": "Thử nối sock với nơi mới",
+      "visible_action": "“I’ll make you a river,” Etta says. She lays one end of a red ribbon against the blue stripe. “You could swim along this.” The whale nudges it. Bump. It tries sideways. Bump. It remains in the stripe.",
+      "observable_reaction": "Etta dừng tay quan sát thay vì kéo whale qua.",
+      "information_and_function": "Failed attempt có boundary rõ; không vì thiếu contact.",
+      "ending_state": "Ribbon chạm stripe nhưng whale vẫn ở sock.",
+      "continuity_dependency": "Đầu ribbon chạm thật; nose không xuyên bề mặt rồi reset.",
+      "failure_condition": "Gap vật lý làm thất bại thay cho màu/bề mặt, hoặc teleport.",
+      "suggested_framing": "Show contact and failed crossing trong cùng view.",
+      "audio_intent": "Hai bump nhẹ đồng bộ; không alarm.",
+      "estimate_start_seconds": 4,
+      "estimate_end_seconds": 13
+    },
+    {
+      "beat_id": "W3",
+      "source_paragraphs": [
+        "P08"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Red ribbon không cho đi qua",
+      "character_intention": "Etta tìm thông tin từ chuyển động whale",
+      "visible_action": "Etta watches the whale pass the heel and a loose thread, keeping within the blue stripe rather than crossing the white wool above it. Her eyes follow the boundary. “Perhaps you need blue.”",
+      "observable_reaction": "Gaze từ white boundary về stripe rồi scarf.",
+      "information_and_function": "Observation dẫn choice; không narrator đưa đáp án.",
+      "ending_state": "Whale ở stripe; ribbon còn đó; scarf dưới bàn chưa nối.",
+      "continuity_dependency": "White wool phải thấy cùng whale, không cắt mất evidence.",
+      "failure_condition": "Etta biết đáp án trước quan sát hoặc whale đi qua white.",
+      "suggested_framing": "Optional close view boundary với eyeline nối trở lại Etta.",
+      "audio_intent": "Line nhẹ như hypothesis; không triumphant discovery sting.",
+      "estimate_start_seconds": 13,
+      "estimate_end_seconds": 19
+    },
+    {
+      "beat_id": "W4",
+      "source_paragraphs": [
+        "P08",
+        "P09"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Etta thấy blue scarf",
+      "character_intention": "Thử một bề mặt mới có căn cứ",
+      "visible_action": "She picks up the long blue scarf from beneath the table and tucks one end against the stripe. The whale’s nose slips into the blue wool, then its fins, then its whole body.",
+      "observable_reaction": "Etta theo dõi chỗ tiếp xúc; whale tự bơi.",
+      "information_and_function": "Valid connection cho phép crossing; Etta không nhấc whale.",
+      "ending_state": "Một whale chuyển sock→scarf; rear trên sock tới khi tail rời.",
+      "continuity_dependency": "No duplicate whale; contact không rời giữa transition.",
+      "failure_condition": "Cut thay asset để che crossing hoặc whale nhảy qua không khí.",
+      "suggested_framing": "Transition phải đọc được trong một view hoặc continuous match cut.",
+      "audio_intent": "Small swish; tactile wool sound optional.",
+      "estimate_start_seconds": 19,
+      "estimate_end_seconds": 26
+    },
+    {
+      "beat_id": "W5",
+      "source_paragraphs": [
+        "P09",
+        "P10"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Whale đã vào scarf",
+      "character_intention": "Etta dẫn đường tới sách",
+      "visible_action": "The whale races along the blue scarf, leaving small dark spots behind it. Etta hurries ahead, spreading the scarf towards the book. The whale stops at the edge of the page. A strip of white paper still lies between it and the ocean.",
+      "observable_reaction": "Etta nhìn đúng khoảng trắng, không kéo whale bằng tay.",
+      "information_and_function": "Rule vẫn có hiệu lực ở vật liệu mới; second boundary.",
+      "ending_state": "Whale ở scarf tip; white margin chưa vượt.",
+      "continuity_dependency": "Book không tự trượt; wet marks theo sau whale.",
+      "failure_condition": "Không thấy white gap hoặc body mất identity/scale.",
+      "suggested_framing": "Show route và book orientation; không add montage.",
+      "audio_intent": "Swish ngừng khi whale dừng; quiet beat cho boundary.",
+      "estimate_start_seconds": 26,
+      "estimate_end_seconds": 33
+    },
+    {
+      "beat_id": "W6",
+      "source_paragraphs": [
+        "P10",
+        "P11"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "White margin chặn route",
+      "character_intention": "Etta thay vị trí điểm nối",
+      "visible_action": "“Wait.” Etta slides the scarf over the white margin until its woolly tip touches a painted wave. The whale waits behind her moving hand.",
+      "observable_reaction": "Cô nhìn tip chạm wave rồi nhường đường.",
+      "information_and_function": "Giải quyết bằng contact với blue, không thay world rule.",
+      "ending_state": "Scarf phủ margin; blue wool chạm blue paint; whale chưa dive.",
+      "continuity_dependency": "Hand không che contact ở thời điểm quyết định.",
+      "failure_condition": "Whale tự đi xuyên margin trước overlap hoặc thêm nước như key mới.",
+      "suggested_framing": "Hold contact boundary đủ đọc, framing do production đề xuất.",
+      "audio_intent": "Exact “Wait”; soft wool/page touch.",
+      "estimate_start_seconds": 33,
+      "estimate_end_seconds": 39
+    },
+    {
+      "beat_id": "W7",
+      "source_paragraphs": [
+        "P11"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Đường blue đã nối",
+      "character_intention": "Whale thử đi tiếp",
+      "visible_action": "The whale wriggles forward. For a moment, its tail is wool-blue and its nose ocean-blue. The same eye, fins and moving body remain recognisable as it crosses. Then it dives into the painted sea.",
+      "observable_reaction": "Etta ngừng tay để nhìn transition.",
+      "information_and_function": "Một identity qua hai representations; không replacement jump.",
+      "ending_state": "Whale đã hoàn tất dive ở W7: OCEAN_ENTERED, không còn body trên scarf; scarf vẫn chạm wave. Ocean response diễn ra ở W8.",
+      "continuity_dependency": "No cloning/size jump; overlap đúng world coordinates.",
+      "failure_condition": "Dissolve che mất crossing hoặc một whale khác xuất hiện.",
+      "suggested_framing": "Cần nhìn đồng thời tail/nose hai bề mặt; không mandatory shot count.",
+      "audio_intent": "Một dive sound nhỏ theo hình; không sfx thay transformation.",
+      "estimate_start_seconds": 39,
+      "estimate_end_seconds": 46
+    },
+    {
+      "beat_id": "W8",
+      "source_paragraphs": [
+        "P12"
+      ],
+      "proposed_seconds": 8,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Dive đã hoàn tất ở W7; W8 bắt đầu bằng phản ứng của painted sea, không lặp dive.",
+      "character_intention": "Khám phá không gian mới",
+      "visible_action": "The flat painted ocean puckers into waves. The distant ship rocks. Beneath it, the small dark shape of the whale swims in one enormous circle. Etta watches, her hand still beside the open book.",
+      "observable_reaction": "Etta giữ yên để payoff tự có sức hút.",
+      "information_and_function": "Wonder payoff: không chỉ whale chạy texture, cả world đáp lại.",
+      "ending_state": "Ocean đang sống; whale nhỏ và cùng identity; room/book/scarf còn liên hệ.",
+      "continuity_dependency": "Enormous circle là đường bơi, không whale đột ngột khổng lồ.",
+      "failure_condition": "Biển vẫn phẳng tĩnh, đổi thành pool thật hoặc bỏ ship/waves để dễ dựng.",
+      "suggested_framing": "Framing thấy page/world relation rồi mở đủ không gian cho circle.",
+      "audio_intent": "Soft water/ship response; music optional sau visual event, không bắt buộc.",
+      "estimate_start_seconds": 46,
+      "estimate_end_seconds": 54
+    }
+  ]
+}

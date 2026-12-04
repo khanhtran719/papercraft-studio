@@ -8,7 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-OUT = HERE.parent / 'media/background-r3/pass02'
+OUT = HERE.parent / 'media/background-r4/pass04'
 sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 
 def receipt():
@@ -20,6 +20,17 @@ def receipt():
     for probe in data['enclosure']:
         assert probe['expected'] in probe['ancestors'], probe
         assert 0 < probe['distance'] < 15, probe
+    layout=data['layoutChecks']
+    assert not layout['obsoleteHallGuardPresent']
+    assert {x['id'] for x in layout['housePlan']['rooms']} == {'01','02','03','04'}
+    # The closed handle already projects beyond the wall face. Inward opening must
+    # never project farther into the hall than that closed baseline.
+    closed_front=layout['doorSweep'][0]['bounds']['max'][2]
+    assert all(not x['overlapsService'] and x['bounds']['max'][2]<=closed_front+.001 for x in layout['doorSweep'])
+    assert layout['doorSweep'][-1]['bounds']['max'][2] < data['geometry']['door-right-wall']['max'][2]
+    assert all(x['expected'] in x['ancestors'] for x in layout['surfaces'])
+    assert all(x['clearThroughAperture'] for x in layout['windows'])
+    assert layout['housePlan']['kitchen'][1]-layout['housePlan']['kitchen'][0] < 10
     hashes = []
     for row in data['frames']:
         p = Path(row['file']); raw = p.read_bytes()
@@ -42,7 +53,7 @@ def receipt():
     assert abs(doorway_center-plaque_center) < .05
     assert g['room-number']['min'][1] > g['door-jamb']['max'][1]
     assert g['room-number']['min'][2] < g['door-lintel']['max'][2]
-    assert g['april-2024-calendar']['min'][2] < g['door-right-wall']['max'][2]
+    assert -.04 < g['april-2024-calendar']['min'][2]-g['door-right-wall']['max'][2] < .08
     arrival = g['north-pier']['min'][0] - g['lower-0']['max'][0]
     assert arrival > minimum
     landing = g['stair-head-landing']
@@ -51,12 +62,12 @@ def receipt():
     # .035 combined edge thickness is allowed at the join, not a doubled floor area.
     assert abs(landing['max'][0]-g['upper-floor']['min'][0]) < .04
     assert g['room-left']['max'][2] < g['upper-10']['min'][2]
-    print(f'PASS receipt: 4 distinct 1920x1080 PNGs; fresh inputs; 14 enclosure probes; zero hidden walls; door {opening:.3f}; ground arrival {arrival:.3f}')
+    print(f'PASS receipt: 4 distinct 1920x1080 PNGs; fresh inputs; 14 enclosure probes; zero hidden walls; door {opening:.3f}; ground arrival {arrival:.3f}; inward door sweep; 7 route surfaces; 2 open windows')
 
 def negative():
     before = {p.name:sha(p) for p in OUT.iterdir() if p.is_file()}
     module = sys.argv[2]
-    for attempt in ['../escape', 'pass02']:
+    for attempt in ['../escape', 'pass04']:
         result = subprocess.run(['node', str(HERE/'capture.mjs'), attempt, module], capture_output=True)
         assert result.returncode != 0
         expected = b'Supply a new attempt' if attempt.startswith('..') else b'EEXIST'

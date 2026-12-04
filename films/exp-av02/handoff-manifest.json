@@ -1,0 +1,146 @@
+{
+  "package_id": "EXP-AV02-HANDOFF-1.0.0",
+  "schema_version": "0.1",
+  "experiment_id": "EXP-AV02",
+  "source": {
+    "repository": "https://github.com/khanhtran719/kids-animation-lab",
+    "commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+    "story_id": "C06",
+    "revision": "Round02 edited candidate frozen before comparative and Red Team",
+    "path": "research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+    "sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b"
+  },
+  "adaptation": {
+    "revision": "1.0.0",
+    "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+    "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24"
+  },
+  "target_production_profile": {
+    "repository": "https://github.com/khanhtran719/papercraft-studio",
+    "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+    "channel": "kids-animation (CANDIDATE)",
+    "format": "kids-story (CANDIDATE)",
+    "audience": "User brief: 5–7; understands everyday English; unvalidated",
+    "status": "BLOCKED_AGE_INTERVAL_5_7",
+    "effective_profile": null
+  },
+  "sequence_scope": "C06 P17–P20 continuously; preceding P01–P16 context only, no freezer image/whole melt timeline",
+  "estimated_seconds": 45,
+  "timing_status": "HYPOTHESIS_NOT_MEASURED",
+  "creative_invariants": [
+    "Em chủ động chọn lượt cuối; Kit chờ và mời",
+    "Giữ hai source lines và neutral prior-context card",
+    "Remnant→thin ice→cave, không restoration/refreeze",
+    "Không moral/narration hoặc ép buồn; pine cone transfer rõ"
+  ],
+  "flexible_decisions": [
+    "Visual designs pending; framing/layout/lighting under information and safety invariants",
+    "Film-local rig/material/animation representation; no mandate for physics/fluid engine"
+  ],
+  "required_assets": [
+    "Em/Kit, towel, tray, snow/ice remnant, pine cone, cave/bridge/earth heap; garden"
+  ],
+  "performance_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+    "sha256": "69952951034261328ed966355ce074218c86c3a9c3c9ccf626af09256fa56a5f"
+  },
+  "continuity_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+    "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33"
+  },
+  "safety_requirements": {
+    "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+    "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33"
+  },
+  "technical_uncertainties": [
+    "Subtle acting và English voice chưa verified",
+    "Monotonic remnant state chưa matching proof",
+    "Profile5–7 chưa resolve"
+  ],
+  "acceptance_criteria": {
+    "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+    "sha256": "82ca3fdc50f7145ff6885dcf11a528cda0a40da8c03ed1e09aea9b00f6097434"
+  },
+  "approval_status": {
+    "adaptation_authoring": "AUTHORIZED",
+    "human_acceptance": "PENDING",
+    "production": "NOT_AUTHORIZED",
+    "audience_validation": "NOT_RUN"
+  },
+  "artifacts": [
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/README.md",
+      "sha256": "8690bd5d9b9c04e97fcbff2f1a2f0de70493c3f668fee2c26c66c992206923d1"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "sha256": "563322ac0d5b528c3943cfe8209c6c1c2323c13cfb8c482c1b26eed0f09f3f58"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "sha256": "ef25bba188f242050d168c9a02f5fb3a268b2d72858273f2d0052e8f2bed3c9d"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "sha256": "ac51dbe9173feec87cb65f9cc2cf3ea65f69efd1c743569d5586f42ec1ed6706"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "sha256": "82ca3fdc50f7145ff6885dcf11a528cda0a40da8c03ed1e09aea9b00f6097434"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "sha256": "69952951034261328ed966355ce074218c86c3a9c3c9ccf626af09256fa56a5f"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "sha256": "78fc9346221c9b9b484f7ffc9e62f76ed319cd54cf64d4187ce37fedb2a3bb8a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/requirements-index.json",
+      "sha256": "7cfeca27192d7090e893494a72b63f7c2fd87d096da4696f63257b553f1a3b28"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/source-reference.json",
+      "sha256": "d4898216124cc0e8f21ca3b9a9c678112c203a166d23573ba2295e9f9c40d706"
+    }
+  ],
+  "shared_artifacts": [
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6"
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c"
+    },
+    {
+      "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+      "sha256": "f8a7a00b98452d4c428f72aea2771a5a07830fc96a3629e8c4e355885f7aef19"
+    },
+    {
+      "path": "research/phase-01.3/experiment-portfolio.md",
+      "sha256": "bc73a6496b6581b212636134f5b9e634ee5a33482c6b3b10fadbcde922a8f4b7"
+    }
+  ]
+}

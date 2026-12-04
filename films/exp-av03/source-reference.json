@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-AV03",
+  "story_id": "C05",
+  "source_repository": "https://github.com/khanhtran719/kids-animation-lab",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "source_path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+  "source_revision": "Round02 edited candidate frozen before comparative and Red Team",
+  "source_sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692",
+  "primary_range": [
+    "P07",
+    "P12"
+  ],
+  "reading_context": "Full story read; C01 includes P03 setup and P13–P14 exit safeguard, C06 requires prior-context card, C05 includes P02–P06 visual opening context",
+  "approval": "ADAPTATION_AUTHORIZED_BY_USER; PRODUCTION_AND_HUMAN_ACCEPTANCE_PENDING",
+  "adaptation_revision": "1.0.2",
+  "sequence_scope": "C05 P07–P12 primary; visual opening from P02–P06; no P13–P14 ending",
+  "necessary_context": "Không context card. Opening W1 dùng trạng thái đã có P02–P06: tiny whale trong blue sock và open book gần đó. Không thêm quy tắc cấm Etta di chuyển sách; river là lựa chọn chơi của Etta, không khoảng cách bắt buộc.",
+  "known_limitations": "No AV or human validation. Exact source is immutable; staging details classified separately in creative-intent and continuity/safety documents."
+}

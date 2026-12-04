@@ -1,0 +1,174 @@
+{
+  "risk": "LOW",
+  "risk_reason": "Local static preview capture only; unique output directory, local server, no audio/video or remote writes.",
+  "invariants": {
+    "four-stills": "Exactly four different 1920x1080 runtime PNGs, fresh inputs, no page errors.",
+    "preserve": "Existing attempt directories and production inputs are never overwritten.",
+    "walls": "All architecture stays visible; rays from inside meet solid external walls/ceilings except planned doors/windows."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/capture.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/scene.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/pilot/assets.js",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/background-preview/check-preview.py"
+  ],
+  "categories": {
+    "boundary": {
+      "status": "required",
+      "reason": "Existing output directories must be refused."
+    },
+    "changed-behavior": {
+      "status": "required",
+      "reason": "Capture current architecture from the four requested views."
+    }
+  },
+  "scenarios": [
+    {
+      "id": "static-preview",
+      "invariants": [
+        "four-stills"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Missing, stale, blank or wrong-size frame; browser load error.",
+      "technique": "integration",
+      "oracle": "User requests four distinct real runtime previews at known output size; independently decode PNG IHDR and verify receipt hashes.",
+      "check_ids": [
+        "capture",
+        "receipt"
+      ]
+    },
+    {
+      "id": "no-overwrite",
+      "invariants": [
+        "preserve"
+      ],
+      "category": "boundary",
+      "failure_mode": "Reusing an attempt or traversal overwrites media.",
+      "technique": "integration",
+      "oracle": "Existing preview bytes and hashes must remain identical; invalid/traversal attempt and duplicate attempt must exit nonzero.",
+      "check_ids": [
+        "negative"
+      ]
+    },
+    {
+      "id": "closed-enclosure",
+      "invariants": [
+        "walls"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "A hidden wall, missing return or ceiling leaves the scene exposed.",
+      "technique": "integration",
+      "oracle": "User requires complete walls; architectural rays probe opaque portions away from designed apertures and render metadata confirms zero cutaway.",
+      "check_ids": [
+        "receipt"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "capture",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "node",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "dee0fa828dd24deab341d5fff0945538",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/dee0fa828dd24deab341d5fff0945538/receipt.json",
+      "artifact_sha256": "7d5ef73f2399b594e564eb5a67368dda29a6f9593daf9538ff9f151c87a24bf1",
+      "attempts": [
+        {
+          "attempt_id": "dee0fa828dd24deab341d5fff0945538",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/dee0fa828dd24deab341d5fff0945538/intent.json",
+          "intent_sha256": "01a91e02dd6ab0aeb664cdb165c0562be861771f45b6bbcb60d07234003121f1",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/dee0fa828dd24deab341d5fff0945538/receipt.json",
+          "artifact_sha256": "7d5ef73f2399b594e564eb5a67368dda29a6f9593daf9538ff9f151c87a24bf1",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "099773dee68e4141a07e8fa59d6b45e5",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/099773dee68e4141a07e8fa59d6b45e5/receipt.json",
+      "artifact_sha256": "446178aff58e1efa2a4f027f48de710dfa5b76a446fc790193920349ef8d6c2d",
+      "attempts": [
+        {
+          "attempt_id": "099773dee68e4141a07e8fa59d6b45e5",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/099773dee68e4141a07e8fa59d6b45e5/intent.json",
+          "intent_sha256": "07317af26ec0fb91ea7db70c01665aa717f6c3bada8e06c805e345cd7404bbd0",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/099773dee68e4141a07e8fa59d6b45e5/receipt.json",
+          "artifact_sha256": "446178aff58e1efa2a4f027f48de710dfa5b76a446fc790193920349ef8d6c2d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "PASS .*",
+        "CAPTURE .*"
+      ],
+      "timeout_seconds": 90,
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79",
+      "attempt_id": "f60a8ee23ddb461e9fa9d39203015cf3",
+      "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/f60a8ee23ddb461e9fa9d39203015cf3/receipt.json",
+      "artifact_sha256": "4c27414a3153f34f7e151226a78b3e51e2e77cc19e0292543a3e3d0583eaea29",
+      "attempts": [
+        {
+          "attempt_id": "f60a8ee23ddb461e9fa9d39203015cf3",
+          "intent": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/f60a8ee23ddb461e9fa9d39203015cf3/intent.json",
+          "intent_sha256": "efaa9bd3bb0be3b55878c9a58bfdaf26ccd68c90cf37c30de0fdf24125573a45",
+          "artifact": "check-evidence/2d53abfef9a2399e2ca65b963f1638e05861debf815879638292baca9cd0db79/f60a8ee23ddb461e9fa9d39203015cf3/receipt.json",
+          "artifact_sha256": "4c27414a3153f34f7e151226a78b3e51e2e77cc19e0292543a3e3d0583eaea29",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No audiovisual pilot, full film or animation/contact validation.",
+    "Self-review only; no independent reviewer or human background acceptance."
+  ]
+}

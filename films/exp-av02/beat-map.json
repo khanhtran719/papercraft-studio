@@ -1,0 +1,154 @@
+{
+  "schema_version": "0.1",
+  "sequence_id": "EXP-AV02-SEQ01",
+  "adaptation_revision": "1.0.0",
+  "source_sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b",
+  "sequence_scope": "C06 P17–P20 continuously; preceding P01–P16 context only, no freezer image/whole melt timeline",
+  "necessary_context": "Neutral context card (English, đọc trước clip, ngoài 45 s): “Em made a snow dragon for Kit and kept it cold while he was away. They have been playing with it outside.” Không nói Em sẽ chọn gì, không mô tả buồn/chấp nhận. Record card exposure khi hỏi readers; không chấm inference lặp lại card như evidence acting.",
+  "target_seconds": 45,
+  "clock": "Ordered creative beats; not a render frame timeline",
+  "beats": [
+    {
+      "beat_id": "E1",
+      "source_paragraphs": [
+        "P17"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Trò chơi đã làm snow dragon còn lại một lump",
+      "character_intention": "Em còn muốn gìn giữ; Kit chờ cô",
+      "visible_action": "Em sits beside the cave and bridge, holding the last small lump of her snow dragon on the tea towel. She studies the place where the crooked horn used to be. Kit sits beside her. His hands stay clear of the towel.",
+      "observable_reaction": "Gaze Em giữ nơi horn; Kit nhìn Em rồi vật, không lấy.",
+      "information_and_function": "Attachment qua care và waiting, không label sad.",
+      "ending_state": "Snow remnant trên towel ởtayEm; tray/garden/cave như priorplay; pine cone gầnKit.",
+      "continuity_dependency": "Opening state là cuối P17; không full dragon rồi instantmelt.",
+      "failure_condition": "Không nhận ra vật cầngiữ; Kit chạm/giục trước Em quyết định.",
+      "suggested_framing": "Two-person medium + readable prop if needed, không ép extremecloseup.",
+      "audio_intent": "Garden tone; no nhạc buồn/narration.",
+      "estimate_start_seconds": 0,
+      "estimate_end_seconds": 7
+    },
+    {
+      "beat_id": "E2",
+      "source_paragraphs": [
+        "P17",
+        "P18"
+      ],
+      "proposed_seconds": 5,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Em thấy remnant và khay",
+      "character_intention": "Cân nhắc một lượt nữa",
+      "visible_action": "Em looks towards the tray. Her hand begins to move, then stops. She draws the tea towel a little closer, looks at Kit, and looks back at the tray. Kit waits.",
+      "observable_reaction": "Pause tay rồi gaze chủ động, không shakingwholebody.",
+      "information_and_function": "Hesitation interpretation nốiP17→choiceP18; không tái diễn freezer P12.",
+      "ending_state": "Remnant vẫn trên towel/Em; chưa slide.",
+      "continuity_dependency": "Không hidden transfer trong closeup; Kit quiet.",
+      "failure_condition": "Music/Kit instruction quyết định hộ hoặc exaggeratedcrying.",
+      "suggested_framing": "Giữ hand–tray–otherchild relation.",
+      "audio_intent": "Khoảng lặng có room tone, không artificialdrop.",
+      "estimate_start_seconds": 7,
+      "estimate_end_seconds": 12
+    },
+    {
+      "beat_id": "E3",
+      "source_paragraphs": [
+        "P18",
+        "P19"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Em chọn chơi tiếp",
+      "character_intention": "Chủ động cho dragon thêm lượt",
+      "visible_action": "“One more slide,” Em says. She brings the remaining lump to the tray and makes the slope a little steeper. Kit makes room for her movement without reaching for the dragon.",
+      "observable_reaction": "Em kiểm contact rồi tự release ở beat tiếp theo.",
+      "information_and_function": "Choice thuộc Em; lời nguồn giữ subtext.",
+      "ending_state": "Remnant trên tray doEm đặt; towel bên cạnh vẫn của Em.",
+      "continuity_dependency": "Tay không buông trước remnant được support; tray stablelow.",
+      "failure_condition": "Kit lấy đồ hoặc Em bịép; tray unsafeheight.",
+      "suggested_framing": "Framing thấy actor đặt và tilt, không cần zoom.",
+      "audio_intent": "Exact English line, lownaturalvoice; verify later, no added reassurance.",
+      "estimate_start_seconds": 12,
+      "estimate_end_seconds": 18
+    },
+    {
+      "beat_id": "E4",
+      "source_paragraphs": [
+        "P19"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Tray nghiêng và Em buông",
+      "character_intention": "Để lượt chơi xảyra",
+      "visible_action": "Em lets go. The small remnant slides down the tray, leaving a wet line. Her hand follows it, ready to pick it up at the bottom.",
+      "observable_reaction": "Gaze theo sameobject, không nhìn elsewhere cho effect.",
+      "information_and_function": "Action có consequence; wettrail liên tục.",
+      "ending_state": "Remnant ở cuối tray; thin ice part còn lại, không spawnduplicate.",
+      "continuity_dependency": "Một identity; retained ice appears by loss of snow, not water refreezing.",
+      "failure_condition": "Objectteleport, new ice magically grows hoặc wettrail ở trước movement.",
+      "suggested_framing": "Giữ từ release tới arrival hoặc match-action cut có clock liên tục.",
+      "audio_intent": "Soft slide + small watery contact đúng hình; no triumphantsting.",
+      "estimate_start_seconds": 18,
+      "estimate_end_seconds": 24
+    },
+    {
+      "beat_id": "E5",
+      "source_paragraphs": [
+        "P19"
+      ],
+      "proposed_seconds": 8,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Em chạm vào phần còn lại",
+      "character_intention": "Đặt phần còn lại có ýnghĩa",
+      "visible_action": "Only a thin piece of ice remains. Em lifts it carefully and lays it at the cave entrance. Her hand rests there for a moment, then withdraws. Kit stays beside her.",
+      "observable_reaction": "Thả tay chậm sauplacement, không narratorlabelacceptance.",
+      "information_and_function": "Không phục hồi dragon; gesture giữ tình cảm trong consequence.",
+      "ending_state": "Ice owner=caveground; Ememptyhands; towelnearEm; trayfree.",
+      "continuity_dependency": "No renewedhorn/tail; cavefrompriorplay; sameice notnewprop.",
+      "failure_condition": "Melt treated as punishment or ice restores itself.",
+      "suggested_framing": "Có thể heldmedium, không phải bắt close-up tears.",
+      "audio_intent": "Air/cloth subtle; no melancholyvoiceover.",
+      "estimate_start_seconds": 24,
+      "estimate_end_seconds": 32
+    },
+    {
+      "beat_id": "E6",
+      "source_paragraphs": [
+        "P20"
+      ],
+      "proposed_seconds": 7,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Kit thấy Em đã đặt ice xuống",
+      "character_intention": "MờiEm chơi bằng đồ của mình",
+      "visible_action": "Kit sets his pine cone at the top of the tray. One finger holds it against rolling. He looks to Em. “Your go.”",
+      "observable_reaction": "Invitation, không dí đồ vào tay, không cần smilelarge.",
+      "information_and_function": "Reciprocity và next possibility, không lesson moveon.",
+      "ending_state": "Pinecone supportedbytray, heldbyKit; icestayscave.",
+      "continuity_dependency": "No contact với savedice; invitation sau Emplacement.",
+      "failure_condition": "Kit thay/giấu ice hoặc line ra lệnh quên mất.",
+      "suggested_framing": "Two-shot với gaze và cone visible.",
+      "audio_intent": "Exact English line; preserve pause before Emresponse.",
+      "estimate_start_seconds": 32,
+      "estimate_end_seconds": 39
+    },
+    {
+      "beat_id": "E7",
+      "source_paragraphs": [
+        "P20"
+      ],
+      "proposed_seconds": 6,
+      "timing_status": "HYPOTHESIS_NOT_MEASURED",
+      "trigger": "Em được mời",
+      "character_intention": "Thamgia lượt chơi mới",
+      "visible_action": "Em wipes her hands on her trousers and reaches up. Once her hand steadies the pine cone, Kit lifts his finger and hurries to the bottom of the tray, ready to catch. Em holds the cone at the top.",
+      "observable_reaction": "Em tự đưa tay; Kit chuyển sang receiverrole.",
+      "information_and_function": "Trạng thái cảm xúc mới conveyed by sharedplay; kết trước lượt mới thực sự.",
+      "ending_state": "Pinecone nowheld by Em; Kitbottom; ice stillcave; towelunchanged.",
+      "continuity_dependency": "Single visible handover Kit→Em; no rollbefore receiverready.",
+      "failure_condition": "Pinecone rolls unexplained, duplicateowner or forcedcomfort.",
+      "suggested_framing": "Giữ hai vị trí đầu khay/cuối khay; finalframe không xóaice.",
+      "audio_intent": "Natural movement; no celebratorymusicrequired.",
+      "estimate_start_seconds": 39,
+      "estimate_end_seconds": 45
+    }
+  ]
+}
