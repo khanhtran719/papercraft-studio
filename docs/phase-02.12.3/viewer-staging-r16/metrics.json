@@ -1,0 +1,79 @@
+{
+  "experimental_thresholds": {
+    "checkpoint": 60000,
+    "stop_new_large_reads": 80000,
+    "monitor_interrupt": 76000,
+    "encoded_image_byte_cap": 2000000
+  },
+  "encoded_image_bytes": 0,
+  "screenshots": 0,
+  "transport_bytes": "NOT_MEASURED",
+  "active_context": "NOT_MEASURED",
+  "authoring_time": "NOT_MEASURED",
+  "rework_time": "NOT_MEASURED",
+  "wasted_render_frames": "NOT_MEASURED",
+  "director_first_observed_input_proxy_this_continuation": 78772,
+  "director_checkpoint_input_proxy": 85392,
+  "sessions": [
+    {
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "role": "director",
+      "last_input_proxy": 183427,
+      "cumulative_usage_not_context": {
+        "input_tokens": 78524007,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1118422,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 79642429
+      },
+      "tool_output_payload_utf8_bytes": 2323991,
+      "tool_output_count": 531
+    },
+    {
+      "actor": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "role": "staged-producer",
+      "last_input_proxy": 77813,
+      "cumulative_usage_not_context": {
+        "input_tokens": 1004456,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 31846,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 1036302
+      },
+      "tool_output_payload_utf8_bytes": 117049,
+      "tool_output_count": 19
+    },
+    {
+      "actor": "01a24023-d82b-70b2-9ddb-39530df286e0",
+      "role": "verifier-failed-before-execution",
+      "last_input_proxy": "NOT_MEASURED",
+      "cumulative_usage_not_context": null,
+      "tool_output_payload_utf8_bytes": 0,
+      "tool_output_count": 0
+    },
+    {
+      "actor": "01a2406e-5119-73a1-85da-321a12c501b1",
+      "role": "fresh-verifier-incomplete",
+      "last_input_proxy": 56167,
+      "active_context": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_image_bytes": 0,
+      "cumulative_usage_not_context": {
+        "input_tokens": 715801,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12142,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 727943
+      },
+      "tool_output_payload_utf8_bytes": 111423,
+      "tool_output_count": 19
+    }
+  ],
+  "limit": "Input proxy is not active occupancy; cumulative use and byte totals are separate. No overall cap-compliance claim.",
+  "staged_output_bytes": 10244,
+  "browser_response_body_bytes_not_model_transport": 2542949,
+  "tool_payload_measurement_definition": "UTF-8 bytes of function_call_output and custom_tool_call_output payload fields; serialization proxy, not wire transport or full session context."
+}

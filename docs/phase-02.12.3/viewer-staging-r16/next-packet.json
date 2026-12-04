@@ -1,0 +1,69 @@
+{
+  "status": "HOLD_FRESH_VERIFICATION_INCOMPLETE",
+  "action": "In one fresh bounded context, complete independent shadow/postprocess binding verification of the pinned staged viewer after CLI failure reconciliation. Do not reauthor the viewer, auto-retry, resolve the operational finding, reserve publication or write production files before actual evidence exists.",
+  "scope": "sequence:n015-threshold",
+  "parent_state": {
+    "revision": 16,
+    "sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9"
+  },
+  "read_actual_head": true,
+  "implementation_base_head": "17bb7e5c2c5c454076a79f946b9418d6c810b30e",
+  "patch": "docs/phase-02.12.3/viewer-staging-r16/staged-viewer.patch",
+  "outputs": [
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+      "bytes": 1070,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+      "bytes": 9174,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    }
+  ],
+  "source_span": {
+    "path": "films/bon-phong-mot-can-nha/source.txt",
+    "line_start": 111,
+    "line_end": 119,
+    "units": [
+      "u056",
+      "u057",
+      "u058",
+      "u059",
+      "u060"
+    ],
+    "parent_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+  },
+  "inherited_team_coverage": "docs/phase-02.12.3/context-reconciliation-r16/viewer-producer/read-coverage.json",
+  "budgets": {
+    "checkpoint": 60000,
+    "stop_new_large_reads": 80000,
+    "monitor_interrupt": 76000,
+    "encoded_image_byte_cap": 2000000
+  },
+  "next_owner": "director",
+  "constraints": [
+    "At most one external task; inspect descendants after interruption.",
+    "Zero screenshots/media in technical packet.",
+    "No old-history fork, root publication, gate promotion, or stale receipt overwrite.",
+    "Independent visual review and user hash-bound design approval still pending."
+  ],
+  "last_external_task": {
+    "actor": "01a2406e-5119-73a1-85da-321a12c501b1",
+    "status": "FAILED_INCOMPLETE",
+    "exit_code": 1,
+    "error_classification": "UNKNOWN; not assumed429 or413",
+    "last_input_proxy": 56167,
+    "source_changed": false,
+    "remaining_relevant_processes": [],
+    "independent_oracle_completed": false,
+    "no_further_retry": true
+  },
+  "active_external_tasks": 0
+}

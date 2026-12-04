@@ -1,0 +1,137 @@
+{
+  "status": "PARTIAL_HOLD",
+  "implementation_base_head": "17bb7e5c2c5c454076a79f946b9418d6c810b30e",
+  "state_revision": 16,
+  "state_sha256": "fa78f4034e159c356aff70c53130ad041875d76454fb2d1f66f7cb69f6bbb0b9",
+  "scope": "sequence:n015-threshold",
+  "director_actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "state_mutated": false,
+  "outputs": [
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+      "bytes": 1070,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "sha256": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+      "bytes": 9174,
+      "producer": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+      "staged_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "status": "UNREGISTERED_STAGING_ONLY"
+    }
+  ],
+  "inputs": {
+    "source": {
+      "path": "source.txt",
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "profile": {
+      "path": "effective-profile.json",
+      "version": 1,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    "classification": {
+      "path": "source-classification.json",
+      "version": 1,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    "pilot-authority": {
+      "path": "pilot/authorization.json",
+      "version": 1,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    },
+    "cinematic": {
+      "path": "cinematic.json",
+      "version": 1,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+    },
+    "p02123-canonical-layout": {
+      "path": "design-r1/layout.mjs",
+      "version": 1,
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    "p02123-canonical-assembly": {
+      "path": "design-r1/assembly.mjs",
+      "version": 1,
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    "p02123-canonical-adapters": {
+      "path": "design-r1/adapters.mjs",
+      "version": 1,
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    "p02123-layout-inputs": {
+      "path": "production/phase-02.12.3/r6/layout-inputs.json",
+      "version": 1,
+      "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+    }
+  },
+  "checks": {
+    "staging_browser": "PASS 6 modes, origins/finite anchors, invalid recovery, deterministic repeat",
+    "syntax": "PASS",
+    "engineering_receipt_validator": {
+      "status": "PASS",
+      "record_original_path": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/director-continuation/viewer-verification.json",
+      "record_sha256": "8a7d9045ce1eb03d6a4a86be5423a509e61d2bec6d957074e9ec7cb405fd10bb",
+      "archive": "archived-receipts/viewer-verification.snapshot.json",
+      "scope": "mechanical contract only; archived copy is not relocated execution"
+    },
+    "full_project_suite": "NOT_RUN; no helper or production-source changes",
+    "package": "PASS:167 pinned files,79 local links; no copied large media",
+    "state_contract": "PASS:39 artifacts,mechanical-contract-only against immutable rev15 snapshot",
+    "patch_apply_check": "PASS:git apply --check, no production write"
+  },
+  "failed_fresh_cli": {
+    "actor": "01a24023-d82b-70b2-9ddb-39530df286e0",
+    "exit_code": 1,
+    "execution_started": false,
+    "classification": "HTTP429_TOO_MANY_REQUESTS",
+    "raw_logs_uploaded": false
+  },
+  "producer_exit": {
+    "actor": "01a2401c-2323-7fa2-a6a2-c0fc003aed8b",
+    "exit_code": 1,
+    "input_proxy": 77813,
+    "last_managed_attempt": "UNKNOWN; intent/lock preserved",
+    "orphan_cleanup": "Owned headless browser and descendants now absent"
+  },
+  "blocking_finding": "p02123-required-context-budget OPEN",
+  "limitations": [
+    "Self-review only; no fresh agent completion, no independent visual review or user design approval.",
+    "Camera/light comparison reuses the same canonical adapter and no-op shim; it is not an independent proof of shadow/postprocess parity.",
+    "No production publication, geometry clearance, source approval, G1-G4, rendered image quality or full-film acceptance."
+  ],
+  "gates": {
+    "source": "PENDING",
+    "G1": "HOLD",
+    "G2": "NOT_RUN",
+    "G3": "NOT_RUN",
+    "G4": "NOT_RUN"
+  },
+  "protected_file": {
+    "path": "final-report.md",
+    "sha256": "72adcc30518e65e01f43498f72d7a9f81d18948e0c4e50175638519dbda7e084",
+    "exclude_from_commit": true
+  },
+  "fresh_followup": {
+    "actor": "01a2406e-5119-73a1-85da-321a12c501b1",
+    "status": "FAILED_INCOMPLETE",
+    "exit_code": 1,
+    "error_classification": "UNKNOWN; not assumed429 or413",
+    "last_input_proxy": 56167,
+    "source_changed": false,
+    "remaining_relevant_processes": [],
+    "independent_oracle_completed": false,
+    "no_further_retry": true
+  },
+  "archive_preservation": {
+    "candidate_bytes": 10244,
+    "state_unchanged": true,
+    "raw_logs_in_archive": false
+  }
+}

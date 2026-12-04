@@ -1,0 +1,134 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Scratch-only viewer smoke validation; coordinate metadata can mislead later design capture. Root unchanged.",
+  "scope_files": [
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/browser-checks.mjs"
+  ],
+  "invariants": {
+    "I1": "Six declared modes render and report finite world/anchor values at fixed origins.",
+    "I2": "Unknown mode fails visibly and a valid mode can recover; repeated production after survey is deterministic."
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required",
+      "reason": "New viewer entrypoints"
+    },
+    "boundary": {
+      "status": "required",
+      "reason": "Real browser and canonical adapter boundary"
+    },
+    "failure": {
+      "status": "required",
+      "reason": "Invalid mode error and recovery"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "invariants": [
+        "I1"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Viewer absent, WebGL failure or nonfinite metadata",
+      "technique": "integration",
+      "oracle": "User six-mode requirement; existing canonical room origins [29.7,5.61,1.2] and [24,0,0].",
+      "check_ids": [
+        "browser",
+        "syntax"
+      ]
+    },
+    {
+      "id": "S2",
+      "invariants": [
+        "I1"
+      ],
+      "category": "boundary",
+      "failure_mode": "Browser fails to load canonical runtime and scene",
+      "technique": "integration",
+      "oracle": "Actual local Chrome/WebGL rendering, no errors, source response hashes.",
+      "check_ids": [
+        "browser"
+      ]
+    },
+    {
+      "id": "S3",
+      "invariants": [
+        "I2"
+      ],
+      "category": "failure",
+      "failure_mode": "Invalid mode or survey state contaminates subsequent production",
+      "technique": "integration",
+      "oracle": "Unknown mode rejects and clears metadata; repeated production before/after survey is equal.",
+      "check_ids": [
+        "browser"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "browser",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1",
+      "artifact": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/af071ab794974067a13b51d0ab981aec/receipt.json",
+      "safe_output_patterns": [
+        "^PASS six modes.*$"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e",
+      "attempt_id": "af071ab794974067a13b51d0ab981aec",
+      "artifact_sha256": "884db19596875dc6a3d47e883c5a124dc9b1a7f629f4621fbacbfd2e62009d99",
+      "attempts": [
+        {
+          "attempt_id": "af071ab794974067a13b51d0ab981aec",
+          "intent": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/af071ab794974067a13b51d0ab981aec/intent.json",
+          "intent_sha256": "f1cf5962b0028e3f4f0df5d1065e489595f9e3fe9f10b443ba3bfcc10cbbf9bb",
+          "artifact": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/af071ab794974067a13b51d0ab981aec/receipt.json",
+          "artifact_sha256": "884db19596875dc6a3d47e883c5a124dc9b1a7f629f4621fbacbfd2e62009d99",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "syntax",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "--check",
+        "[REDACTED ARG]"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1",
+      "artifact": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/800f38831f8f4b01b6586c3a39255023/receipt.json",
+      "outcome": "COMPLETED",
+      "record_id": "c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e",
+      "attempt_id": "800f38831f8f4b01b6586c3a39255023",
+      "artifact_sha256": "4e0ba6d59bf1e48af9423824fe873bad897bc434b69a865afed402f7853834e9",
+      "attempts": [
+        {
+          "attempt_id": "800f38831f8f4b01b6586c3a39255023",
+          "intent": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/800f38831f8f4b01b6586c3a39255023/intent.json",
+          "intent_sha256": "dacd24895d1d6a93ee0ae33d8b8e97d778cc172cde99c3a95788e600e43c395f",
+          "artifact": "check-evidence/c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e/800f38831f8f4b01b6586c3a39255023/receipt.json",
+          "artifact_sha256": "4e0ba6d59bf1e48af9423824fe873bad897bc434b69a865afed402f7853834e9",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Self-review only; no fresh agent completion, no independent visual review or user design approval.",
+    "Camera/light comparison reuses the same canonical adapter and no-op shim; it is not an independent proof of shadow/postprocess parity.",
+    "No production publication, geometry clearance, source approval, G1-G4, rendered image quality or full-film acceptance."
+  ]
+}

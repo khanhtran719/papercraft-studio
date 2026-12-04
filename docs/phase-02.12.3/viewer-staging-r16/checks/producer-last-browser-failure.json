@@ -1,0 +1,131 @@
+{
+  "phase": "green",
+  "checks": [],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/viewer.html",
+      "bytes": 1070,
+      "sha256": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r5/views.mjs",
+      "bytes": 9155,
+      "sha256": "0d41c1bcab3a3b6d024ccd0a121ad51578f25f66f9e6eaadc48a289ec454142d"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+      "bytes": 87227,
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "bytes": 2999,
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "bytes": 3808,
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c"
+    },
+    {
+      "path": "/runtime/camera/shot.mjs",
+      "bytes": 1387,
+      "sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "bytes": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+      "bytes": 70970,
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+      "bytes": 88161,
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+      "bytes": 28834,
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+    },
+    {
+      "path": "/vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+      "bytes": 22402,
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+      "bytes": 699,
+      "sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "bytes": 1352,
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d"
+    },
+    {
+      "path": "/runtime/animation/math.mjs",
+      "bytes": 942,
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/motion.mjs",
+      "bytes": 8776,
+      "sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/assets.js",
+      "bytes": 13493,
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "/examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+      "bytes": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "/runtime/assets/paper.mjs",
+      "bytes": 2454,
+      "sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+    },
+    {
+      "path": "/runtime/characters/layered-rig.mjs",
+      "bytes": 2903,
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+    },
+    {
+      "path": "/runtime/assets/registry.mjs",
+      "bytes": 2495,
+      "sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "bytes": 16653,
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/effective-profile.json",
+      "bytes": 6603,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "path": "/films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+      "bytes": 12925,
+      "sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+    }
+  ],
+  "encoded_image_bytes": 0,
+  "screenshots": 0,
+  "httpStatus": 200,
+  "status": "fail",
+  "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'TypeError: ctx.fitShadow is not a function'\n- null\n",
+  "cleanup": {
+    "browser_closed": true,
+    "server_closed": true
+  }
+}

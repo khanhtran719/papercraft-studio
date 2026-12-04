@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "record_id": "c59262b282610412216255444d27642e6fdde2812bd8932cb7a015659cc9d82e",
+  "check_id": "browser",
+  "attempt_id": "af071ab794974067a13b51d0ab981aec",
+  "command": [
+    "node",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1",
+  "started": "2026-12-04T08:24:45.982693+00:00",
+  "finished": "2026-12-04T08:25:31.857090+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/viewer.html": "ff60caf3b476c2fcb1424d785a4bc3e81065166ef0dd987d86a293f1234698cf",
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/work/films/bon-phong-mot-can-nha/design-r5/views.mjs": "c4e821d99d24c3724207273e8835710cca09014f0a5c239955e823ced08f2125",
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-visual-8lqjunon/technical-repair-fcl_1y4r/integration-repair-r1/browser-checks.mjs": "d176540e41ffa503fe297d8ab8fe640a2ca93b030ecada5c2e19915899269606"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "PASS six modes, canonical cameras/lights/actors, fixed origins, repeat, invalid recovery; no images",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 0
+}
