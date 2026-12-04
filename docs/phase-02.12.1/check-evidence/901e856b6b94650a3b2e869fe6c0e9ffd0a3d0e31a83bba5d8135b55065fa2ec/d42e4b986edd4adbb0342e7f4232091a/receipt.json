@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "record_id": "901e856b6b94650a3b2e869fe6c0e9ffd0a3d0e31a83bba5d8135b55065fa2ec",
+  "check_id": "python",
+  "attempt_id": "d42e4b986edd4adbb0342e7f4232091a",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-04T02:44:57.591850+00:00",
+  "finished": "2026-12-04T02:45:08.640606+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py": "a5a5b66b7f0000294316c123c7209f9f75ecdc3c86ce4de3e43192556755e5f9",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py": "23f7ec0f7b87d3ec5637d2a5de240c5f4d82ae99dd1e203f60c8ac607e612192",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py": "e52d6864698f15ee3719480fdb1adbf0528aaec61be38a3322aa62deba10c7d3",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio_packets.py": "44449f6ea3b4f07769c8b9a2130247b724c65f6ae509593da024948501e45c50",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "d696f3b4c46294b8baf04a2c89b2cdc260751204e4bfc50be9c0519060888556"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 204 tests in 10.882s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 207
+}

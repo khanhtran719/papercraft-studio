@@ -1,0 +1,211 @@
+[
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/03/rollout-2026-12-03T16-57-31-01a23b56-712d-71a1-9302-5c29b44fcc0f.jsonl",
+    "sha256": "0e603f27dd4d183d34f9aed3f352b8d12f41d3159311a8c16dae69f3265b8d47",
+    "file_bytes": 29855465,
+    "events": 664,
+    "event_types": {
+      "session_meta/": 1,
+      "event_msg/task_started": 3,
+      "response_item/additional_tools": 1,
+      "response_item/message": 35,
+      "world_state/": 6,
+      "turn_context/": 4,
+      "event_msg/thread_settings_applied": 4,
+      "event_msg/item_completed": 208,
+      "response_item/custom_tool_call": 76,
+      "token_usage_record/": 78,
+      "response_item/custom_tool_call_output": 76,
+      "event_msg/token_count": 81,
+      "response_item/reasoning": 83,
+      "response_item/function_call": 2,
+      "response_item/function_call_output": 2,
+      "compacted/": 1,
+      "event_msg/turn_aborted": 3
+    },
+    "image_data_urls": 12,
+    "encoded_image_bytes": 26309424,
+    "encoded_bytes_after_last_compaction_event": 14150200,
+    "compaction_events": [
+      {
+        "line": 368,
+        "type": "compacted/",
+        "timestamp": "2026-12-03T10:20:50.498Z"
+      }
+    ],
+    "error_events": [],
+    "last_token_usage": {
+      "total_token_usage": {
+        "input_tokens": 10739423,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 127665,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 10867088
+      },
+      "last_token_usage": {
+        "input_tokens": 153868,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2565,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 156433
+      },
+      "last_usage_includes_reasoning": true,
+      "model_context_window": 258400
+    },
+    "largest_five_events": [
+      {
+        "line": 350,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 6506955,
+        "encoded_image_bytes": 6506112,
+        "image_count": 3
+      },
+      {
+        "line": 506,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 4536775,
+        "encoded_image_bytes": 4535796,
+        "image_count": 2
+      },
+      {
+        "line": 497,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 3780592,
+        "encoded_image_bytes": 3779196,
+        "image_count": 1
+      },
+      {
+        "line": 625,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 3770972,
+        "encoded_image_bytes": 3763288,
+        "image_count": 1
+      },
+      {
+        "line": 327,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 3753888,
+        "encoded_image_bytes": 3753052,
+        "image_count": 1
+      }
+    ],
+    "http_request_bytes": "NOT_MEASURED",
+    "retained_context_bytes": "NOT_MEASURED",
+    "note": "JSONL counts, not request/active context; replacement/history may duplicate payloads."
+  },
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/03/rollout-2026-12-03T23-17-49-01a23cb2-a2a3-7b00-af1f-86d09089bd55.jsonl",
+    "sha256": "7f928afc155120c178484837cc977fece17b9879faa31ab8471f026a9521f2a5",
+    "file_bytes": 128591170,
+    "events": 831,
+    "event_types": {
+      "session_meta/": 1,
+      "event_msg/task_started": 5,
+      "response_item/additional_tools": 1,
+      "response_item/message": 38,
+      "world_state/": 8,
+      "turn_context/": 5,
+      "event_msg/thread_settings_applied": 6,
+      "event_msg/item_completed": 324,
+      "response_item/custom_tool_call": 77,
+      "token_usage_record/": 80,
+      "response_item/custom_tool_call_output": 77,
+      "event_msg/token_count": 81,
+      "response_item/reasoning": 122,
+      "event_msg/task_complete": 5,
+      "compacted/": 1
+    },
+    "image_data_urls": 43,
+    "encoded_image_bytes": 124816596,
+    "encoded_bytes_after_last_compaction_event": 67800612,
+    "compaction_events": [
+      {
+        "line": 437,
+        "type": "compacted/",
+        "timestamp": "2026-12-03T17:20:48.901Z"
+      }
+    ],
+    "error_events": [
+      {
+        "line": 826,
+        "timestamp": "2026-12-03T17:51:51.396Z",
+        "type": "event_msg/task_complete",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      },
+      {
+        "line": 831,
+        "timestamp": "2026-12-03T17:53:24.499Z",
+        "type": "event_msg/task_complete",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      }
+    ],
+    "last_token_usage": {
+      "total_token_usage": {
+        "input_tokens": 10243663,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 202098,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 10445761
+      },
+      "last_token_usage": {
+        "input_tokens": 239719,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4026,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 243745
+      },
+      "last_usage_includes_reasoning": true,
+      "model_context_window": 258400
+    },
+    "largest_five_events": [
+      {
+        "line": 785,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 7455275,
+        "encoded_image_bytes": 7453816,
+        "image_count": 2
+      },
+      {
+        "line": 589,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 7282679,
+        "encoded_image_bytes": 7263452,
+        "image_count": 2
+      },
+      {
+        "line": 470,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 7274780,
+        "encoded_image_bytes": 7263452,
+        "image_count": 2
+      },
+      {
+        "line": 435,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 7265586,
+        "encoded_image_bytes": 7263452,
+        "image_count": 2
+      },
+      {
+        "line": 752,
+        "type": "response_item/custom_tool_call_output",
+        "bytes": 7115803,
+        "encoded_image_bytes": 7114704,
+        "image_count": 2
+      }
+    ],
+    "http_request_bytes": "NOT_MEASURED",
+    "retained_context_bytes": "NOT_MEASURED",
+    "note": "JSONL counts, not request/active context; replacement/history may duplicate payloads."
+  }
+]

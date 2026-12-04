@@ -1,0 +1,25 @@
+FAIL: test_resume_does_not_hide_awaiting_design_decision (test_studio_packets.PacketTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio_packets.py", line 47, in test_resume_does_not_hide_awaiting_design_decision
+    self.assertEqual(resume(self.state,self.root)['action'],'AWAIT_DECISION')
+AssertionError: 'CONTINUE_STAGE_A' != 'AWAIT_DECISION'
+- CONTINUE_STAGE_A
++ AWAIT_DECISION
+
+
+======================================================================
+FAIL: test_resume_does_not_hide_open_blocking_finding (test_studio_packets.PacketTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio_packets.py", line 51, in test_resume_does_not_hide_open_blocking_finding
+    self.assertEqual(resume(self.state,self.root)['action'],'RESOLVE_FINDINGS')
+AssertionError: 'CONTINUE_STAGE_A' != 'RESOLVE_FINDINGS'
+- CONTINUE_STAGE_A
++ RESOLVE_FINDINGS
+
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.249s
+
+FAILED (failures=5, errors=9)

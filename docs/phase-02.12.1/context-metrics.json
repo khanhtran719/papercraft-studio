@@ -1,0 +1,28 @@
+{
+  "path": "/Users/trankhanh/.codex/sessions/2026/12/04/rollout-2026-12-04T09-31-40-01a23ee4-a039-7390-bc6d-3b9951e53238.jsonl",
+  "last_usage": {
+    "total_token_usage": {
+      "input_tokens": 2384168,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49882,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 2434050
+    },
+    "last_token_usage": {
+      "input_tokens": 164675,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2896,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 167571
+    },
+    "last_usage_includes_reasoning": true,
+    "model_context_window": 258400
+  },
+  "note": "last reported usage, not exact active-context occupancy",
+  "disposition": "EXCEEDED_EXPERIMENTAL_STOP_THRESHOLD; no new large reads after measurement",
+  "soft_checkpoint": "NOT_ENFORCED_BEFORE_FIRST_MEASUREMENT",
+  "encoded_images_ingested_bytes": 0,
+  "transport_bytes": "NOT_MEASURED"
+}

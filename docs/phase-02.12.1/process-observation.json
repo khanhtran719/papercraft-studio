@@ -1,0 +1,83 @@
+{
+  "observed_unix": 1796352142.694731,
+  "processes_with_repo_cwd": [
+    {
+      "pid": 42808,
+      "identity": "22303 /bin/zsh"
+    },
+    {
+      "pid": 43695,
+      "identity": "42217 /private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/AppTranslocation/DBD153AB-FFEB-4584-901C-56449B4432D4/d/Visual Studio Code.app/Contents/Frameworks/Code Helper (Plugin).app/Contents/MacOS/Code Helper (Plugin)"
+    },
+    {
+      "pid": 51999,
+      "identity": "1395 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52000,
+      "identity": "51999 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52083,
+      "identity": "1395 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52084,
+      "identity": "1395 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52085,
+      "identity": "1395 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52086,
+      "identity": "52085 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52087,
+      "identity": "52084 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 52088,
+      "identity": "52083 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 64056,
+      "identity": "1395 codex"
+    },
+    {
+      "pid": 64250,
+      "identity": "64056 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+    },
+    {
+      "pid": 64251,
+      "identity": "64056 /Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+    },
+    {
+      "pid": 64253,
+      "identity": "64056 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 64270,
+      "identity": "64253 /Users/trankhanh/.nvm/versions/node/v24.17.0/bin/node"
+    },
+    {
+      "pid": 64872,
+      "identity": "64056 /Users/trankhanh/.codex/packages/standalone/releases/0.167.0-aarch64-apple-darwin/bin/codex-code-mode-host"
+    },
+    {
+      "pid": 65694,
+      "identity": "1395 /Users/trankhanh/.pyenv/versions/3.9.13/bin/python3"
+    }
+  ],
+  "lock_paths": [
+    "films/bon-phong-mot-can-nha/media/pilot-r1/voice/.lock"
+  ],
+  "voice_lock_has_open_holder": false,
+  "render_process_observed": false,
+  "limitations": [
+    "No OS-global proof; editors/MCP/fresh read-only probe are present. No lock removal."
+  ],
+  "head": "4b0e924f491965aec18e16b69f9af1f58906d61e",
+  "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+}

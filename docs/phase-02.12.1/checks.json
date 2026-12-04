@@ -1,0 +1,42 @@
+{
+  "python": {
+    "status": "PASS",
+    "tests": 204,
+    "seconds": 10.882,
+    "includes_new_packet_tests": 18
+  },
+  "workspace_package": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "reason": "Supplied papercraft-phase-02.12-audit.zip triggers existing archive ban; preserved, not ignored/deleted"
+  },
+  "source_export_package": {
+    "status": "PASS",
+    "pinned_files": 167,
+    "links": 77,
+    "basis": "Tracked source at actual worktree bytes plus new state_io.py and packet tests; excludes user input archive/final-report.md; not live-workspace PASS",
+    "script": "/tmp/papercraft-0212-1/check_source_export.py",
+    "script_sha256": "b2323865fd5b46b60608f58949d280ea7c6ef4f10d59ac78275f5b8ece5ba290",
+    "output": "PASS package: 167 pinned files, 77 local links; no copied large media",
+    "scope_matches": true
+  },
+  "evidence_validator": {
+    "status": "FAIL",
+    "artifact": "evidence-validation.json",
+    "reason": "Required live-workspace package check failed; no bypass"
+  },
+  "fresh_resume": {
+    "status": "PASS_READ_ONLY_HOLD",
+    "artifact": "fresh-resume.json"
+  },
+  "visual": {
+    "status": "NOT_RUN",
+    "reason": "No images ingested; .1 is read-only reconciliation"
+  },
+  "production_adoption": {
+    "status": "NOT_RUN",
+    "reason": "Unregistered owners/design approval and stale R2 dependencies unresolved"
+  },
+  "self_review": true,
+  "independent_review": false
+}

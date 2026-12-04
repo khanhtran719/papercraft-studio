@@ -1,0 +1,145 @@
+{
+  "status": "PLAN_ONLY_HOLD",
+  "canonical_state": {
+    "path": "films/bon-phong-mot-can-nha/production-state.json",
+    "bytes": 13557,
+    "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+  },
+  "source": {
+    "id": "source",
+    "path": "source.txt",
+    "kind": "source",
+    "owner": "intake",
+    "version": 1,
+    "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "status": "FROZEN",
+    "dependencies": [],
+    "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+  },
+  "profile": {
+    "id": "profile",
+    "path": "effective-profile.json",
+    "kind": "profile",
+    "owner": "coordinator-n015",
+    "version": 1,
+    "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "status": "READY",
+    "dependencies": [
+      {
+        "id": "source",
+        "version": 1,
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+      },
+      {
+        "id": "direction",
+        "version": 1,
+        "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+      }
+    ],
+    "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+  },
+  "active_scope": "sequence:n015-threshold",
+  "authority": {
+    "actor": "user",
+    "external_provenance": "Current chat 2026-12-03: “Dùng FLAGSHIP-015, cho phép đến pilot G2”; details pilot/authorization.json.",
+    "film_id": "bon-phong-mot-can-nha",
+    "source": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "scope": "sequence:n015-threshold"
+  },
+  "source_approval": "PENDING",
+  "candidates": [
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture-receipt.json",
+      "bytes": 15703,
+      "sha256": "4d2e696a21097ae0970f4fc008d9e80d2da496d34fc8284894826961b1065bce"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+      "bytes": 21363,
+      "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/reuse-proof.json",
+      "bytes": 71441,
+      "sha256": "bd07441772951c537b6221187e93250ec4f2b0eac0a097ed2c56d09c77f1d9de"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "bytes": 16653,
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+      "bytes": 13493,
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+      "bytes": 4388,
+      "sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+      "bytes": 2267,
+      "sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot-r2/verification-plan.md",
+      "bytes": 1863,
+      "sha256": "4ad198e4cd176513a0005ef0e9bcc9f4e08129a8d38531ef27d955422058bfc7"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/review-r3-critique/creative-review.md",
+      "bytes": 7881,
+      "sha256": "04bd4c4553c11bcc02a9b1a2ae4d9e6f311d297db2704280376e6edf17c4466a"
+    }
+  ],
+  "ownership": "UNCONFIRMED for unregistered historical outputs; director must bind actual execution identity before adoption",
+  "layout": "No canonical layout registered. pilot/architecture.mjs, pilot/assets.js and distinct preview/production entry points are exact candidate refs only.",
+  "unregistered_findings": [
+    {
+      "id": "S01",
+      "status": "OPEN",
+      "summary": "No tasks/findings registered despite R3/R4/R2 work"
+    },
+    {
+      "id": "S02",
+      "status": "OPEN",
+      "summary": "R3 receipt has 5 stale inputs; cannot support current layout"
+    },
+    {
+      "id": "V01",
+      "status": "OPEN",
+      "summary": "Preview/production assembly parity unverified; no canonical layout or design approval"
+    },
+    {
+      "id": "N015-F06",
+      "status": "NOT_CLOSED",
+      "summary": "Historical desk/chair repair proof stale; R2 media absent"
+    },
+    {
+      "id": "BGR3-01..08",
+      "status": "HISTORICAL_UNRESOLVED",
+      "summary": "Do not close critique solely because R4 receipt hashes match"
+    }
+  ],
+  "blockers": [
+    "Source full-film approval PENDING; only exact pilot scope authority exists",
+    "R4 human design approval NOT_VERIFIED",
+    "R2 proof stale at baseline; helper change adds studio.py staleness",
+    "Unknown registration owners prevent adoption",
+    "Current process evidence must be refreshed immediately before any future writer"
+  ],
+  "next_step": "Await new user instruction for packet .2; then refresh state/process hashes and prepare byte-bounded review-pack work. No production resume or .2 execution in .1.",
+  "future_packets": [
+    ".2 review packs",
+    ".3 canonical layout and design freeze",
+    ".4 targeted geometry",
+    ".5 flow integration",
+    ".6 bounded validation"
+  ],
+  "adoption_performed": false
+}

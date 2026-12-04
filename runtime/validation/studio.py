@@ -71,7 +71,11 @@ def path_at(root, relative):
 
 def sha(path):
     try:
-        return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+        digest = hashlib.sha256()
+        with Path(path).open('rb') as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(chunk)
+        return digest.hexdigest()
     except OSError as exc:
         raise ContractError('missing/unreadable file: ' + str(path)) from exc
 
@@ -319,6 +323,9 @@ def validate(state, root, previous=None):
         need(set(t['write_scope'])=={artifacts[k]['path'] for k in t['outputs']},'task write scope mismatch')
         need(all(artifacts[k]['owner']==t['actor'] for k in t['outputs']),'task owner mismatch')
         need(all(e in evidence for e in t['evidence_ids']),'task evidence reference')
+        if 'packet' in t:
+            from .state_io import validate_packet
+            validate_packet(t, state, root, artifacts)
         if t['status']=='RUNNING':
             need(current(t['inputs'],artifacts),'stale task inputs')
             for k in t['outputs']:
@@ -434,6 +441,10 @@ def resume(state,root):
     if running: return {'action':'RECONCILE_RUNNING','tasks':running,'dispatch':False}
     stale=[a['id'] for a in state['artifacts'] if a['status']=='STALE']
     if stale or report['stale_tasks']: return {'action':'REVALIDATE_INPUTS','artifacts':stale,'tasks':report['stale_tasks'],'dispatch':False}
+    decisions=[d['id'] for d in state['outstanding_decisions'] if d['blocking']]
+    if decisions: return {'action':'AWAIT_DECISION','decisions':decisions,'dispatch':False}
+    findings=[f['id'] for f in state['findings'] if f['blocking'] and f['status']!='RESOLVED']
+    if findings: return {'action':'RESOLVE_FINDINGS','findings':findings,'dispatch':False}
     incomplete=[t['id'] for t in state['tasks'] if t['status'] in {'PARTIAL','BLOCKED','FAILED','PENDING'}]
     if incomplete: return {'action':'RESUME_TASK_SCOPE','tasks':incomplete,'dispatch':False}
     if state['mode']=='plan-only': return {'action':'HANDOVER_PLAN','dispatch':False}

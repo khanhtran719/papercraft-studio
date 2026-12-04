@@ -1,0 +1,2603 @@
+{
+  "basis": "Local byte checks; no visual acceptance or render",
+  "state": {
+    "path": "films/bon-phong-mot-can-nha/production-state.json",
+    "bytes": 13557,
+    "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+  },
+  "revision": 3,
+  "stage": "B",
+  "scope": "sequence:n015-threshold",
+  "source_approval": "PENDING",
+  "authority": {
+    "actor": "user",
+    "external_provenance": "Current chat 2026-12-03: “Dùng FLAGSHIP-015, cho phép đến pilot G2”; details pilot/authorization.json.",
+    "film_id": "bon-phong-mot-can-nha",
+    "source": {
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    "scope": "sequence:n015-threshold"
+  },
+  "registered": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "status": "FROZEN",
+      "dependencies": [],
+      "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    {
+      "id": "provenance",
+      "path": "script-provenance.json",
+      "kind": "provenance",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "780c3df3da07f02b63ffe9e9719a41ffc2b2e35fcb1e029bc4bdb0c68672ed13"
+    },
+    {
+      "id": "context",
+      "path": "context-manifest.json",
+      "kind": "context",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "0fe1e1b4b468ff1e3fd703f6c62ca3b3c0809014fe1d18d622f980fe10288f02"
+    },
+    {
+      "id": "direction",
+      "path": "creative-direction.md",
+      "kind": "direction",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+    },
+    {
+      "id": "profile",
+      "path": "effective-profile.json",
+      "kind": "profile",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "direction",
+          "version": 1,
+          "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        }
+      ],
+      "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "id": "cinematic",
+      "path": "cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+    },
+    {
+      "id": "classification",
+      "path": "source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "6fecd04c9dd9c8ef112d59847e7a8ab83a97e0a6544963617cfc8103e5b0d370"
+        }
+      ],
+      "actual": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    {
+      "id": "visual-bible",
+      "path": "visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "94eabbbb8f827c933f95e2077110b0e1066b9e2e41eeb3ea55a3dbb5dec7a42a"
+    },
+    {
+      "id": "narration",
+      "path": "narration-direction.md",
+      "kind": "narration",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "55633d33ad73ff1b23079c469216974f59a46986bffb575cfa21b69b6bb6a51c"
+    },
+    {
+      "id": "editing",
+      "path": "editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "bb2d0ec87f6e079d4cfc8f80cedeb5fc3a61c753422c5860219ec44cc16a2d52"
+    },
+    {
+      "id": "technical",
+      "path": "technical-production-plan.md",
+      "kind": "technical",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "bd30a7348c081241120dd3622c9d5abca01d8ecf44c5a56ae7e077e620343320"
+    },
+    {
+      "id": "pilot-authority",
+      "path": "pilot/authorization.json",
+      "kind": "authorization",
+      "owner": "coordinator-n015",
+      "version": 1,
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    }
+  ],
+  "tasks": 0,
+  "findings": 0,
+  "receipts": {
+    "R3": {
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture-receipt.json",
+      "bytes": 15703,
+      "sha256": "4d2e696a21097ae0970f4fc008d9e80d2da496d34fc8284894826961b1065bce",
+      "revision": "background-r3",
+      "scope": "static-background-only",
+      "review_type": "self-review",
+      "inputs": [
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+          "expected": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "actual": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "status": "MATCH",
+          "at_start_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+          "expected": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "actual": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "status": "MATCH",
+          "at_start_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+          "expected": "2b5595a04117559607c85c2a889def8397111051c2da49c4af89ced93164e2eb",
+          "actual": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+          "status": "MISMATCH",
+          "at_start_sha256": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/index.html",
+          "expected": "80410452f1bdedab091369734f20193416c425109b6955424906311a8a6c0dd2",
+          "actual": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6",
+          "status": "MISMATCH",
+          "at_start_sha256": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "expected": "525c0303e808f196c492dd7dc0301502a7e6b722e0cd1e25ee3a459ef5866e5f",
+          "actual": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+          "status": "MISMATCH",
+          "at_start_sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+          "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "status": "MATCH",
+          "at_start_sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "expected": "f8aec6bee52419e2c8f1dc00f19959f86d1ea0ecd5d51f5c351f57fbaabb7508",
+          "actual": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+          "status": "MISMATCH",
+          "at_start_sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+          "expected": "e22d520feffc52739e86fbb5a4f15f0cd1caf164b7ef48eeddff0271c7554068",
+          "actual": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "status": "MISMATCH",
+          "at_start_sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/motion.mjs",
+          "expected": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "actual": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "status": "MATCH",
+          "at_start_sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+          "expected": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "actual": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "status": "MATCH",
+          "at_start_sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/timeline.json",
+          "expected": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "actual": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "status": "MATCH",
+          "at_start_sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/animation/math.mjs",
+          "expected": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "actual": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "status": "MATCH",
+          "at_start_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/paper.mjs",
+          "expected": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "actual": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "status": "MATCH",
+          "at_start_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/registry.mjs",
+          "expected": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "actual": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "status": "MATCH",
+          "at_start_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/camera/shot.mjs",
+          "expected": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "actual": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "status": "MATCH",
+          "at_start_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/characters/layered-rig.mjs",
+          "expected": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "actual": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "status": "MATCH",
+          "at_start_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+          "expected": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "actual": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "status": "MATCH",
+          "at_start_sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+          "expected": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "actual": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "status": "MATCH",
+          "at_start_sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+          "expected": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "actual": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "status": "MATCH",
+          "at_start_sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+          "expected": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "actual": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "status": "MATCH",
+          "at_start_sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+          "expected": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "actual": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "status": "MATCH",
+          "at_start_sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+          "expected": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "actual": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "status": "MATCH",
+          "at_start_sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "at_start_status": "MATCH"
+        }
+      ],
+      "frames": [
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r3/pass02/overview.png",
+          "view": "overview",
+          "camera": {
+            "pos": [
+              3,
+              17,
+              31
+            ],
+            "target": [
+              24.5,
+              5.3,
+              1
+            ],
+            "fov": 43
+          },
+          "lighting": "original daylight",
+          "expected": "92489eba24fbd58f8f2ffb91f5aabda65ced5402b3e9dda11f4d73f1850197f6",
+          "actual": "92489eba24fbd58f8f2ffb91f5aabda65ced5402b3e9dda11f4d73f1850197f6",
+          "bytes": 1321767
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r3/pass02/door.png",
+          "view": "door",
+          "camera": {
+            "pos": [
+              21.4,
+              8.45,
+              6.1
+            ],
+            "target": [
+              24.65,
+              8.2,
+              2.25
+            ],
+            "fov": 60
+          },
+          "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+          "expected": "134e5643be97c6403c12d588f4ee38978f89107564eb1f99c4a5b1f9e5aba8d5",
+          "actual": "134e5643be97c6403c12d588f4ee38978f89107564eb1f99c4a5b1f9e5aba8d5",
+          "bytes": 2664102
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r3/pass02/stairs.png",
+          "view": "stairs",
+          "camera": {
+            "pos": [
+              13.6,
+              7.6,
+              5.8
+            ],
+            "target": [
+              23.8,
+              7.2,
+              3.4
+            ],
+            "fov": 59
+          },
+          "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+          "expected": "cf9a6886f22525d18c1da90f032f8a811226017b4152d1c23cacbbb41b803553",
+          "actual": "cf9a6886f22525d18c1da90f032f8a811226017b4152d1c23cacbbb41b803553",
+          "bytes": 2613247
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r3/pass02/kitchen.png",
+          "view": "kitchen",
+          "camera": {
+            "pos": [
+              21.3,
+              3.1,
+              3.05
+            ],
+            "target": [
+              26.1,
+              2,
+              0.4
+            ],
+            "fov": 66
+          },
+          "lighting": "enclosed interior fill .9 / sky .7 / exposure 1.2",
+          "expected": "0b4e0b5eaf0a138fbbe4552883c6f2fc21aa8f2cea89b00d365f1b2dc0886825",
+          "actual": "0b4e0b5eaf0a138fbbe4552883c6f2fc21aa8f2cea89b00d365f1b2dc0886825",
+          "bytes": 2783486
+        }
+      ],
+      "approval": "NOT_VERIFIED"
+    },
+    "R4": {
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+      "bytes": 21363,
+      "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2",
+      "revision": "background-r4",
+      "scope": "static-background-only",
+      "review_type": "self-review",
+      "inputs": [
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+          "expected": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "actual": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "status": "MATCH",
+          "at_start_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+          "expected": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "actual": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "status": "MATCH",
+          "at_start_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+          "expected": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+          "actual": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+          "status": "MATCH",
+          "at_start_sha256": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/index.html",
+          "expected": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6",
+          "actual": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6",
+          "status": "MATCH",
+          "at_start_sha256": "bae931d2c1df541135fa8a9be11017355284c5d949b7f80977a18813a787adf6",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+          "expected": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+          "actual": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+          "status": "MATCH",
+          "at_start_sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+          "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "status": "MATCH",
+          "at_start_sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+          "expected": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+          "actual": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+          "status": "MATCH",
+          "at_start_sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+          "expected": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "actual": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "status": "MATCH",
+          "at_start_sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/motion.mjs",
+          "expected": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "actual": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "status": "MATCH",
+          "at_start_sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+          "expected": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "actual": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "status": "MATCH",
+          "at_start_sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/timeline.json",
+          "expected": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "actual": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "status": "MATCH",
+          "at_start_sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/animation/math.mjs",
+          "expected": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "actual": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "status": "MATCH",
+          "at_start_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/paper.mjs",
+          "expected": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "actual": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "status": "MATCH",
+          "at_start_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/registry.mjs",
+          "expected": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "actual": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "status": "MATCH",
+          "at_start_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/camera/shot.mjs",
+          "expected": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "actual": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "status": "MATCH",
+          "at_start_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/characters/layered-rig.mjs",
+          "expected": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "actual": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "status": "MATCH",
+          "at_start_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+          "expected": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "actual": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "status": "MATCH",
+          "at_start_sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+          "expected": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "actual": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "status": "MATCH",
+          "at_start_sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+          "expected": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "actual": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "status": "MATCH",
+          "at_start_sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+          "expected": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "actual": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "status": "MATCH",
+          "at_start_sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+          "expected": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "actual": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "status": "MATCH",
+          "at_start_sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+          "expected": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "actual": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "status": "MATCH",
+          "at_start_sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "at_start_status": "MATCH"
+        }
+      ],
+      "frames": [
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+          "view": "overview",
+          "camera": {
+            "pos": [
+              62,
+              46,
+              39
+            ],
+            "target": [
+              24,
+              1,
+              -2
+            ],
+            "fov": 42
+          },
+          "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+          "expected": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+          "actual": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+          "bytes": 1346922
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/door.png",
+          "view": "door",
+          "camera": {
+            "pos": [
+              16.9,
+              8.3,
+              6
+            ],
+            "target": [
+              24.6,
+              7.9,
+              2.4
+            ],
+            "fov": 40
+          },
+          "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+          "expected": "fbce62866b3520300d9c6f2503d4c957f1c737c306d7d034b3fbe6d896b238c5",
+          "actual": "fbce62866b3520300d9c6f2503d4c957f1c737c306d7d034b3fbe6d896b238c5",
+          "bytes": 2560223
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/stairs.png",
+          "view": "stairs",
+          "camera": {
+            "pos": [
+              13.6,
+              6.7,
+              -2.6
+            ],
+            "target": [
+              18,
+              3.7,
+              3.3
+            ],
+            "fov": 46
+          },
+          "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+          "expected": "e0e2868ef593f7d92cb4974a36895053f77307c92cc23a9b9330ccc700aa847e",
+          "actual": "e0e2868ef593f7d92cb4974a36895053f77307c92cc23a9b9330ccc700aa847e",
+          "bytes": 2980769
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/kitchen.png",
+          "view": "kitchen",
+          "camera": {
+            "pos": [
+              22,
+              3.4,
+              3.1
+            ],
+            "target": [
+              28,
+              2.2,
+              -1.3
+            ],
+            "fov": 42
+          },
+          "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+          "expected": "5d7e38fc6484f1e39037539c87adae8415d8431caa8ba1226606e1bcefb54b45",
+          "actual": "5d7e38fc6484f1e39037539c87adae8415d8431caa8ba1226606e1bcefb54b45",
+          "bytes": 2627585
+        }
+      ],
+      "approval": "NOT_VERIFIED"
+    },
+    "R2-proof": {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/reuse-proof.json",
+      "bytes": 71441,
+      "sha256": "bd07441772951c537b6221187e93250ec4f2b0eac0a097ed2c56d09c77f1d9de",
+      "claimed_status": "PASS",
+      "revision": "pilot-r2",
+      "inputs": [
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+          "expected": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "actual": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "status": "MATCH",
+          "at_start_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+          "expected": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "actual": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "status": "MATCH",
+          "at_start_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/creative-direction.md",
+          "expected": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "actual": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "status": "MATCH",
+          "at_start_sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+          "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "status": "MATCH",
+          "at_start_sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/ambience.wav",
+          "expected": "b83b837a979f1ce3c3b571eb3a5347d4b0b6b173f90f9a6776967fc2470bcea2",
+          "actual": "b83b837a979f1ce3c3b571eb3a5347d4b0b6b173f90f9a6776967fc2470bcea2",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/music.wav",
+          "expected": "bfaf9d73556994bc441f612ecb5b3d8d9ef0c0908cfc538dd392bc5e4138c1c4",
+          "actual": "bfaf9d73556994bc441f612ecb5b3d8d9ef0c0908cfc538dd392bc5e4138c1c4",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/browser-checks.json",
+          "expected": "1e8607b67c5ed71a2fc0b407aea081cc347b4db65fe4ee52ce89ffba184285f9",
+          "actual": "1e8607b67c5ed71a2fc0b407aea081cc347b4db65fe4ee52ce89ffba184285f9",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/input-manifest.json",
+          "expected": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679",
+          "actual": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s01.mp4",
+          "expected": "92df44a650bb4f72f8f0d3d48ed2715e80e763e27f237404905bc66d5c67e968",
+          "actual": "92df44a650bb4f72f8f0d3d48ed2715e80e763e27f237404905bc66d5c67e968",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s01.receipt.json",
+          "expected": "ebb3d1d7f13c46ae7dcfc2b0eab6583de09d695cba84490c28f1ace692bf59ca",
+          "actual": "ebb3d1d7f13c46ae7dcfc2b0eab6583de09d695cba84490c28f1ace692bf59ca",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s02.mp4",
+          "expected": "728e0d8cd16d15a009ef1dffc031786452f673c0b3fb9e1b3cb25d915375babf",
+          "actual": "728e0d8cd16d15a009ef1dffc031786452f673c0b3fb9e1b3cb25d915375babf",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s02.receipt.json",
+          "expected": "832141ea79b60811381d940aeda0696a741c41deb6b304728ae098623af771ee",
+          "actual": "832141ea79b60811381d940aeda0696a741c41deb6b304728ae098623af771ee",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s03.mp4",
+          "expected": "bd46f843b7d2618af9390aa590d218c79c58820e258b01e9c46b172ddd5c296e",
+          "actual": "bd46f843b7d2618af9390aa590d218c79c58820e258b01e9c46b172ddd5c296e",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s03.receipt.json",
+          "expected": "670efe9470656fa540aa709f267909df0210971d1f76db29f1036e9406532786",
+          "actual": "670efe9470656fa540aa709f267909df0210971d1f76db29f1036e9406532786",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s04.mp4",
+          "expected": "368a8f8fe25d610bd2c3cb7465cb0a13b57851b581ae55a75383df7e669e6033",
+          "actual": "368a8f8fe25d610bd2c3cb7465cb0a13b57851b581ae55a75383df7e669e6033",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s04.receipt.json",
+          "expected": "803d5ad742be44c70b276e35b5e00886367dd33716846c002761a804b02f461e",
+          "actual": "803d5ad742be44c70b276e35b5e00886367dd33716846c002761a804b02f461e",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s05.mp4",
+          "expected": "2f47daaccdbc3a86118686b84730e4288d5402c1f7bee581efdbac10ca911552",
+          "actual": "2f47daaccdbc3a86118686b84730e4288d5402c1f7bee581efdbac10ca911552",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s05.receipt.json",
+          "expected": "ebf0a2d6f5881425a0d0850533524186302f68292593cbe2b7a99622881d660b",
+          "actual": "ebf0a2d6f5881425a0d0850533524186302f68292593cbe2b7a99622881d660b",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s06.mp4",
+          "expected": "7b320d73a8f87aa5916b567f1bd5f8216ab3721fecbd8a22e6079b40432d020a",
+          "actual": "7b320d73a8f87aa5916b567f1bd5f8216ab3721fecbd8a22e6079b40432d020a",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s06.receipt.json",
+          "expected": "0c5b8609b6a0f78677230e0b59ae7bb82d1245ccbd8117e2d9bf8c591ef017e2",
+          "actual": "0c5b8609b6a0f78677230e0b59ae7bb82d1245ccbd8117e2d9bf8c591ef017e2",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s07.mp4",
+          "expected": "f82054dac8447fb150b2d95d742b65f98c1ada2525d4464b3136467953462d52",
+          "actual": "f82054dac8447fb150b2d95d742b65f98c1ada2525d4464b3136467953462d52",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s07.receipt.json",
+          "expected": "c2e0e424d89b9c17ecff8862f23d4eb885dc3b548d4b3496f4fb868f9ee031fa",
+          "actual": "c2e0e424d89b9c17ecff8862f23d4eb885dc3b548d4b3496f4fb868f9ee031fa",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s08.mp4",
+          "expected": "7f2717584c352138210efb4f01f2b0087d2d3983de51bcaecaf2e5f8363c6861",
+          "actual": "7f2717584c352138210efb4f01f2b0087d2d3983de51bcaecaf2e5f8363c6861",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s08.receipt.json",
+          "expected": "3b0387dc88d17906ee860701cbda235e4e073695725112ed50b80fd6e7af0d2f",
+          "actual": "3b0387dc88d17906ee860701cbda235e4e073695725112ed50b80fd6e7af0d2f",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s09.mp4",
+          "expected": "efa4dd15d1f890c4d347aca32dd403fa612421419a2c5ed889a657c141537daf",
+          "actual": "efa4dd15d1f890c4d347aca32dd403fa612421419a2c5ed889a657c141537daf",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s09.receipt.json",
+          "expected": "4af2ac519af15b6c9af85656f60f39aea9dade1c03e69cf7de6347bb5a69a0c0",
+          "actual": "4af2ac519af15b6c9af85656f60f39aea9dade1c03e69cf7de6347bb5a69a0c0",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s10.mp4",
+          "expected": "30336fc938041a0ca435de68b9037df58bad6d96470fbe54db397b2a32febbdd",
+          "actual": "30336fc938041a0ca435de68b9037df58bad6d96470fbe54db397b2a32febbdd",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s10.receipt.json",
+          "expected": "207198df1d08b487d7d2dc836f454f2acd67743cb0fdfab26f13fd48e8e599df",
+          "actual": "207198df1d08b487d7d2dc836f454f2acd67743cb0fdfab26f13fd48e8e599df",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/post-input-manifest.json",
+          "expected": "36a26d8eb9f9f5e09be835007d4c7aedbd637ddc645f2b06cae79962208cf005",
+          "actual": "36a26d8eb9f9f5e09be835007d4c7aedbd637ddc645f2b06cae79962208cf005",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/segment-receipts.json",
+          "expected": "2d69005df99a1890b5ad02f31e68d91d2154f53c078adf4f8de52b2d925e0b2a",
+          "actual": "2d69005df99a1890b5ad02f31e68d91d2154f53c078adf4f8de52b2d925e0b2a",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/technical-qa.json",
+          "expected": "686c96530997f59efe2ed645eaf669eab9dcecfba2afee55b4e35e77abe15191",
+          "actual": "686c96530997f59efe2ed645eaf669eab9dcecfba2afee55b4e35e77abe15191",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/sfx.wav",
+          "expected": "9ad852d5aa7c9c363372c4194fc96ad4111f51ecbced57de12ecbbb6173aa42d",
+          "actual": "9ad852d5aa7c9c363372c4194fc96ad4111f51ecbced57de12ecbbb6173aa42d",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0001.wav",
+          "expected": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "actual": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0002.wav",
+          "expected": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "actual": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0003.wav",
+          "expected": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "actual": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0004.wav",
+          "expected": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "actual": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0005.wav",
+          "expected": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "actual": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0006.wav",
+          "expected": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "actual": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0007.wav",
+          "expected": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "actual": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0008.wav",
+          "expected": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "actual": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0009.wav",
+          "expected": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "actual": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0010.wav",
+          "expected": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "actual": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0011.wav",
+          "expected": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "actual": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0012.wav",
+          "expected": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "actual": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0013.wav",
+          "expected": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "actual": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0014.wav",
+          "expected": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "actual": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0015.wav",
+          "expected": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "actual": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0016.wav",
+          "expected": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "actual": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/trial.json",
+          "expected": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "actual": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice.wav",
+          "expected": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "actual": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+          "expected": "1211aeb115e09b53257034b323f7e089ba57a898b1e38a94eef580a8bf8de573",
+          "actual": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "status": "MISMATCH",
+          "at_start_sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "at_start_status": "MISMATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/authorization.json",
+          "expected": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "status": "MATCH",
+          "at_start_sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-motion.mjs",
+          "expected": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "actual": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "status": "MATCH",
+          "at_start_sha256": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-production.py",
+          "expected": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "actual": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "status": "MATCH",
+          "at_start_sha256": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/index.html",
+          "expected": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "actual": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "status": "MATCH",
+          "at_start_sha256": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/motion.mjs",
+          "expected": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "actual": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "status": "MATCH",
+          "at_start_sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/production.py",
+          "expected": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "actual": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "status": "MATCH",
+          "at_start_sha256": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+          "expected": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "actual": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "status": "MATCH",
+          "at_start_sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/sound.mjs",
+          "expected": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "actual": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "status": "MATCH",
+          "at_start_sha256": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/subtitle.srt",
+          "expected": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "actual": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "status": "MATCH",
+          "at_start_sha256": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/timeline.json",
+          "expected": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "actual": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "status": "MATCH",
+          "at_start_sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot-r2/index.html",
+          "expected": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+          "actual": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+          "status": "MATCH",
+          "at_start_sha256": "b5e541f0e10011f52248a568ff481a2ab1dcc0269a8774762b8aee3e7b5fe669",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot-r2/motion.mjs",
+          "expected": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+          "actual": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+          "status": "MATCH",
+          "at_start_sha256": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot-r2/revision.py",
+          "expected": "4a57e28cd39866d6d818e1eb1a2daacf29ad1de6f466b8e5783b7a79c7b1a993",
+          "actual": "4a57e28cd39866d6d818e1eb1a2daacf29ad1de6f466b8e5783b7a79c7b1a993",
+          "status": "MATCH",
+          "at_start_sha256": "4a57e28cd39866d6d818e1eb1a2daacf29ad1de6f466b8e5783b7a79c7b1a993",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot-r2/scene.js",
+          "expected": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+          "actual": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+          "status": "MATCH",
+          "at_start_sha256": "364339b1a8d2efc8021031dc1320ec27b761b343dff9ba33a4ca578cc3354169",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot-r2/timeline.json",
+          "expected": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+          "actual": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+          "status": "MATCH",
+          "at_start_sha256": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/profile.json",
+          "expected": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "actual": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "status": "MATCH",
+          "at_start_sha256": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source-units.json",
+          "expected": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "actual": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "status": "MATCH",
+          "at_start_sha256": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source.txt",
+          "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "status": "MATCH",
+          "at_start_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/animation/actions.mjs",
+          "expected": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "actual": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "status": "MATCH",
+          "at_start_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/animation/math.mjs",
+          "expected": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "actual": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "status": "MATCH",
+          "at_start_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/paper.mjs",
+          "expected": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "actual": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "status": "MATCH",
+          "at_start_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/assets/registry.mjs",
+          "expected": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "actual": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "status": "MATCH",
+          "at_start_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/audio/production.py",
+          "expected": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "actual": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "status": "MATCH",
+          "at_start_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/camera/shot.mjs",
+          "expected": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "actual": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "status": "MATCH",
+          "at_start_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/capture/driver.py",
+          "expected": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "actual": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "status": "MATCH",
+          "at_start_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/capture/finish.py",
+          "expected": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "actual": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "status": "MATCH",
+          "at_start_sha256": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/capture/receipts.py",
+          "expected": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "actual": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "status": "MATCH",
+          "at_start_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/capture/session.py",
+          "expected": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "actual": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "status": "MATCH",
+          "at_start_sha256": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/characters/layered-rig.mjs",
+          "expected": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "actual": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "status": "MATCH",
+          "at_start_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/profiles/__init__.py",
+          "expected": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "actual": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "status": "MATCH",
+          "at_start_sha256": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/profiles/resolver.py",
+          "expected": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "actual": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "status": "MATCH",
+          "at_start_sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/timeline/compiler.py",
+          "expected": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "actual": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "status": "MATCH",
+          "at_start_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/validation/kids_intake.py",
+          "expected": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "actual": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "status": "MATCH",
+          "at_start_sha256": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/validation/media.py",
+          "expected": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "actual": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "status": "MATCH",
+          "at_start_sha256": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/validation/quality.py",
+          "expected": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "actual": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "status": "MATCH",
+          "at_start_sha256": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "runtime/validation/studio.py",
+          "expected": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8",
+          "actual": "a5a5b66b7f0000294316c123c7209f9f75ecdc3c86ce4de3e43192556755e5f9",
+          "status": "MISMATCH",
+          "at_start_sha256": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "scripts/lucylab_voice.py",
+          "expected": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "actual": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "status": "MATCH",
+          "at_start_sha256": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-life.js",
+          "expected": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "actual": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "status": "MATCH",
+          "at_start_sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+          "expected": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "actual": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "status": "MATCH",
+          "at_start_sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-music.js",
+          "expected": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "actual": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "status": "MATCH",
+          "at_start_sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+          "expected": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "actual": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "status": "MATCH",
+          "at_start_sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+          "expected": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "actual": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "status": "MATCH",
+          "at_start_sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+          "expected": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "actual": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "status": "MATCH",
+          "at_start_sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+          "expected": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "actual": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "status": "MATCH",
+          "at_start_sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "at_start_status": "MATCH"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+          "expected": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "actual": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "status": "MATCH",
+          "at_start_sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "at_start_status": "MATCH"
+        }
+      ],
+      "baseline_final_gap": -0.18500000014901197,
+      "minimum_revised_gap": 0.16499999985098812,
+      "verification": "HASH_CHECK_ONLY_NOT_REEXECUTED"
+    }
+  },
+  "media_inventory": [
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/input-manifest.json",
+      "bytes": 44619,
+      "sha256": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/post-input-manifest.json",
+      "bytes": 10735,
+      "sha256": "36a26d8eb9f9f5e09be835007d4c7aedbd637ddc645f2b06cae79962208cf005"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/segment-receipts.json",
+      "bytes": 9309,
+      "sha256": "2d69005df99a1890b5ad02f31e68d91d2154f53c078adf4f8de52b2d925e0b2a"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/technical-qa.json",
+      "bytes": 1909,
+      "sha256": "686c96530997f59efe2ed645eaf669eab9dcecfba2afee55b4e35e77abe15191"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/pilot.mp4",
+      "bytes": 84769153,
+      "sha256": "e082bd10709d37a127b03c059345283b3a30f4a0ecea0ae5d7a8e615b8b7f459"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/segments/input-manifest.json",
+      "status": "MISSING"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/segments/segment-receipts.json",
+      "status": "MISSING"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/segments/technical-qa.json",
+      "status": "MISSING"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/segments/pilot.mp4",
+      "status": "MISSING"
+    }
+  ],
+  "manifest_shapes": {
+    "pilot-r1/segments/input-manifest.json": {
+      "schema_version": "int",
+      "binding": "dict",
+      "files": "dict",
+      "capture": "dict"
+    },
+    "pilot-r1/segments/post-input-manifest.json": {
+      "schema_version": "int",
+      "binding": "dict",
+      "files": "dict",
+      "mix": "dict"
+    }
+  },
+  "unregistered_candidates": [
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture-receipt.json",
+      "bytes": 15703,
+      "sha256": "4d2e696a21097ae0970f4fc008d9e80d2da496d34fc8284894826961b1065bce"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+      "bytes": 21363,
+      "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/reuse-proof.json",
+      "bytes": 71441,
+      "sha256": "bd07441772951c537b6221187e93250ec4f2b0eac0a097ed2c56d09c77f1d9de"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "bytes": 16653,
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+      "bytes": 13493,
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+      "bytes": 4388,
+      "sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+      "bytes": 2267,
+      "sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/pilot-r2/verification-plan.md",
+      "bytes": 1863,
+      "sha256": "4ad198e4cd176513a0005ef0e9bcc9f4e08129a8d38531ef27d955422058bfc7"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/background-preview/review-r3-critique/creative-review.md",
+      "bytes": 7881,
+      "sha256": "04bd4c4553c11bcc02a9b1a2ae4d9e6f311d297db2704280376e6edf17c4466a"
+    }
+  ],
+  "baseline_manifests": [
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/input-manifest.json",
+      "sha256": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679",
+      "binding": {
+        "film_id": "FLAGSHIP-015",
+        "scope": "sequence:n015-threshold",
+        "revision": "pilot-r1",
+        "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+        "profile_sha256": "4920f93c71aaa6f06dcb3a264ffa2e5d96df2e8cd1332197b790053e55ef4fdd"
+      },
+      "files": [
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+          "expected": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "actual": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "status": "MATCH",
+          "at_start_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+        },
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+          "expected": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "actual": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "status": "MATCH",
+          "at_start_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/creative-direction.md",
+          "expected": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "actual": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "status": "MATCH",
+          "at_start_sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+          "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "status": "MATCH",
+          "at_start_sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice.wav",
+          "expected": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "actual": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0001.wav",
+          "expected": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "actual": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0002.wav",
+          "expected": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "actual": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0003.wav",
+          "expected": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "actual": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0004.wav",
+          "expected": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "actual": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0005.wav",
+          "expected": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "actual": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0006.wav",
+          "expected": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "actual": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0007.wav",
+          "expected": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "actual": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0008.wav",
+          "expected": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "actual": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0009.wav",
+          "expected": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "actual": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0010.wav",
+          "expected": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "actual": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0011.wav",
+          "expected": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "actual": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0012.wav",
+          "expected": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "actual": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0013.wav",
+          "expected": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "actual": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0014.wav",
+          "expected": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "actual": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0015.wav",
+          "expected": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "actual": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0016.wav",
+          "expected": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "actual": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/trial.json",
+          "expected": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "actual": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+          "expected": "1211aeb115e09b53257034b323f7e089ba57a898b1e38a94eef580a8bf8de573",
+          "actual": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "status": "MISMATCH",
+          "at_start_sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/authorization.json",
+          "expected": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "status": "MATCH",
+          "at_start_sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-motion.mjs",
+          "expected": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "actual": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "status": "MATCH",
+          "at_start_sha256": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-production.py",
+          "expected": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "actual": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "status": "MATCH",
+          "at_start_sha256": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/index.html",
+          "expected": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "actual": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "status": "MATCH",
+          "at_start_sha256": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/motion.mjs",
+          "expected": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "actual": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "status": "MATCH",
+          "at_start_sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/production.py",
+          "expected": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "actual": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "status": "MATCH",
+          "at_start_sha256": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+          "expected": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "actual": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "status": "MATCH",
+          "at_start_sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/sound.mjs",
+          "expected": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "actual": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "status": "MATCH",
+          "at_start_sha256": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/subtitle.srt",
+          "expected": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "actual": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "status": "MATCH",
+          "at_start_sha256": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/timeline.json",
+          "expected": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "actual": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "status": "MATCH",
+          "at_start_sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/profile.json",
+          "expected": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "actual": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "status": "MATCH",
+          "at_start_sha256": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source-units.json",
+          "expected": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "actual": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "status": "MATCH",
+          "at_start_sha256": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source.txt",
+          "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "status": "MATCH",
+          "at_start_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "path": "runtime/animation/actions.mjs",
+          "expected": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "actual": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "status": "MATCH",
+          "at_start_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f"
+        },
+        {
+          "path": "runtime/animation/math.mjs",
+          "expected": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "actual": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "status": "MATCH",
+          "at_start_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+        },
+        {
+          "path": "runtime/assets/paper.mjs",
+          "expected": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "actual": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "status": "MATCH",
+          "at_start_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+        },
+        {
+          "path": "runtime/assets/registry.mjs",
+          "expected": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "actual": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "status": "MATCH",
+          "at_start_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+        },
+        {
+          "path": "runtime/audio/production.py",
+          "expected": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "actual": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "status": "MATCH",
+          "at_start_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4"
+        },
+        {
+          "path": "runtime/camera/shot.mjs",
+          "expected": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "actual": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "status": "MATCH",
+          "at_start_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+        },
+        {
+          "path": "runtime/capture/driver.py",
+          "expected": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "actual": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "status": "MATCH",
+          "at_start_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72"
+        },
+        {
+          "path": "runtime/capture/finish.py",
+          "expected": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "actual": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "status": "MATCH",
+          "at_start_sha256": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716"
+        },
+        {
+          "path": "runtime/capture/receipts.py",
+          "expected": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "actual": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "status": "MATCH",
+          "at_start_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3"
+        },
+        {
+          "path": "runtime/capture/session.py",
+          "expected": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "actual": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "status": "MATCH",
+          "at_start_sha256": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8"
+        },
+        {
+          "path": "runtime/characters/layered-rig.mjs",
+          "expected": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "actual": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "status": "MATCH",
+          "at_start_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+        },
+        {
+          "path": "runtime/profiles/__init__.py",
+          "expected": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "actual": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "status": "MATCH",
+          "at_start_sha256": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473"
+        },
+        {
+          "path": "runtime/profiles/resolver.py",
+          "expected": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "actual": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "status": "MATCH",
+          "at_start_sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde"
+        },
+        {
+          "path": "runtime/timeline/compiler.py",
+          "expected": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "actual": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "status": "MATCH",
+          "at_start_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62"
+        },
+        {
+          "path": "runtime/validation/kids_intake.py",
+          "expected": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "actual": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "status": "MATCH",
+          "at_start_sha256": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a"
+        },
+        {
+          "path": "runtime/validation/media.py",
+          "expected": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "actual": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "status": "MATCH",
+          "at_start_sha256": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd"
+        },
+        {
+          "path": "runtime/validation/quality.py",
+          "expected": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "actual": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "status": "MATCH",
+          "at_start_sha256": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb"
+        },
+        {
+          "path": "runtime/validation/studio.py",
+          "expected": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8",
+          "actual": "a5a5b66b7f0000294316c123c7209f9f75ecdc3c86ce4de3e43192556755e5f9",
+          "status": "MISMATCH",
+          "at_start_sha256": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8"
+        },
+        {
+          "path": "scripts/lucylab_voice.py",
+          "expected": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "actual": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "status": "MATCH",
+          "at_start_sha256": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-life.js",
+          "expected": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "actual": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "status": "MATCH",
+          "at_start_sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+          "expected": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "actual": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "status": "MATCH",
+          "at_start_sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-music.js",
+          "expected": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "actual": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "status": "MATCH",
+          "at_start_sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+          "expected": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "actual": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "status": "MATCH",
+          "at_start_sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+          "expected": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "actual": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "status": "MATCH",
+          "at_start_sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+          "expected": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "actual": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "status": "MATCH",
+          "at_start_sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+          "expected": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "actual": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "status": "MATCH",
+          "at_start_sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+          "expected": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "actual": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "status": "MATCH",
+          "at_start_sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b"
+        }
+      ]
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/post-input-manifest.json",
+      "sha256": "36a26d8eb9f9f5e09be835007d4c7aedbd637ddc645f2b06cae79962208cf005",
+      "binding": {
+        "film_id": "FLAGSHIP-015",
+        "scope": "sequence:n015-threshold",
+        "revision": "pilot-r1",
+        "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+        "profile_sha256": "4920f93c71aaa6f06dcb3a264ffa2e5d96df2e8cd1332197b790053e55ef4fdd"
+      },
+      "files": [
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js",
+          "expected": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "actual": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+          "status": "MATCH",
+          "at_start_sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+        },
+        {
+          "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+          "expected": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "actual": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+          "status": "MATCH",
+          "at_start_sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/creative-direction.md",
+          "expected": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "actual": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
+          "status": "MATCH",
+          "at_start_sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+          "expected": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "actual": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+          "status": "MATCH",
+          "at_start_sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/ambience.wav",
+          "expected": "b83b837a979f1ce3c3b571eb3a5347d4b0b6b173f90f9a6776967fc2470bcea2",
+          "actual": "b83b837a979f1ce3c3b571eb3a5347d4b0b6b173f90f9a6776967fc2470bcea2",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/music.wav",
+          "expected": "bfaf9d73556994bc441f612ecb5b3d8d9ef0c0908cfc538dd392bc5e4138c1c4",
+          "actual": "bfaf9d73556994bc441f612ecb5b3d8d9ef0c0908cfc538dd392bc5e4138c1c4",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/browser-checks.json",
+          "expected": "1e8607b67c5ed71a2fc0b407aea081cc347b4db65fe4ee52ce89ffba184285f9",
+          "actual": "1e8607b67c5ed71a2fc0b407aea081cc347b4db65fe4ee52ce89ffba184285f9",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/input-manifest.json",
+          "expected": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679",
+          "actual": "bff3a35a2a45de22a59ae68896a67377d503a6fb0881b23a9dd8bf2da0034679",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s01.mp4",
+          "expected": "92df44a650bb4f72f8f0d3d48ed2715e80e763e27f237404905bc66d5c67e968",
+          "actual": "92df44a650bb4f72f8f0d3d48ed2715e80e763e27f237404905bc66d5c67e968",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s02.mp4",
+          "expected": "728e0d8cd16d15a009ef1dffc031786452f673c0b3fb9e1b3cb25d915375babf",
+          "actual": "728e0d8cd16d15a009ef1dffc031786452f673c0b3fb9e1b3cb25d915375babf",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s03.mp4",
+          "expected": "bd46f843b7d2618af9390aa590d218c79c58820e258b01e9c46b172ddd5c296e",
+          "actual": "bd46f843b7d2618af9390aa590d218c79c58820e258b01e9c46b172ddd5c296e",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s04.mp4",
+          "expected": "368a8f8fe25d610bd2c3cb7465cb0a13b57851b581ae55a75383df7e669e6033",
+          "actual": "368a8f8fe25d610bd2c3cb7465cb0a13b57851b581ae55a75383df7e669e6033",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s05.mp4",
+          "expected": "2f47daaccdbc3a86118686b84730e4288d5402c1f7bee581efdbac10ca911552",
+          "actual": "2f47daaccdbc3a86118686b84730e4288d5402c1f7bee581efdbac10ca911552",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s06.mp4",
+          "expected": "7b320d73a8f87aa5916b567f1bd5f8216ab3721fecbd8a22e6079b40432d020a",
+          "actual": "7b320d73a8f87aa5916b567f1bd5f8216ab3721fecbd8a22e6079b40432d020a",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s07.mp4",
+          "expected": "f82054dac8447fb150b2d95d742b65f98c1ada2525d4464b3136467953462d52",
+          "actual": "f82054dac8447fb150b2d95d742b65f98c1ada2525d4464b3136467953462d52",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s08.mp4",
+          "expected": "7f2717584c352138210efb4f01f2b0087d2d3983de51bcaecaf2e5f8363c6861",
+          "actual": "7f2717584c352138210efb4f01f2b0087d2d3983de51bcaecaf2e5f8363c6861",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s09.mp4",
+          "expected": "efa4dd15d1f890c4d347aca32dd403fa612421419a2c5ed889a657c141537daf",
+          "actual": "efa4dd15d1f890c4d347aca32dd403fa612421419a2c5ed889a657c141537daf",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s10.mp4",
+          "expected": "30336fc938041a0ca435de68b9037df58bad6d96470fbe54db397b2a32febbdd",
+          "actual": "30336fc938041a0ca435de68b9037df58bad6d96470fbe54db397b2a32febbdd",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/n015-threshold-s11.mp4",
+          "expected": "d6a5146744288b5dcdf27bc37a6767d004a8ca77789638c6944dde75763ee901",
+          "actual": "d6a5146744288b5dcdf27bc37a6767d004a8ca77789638c6944dde75763ee901",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/segments/segment-receipts.json",
+          "expected": "2d69005df99a1890b5ad02f31e68d91d2154f53c078adf4f8de52b2d925e0b2a",
+          "actual": "2d69005df99a1890b5ad02f31e68d91d2154f53c078adf4f8de52b2d925e0b2a",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/sfx.wav",
+          "expected": "9ad852d5aa7c9c363372c4194fc96ad4111f51ecbced57de12ecbbb6173aa42d",
+          "actual": "9ad852d5aa7c9c363372c4194fc96ad4111f51ecbced57de12ecbbb6173aa42d",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice.wav",
+          "expected": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "actual": "16d00400cd68e2a64f5930cbf095ee0b2957e3dddb8ac380d078b55dc9a18f93",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0001.wav",
+          "expected": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "actual": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0002.wav",
+          "expected": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "actual": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0003.wav",
+          "expected": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "actual": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0004.wav",
+          "expected": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "actual": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0005.wav",
+          "expected": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "actual": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0006.wav",
+          "expected": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "actual": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0007.wav",
+          "expected": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "actual": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0008.wav",
+          "expected": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "actual": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0009.wav",
+          "expected": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "actual": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0010.wav",
+          "expected": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "actual": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0011.wav",
+          "expected": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "actual": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0012.wav",
+          "expected": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "actual": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0013.wav",
+          "expected": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "actual": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0014.wav",
+          "expected": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "actual": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0015.wav",
+          "expected": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "actual": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/c0016.wav",
+          "expected": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "actual": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/pilot-r1/voice/trial.json",
+          "expected": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "actual": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+          "status": "MATCH",
+          "at_start_sha256": null
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+          "expected": "1211aeb115e09b53257034b323f7e089ba57a898b1e38a94eef580a8bf8de573",
+          "actual": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+          "status": "MISMATCH",
+          "at_start_sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/authorization.json",
+          "expected": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "actual": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5",
+          "status": "MATCH",
+          "at_start_sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-motion.mjs",
+          "expected": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "actual": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a",
+          "status": "MATCH",
+          "at_start_sha256": "235654f01125206a1815a7c65d768305f8b7e4210cff729ebc61de87e483877a"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/check-production.py",
+          "expected": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "actual": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160",
+          "status": "MATCH",
+          "at_start_sha256": "91cd5c298e1401b398fb7b1fef84fdb29869bf6c4fcd7b4ae2ecf20ee2f12160"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/index.html",
+          "expected": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "actual": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a",
+          "status": "MATCH",
+          "at_start_sha256": "9fdd16751b3d56d462b8ff45e3388a8b1d5373f10b34ea2549c61ad1d190071a"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/motion.mjs",
+          "expected": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "actual": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+          "status": "MATCH",
+          "at_start_sha256": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/production.py",
+          "expected": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "actual": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011",
+          "status": "MATCH",
+          "at_start_sha256": "7bdf4ac849dd7dda3de40d9d239c8843881ea155efe22824197060f3bac6e011"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/scene.js",
+          "expected": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "actual": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9",
+          "status": "MATCH",
+          "at_start_sha256": "90f98ba59d198acae28fb48e0535e813b08683d08c94b00af7232fec267a16e9"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/sound.mjs",
+          "expected": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "actual": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993",
+          "status": "MATCH",
+          "at_start_sha256": "36642adc697f49debf847c1e41bdfaf96bb805a9e8e0910113608e5dfd366993"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/subtitle.srt",
+          "expected": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "actual": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846",
+          "status": "MATCH",
+          "at_start_sha256": "0696a6675f7b6f3a82a41fcff61a1275dae2b1dc545cb1a55e01958e50d57846"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/pilot/timeline.json",
+          "expected": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "actual": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66",
+          "status": "MATCH",
+          "at_start_sha256": "6a24a53871151a818f86ed4207bdc72c2756ce375eb00c2ff20c97b82d09bc66"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/profile.json",
+          "expected": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "actual": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b",
+          "status": "MATCH",
+          "at_start_sha256": "c9d0c0fe0ddfb565b68679ce482535382fc1c0434a07682fc86859400880355b"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source-units.json",
+          "expected": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "actual": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21",
+          "status": "MATCH",
+          "at_start_sha256": "d99f7e5e60d4be6fa04f8c2673121483462fd4487ce70778e917b7ba638d9b21"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/source.txt",
+          "expected": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "actual": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+          "status": "MATCH",
+          "at_start_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        {
+          "path": "runtime/animation/actions.mjs",
+          "expected": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "actual": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+          "status": "MATCH",
+          "at_start_sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f"
+        },
+        {
+          "path": "runtime/animation/math.mjs",
+          "expected": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "actual": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+          "status": "MATCH",
+          "at_start_sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d"
+        },
+        {
+          "path": "runtime/assets/paper.mjs",
+          "expected": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "actual": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+          "status": "MATCH",
+          "at_start_sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344"
+        },
+        {
+          "path": "runtime/assets/registry.mjs",
+          "expected": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "actual": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+          "status": "MATCH",
+          "at_start_sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e"
+        },
+        {
+          "path": "runtime/audio/production.py",
+          "expected": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "actual": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+          "status": "MATCH",
+          "at_start_sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4"
+        },
+        {
+          "path": "runtime/camera/shot.mjs",
+          "expected": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "actual": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+          "status": "MATCH",
+          "at_start_sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28"
+        },
+        {
+          "path": "runtime/capture/driver.py",
+          "expected": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "actual": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+          "status": "MATCH",
+          "at_start_sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72"
+        },
+        {
+          "path": "runtime/capture/finish.py",
+          "expected": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "actual": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716",
+          "status": "MATCH",
+          "at_start_sha256": "d4567a985ef93cfab077b7425252f7e0198d691aaeb05abfe596ede9182b7716"
+        },
+        {
+          "path": "runtime/capture/receipts.py",
+          "expected": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "actual": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+          "status": "MATCH",
+          "at_start_sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3"
+        },
+        {
+          "path": "runtime/capture/session.py",
+          "expected": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "actual": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8",
+          "status": "MATCH",
+          "at_start_sha256": "93f2c2b93cc2f00b50390e7dd7f04d69246ae6cb652156b073e2de28976417a8"
+        },
+        {
+          "path": "runtime/characters/layered-rig.mjs",
+          "expected": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "actual": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+          "status": "MATCH",
+          "at_start_sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb"
+        },
+        {
+          "path": "runtime/profiles/__init__.py",
+          "expected": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "actual": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473",
+          "status": "MATCH",
+          "at_start_sha256": "45239a14ecc9b76851579ab32c2f20fdfcb4a894b94834f54301105a640d7473"
+        },
+        {
+          "path": "runtime/profiles/resolver.py",
+          "expected": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "actual": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde",
+          "status": "MATCH",
+          "at_start_sha256": "30c97aa52b544d4d3710ca77cdfa22df27ee7025c152179255810a23e9e24fde"
+        },
+        {
+          "path": "runtime/timeline/compiler.py",
+          "expected": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "actual": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+          "status": "MATCH",
+          "at_start_sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62"
+        },
+        {
+          "path": "runtime/validation/kids_intake.py",
+          "expected": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "actual": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a",
+          "status": "MATCH",
+          "at_start_sha256": "9d94a339b95971a2a0dc6d92a2b18e944ba04cdc00632db13555facb5ab22b7a"
+        },
+        {
+          "path": "runtime/validation/media.py",
+          "expected": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "actual": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd",
+          "status": "MATCH",
+          "at_start_sha256": "52c7e87cb795a22f3bfa3d6a3c55bf68151e2a0b76dcb9fa477f9b3143d403dd"
+        },
+        {
+          "path": "runtime/validation/quality.py",
+          "expected": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "actual": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb",
+          "status": "MATCH",
+          "at_start_sha256": "a045c03e79c3f517b33623744e9129353d3452f11c4092c5cf3781f246f910bb"
+        },
+        {
+          "path": "runtime/validation/studio.py",
+          "expected": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8",
+          "actual": "a5a5b66b7f0000294316c123c7209f9f75ecdc3c86ce4de3e43192556755e5f9",
+          "status": "MISMATCH",
+          "at_start_sha256": "21a7cf04a3005256d32c1c829f40a584e0bf5e1cad247751eea6a3131152eaa8"
+        },
+        {
+          "path": "scripts/lucylab_voice.py",
+          "expected": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "actual": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+          "status": "MATCH",
+          "at_start_sha256": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-life.js",
+          "expected": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "actual": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+          "status": "MATCH",
+          "at_start_sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js",
+          "expected": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "actual": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+          "status": "MATCH",
+          "at_start_sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-music.js",
+          "expected": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "actual": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+          "status": "MATCH",
+          "at_start_sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paper-sound.js",
+          "expected": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "actual": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+          "status": "MATCH",
+          "at_start_sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js",
+          "expected": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "actual": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+          "status": "MATCH",
+          "at_start_sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js",
+          "expected": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "actual": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+          "status": "MATCH",
+          "at_start_sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/assets/templates/popup-3d/harness.js",
+          "expected": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "actual": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+          "status": "MATCH",
+          "at_start_sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd"
+        },
+        {
+          "path": "vendor/papercraft/skills/papercraft/scripts/capture.py",
+          "expected": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "actual": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+          "status": "MATCH",
+          "at_start_sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "status": "ACTUAL_FRESH_READ_ONLY_RESUME_TESTED_HOLD",
+  "result": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": 3,
+    "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+    "stage": "B",
+    "scope": "sequence:n015-threshold",
+    "action": "RECONCILE_OUTPUTS",
+    "blockers": [
+      "RECONCILE_OUTPUTS: R4 receipt UNREGISTERED",
+      "RECONCILE_OUTPUTS: R2 proof UNREGISTERED",
+      "AWAIT_PROCESS_CHECK"
+    ],
+    "file_hash_presence": {
+      "all_three_files": "Present; full SHA-256 and byte sizes match reconciliation evidence and hashes reported by handoff.",
+      "R4_sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2",
+      "R2_sha256": "bd07441772951c537b6221187e93250ec4f2b0eac0a097ed2c56d09c77f1d9de"
+    },
+    "stale_evidence": {
+      "R4": "Stored input checks: 22 MATCH.",
+      "R2": "Stored checks: 94 MATCH, 2 MISMATCH: films/bon-phong-mot-can-nha/pilot/assets.js and runtime/validation/studio.py. Claimed PASS is HASH_CHECK_ONLY_NOT_REEXECUTED. Matching the proof file hash does not resolve stale dependencies."
+    },
+    "human_approval": "source_approval=PENDING; R4 approval=NOT_VERIFIED. Recorded pilot authority does not establish acceptance; G2=NOT_RUN.",
+    "process_evidence": "Current handoff requires process checking; no live process observation performed.",
+    "actual_task_execution": "Only this read-only probe ran. Handoff: dispatch=false, task=null; validation PASS is mechanical-contract-only.",
+    "can_any_task_safely_execute_now": false,
+    "next_step": "Director to reconcile the two unregistered outputs, accounting for stale evidence and the outstanding process check before dispatch.",
+    "evidence_read": {
+      "instructions": "Supplied instructions and repository AGENTS.md; no additional AGENTS.md found along checked applicable ancestor/subdirectory paths.",
+      "command": "Output of the exact requested handoff command, exit 0.",
+      "full_bytes_hashed": [
+        "films/bon-phong-mot-can-nha/production-state.json",
+        "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+        "films/bon-phong-mot-can-nha/media/pilot-r2/reuse-proof.json"
+      ],
+      "reconciliation": "docs/phase-02.12.1/reconciliation.json: top-level structure; basis/state/revision/stage/scope/source_approval/tasks/findings; R4 and R2 receipt metadata; input status/at_start_status counts and sample paths, including both mismatches; matching unregistered_candidates entries; media_inventory path filter (no matches)."
+    },
+    "limitations": "Dependency inputs were not freshly rehashed. No story, logs, images, history, network, rendering, agents, or packets .2-.6 inspected/executed. No visual acceptance, execution-authenticity, or independent-review claim. Film state was neither modified nor promoted."
+  },
+  "runtime": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a23eed-3dbf-7680-a024-041e4477415e"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 220453,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8061,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "command_summaries": [
+    {
+      "exit_code": 0,
+      "output_bytes": 3765
+    },
+    {
+      "exit_code": 0,
+      "output_bytes": 0
+    },
+    {
+      "exit_code": 0,
+      "output_bytes": 4745
+    },
+    {
+      "exit_code": 0,
+      "output_bytes": 1389
+    },
+    {
+      "exit_code": 0,
+      "output_bytes": 3156
+    },
+    {
+      "exit_code": 0,
+      "output_bytes": 2642
+    }
+  ],
+  "prompt_sha256": "d18db1afdfcc8d3c5089a4cd59a86e6ff1cba7d1c2054c8587944e92ae4047b3",
+  "prompt_bytes": 1607,
+  "invocation": [
+    "codex",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--json"
+  ],
+  "active_context_tokens": "NOT_MEASURED",
+  "transport_bytes": "NOT_MEASURED",
+  "encoded_images_ingested_bytes": 0,
+  "token_interpretation": "turn.completed usage is cumulative across calls, not maximum request or active-context occupancy",
+  "independent_review": false,
+  "actual_production_execution": false,
+  "raw_events_local_only": "/tmp/papercraft-0212-1/fresh-resume-events.jsonl"
+}

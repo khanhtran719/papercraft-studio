@@ -1,0 +1,66 @@
+[
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/03/rollout-2026-12-03T23-17-49-01a23cb2-a2a3-7b00-af1f-86d09089bd55.jsonl",
+    "sha256": "7f928afc155120c178484837cc977fece17b9879faa31ab8471f026a9521f2a5",
+    "events": [
+      {
+        "line": 826,
+        "timestamp": "2026-12-03T17:51:51.396Z",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      },
+      {
+        "line": 831,
+        "timestamp": "2026-12-03T17:53:24.499Z",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/03/rollout-2026-12-03T21-30-39-01a23b56-712d-71a1-9302-5c29b44fcc0f_01a23c50-85d1-78d1-ba03-da267fa17fed.jsonl",
+    "sha256": "3d45470031bb022ad7031e8cb8b2dee98729aa5e9bfe14ec6b0700ce7ccc0b78",
+    "events": [
+      {
+        "line": 14,
+        "timestamp": "2026-12-03T14:40:11.786Z",
+        "labels": [
+          "GATEWAY_OUTCOME_UNKNOWN",
+          "REMOTE_COMPACT"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/04/rollout-2026-12-04T00-53-54-01a23cb2-a2a3-7b00-af1f-86d09089bd55_01a23d0a-9b28-7583-b8e4-828fb7b381c9.jsonl",
+    "sha256": "8fad041fc596dc25007187b9886d17147bc792499ca235b9557cc59137b870a2",
+    "events": [
+      {
+        "line": 9,
+        "timestamp": "2026-12-03T17:55:17.545Z",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/Users/trankhanh/.codex/sessions/2026/12/04/rollout-2026-12-04T08-39-34-01a23cb2-a2a3-7b00-af1f-86d09089bd55_01a23eb4-ebfa-7bf2-8e16-d0c10ab91fb9.jsonl",
+    "sha256": "72a8982a9eeabf2c35b55da056f749e437e76abf4bb7b30d3c614989dd362d48",
+    "events": [
+      {
+        "line": 9,
+        "timestamp": "2026-12-04T01:40:31.838Z",
+        "labels": [
+          "HTTP_413_PAYLOAD_TOO_LARGE",
+          "REMOTE_COMPACT"
+        ]
+      }
+    ]
+  }
+]
