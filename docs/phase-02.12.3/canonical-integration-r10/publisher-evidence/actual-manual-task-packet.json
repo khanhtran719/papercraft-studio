@@ -1,0 +1,314 @@
+{
+  "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+  "revision": 8,
+  "film_id": "bon-phong-mot-can-nha",
+  "scope": "sequence:n015-threshold",
+  "validation": {
+    "status": "PASS",
+    "claim": "mechanical-contract-only",
+    "artifacts": 36,
+    "stale_tasks": [],
+    "limitations": [
+      "No artistic quality, execution authenticity, OS writer lock or render validation"
+    ]
+  },
+  "blockers": [
+    {
+      "code": "RECONCILE_RUNNING",
+      "refs": [
+        "p02123-publish-canonical-r8"
+      ]
+    }
+  ],
+  "task": {
+    "id": "p02123-publish-canonical-r8",
+    "role": "pipeline",
+    "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+    "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+    "status": "RUNNING",
+    "inputs": {
+      "source": {
+        "version": 1,
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+      },
+      "profile": {
+        "version": 1,
+        "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+      },
+      "classification": {
+        "version": 1,
+        "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+      },
+      "pilot-authority": {
+        "version": 1,
+        "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+      },
+      "p02123-layout-inputs": {
+        "version": 1,
+        "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+      },
+      "p02123-canonical-candidate": {
+        "version": 1,
+        "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+      },
+      "p02123-canonical-author-result": {
+        "version": 1,
+        "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+      },
+      "p02123-canonical-review": {
+        "version": 1,
+        "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+      },
+      "p02123-canonical-publisher-identity": {
+        "version": 1,
+        "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+      }
+    },
+    "outputs": [
+      "p02123-canonical-layout",
+      "p02123-canonical-assembly",
+      "p02123-canonical-adapters"
+    ],
+    "write_scope": [
+      "design-r1/layout.mjs",
+      "design-r1/assembly.mjs",
+      "design-r1/adapters.mjs"
+    ],
+    "acceptance_criteria": [
+      "Exact bytes match measured, author-tested and independently reviewed hashes.",
+      "Actual write_reserved receipts retained with source/profile/scope/revision/owner binding; no overwrite.",
+      "No approval or G1-G4 promotion; only technical module publication."
+    ],
+    "limits": {
+      "seconds": 600,
+      "max_retries": 0
+    },
+    "retry_conditions": [
+      "No retry; reconcile outcome first."
+    ],
+    "stop_conditions": [
+      "Unknown writer/lock/outcome; changed workspace/input/hash/revision; receipt missing.",
+      "At 60000 input proxy checkpoint, at 80000 stop large reads; no images/history."
+    ],
+    "evidence_ids": [],
+    "packet": {
+      "objective": "Publish exactly three reviewed canonical modules; preserve source/profile/authority and author identity.",
+      "revision": 8,
+      "film_id": "bon-phong-mot-can-nha",
+      "scope": "sequence:n015-threshold",
+      "source_spans": [
+        {
+          "artifact": "source",
+          "line_start": 1,
+          "line_end": 233,
+          "parent_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        }
+      ],
+      "invariants": [
+        "Papercraft/PaperKit/Three/shared runtime; exact canonical frame clock.",
+        "Source PENDING, stage A/G1 HOLD; no creative change, render, TTS, dependency, global config or history edits.",
+        "Single external task; no subagents; only owned absent paths.",
+        "Publisher differs from original author and reviewer; no impersonation."
+      ],
+      "budgets": {
+        "soft_tokens": 60000,
+        "stop_tokens": 80000,
+        "encoded_image_bytes": 1,
+        "handoff_bytes": 16000
+      },
+      "next_owner": "01a23ee4-a039-7390-bc6d-3b9951e53238"
+    }
+  },
+  "reservations": [
+    {
+      "id": "reserve-p02123-canonical-layout",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-layout",
+      "path": "design-r1/layout.mjs",
+      "kind": "scene_layout",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "RESERVED"
+    },
+    {
+      "id": "reserve-p02123-canonical-assembly",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-assembly",
+      "path": "design-r1/assembly.mjs",
+      "kind": "scene_module",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "RESERVED"
+    },
+    {
+      "id": "reserve-p02123-canonical-adapters",
+      "task_id": "p02123-publish-canonical-r8",
+      "artifact_id": "p02123-canonical-adapters",
+      "path": "design-r1/adapters.mjs",
+      "kind": "scene_module",
+      "version": 1,
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": 8,
+      "scope": "sequence:n015-threshold",
+      "source_id": "source",
+      "profile_id": "profile",
+      "inputs": {
+        "source": {
+          "version": 1,
+          "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+        },
+        "profile": {
+          "version": 1,
+          "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+        },
+        "classification": {
+          "version": 1,
+          "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+        },
+        "pilot-authority": {
+          "version": 1,
+          "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+        },
+        "p02123-layout-inputs": {
+          "version": 1,
+          "sha256": "1bd833d55ba8039ccfaa6352f07c35bf21d96309c84c4f34810749488494ff61"
+        },
+        "p02123-canonical-candidate": {
+          "version": 1,
+          "sha256": "1e549d8171c7c95581f0aa45b7cd15d08359b0cad747b9c942bd99aea48d200b"
+        },
+        "p02123-canonical-author-result": {
+          "version": 1,
+          "sha256": "18dad9f8dc11555b2f3c5c02c36596bc7224e6fe64a46cd84a1f544faf7337ca"
+        },
+        "p02123-canonical-review": {
+          "version": 1,
+          "sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e"
+        },
+        "p02123-canonical-publisher-identity": {
+          "version": 1,
+          "sha256": "f12b5d313b2d76bafb3f49e202468b654709aa37274ca2f25b971d62a0f827ca"
+        }
+      },
+      "status": "RESERVED"
+    }
+  ],
+  "source_approval": "PENDING",
+  "gates": {
+    "G1": {
+      "status": "HOLD",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    }
+  },
+  "action": "AWAIT_DIRECTOR_RECONCILIATION",
+  "next_step": "Known RUNNING task needs director ownership/process reconciliation before write_reserved; no auto dispatch.",
+  "dispatch": false,
+  "encoded_image_bytes": 0,
+  "transport_bytes": "NOT_MEASURED"
+}

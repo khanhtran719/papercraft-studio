@@ -1,0 +1,106 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Wrong ownership shifts actors, feet and cameras or breaks physical contacts. Candidate only; no production writes.",
+  "invariants": {
+    "I1": "Mapped world coordinates translate exactly once; child locals unchanged.",
+    "I2": "Preview and production apply identical frames using original rigs and poses.",
+    "I3": "Unknown space/shot rejected; ownership switches at exact cuts; sources unchanged."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/check.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/probe.mjs",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/pins.json"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required",
+      "reason": "Coordinate adapter behavior"
+    },
+    "boundary": {
+      "status": "required",
+      "reason": "Explicit evaluator and camera cut boundaries"
+    },
+    "failure": {
+      "status": "required",
+      "reason": "Unknown ownership denied"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "contact-parity",
+      "invariants": [
+        "I1",
+        "I2"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Double or missing translation; inconsistent adapters",
+      "technique": "integration",
+      "oracle": "Actual Three world hand-to-desk distance zero at f1770; legacy frame plus fixed measured delta; independent preview/production instances",
+      "check_ids": [
+        "green"
+      ]
+    },
+    {
+      "id": "ownership-denial",
+      "invariants": [
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "Space guessed from x, unknown shot accepted, input mutation",
+      "technique": "integration",
+      "oracle": "Explicit evaluator cuts 806/1220, 11 timeline IDs, immutable source/profile hashes",
+      "check_ids": [
+        "green"
+      ]
+    },
+    {
+      "id": "unknown-inputs",
+      "invariants": [
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Unknown actor, shot, space or contact accepted",
+      "technique": "integration",
+      "oracle": "All malformed ownership calls must throw before runtime application",
+      "check_ids": [
+        "green"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "green",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "node",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks",
+      "artifact": "check-evidence/23bedb7d3b1a869ca4cb02215a9f80069d2150de5927ed8a0a04361e0bd7f6ce/3546c43c84904f809277d4084cc0d163/receipt.json",
+      "outcome": "COMPLETED",
+      "record_id": "23bedb7d3b1a869ca4cb02215a9f80069d2150de5927ed8a0a04361e0bd7f6ce",
+      "attempt_id": "3546c43c84904f809277d4084cc0d163",
+      "artifact_sha256": "9afc55e6d15d16d1bd45b3b19bce262dfbc486b07e22b05695651af5495f7fab",
+      "attempts": [
+        {
+          "attempt_id": "3546c43c84904f809277d4084cc0d163",
+          "intent": "check-evidence/23bedb7d3b1a869ca4cb02215a9f80069d2150de5927ed8a0a04361e0bd7f6ce/3546c43c84904f809277d4084cc0d163/intent.json",
+          "intent_sha256": "282bb2a2b406113b130de6c0505218797062294707bb8dd40531b61d9dbcc2c7",
+          "artifact": "check-evidence/23bedb7d3b1a869ca4cb02215a9f80069d2150de5927ed8a0a04361e0bd7f6ce/3546c43c84904f809277d4084cc0d163/receipt.json",
+          "artifact_sha256": "9afc55e6d15d16d1bd45b3b19bce262dfbc486b07e22b05695651af5495f7fab",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No renderer/static view/user design freeze or geometry clearance; standard whole-registry handoff exceeded16k."
+  ]
+}

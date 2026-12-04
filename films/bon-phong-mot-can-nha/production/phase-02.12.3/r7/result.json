@@ -1,0 +1,57 @@
+{
+  "outcome": "NO_ACTIONABLE_CODE_FINDINGS",
+  "findings": [],
+  "scope": {
+    "candidate": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1",
+    "core_files": [
+      "layout.mjs",
+      "assembly.mjs",
+      "adapters.mjs"
+    ],
+    "sequence": "n015-threshold",
+    "translation_only": true,
+    "approval": "source PENDING; G1 HOLD; no design/gate/production acceptance"
+  },
+  "reviewer": {
+    "actual_cli_thread_id": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+    "actual_cli_session_id": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+    "remit": "code_reviewer, inline independent review; no subagents",
+    "author_id": "01a23f98-46ea-77e2-a563-30e097be6e98",
+    "requested_model": "gpt-6.1-sol/high; actual model not runtime-verified"
+  },
+  "sha256": {
+    "layout.mjs": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+    "assembly.mjs": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+    "adapters.mjs": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e"
+  },
+  "checks": [
+    {
+      "command": "node run-green.mjs (imports exact C/check.mjs with argv green; canonical output/temp redirection to D)",
+      "exit": 0,
+      "result": "1881 mapped frames; 52 actual Three rig/camera frames; separate preview/production; no renderer",
+      "evidence": "review-green-evidence.json"
+    },
+    {
+      "command": "node layout-boundaries.mjs",
+      "exit": 0,
+      "result": "1881 frames, 11 shot IDs, 805/806 and 1219/1220, last frame 1880, invalid inputs, immutability",
+      "evidence": "layout-boundaries.stdout"
+    },
+    {
+      "command": "python3 receipt/source/core/pin assertions, embedded final audit",
+      "exit": 0,
+      "result": "receipt exit 0 and scope hashes match; 16 source/profile/timeline hashes match; HEAD/state and core unchanged",
+      "evidence": "evidence-audit.json"
+    }
+  ],
+  "evidence_limits": [
+    "Author original GREEN and mechanical validator were inspected; no broad suite or renderer was run.",
+    "No integration caller/views exist yet; no visual, geometry clearance, motion, full-film or human acceptance.",
+    "First runtime wrapper failed to normalize /var to /private/var: it recreated C/green-evidence.json and created/deleted C/.probe-*; core modules and R inputs remain byte-identical. Pre-review author GREEN hash was not captured, so original evidence byte preservation cannot be certified. Corrected rerun outputs/temp are D only.",
+    "Additional source-output 12 kB cap was exceeded; no full raw old measurement/history was read."
+  ],
+  "process_incident": "read-only-incident.json",
+  "images": 0,
+  "transport_active_occupancy": "NOT_MEASURED",
+  "report": "report.md"
+}

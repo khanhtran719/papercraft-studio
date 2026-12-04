@@ -1,0 +1,48 @@
+{
+  "note": "Historical RED attempts; final RED reproduced coordinate failure before implementation. Earlier attempts were harness failures, not behavioral RED.",
+  "check": {
+    "id": "red",
+    "required": false,
+    "status": "fail",
+    "command": [
+      "node",
+      "[REDACTED ARG]",
+      "[REDACTED ARG]"
+    ],
+    "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1",
+    "artifact": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/9019f715f87540a3bd9e4511caef72d2/receipt.json",
+    "outcome": "COMPLETED",
+    "record_id": "3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b",
+    "attempt_id": "9019f715f87540a3bd9e4511caef72d2",
+    "artifact_sha256": "b9338f1b5c5b7c81f93879f031470f60352a9b093e353a2ba3bedc9a7860adb1",
+    "attempts": [
+      {
+        "attempt_id": "578ec1993c464787b674c2aaed125c49",
+        "intent": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/578ec1993c464787b674c2aaed125c49/intent.json",
+        "intent_sha256": "e99dff22d7b27e872f25066369754708182ce6386923ff3811a612dadbcdc426",
+        "artifact": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/578ec1993c464787b674c2aaed125c49/receipt.json",
+        "artifact_sha256": "176cfb28300b69587e4f533e46b72184a83dc426c68c5ea503c5cdf179524d7c",
+        "status": "fail",
+        "outcome": "COMPLETED"
+      },
+      {
+        "attempt_id": "c0e137ea8d8047109bc3741549508245",
+        "intent": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/c0e137ea8d8047109bc3741549508245/intent.json",
+        "intent_sha256": "693d1fd0c9c8e6dde47cf4b669a7416f702da469f54848dd8283fba9806a5349",
+        "artifact": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/c0e137ea8d8047109bc3741549508245/receipt.json",
+        "artifact_sha256": "d51cbec3df19a04314e4e4045bb84d8983b49c6b5c74d283da1050f28d7eba42",
+        "status": "fail",
+        "outcome": "COMPLETED"
+      },
+      {
+        "attempt_id": "9019f715f87540a3bd9e4511caef72d2",
+        "intent": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/9019f715f87540a3bd9e4511caef72d2/intent.json",
+        "intent_sha256": "35f2b0b4d1b419d93cf308c581c8d5b4508e82d037af495fc7d02c8b1c380c89",
+        "artifact": "check-evidence/3be16646fd633260a727e7e82ef6950373ef054f0b4593795a15045da639a96b/9019f715f87540a3bd9e4511caef72d2/receipt.json",
+        "artifact_sha256": "b9338f1b5c5b7c81f93879f031470f60352a9b093e353a2ba3bedc9a7860adb1",
+        "status": "fail",
+        "outcome": "COMPLETED"
+      }
+    ]
+  }
+}

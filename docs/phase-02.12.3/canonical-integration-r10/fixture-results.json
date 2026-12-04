@@ -1,0 +1,32 @@
+{
+  "kind": "SIMULATION_ON_ACTUAL_STATE_COPY",
+  "r7": {
+    "status": "COMMITTED",
+    "revision": 7,
+    "sha256": "48adc9fb5af8063b66333649c66c675be4bc67fd69f7d797b076901b73f2cbdc",
+    "previous": "history/production-state.r6.762984b9988fbf81dcf68676827a866feb5603c4423d261bd9d53aa44007a5c9.json"
+  },
+  "r8": {
+    "status": "COMMITTED",
+    "revision": 8,
+    "sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+    "previous": "history/production-state.r7.48adc9fb5af8063b66333649c66c675be4bc67fd69f7d797b076901b73f2cbdc.json"
+  },
+  "r9": {
+    "status": "COMMITTED",
+    "revision": 9,
+    "sha256": "551531fdb69bd093ac0718fc3e9f016ba4d58fd590ad991499ebd37cced7b1ee",
+    "previous": "history/production-state.r8.d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f.json"
+  },
+  "r10": {
+    "status": "COMMITTED",
+    "revision": 10,
+    "sha256": "d3cf9a310d83148c01f8d24cdcf7975eb4e03f8626093149a84797deb5145568",
+    "previous": "history/production-state.r9.551531fdb69bd093ac0718fc3e9f016ba4d58fd590ad991499ebd37cced7b1ee.json"
+  },
+  "denials": [
+    "reserved writer identity mismatch",
+    "revision/hash CAS mismatch"
+  ],
+  "source_profile_gates_unchanged": true
+}

@@ -1,0 +1,42 @@
+{
+  "type": "DERIVED_PLAN_NOT_REGISTERED",
+  "canonical_state_path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production-state.json",
+  "revision": 11,
+  "state_sha256": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+  "scope": "sequence:n015-threshold",
+  "source": {
+    "path": "source.txt",
+    "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+  },
+  "blocker": "p02123-handoff-whole-registry-cap",
+  "one_next_action": "Repair only bounded handoff projection using this exact state in a fresh CLI context; reproduce oversize RED, preserve all blockers/authority, test ≤16000-byte GREEN before assigning visual outputs.",
+  "owner": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "dispatch": false,
+  "execution": "One fresh Codex CLI task at a time; no sidebar chat, full-history fork or simultaneous delegation.",
+  "allowed_work": "Small read-only handoff projection repair in external staging; inspect actual rev11 fixture; do not mutate production state/outputs. Preserve canonical state as sole truth.",
+  "required_inputs": [
+    "runtime/validation/state_io.py:inspect_state/handoff/compact",
+    "tests/test_state_io.py or discover exact existing state_io test filename",
+    "studio/contracts/production-state.md",
+    "production/phase-02.12.3/r11/handoff-cap-assessment.json"
+  ],
+  "acceptance": [
+    "RED actual registry projection exceeds16k; GREEN bounded packet retains every blocker, exact state/scope/source/profile and one next action.",
+    "Test stale/hash/scope/findings/unknown writer and required output refs; do not truncate blockers or raise cap.",
+    "Relevant project tests/package and evidence validator; independent review if behavior changes.",
+    "Actual fresh CLI projection on exact current state distinguished from fixture simulation."
+  ],
+  "budgets": {
+    "soft_tokens": 60000,
+    "stop_tokens": 80000,
+    "encoded_image_bytes": 0,
+    "handoff_bytes": 16000
+  },
+  "stop": [
+    "independent workspace change",
+    "unknown outcome/owner/process",
+    "new large reads at80k",
+    "no .4-.6 or Phase03"
+  ],
+  "after_repair": "Register one new visual producer/output packet; floorplan → greybox → cast/lookdev → production camera/light using design-r1 assembly; user approval must bind exact hashes."
+}

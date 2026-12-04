@@ -1,0 +1,51 @@
+{
+  "author": "01a23f98-46ea-77e2-a563-30e097be6e98",
+  "publisher": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "reviewer": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+  "scope": "sequence:n015-threshold",
+  "source_approval": "PENDING",
+  "g1": "HOLD",
+  "files": [
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "bytes": 3808
+    },
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "bytes": 1352
+    },
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "bytes": 2999
+    }
+  ],
+  "runtime_inputs": {
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "films/bon-phong-mot-can-nha/pilot/assets.js": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+    "films/bon-phong-mot-can-nha/pilot-r2/motion.mjs": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+    "runtime/characters/layered-rig.mjs": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+    "runtime/assets/registry.mjs": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+    "runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "films/bon-phong-mot-can-nha/pilot/architecture.mjs": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+    "runtime/animation/math.mjs": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+    "films/bon-phong-mot-can-nha/pilot/motion.mjs": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+    "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "runtime/assets/paper.mjs": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+    "films/bon-phong-mot-can-nha/effective-profile.json": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "films/bon-phong-mot-can-nha/pilot-r2/timeline.json": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+  },
+  "review_sha256": "59f2715af04c1883fc106c68b7472571d63911554720c2141e7184609b11113e",
+  "author_evidence_incident": "Original C/green-evidence.json overwritten by reviewer; never used as preserved author evidence. Review rerun and immutable author receipts retained separately.",
+  "limits": [
+    "technical coordinate/parity tests only",
+    "no rendered view or design acceptance",
+    "translation-only current roots"
+  ],
+  "next_views": "floorplan → greybox → cast/lookdev → production camera/light; no .4-.6"
+}

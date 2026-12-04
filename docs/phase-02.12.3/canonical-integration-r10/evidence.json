@@ -1,0 +1,159 @@
+{
+  "status": "PARTIAL_HOLD",
+  "film": "bon-phong-mot-can-nha",
+  "scope": "sequence:n015-threshold",
+  "head_when_tested": "4437681bf9f7bf531ffd13ff683afdeb47ecdb35",
+  "state": {
+    "revision": 11,
+    "stage": "A",
+    "sha256": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a"
+  },
+  "modules": [
+    {
+      "path": "design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491"
+    },
+    {
+      "path": "design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491"
+    },
+    {
+      "path": "design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "owner": "01a23fb0-cf3e-75c0-9819-234efbb61491"
+    }
+  ],
+  "source_approval": "PENDING",
+  "gates": {
+    "G1": {
+      "status": "HOLD",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "sequence:n015-threshold",
+      "evidence_ids": []
+    }
+  },
+  "author": "01a23f98-46ea-77e2-a563-30e097be6e98",
+  "reviewer": "01a23f9f-dcf5-7b41-b051-2b829b11548c",
+  "publisher": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "director": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "verification": {
+    "unit_tests": 236,
+    "unit_exit": 0,
+    "package": "PASS:167 pinned files;79 links",
+    "runtime": "1881 mapping frames;52 actual rig/camera frames;separate preview/production",
+    "contact_at_1770": [
+      {
+        "actor": "vy",
+        "label": "desk-left",
+        "error": 7.229248575812844e-15
+      },
+      {
+        "actor": "quynh",
+        "label": "desk-right",
+        "error": 0
+      }
+    ],
+    "closure": {
+      "browserGroup": "ABSENT",
+      "server": "CLOSED",
+      "renderCalls": 0,
+      "images": 0
+    },
+    "mechanical_validator": "checks/validator-result.json",
+    "state_transactions": "fixture before production; immutable previous snapshots; actual receipts only"
+  },
+  "fresh_context": {
+    "actual_cli": true,
+    "standard_handoff": "FAILED_OVERSIZE",
+    "manual_projection_bytes": 8609,
+    "simulation": "fixture lifecycle is separately labelled; not fresh-agent proof"
+  },
+  "blocker": {
+    "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+    "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+    "result": "HOLD",
+    "targets": {
+      "p02123-helper-report": {
+        "version": 1,
+        "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+      }
+    },
+    "parent_revision": 10,
+    "parent_state_sha256": "2df6eecffdc3798892a56ad172f59e68ba5e9bddbdbd8fa28df292b57606c40d",
+    "standard_handoff_error": "handoff exceeds byte budget; narrow explicit scope",
+    "measurements": [
+      {
+        "utf8_json_bytes": 1167,
+        "maximum": 16000
+      },
+      {
+        "utf8_json_bytes": 872,
+        "maximum": 16000
+      },
+      {
+        "utf8_json_bytes": 18059,
+        "maximum": 16000
+      }
+    ],
+    "real_cli": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+    "manual_continuation": {
+      "packet_bytes": 8609,
+      "method": "Task-only projection from canonical r8; all blockers retained, director reconciled known RUNNING owner/no previous writes, original 16000-byte compact guard and write_reserved validation unchanged."
+    },
+    "limits": [
+      "Standard fresh automatic handoff NOT_VERIFIED; manual continuation is not a PASS for it.",
+      "Source PENDING, G1 HOLD; no visual freeze/render/geometry clearance/user acceptance.",
+      "CLI turn failure cause UNKNOWN; no confirmed 413."
+    ]
+  },
+  "metrics": {
+    "primary": {
+      "thread": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "last_input_proxy": 168296,
+      "active_context_tokens": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_image_bytes": 0
+    },
+    "publisher": {
+      "thread": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "last_input_proxy": 39954,
+      "active_context_tokens": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_image_bytes": 0
+    },
+    "limits": "Primary first recheck was 102055 (>80k); large reads stopped thereafter. No compliant-under-cap claim for this primary context. Cumulative CLI turn usage is not active context occupancy."
+  },
+  "author_evidence_incident": "Original mutable C/green-evidence.json overwritten by reviewer; original integrity NOT_VERIFIED. Excluded from durable author archive. Immutable receipts and separate reviewer rerun retained.",
+  "not_verified": [
+    "rendered canonical parity",
+    "floorplan/greybox/cast/lookdev/camera-light review",
+    "user design freeze",
+    "door/route clearance",
+    "R4 approval and historical R2 proof",
+    "narration reuse",
+    "authoring time/rework/frames wasted"
+  ],
+  "no_side_effects": [
+    "no media overwrite",
+    "no TTS/render/images/upload",
+    "no history/config/vendor edits",
+    "no push/merge"
+  ],
+  "next_packet": "next-packet.json"
+}

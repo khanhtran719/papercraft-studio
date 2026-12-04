@@ -1,0 +1,38 @@
+{
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "result": "HOLD",
+  "targets": {
+    "p02123-helper-report": {
+      "version": 1,
+      "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+    }
+  },
+  "parent_revision": 10,
+  "parent_state_sha256": "2df6eecffdc3798892a56ad172f59e68ba5e9bddbdbd8fa28df292b57606c40d",
+  "standard_handoff_error": "handoff exceeds byte budget; narrow explicit scope",
+  "measurements": [
+    {
+      "utf8_json_bytes": 1167,
+      "maximum": 16000
+    },
+    {
+      "utf8_json_bytes": 872,
+      "maximum": 16000
+    },
+    {
+      "utf8_json_bytes": 18059,
+      "maximum": 16000
+    }
+  ],
+  "real_cli": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "manual_continuation": {
+    "packet_bytes": 8609,
+    "method": "Task-only projection from canonical r8; all blockers retained, director reconciled known RUNNING owner/no previous writes, original 16000-byte compact guard and write_reserved validation unchanged."
+  },
+  "limits": [
+    "Standard fresh automatic handoff NOT_VERIFIED; manual continuation is not a PASS for it.",
+    "Source PENDING, G1 HOLD; no visual freeze/render/geometry clearance/user acceptance.",
+    "CLI turn failure cause UNKNOWN; no confirmed 413."
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "phase": "bootstrap",
+    "outcome": "identity observed",
+    "exit": {
+      "exit_code": 0,
+      "finished_at": 1796364899.576513
+    },
+    "usage_cumulative_not_context": {
+      "input_tokens": 44098,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1073,
+      "reasoning_output_tokens": 0
+    },
+    "errors": []
+  },
+  {
+    "phase": "publish",
+    "outcome": "read-only; no command/write",
+    "exit": {
+      "exit_code": 0,
+      "finished_at": 1796365090.346336
+    },
+    "usage_cumulative_not_context": {
+      "input_tokens": 93129,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2713,
+      "reasoning_output_tokens": 0
+    },
+    "errors": []
+  },
+  {
+    "phase": "publish2",
+    "outcome": "ps denied by CLI sandbox; no write",
+    "exit": {
+      "exit_code": 0,
+      "finished_at": 1796365168.984292
+    },
+    "usage_cumulative_not_context": {
+      "input_tokens": 181465,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5071,
+      "reasoning_output_tokens": 0
+    },
+    "errors": []
+  },
+  {
+    "phase": "publish3",
+    "outcome": "standard handoff exceeded16k; no write",
+    "exit": {
+      "exit_code": 0,
+      "finished_at": 1796365232.773389
+    },
+    "usage_cumulative_not_context": {
+      "input_tokens": 281402,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7332,
+      "reasoning_output_tokens": 0
+    },
+    "errors": []
+  },
+  {
+    "phase": "publish4",
+    "outcome": "CLI turn failed UNKNOWN; exact root unchanged/no writes",
+    "exit": {
+      "exit_code": 1,
+      "finished_at": 1796365849.877332
+    },
+    "usage_cumulative_not_context": null,
+    "errors": [
+      {
+        "type": "error",
+        "error_type": "CLI_ERROR_REQUIRES_RECONCILIATION"
+      },
+      {
+        "type": "turn.failed",
+        "error_type": "CLI_ERROR_REQUIRES_RECONCILIATION"
+      }
+    ]
+  },
+  {
+    "phase": "publish5",
+    "outcome": "three real write_reserved receipts",
+    "exit": {
+      "exit_code": 0,
+      "finished_at": 1796366109.239297
+    },
+    "usage_cumulative_not_context": {
+      "input_tokens": 434481,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 11327,
+      "reasoning_output_tokens": 0
+    },
+    "errors": []
+  }
+]

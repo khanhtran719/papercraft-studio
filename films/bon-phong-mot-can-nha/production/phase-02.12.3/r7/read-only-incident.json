@@ -1,0 +1,7 @@
+{
+  "incident": "First wrapper compared /var paths against canonical /private/var import.meta.url; redirection missed. Original harness wrote C/green-evidence.json and created/deleted C/.probe-* before closure.",
+  "core_files": "No modifications; matched producer hashes.",
+  "author_green_before_hash": "Not captured; cannot establish byte identity with author pre-review green-evidence.json.",
+  "root_inputs": "All 16 recorded input hashes match current R; runtime sourceUnchanged true.",
+  "correction": "Canonicalized candidate path for subsequent original harness run; outputs/temp only D. No restoration attempted without original bytes."
+}

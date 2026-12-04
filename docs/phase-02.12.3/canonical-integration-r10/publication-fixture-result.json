@@ -1,0 +1,16 @@
+{
+  "r9": {
+    "status": "COMMITTED",
+    "revision": 9,
+    "sha256": "7cc55416f2698afcc68ccdbf51e80038f0438d467ea87aec7ce0c28e93a5548c",
+    "previous": "history/production-state.r8.d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f.json"
+  },
+  "r10": {
+    "status": "COMMITTED",
+    "revision": 10,
+    "sha256": "2df6eecffdc3798892a56ad172f59e68ba5e9bddbdbd8fa28df292b57606c40d",
+    "previous": "history/production-state.r9.7cc55416f2698afcc68ccdbf51e80038f0438d467ea87aec7ce0c28e93a5548c.json"
+  },
+  "exact_hash_negative": "file hash mismatch: design-r1/layout.mjs",
+  "receipt_origin": "actual CLI writes; fixture replay only, not fabricated producer receipts"
+}

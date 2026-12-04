@@ -1,0 +1,39 @@
+{
+  "recorded_by": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "producer_actor": "01a23f98-46ea-77e2-a563-30e097be6e98",
+  "producer_exit": "INTERRUPTED_BY_CONTEXT_GUARD at last-input proxy79226; not a gateway failure. No final result was emitted.",
+  "scope": "Three core technical adapter modules only; visual UI/render not implemented",
+  "core_files": [
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "bytes": 3808
+    },
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "bytes": 1352
+    },
+    {
+      "path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-continue-wchqvevh/layout-implementation/candidate/films/bon-phong-mot-can-nha/design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "bytes": 2999
+    }
+  ],
+  "actual_existing_evidence": {
+    "green-evidence.json": "passed true",
+    "verification.json": "claim tested; required green check pass, immutable receipt exists",
+    "validator-result.json": {
+      "status": "pass",
+      "errors": [],
+      "scope": "mechanical evidence contract; not semantic correctness or release approval"
+    },
+    "closure": "browser group absent/server closed; no matching child processes remain; primary root manifest unchanged"
+  },
+  "not_claimed": [
+    "visual review",
+    "production adoption",
+    "task completion",
+    "design acceptance"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "director": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+  "prior_outcome": "NO_WRITES",
+  "resolved_operational_blocker": {
+    "code": "RECONCILE_RUNNING",
+    "refs": [
+      "p02123-publish-canonical-r8"
+    ]
+  },
+  "reason": "This exact task was intentionally assigned RUNNING to this observed publisher. All prior invocations ended before writes; full root manifest matches registered state, output paths absent, no process/writer/lock unknown. Continue same known task through supported write_reserved API using compact task-only canonical projection. Standard whole-inventory handoff remains FAILED_OVERSIZE, not claimed PASS.",
+  "checked_at": 1796365310.8071082
+}

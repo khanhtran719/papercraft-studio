@@ -1,0 +1,47 @@
+{
+  "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+  "outcome": "THREE_RESERVED_WRITES_COMPLETE",
+  "receipts": [
+    {
+      "reservation_id": "reserve-p02123-canonical-layout",
+      "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "path": "design-r1/layout.mjs",
+      "sha256": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+      "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+      "revision": 8,
+      "outcome": "COMPLETE"
+    },
+    {
+      "reservation_id": "reserve-p02123-canonical-assembly",
+      "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "path": "design-r1/assembly.mjs",
+      "sha256": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+      "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+      "revision": 8,
+      "outcome": "COMPLETE"
+    },
+    {
+      "reservation_id": "reserve-p02123-canonical-adapters",
+      "actor": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "context": "01a23fb0-cf3e-75c0-9819-234efbb61491",
+      "path": "design-r1/adapters.mjs",
+      "sha256": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+      "state_sha256": "d705faf7f6eb1f0ff62d73e333c87ee0dfc56ce59e2e26b942d71a09e0285f1f",
+      "revision": 8,
+      "outcome": "COMPLETE"
+    }
+  ],
+  "checks": [
+    "actual CLI loaded 8609-byte canonical task projection; standard handoff FAILED_OVERSIZE retained; director reconciled known RUNNING owner/no prior writes",
+    "source/runtime input hashes exact",
+    "only reserved paths changed",
+    "node syntax 3/3"
+  ],
+  "encoded_image_bytes": 0,
+  "transport_bytes": "NOT_MEASURED",
+  "g1": "HOLD",
+  "source_approval": "PENDING"
+}

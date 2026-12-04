@@ -1,0 +1,229 @@
+{
+  "passed": true,
+  "three": "187",
+  "mappedFrames": 1881,
+  "runtimeFrames": 52,
+  "corrected": [
+    {
+      "actor": "vy",
+      "label": "desk-left",
+      "error": 7.229248575812844e-15
+    },
+    {
+      "actor": "quynh",
+      "label": "desk-right",
+      "error": 0
+    }
+  ],
+  "denied": [
+    "/favicon.ico"
+  ],
+  "measurements": {
+    "threeRevision": "187",
+    "phase": "factory pose, actual built geometry; before evaluated frame",
+    "characters": {
+      "vy": {
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldScale": [
+          1,
+          1,
+          1
+        ],
+        "factoryBounds": {
+          "min": [
+            -0.7545029145465606,
+            1.1102230246251565e-16,
+            -0.2025000000745058
+          ],
+          "max": [
+            0.7545029145465606,
+            3.6100000071525575,
+            0.2825000000745058
+          ],
+          "size": [
+            1.5090058290931212,
+            3.6100000071525575,
+            0.4850000001490116
+          ]
+        }
+      },
+      "quynh": {
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldScale": [
+          1,
+          1,
+          1
+        ],
+        "factoryBounds": {
+          "min": [
+            -0.7545029145465606,
+            1.1102230246251565e-16,
+            -0.1775000000745058
+          ],
+          "max": [
+            0.7545029145465606,
+            3.5999999868869783,
+            0.2825000000745058
+          ],
+          "size": [
+            1.5090058290931212,
+            3.5999999868869783,
+            0.46000000014901166
+          ]
+        }
+      },
+      "thu": {
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldScale": [
+          1,
+          1,
+          1
+        ],
+        "factoryBounds": {
+          "min": [
+            -0.7545029145465606,
+            1.1102230246251565e-16,
+            -0.2025000000745058
+          ],
+          "max": [
+            0.7545029145465606,
+            3.6100000071525575,
+            0.2825000000745058
+          ],
+          "size": [
+            1.5090058290931212,
+            3.6100000071525575,
+            0.4850000001490116
+          ]
+        }
+      },
+      "friend1": {
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldScale": [
+          1,
+          1,
+          1
+        ],
+        "factoryBounds": {
+          "min": [
+            -0.7545029145465606,
+            1.1102230246251565e-16,
+            -0.1775000000745058
+          ],
+          "max": [
+            0.7545029145465606,
+            3.5999999868869783,
+            0.2825000000745058
+          ],
+          "size": [
+            1.5090058290931212,
+            3.5999999868869783,
+            0.46000000014901166
+          ]
+        }
+      },
+      "friend2": {
+        "localScale": [
+          1,
+          1,
+          1
+        ],
+        "worldScale": [
+          1,
+          1,
+          1
+        ],
+        "factoryBounds": {
+          "min": [
+            -0.7545029145465606,
+            1.1102230246251565e-16,
+            -0.2025000000745058
+          ],
+          "max": [
+            0.7545029145465606,
+            3.6100000071525575,
+            0.2825000000745058
+          ],
+          "size": [
+            1.5090058290931212,
+            3.6100000071525575,
+            0.4850000001490116
+          ]
+        }
+      }
+    }
+  },
+  "parity": "separate scenes/assets, actual world anchors and camera",
+  "frame1770": {
+    "camera": {
+      "pos": [
+        35.3,
+        9.81,
+        13
+      ],
+      "target": [
+        30,
+        7.5600000000000005,
+        0.5
+      ],
+      "fov": 38
+    },
+    "vy": [
+      29.55,
+      5.61,
+      1.1
+    ],
+    "quynh": [
+      33.05,
+      5.61,
+      1.1
+    ]
+  },
+  "images": 0,
+  "sourceUnchanged": true,
+  "inputHashes": {
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+    "films/bon-phong-mot-can-nha/pilot/assets.js": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c",
+    "films/bon-phong-mot-can-nha/pilot-r2/motion.mjs": "36bb94e626659bc3cbd9272dfd1fe6d98a1ac188cf0eaa200035d02dae622f2c",
+    "runtime/characters/layered-rig.mjs": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-3d.js": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+    "runtime/assets/registry.mjs": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+    "runtime/camera/shot.mjs": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+    "films/bon-phong-mot-can-nha/pilot/architecture.mjs": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81",
+    "runtime/animation/math.mjs": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+    "films/bon-phong-mot-can-nha/pilot/motion.mjs": "f5c46627febe6901815ee197f2b8f81f79bb76d0ae9e16193e0a668736424a9d",
+    "vendor/papercraft/skills/papercraft/assets/lib/paperkit-2d.js": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+    "vendor/papercraft/skills/papercraft/assets/lib/paper-motion.js": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+    "examples/cho-trong-tren-chuyen/source/vendor/three/three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+    "runtime/assets/paper.mjs": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+    "films/bon-phong-mot-can-nha/effective-profile.json": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+    "films/bon-phong-mot-can-nha/pilot-r2/timeline.json": "3d7d018c80270a7400f8c259fdad7b164957b4eb972bb6d720c6000ce8d3e8b4"
+  },
+  "closure": {
+    "browserGroup": "ABSENT",
+    "server": "CLOSED",
+    "renderCalls": 0,
+    "images": 0
+  },
+  "runtime": {
+    "node": "v24.17.0",
+    "cli": "codex-cli 0.167.0"
+  },
+  "served": 20
+}

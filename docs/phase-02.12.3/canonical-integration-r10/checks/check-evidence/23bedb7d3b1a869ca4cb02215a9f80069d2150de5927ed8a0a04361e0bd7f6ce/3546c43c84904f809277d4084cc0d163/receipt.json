@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "record_id": "23bedb7d3b1a869ca4cb02215a9f80069d2150de5927ed8a0a04361e0bd7f6ce",
+  "check_id": "green",
+  "attempt_id": "3546c43c84904f809277d4084cc0d163",
+  "command": [
+    "node",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks",
+  "started": "2026-12-04T06:35:51.892848+00:00",
+  "finished": "2026-12-04T06:35:58.295053+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/layout.mjs": "2254fd6de7681cf2f853a78946c0e65d1a9addc5168af12198bf3e577548875c",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/assembly.mjs": "1d1b4a1e5e716f4ffba76e52912b0edcc295d04059d77b538e6833ad3b386f1d",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/design-r1/adapters.mjs": "9f6b4cdd019d4b808eb67701f36daa007adad748e20f82fed055c40f0d86369e",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/check.mjs": "0fe52d4c975368ce9d7d4495d11abad5092ea755882b7e98dfc2884d4ebf1aec",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/probe.mjs": "a01fa5edfbff347e28a477067e6e4f8686540fbee9b0156e544d31a9613646f3",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/docs/phase-02.12.3/canonical-integration-r10/checks/pins.json": "88d2557a5bc585ddd05129ce3f870546e7cf10858b4bae8f1e88db3abaf47354"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 1,
+  "stderr_omitted_lines": 0
+}
