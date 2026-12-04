@@ -1,0 +1,139 @@
+{
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "status": "INACTIVE_ADVISORY_LOCK_CARRIER",
+  "observed_at": "2026-12-04T04:39:04.834296+00:00",
+  "protocol": {
+    "path": "scripts/lucylab_voice.py",
+    "sha256": "0383e76ea49dca587a32f09729af30ad78299c7bb77db41888cda7b5a96b6309",
+    "lines": [
+      204,
+      216
+    ],
+    "mechanism": "fcntl.flock LOCK_EX|LOCK_NB; persistent carrier; LOCK_UN in finally; no unlink"
+  },
+  "lock": {
+    "lock": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/media/pilot-r1/voice/.lock",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "before_inode": 263765574,
+    "after_inode": 263765574,
+    "lsof": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    "nonblocking_probe": "ACQUIRED_AND_RELEASED"
+  },
+  "film_open_files": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "trial_sha256": "77477da9fd0182bd4f268bf59863aa9249030c4a09f8547fe7be38f692b8fb66",
+  "audio": [
+    {
+      "id": "c0001",
+      "status": "COMPLETE",
+      "sha256": "0856d2bfd93f1b98112790bcfdd10bee92389a9b3a5e43738f8bc2a87d3763e7",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0002",
+      "status": "COMPLETE",
+      "sha256": "568bb685b0f361cc839166dd4b80211d466f459e1e2f9c755470cba0c42206b6",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0003",
+      "status": "COMPLETE",
+      "sha256": "50bf62bb62fac1853597d12598daa7e6bd3000fa5433e9f6107e356757746314",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0004",
+      "status": "COMPLETE",
+      "sha256": "ee5ce809c2fd823972ef92b4316a05d9a4d6874c74d60aa0b482b3203c61cee8",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0005",
+      "status": "COMPLETE",
+      "sha256": "b8efc826415dabc60455b48f3224a1815899545fdb1422610b699629ecaa1d79",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0006",
+      "status": "COMPLETE",
+      "sha256": "764b35417eb8b42b7fec7a9ca342172e02f8c5c64b5430461088ac27cedb975f",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0007",
+      "status": "COMPLETE",
+      "sha256": "3e369139dd82a7b086c34aa82ebee2fdc3105fe6f40320664e8504d86aee762c",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0008",
+      "status": "COMPLETE",
+      "sha256": "b514bfe135d3371f9b0a95359ec1ee78e048d20694e7ab7d6d130e1a7a2ec806",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0009",
+      "status": "COMPLETE",
+      "sha256": "1c076c9aa13f49f81e6be9fab38eb79bc79db33d1caa78bd7c9b736f693ac0f1",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0010",
+      "status": "COMPLETE",
+      "sha256": "a2431377ac0a4524f05de471fcd4597816c6dbf1b394da5bd5ce43cf2eb9bacc",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0011",
+      "status": "COMPLETE",
+      "sha256": "90cc83498647844651522ef31a2a54a78d7e9ea719361c475dfbd976402af6c7",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0012",
+      "status": "COMPLETE",
+      "sha256": "17363ccabd1d194b012bfa16050f648a640be8e69a6414aa1b0d68c9b92ee8ea",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0013",
+      "status": "COMPLETE",
+      "sha256": "9f546fa908b1c192cbecd0de39187858c432b3a02505dbfd750267d9d468dca3",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0014",
+      "status": "COMPLETE",
+      "sha256": "beeeb42f33c6a11bcf3b2672f29f44b8803eed301a56d43056402acbb4749080",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0015",
+      "status": "COMPLETE",
+      "sha256": "46875488cc6f887ef7d54d2fd6119d0a9d0565e9de853fc3be246205c67106fa",
+      "matches_receipt": true
+    },
+    {
+      "id": "c0016",
+      "status": "COMPLETE",
+      "sha256": "ff77ecd5ee4fdbb4badef08fc14e6bda930f36729a4ce53439eb8144cd8f0e1d",
+      "matches_receipt": true
+    }
+  ],
+  "limits": [
+    "Point-in-time cooperative process check only, not global surveillance.",
+    "No network request, TTS retry, lock deletion or audio rewrite.",
+    "Historical local requests COMPLETE; current narration/layout dependency reuse remains NOT_VERIFIED.",
+    "State/ownership registration only; design approval and G1-G4 promotion not granted."
+  ],
+  "earlier_probe_attempts": "Two local Python syntax errors before execution; no effects."
+}

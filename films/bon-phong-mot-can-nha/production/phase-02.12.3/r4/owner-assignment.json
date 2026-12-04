@@ -1,0 +1,26 @@
+{
+  "status": "DRAFT_NOT_ASSIGNED",
+  "prepared_by": "01a23f52-aad4-7a30-acbe-0a4122b8de2e",
+  "proposed_state_writer": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "actual_next_producer_actor": null,
+  "actual_next_producer_context": null,
+  "scope": "sequence:n015-threshold",
+  "ownership_effect": "Proposal only. Artifact owner in candidate is the director responsible for completing assignment, not an assertion that director authored this proposal.",
+  "required_before_write": [
+    "Reconcile existing voice lock/process/outcome without deletion.",
+    "After current session finishes, obtain real identity/context of one next sequential producer.",
+    "Director registers exact producer-owned DRAFT files, input snapshots and a new task/packet in canonical state using CAS before producer writes.",
+    "Append ownership checkpoint/reason; never reassign historical raw review ownership."
+  ],
+  "future_design_order": [
+    "canonical layout/shared assembly",
+    "floorplan",
+    "greybox",
+    "cast/lookdev",
+    "camera-light review",
+    "human batch design approval on exact hashes"
+  ],
+  "limitations": [
+    "No layout or creative decision made. No future execution identity fabricated. No render/TTS/media viewing."
+  ]
+}

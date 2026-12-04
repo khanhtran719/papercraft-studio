@@ -1,0 +1,16 @@
+{
+  "returncode": 0,
+  "stdout": "{\"status\":\"COMMITTED\",\"revision\":4,\"sha256\":\"305c1229847503fdc6391b7268aa3b88c024d5d1877a5540570d8f028e94a5b5\",\"previous\":\"history/production-state.r3.36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8.json\"}\n",
+  "stderr": "",
+  "state_after_sha256": "305c1229847503fdc6391b7268aa3b88c024d5d1877a5540570d8f028e94a5b5",
+  "created_files": [
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/index.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/spec.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/producer-evidence.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/reviewer-evidence.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/reviewer-report.md",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/adopted-r2/resolution.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/owner-assignment.json",
+    "films/bon-phong-mot-can-nha/production/phase-02.12.3/r4/lock-reconciliation.json"
+  ]
+}

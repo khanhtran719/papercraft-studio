@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "packet_id": "phase-02-12-2-n015",
+  "output_revision": 2,
+  "spec": {
+    "path": "docs/phase-02.12.2/crop-correction-r2/spec.json",
+    "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+  },
+  "state": {
+    "path": "films/bon-phong-mot-can-nha/production-state.json",
+    "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+  },
+  "context": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": 3,
+    "stage": "B",
+    "mode": "pilot-only",
+    "production_scope": "sequence:n015-threshold",
+    "source_approval": "PENDING",
+    "gates": {
+      "G1": {
+        "status": "PASS_WITH_NOTES",
+        "scope": "full-film",
+        "evidence_ids": [
+          "g1-self-review-r3"
+        ]
+      },
+      "G2": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G3": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G4": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      }
+    }
+  },
+  "references": [
+    {
+      "id": "source",
+      "role": "source",
+      "path": "films/bon-phong-mot-can-nha/source.txt",
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    {
+      "id": "profile",
+      "role": "profile",
+      "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "id": "classification",
+      "role": "classification",
+      "path": "films/bon-phong-mot-can-nha/source-classification.json",
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    {
+      "id": "pilot-authority",
+      "role": "authority",
+      "path": "films/bon-phong-mot-can-nha/pilot/authorization.json",
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    },
+    {
+      "id": "layout-architecture",
+      "role": "layout",
+      "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "id": "layout-assets",
+      "role": "layout",
+      "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "id": "preview-renderer",
+      "role": "renderer",
+      "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+      "sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546"
+    },
+    {
+      "id": "capture-renderer",
+      "role": "renderer",
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+      "sha256": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a"
+    },
+    {
+      "id": "three-renderer",
+      "role": "renderer",
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    }
+  ],
+  "capture": {
+    "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+    "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2"
+  },
+  "originals": [
+    {
+      "id": "overview",
+      "view": "overview",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+      "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+      "file_bytes": 1346922,
+      "encoded_bytes": 1795896,
+      "size": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "pos": [
+          62,
+          46,
+          39
+        ],
+        "target": [
+          24,
+          1,
+          -2
+        ],
+        "fov": 42
+      },
+      "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+      "frame": "NOT_RECORDED",
+      "story_time": "2024-04"
+    },
+    {
+      "id": "door",
+      "view": "door",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/door.png",
+      "sha256": "fbce62866b3520300d9c6f2503d4c957f1c737c306d7d034b3fbe6d896b238c5",
+      "file_bytes": 2560223,
+      "encoded_bytes": 3413632,
+      "size": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "pos": [
+          16.9,
+          8.3,
+          6
+        ],
+        "target": [
+          24.6,
+          7.9,
+          2.4
+        ],
+        "fov": 40
+      },
+      "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+      "frame": "NOT_RECORDED",
+      "story_time": "2024-04"
+    },
+    {
+      "id": "stairs",
+      "view": "stairs",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/stairs.png",
+      "sha256": "e0e2868ef593f7d92cb4974a36895053f77307c92cc23a9b9330ccc700aa847e",
+      "file_bytes": 2980769,
+      "encoded_bytes": 3974360,
+      "size": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "pos": [
+          13.6,
+          6.7,
+          -2.6
+        ],
+        "target": [
+          18,
+          3.7,
+          3.3
+        ],
+        "fov": 46
+      },
+      "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+      "frame": "NOT_RECORDED",
+      "story_time": "2024-04"
+    },
+    {
+      "id": "kitchen",
+      "view": "kitchen",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/kitchen.png",
+      "sha256": "5d7e38fc6484f1e39037539c87adae8415d8431caa8ba1226606e1bcefb54b45",
+      "file_bytes": 2627585,
+      "encoded_bytes": 3503448,
+      "size": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "pos": [
+          22,
+          3.4,
+          3.1
+        ],
+        "target": [
+          28,
+          2.2,
+          -1.3
+        ],
+        "fov": 42
+      },
+      "lighting": "R4 warm daylight / soft interior fill; exposure 1.3",
+      "frame": "NOT_RECORDED",
+      "story_time": "2024-04"
+    }
+  ],
+  "media": [
+    {
+      "id": "contact-sheet",
+      "kind": "sheet",
+      "recipe": {
+        "id": "contact-sheet",
+        "kind": "sheet",
+        "original_ids": [
+          "overview",
+          "door",
+          "stairs",
+          "kitchen"
+        ]
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/contact-sheet.jpg",
+      "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6",
+      "size": [
+        1280,
+        720
+      ],
+      "file_bytes": 132023,
+      "encoded_bytes": 176032
+    },
+    {
+      "id": "door-base-jamb",
+      "kind": "crop",
+      "recipe": {
+        "id": "door-base-jamb",
+        "kind": "crop",
+        "original_id": "door",
+        "rect": [
+          630,
+          120,
+          720,
+          960
+        ],
+        "size": [
+          360,
+          480
+        ],
+        "question": "Are the door base, adjoining floor and jamb/leaf edges included and readable? What remains occluded? A visible silhouette alone does not prove physical thickness."
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/door-base-jamb.png",
+      "sha256": "e77ea34e6cc2989eb13c38c6238d9eb80c2305eecc8cdb82bcfb041ac1bf8817",
+      "size": [
+        360,
+        480
+      ],
+      "file_bytes": 265224,
+      "encoded_bytes": 353632
+    },
+    {
+      "id": "stairs-upper-landing",
+      "kind": "crop",
+      "recipe": {
+        "id": "stairs-upper-landing",
+        "kind": "crop",
+        "original_id": "stairs",
+        "rect": [
+          240,
+          0,
+          660,
+          450
+        ],
+        "size": [
+          550,
+          375
+        ],
+        "question": "Is the complete visible upper landing-to-flight transition included, with adjacent treads and paper-edge separation readable? Retain NOT_VERIFIED for any occluded join."
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/stairs-upper-landing.png",
+      "sha256": "826a1ce3fabddae71dbde09183ca672be7ae70cb54a3d513489d86615d5fae93",
+      "size": [
+        550,
+        375
+      ],
+      "file_bytes": 318203,
+      "encoded_bytes": 424272
+    },
+    {
+      "id": "stairs-lower-landing",
+      "kind": "crop",
+      "recipe": {
+        "id": "stairs-lower-landing",
+        "kind": "crop",
+        "original_id": "stairs",
+        "rect": [
+          1110,
+          540,
+          630,
+          540
+        ],
+        "size": [
+          525,
+          450
+        ],
+        "question": "Is the complete visible lower flight-to-landing transition included, with adjoining floor and paper-edge separation readable? Retain NOT_VERIFIED for any occluded join."
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/stairs-lower-landing.png",
+      "sha256": "989ea0f57f423ffab2464d1485422fe557da9f3ba7009c8ebb73dc6fd1a074e0",
+      "size": [
+        525,
+        450
+      ],
+      "file_bytes": 366941,
+      "encoded_bytes": 489256
+    }
+  ],
+  "previous_media": [],
+  "budget": {
+    "file_bytes": 1082391,
+    "encoded_bytes": 1443192,
+    "cap_encoded_bytes": 2000000,
+    "margin_encoded_bytes": 556808,
+    "occurrences": 4,
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "coverage": "Four-view 1280x720 context sheet plus new door-base and separate upper/lower stair endpoint crops. Rectangles selected from r1 visual finding locators; actual coverage awaits fresh review. Static R4/pass04 only.",
+  "limits": [
+    "No design/human acceptance; source approval PENDING; state and gates unchanged.",
+    "Canonical layout/preview-production parity and capture execution identity NOT_VERIFIED.",
+    "Original full-size door/stairs/kitchen not model-ingested; new derivatives must be visually assessed.",
+    "Coordinates inferred from actual r1 sheet locators; occlusions may remain. No geometry repair or new render."
+  ],
+  "imaging": {
+    "tool": "ffmpeg",
+    "version": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "encoding": "Sheet: JPEG q4 4:4:4; crop: PNG RGB24; single thread, metadata removed"
+  },
+  "acceptance": "NOT_GRANTED",
+  "review_status": "NOT_VERIFIED"
+}

@@ -1,0 +1,39 @@
+{
+  "old": {
+    "status": "PASS",
+    "claim": "mechanical-contract-only",
+    "artifacts": 12,
+    "stale_tasks": [],
+    "limitations": [
+      "No artistic quality, execution authenticity, OS writer lock or render validation"
+    ]
+  },
+  "candidate": {
+    "status": "PASS",
+    "claim": "mechanical-contract-only",
+    "artifacts": 20,
+    "stale_tasks": [],
+    "limitations": [
+      "No artistic quality, execution authenticity, OS writer lock or render validation"
+    ]
+  },
+  "commit": {
+    "status": "COMMITTED",
+    "revision": 4,
+    "sha256": "305c1229847503fdc6391b7268aa3b88c024d5d1877a5540570d8f028e94a5b5",
+    "previous": "history/production-state.r3.36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8.json"
+  },
+  "post": {
+    "status": "PASS",
+    "claim": "mechanical-contract-only",
+    "artifacts": 20,
+    "stale_tasks": [],
+    "limitations": [
+      "No artistic quality, execution authenticity, OS writer lock or render validation"
+    ]
+  },
+  "previous_exact_read_only": true,
+  "handoff_action": "WORK_PACKET",
+  "fixture": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-primary-fixture-l1ftu_f2",
+  "scope": "State data proposal; existing transaction implementation, no helper behavior changes."
+}
