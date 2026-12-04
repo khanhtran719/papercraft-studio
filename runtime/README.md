@@ -49,3 +49,7 @@ Concat dùng hiệu hai endpoint frame tuyệt đối đã làm tròn microsecon
 Xem [báo cáo hiện hành](../docs/phase-02/README.md).
 
 Sau F13/F14, manifest runtime-r3 lịch sử bị stale vì freeze có studio.py. Giữ nguyên media/receipts; không sửa hash cũ để PASS. Muốn verification hiện tại cần revision render mới hoặc dependency proof được review riêng.
+
+## Review stills với byte cap — 02.12.2
+
+`scripts/review_pack.py` tạo/check sheet mặc định 1280×720 và targeted crops từ stills có sẵn bằng FFmpeg local. Exact hashes, cumulative base64 byte measurement và index pin; không ghi film state hoặc cấp acceptance. Contract/cách dùng ở [capture-and-qa](../.agents/skills/script-to-papercraft-film/references/capture-and-qa.md).

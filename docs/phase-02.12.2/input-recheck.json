@@ -1,0 +1,89 @@
+{
+  "r3": {
+    "receipt": {
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture-receipt.json",
+      "sha256": "4d2e696a21097ae0970f4fc008d9e80d2da496d34fc8284894826961b1065bce"
+    },
+    "inputs_checked": 22,
+    "stale_inputs": [
+      "films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+      "films/bon-phong-mot-can-nha/background-preview/index.html",
+      "films/bon-phong-mot-can-nha/background-preview/scene.js",
+      "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "films/bon-phong-mot-can-nha/pilot/assets.js"
+    ],
+    "images_checked": 4,
+    "stale_images": []
+  },
+  "r4": {
+    "receipt": {
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+      "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2"
+    },
+    "inputs_checked": 22,
+    "stale_inputs": [],
+    "images_checked": 4,
+    "stale_images": []
+  },
+  "r2": {
+    "receipt": {
+      "path": "films/bon-phong-mot-can-nha/media/pilot-r2/reuse-proof.json",
+      "sha256": "bd07441772951c537b6221187e93250ec4f2b0eac0a097ed2c56d09c77f1d9de"
+    },
+    "inputs_checked": 96,
+    "stale_inputs": [
+      "films/bon-phong-mot-can-nha/pilot/assets.js",
+      "runtime/validation/studio.py"
+    ],
+    "images_checked": 0,
+    "stale_images": [],
+    "media_missing": [
+      "segments",
+      "segments/manifest.json",
+      "segments/pilot.mp4"
+    ]
+  },
+  "state": {
+    "path": "films/bon-phong-mot-can-nha/production-state.json",
+    "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+    "revision": 3,
+    "stage": "B",
+    "mode": "pilot-only",
+    "scope": "sequence:n015-threshold",
+    "source_approval": "PENDING",
+    "gates": {
+      "G1": {
+        "status": "PASS_WITH_NOTES",
+        "scope": "full-film",
+        "evidence_ids": [
+          "g1-self-review-r3"
+        ]
+      },
+      "G2": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G3": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G4": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      }
+    },
+    "artifacts": 12,
+    "tasks": 0,
+    "findings": 0
+  },
+  "process": {
+    "checked_at_unix": 1796352996.904116,
+    "matching_processes": [],
+    "voice_lock_open_holders": [],
+    "state_lock_exists": false,
+    "limits": "Filtered command observation, not global surveillance; no process/lock removed."
+  }
+}

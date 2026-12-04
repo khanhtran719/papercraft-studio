@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "packet_id": "phase-02-12-2-n015",
+  "output_revision": 1,
+  "film_root": "films/bon-phong-mot-can-nha",
+  "film_id": "bon-phong-mot-can-nha",
+  "revision": 3,
+  "scope": "sequence:n015-threshold",
+  "state": {
+    "path": "films/bon-phong-mot-can-nha/production-state.json",
+    "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+  },
+  "references": [
+    {
+      "id": "source",
+      "role": "source",
+      "path": "films/bon-phong-mot-can-nha/source.txt",
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+    },
+    {
+      "id": "profile",
+      "role": "profile",
+      "path": "films/bon-phong-mot-can-nha/effective-profile.json",
+      "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71"
+    },
+    {
+      "id": "classification",
+      "role": "classification",
+      "path": "films/bon-phong-mot-can-nha/source-classification.json",
+      "sha256": "9d9e07b1d6f66894fc761d6cb9898a16f24892b3b0fd3fa16f4fe6b68bb45af5"
+    },
+    {
+      "id": "pilot-authority",
+      "role": "authority",
+      "path": "films/bon-phong-mot-can-nha/pilot/authorization.json",
+      "sha256": "39e654450b3edf29d92afdb2baef1a9c1b2cc75d1c923ddb01130a799d1302d5"
+    },
+    {
+      "id": "layout-architecture",
+      "role": "layout",
+      "path": "films/bon-phong-mot-can-nha/pilot/architecture.mjs",
+      "sha256": "3a4812379df88dd9ccb87fbf988b1c9e70cfed24d1cd3727449602fb42700a81"
+    },
+    {
+      "id": "layout-assets",
+      "role": "layout",
+      "path": "films/bon-phong-mot-can-nha/pilot/assets.js",
+      "sha256": "3bd664a8c4cbdf83d2de9b1c29434f6742fc65bfb1920a4435e8059ee231c01c"
+    },
+    {
+      "id": "preview-renderer",
+      "role": "renderer",
+      "path": "films/bon-phong-mot-can-nha/background-preview/scene.js",
+      "sha256": "3b4d6f81d61e9c49d55a6e8cde6793edd85888dd28601b1e620d4de118872546"
+    },
+    {
+      "id": "capture-renderer",
+      "role": "renderer",
+      "path": "films/bon-phong-mot-can-nha/background-preview/capture.mjs",
+      "sha256": "bc7400aa5a87f810fc4077a88228f8d152ef4c94c6cf1377a2b645b2caafb65a"
+    },
+    {
+      "id": "three-renderer",
+      "role": "renderer",
+      "path": "examples/cho-trong-tren-chuyen/source/vendor/three/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    }
+  ],
+  "capture": {
+    "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/capture-receipt.json",
+    "sha256": "a9b9700c7f73c1ce28aa99ec1369b698ea8ff67d10c135aa7df68f6dd0f59cb2"
+  },
+  "originals": [
+    {
+      "id": "overview",
+      "view": "overview",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+      "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7"
+    },
+    {
+      "id": "door",
+      "view": "door",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/door.png",
+      "sha256": "fbce62866b3520300d9c6f2503d4c957f1c737c306d7d034b3fbe6d896b238c5"
+    },
+    {
+      "id": "stairs",
+      "view": "stairs",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/stairs.png",
+      "sha256": "e0e2868ef593f7d92cb4974a36895053f77307c92cc23a9b9330ccc700aa847e"
+    },
+    {
+      "id": "kitchen",
+      "view": "kitchen",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/kitchen.png",
+      "sha256": "5d7e38fc6484f1e39037539c87adae8415d8431caa8ba1226606e1bcefb54b45"
+    }
+  ],
+  "items": [
+    {
+      "id": "contact-sheet",
+      "kind": "sheet",
+      "original_ids": [
+        "overview",
+        "door",
+        "stairs",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "door-threshold",
+      "kind": "crop",
+      "original_id": "door",
+      "rect": [
+        480,
+        270,
+        960,
+        540
+      ],
+      "size": [
+        480,
+        270
+      ],
+      "question": "Is the central door/threshold readable, with believable wall and door thickness? Coordinates are a proposed center region, not visually confirmed."
+    },
+    {
+      "id": "stairs-contact",
+      "kind": "crop",
+      "original_id": "stairs",
+      "rect": [
+        480,
+        270,
+        960,
+        540
+      ],
+      "size": [
+        480,
+        270
+      ],
+      "question": "Can stair/landing connection and paper-edge separation be assessed in the center region? Coordinates are proposed, not visually confirmed."
+    }
+  ],
+  "previous_media": [],
+  "cap_encoded_bytes": 2000000,
+  "coverage": "Four static R4/pass04 views: overview, door, stairs, kitchen. Sheet order row-major 2x2; crops cover only specified central rectangles. No motion/audio.",
+  "limits": [
+    "Review NOT_VERIFIED: context STOP_LARGE_READS before image ingestion",
+    "No design or human acceptance; source approval PENDING; gates unchanged",
+    "Canonical layout, preview/production parity and capture execution identity NOT_VERIFIED",
+    "Camera and lighting copied from exact receipt; no independent validation of capture provenance",
+    "Crop targets and visual fidelity not confirmed by watching; original full-size comparison not ingested"
+  ]
+}

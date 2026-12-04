@@ -1,0 +1,26 @@
+{
+  "head": "bed6148b77a1e64b2785f1e5d39a8f83c3b83de4",
+  "thread": "01a23ef5-d266-7281-96f7-97e91436f6a4",
+  "observed_unix": 1796352755.749163,
+  "initial_dirty": [
+    "?? final-report.md"
+  ],
+  "process_observation": "No matching render/capture/TTS command observed; voice lock lsof no holder; not surveillance",
+  "context": {
+    "first_measured_last_input_tokens": 83328,
+    "active_context_tokens": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "soft_checkpoint": "MISSED_BEFORE_FIRST_MEASUREMENT",
+    "disposition": "STOP_LARGE_READS",
+    "encoded_images_ingested_bytes": 0,
+    "limitations": [
+      "First tool discovery returned excessive metadata; initial telemetry probe failed syntax twice. No history or images imported. No context-cap compliance claim."
+    ]
+  },
+  "tracked_and_user_input_files": 2121,
+  "fingerprint": {
+    "path": "/Users/trankhanh/.local/share/papercraft-studio/evidence/phase-02.12.2/01a23ef5-d266-7281-96f7-97e91436f6a4/baseline.json",
+    "sha256": "449057df9713f9f2b0249e7d06a54bf84f6cebe991c32fea3fd7db5030a0e2b0",
+    "bytes": 305969
+  }
+}

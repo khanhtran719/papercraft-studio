@@ -1,0 +1,32 @@
+{
+  "observed_unix": 1796353207.675781,
+  "thread": "01a23ef5-d266-7281-96f7-97e91436f6a4",
+  "last_reported_usage": {
+    "total_token_usage": {
+      "input_tokens": 2346982,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56882,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 2403864
+    },
+    "last_token_usage": {
+      "input_tokens": 139303,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1171,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 140474
+    },
+    "last_usage_includes_reasoning": true,
+    "model_context_window": 258400
+  },
+  "first_measured_last_input_tokens": 83328,
+  "soft_checkpoint": "MISSED_BEFORE_FIRST_MEASUREMENT",
+  "disposition": "STOP_LARGE_READS since first measurement; bounded source/code/test metadata operations continued",
+  "active_context_tokens": "NOT_MEASURED",
+  "transport_bytes": "NOT_MEASURED",
+  "encoded_images_ingested_bytes": 0,
+  "compliance": "NOT_MET",
+  "note": "last input tokens are proxy telemetry, not exact retained occupancy; cumulative input tokens are not active context; no forced compaction"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_CLOSED",
+  "attempts": 2,
+  "reason": "PNG sheet plus two crops exceeded encoded cap; exact total was not persisted by failing builder",
+  "actual_total_encoded_bytes": "NOT_MEASURED",
+  "cap_encoded_bytes": 2000000,
+  "published": false,
+  "images_ingested_bytes": 0,
+  "followup": "Use JPEG q4 4:4:4 sheet; retain lossless PNG crops"
+}

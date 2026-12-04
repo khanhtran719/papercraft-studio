@@ -1,0 +1,38 @@
+{
+  "checked_at_unix": 1796353351.814429,
+  "head_before_commit": "bed6148b77a1e64b2785f1e5d39a8f83c3b83de4",
+  "unexpected_changes": [],
+  "preserved_files": 2119,
+  "allowed_existing_edits": [
+    ".agents/skills/script-to-papercraft-film/references/capture-and-qa.md",
+    "runtime/README.md"
+  ],
+  "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+  "final_report_sha256": "72adcc30518e65e01f43498f72d7a9f81d18948e0c4e50175638519dbda7e084",
+  "review_pack_check": {
+    "status": "PASS",
+    "claim": "exact hashes and local encoded-byte budget only",
+    "index": {
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+      "sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+    },
+    "budget": {
+      "file_bytes": 548757,
+      "encoded_bytes": 731680,
+      "cap_encoded_bytes": 2000000,
+      "margin_encoded_bytes": 1268320,
+      "occurrences": 3,
+      "transport_bytes": "NOT_MEASURED"
+    },
+    "review_status": "NOT_VERIFIED",
+    "acceptance": "NOT_GRANTED"
+  },
+  "scope_file_hashes": {
+    ".agents/skills/script-to-papercraft-film/references/capture-and-qa.md": "0c60277cd07eaa3a1b97c7bbd525638f0d07220fc7222017ea17885bcc3bf7f0",
+    "runtime/README.md": "2d0e7a7063e3113f63a4d08009a1b01c50b67d334912747d0c26373d7143b1e6",
+    "runtime/validation/review_pack.py": "98dedfc53d53fb46f7cbd3e811ed0867523dd401e173a19255693865dcedc0ae",
+    "scripts/review_pack.py": "5ac9d3a4f26715dd554493cb222836275fb0b21566eab6e82512d483d65906d9",
+    "tests/test_review_pack.py": "b1347dfa4a319c2675a8a75c57a92f7624b66910725bcf2fadb1b3e90c24308e"
+  },
+  "claim": "Cooperative final readback, not an OS writer lock; no production mutation or approval."
+}

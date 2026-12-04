@@ -46,6 +46,23 @@ Audio có thể cần padding/trimming tới endpoint; tính số mẫu từ rat
 
 Không dùng kết quả từ segment A thay cho segment B, receipt cũ thay cho source mới, hay số lượng 291 shots/516 cues của ví dụ làm chỉ tiêu chung. Reuse tests từ ví dụ sau khi thay các oracle đặc thù bằng dữ liệu kịch bản mới. Logic pass không thay review hình/tiếng.
 
+## Review pack giới hạn byte — 02.12.2
+
+Dùng [helper review pack](../../../../scripts/review_pack.py) cho still PNG/JPEG đã có; không gọi scene/server lịch sử. Tái dùng FFmpeg/ffprobe local, không cài dependency hoặc sinh ảnh AI. [Spec N015](../../../../docs/phase-02.12.2/n015-spec-r1.json) là mẫu binding: state/hash, film/scope/revision, source/profile/classification/authority, layout/renderer và capture receipt exact. Các ref bổ sung từ state là context hiện tại, không chứng minh producer đã dùng chúng khi capture. Layout refs chỉ là entry point, không phải canonical layout đã duyệt.
+
+```sh
+python3 scripts/review_pack.py build . path/to/spec.json --output films/<slug>/media/review-pack-rN
+python3 scripts/review_pack.py check . films/<slug>/media/review-pack-rN/index.json --sha256 <PINNED_INDEX_SHA256>
+```
+
+Output directory phải mới; index hash ở build receipt cần giữ ngoài index và truyền lại khi check. Không tự tính lại hash sau khi index đổi để hợp thức hóa pack. Check lại trước xem; stale spec/state/capture inputs/original/derivative đều chặn. Helper không ghi production-state, promote library, design acceptance hay G1–G4.
+
+Sheet mặc định **1280×720**, tối đa bốn ảnh, hai cột theo thứ tự `original_ids`, scale fit và padding (không stretch); JPEG q4/4:4:4. Crop PNG có `rect=[x,y,width,height]` trên pixel gốc, origin top-left, và `size` output, kèm câu hỏi cụ thể. Không lấy crop làm bằng chứng cho phần ngoài crop. Index giữ camera/lighting từ receipt và frame hoặc `NOT_RECORDED`, original/derivative SHA-256, recipe, coverage/limits. Đây là provenance binding cơ học, không xác thực người capture hoặc độ trung thực thị giác.
+
+Cap mỗi packet **≤2,000,000 encoded bytes**, inclusive. Đo `len(base64.b64encode(...))` thực, chỉ trả số; tách `file_bytes`, `encoded_bytes`, `margin_encoded_bytes`, `transport_bytes=NOT_MEASURED`. Không embedding/base64 vào state/report/stdout. Count **mọi occurrence** của media được chọn; original chỉ tham chiếu và chưa xem không tính là payload. Nếu packet đã xem media trước đó, đưa exact refs của từng lần vào `previous_media`, kể cả trùng file/pack revision. Không reset tổng bằng output revision mới. Helper đo toàn bộ selection trước publish và từ chối vượt cap; không biết các tool call bên ngoài hoặc tự đo HTTP transport. Caller phải giữ ledger của các lần thật sự nạp; xem lại một ảnh là occurrence mới.
+
+So sánh original/sheet/crop với cùng câu hỏi chỉ khi toàn bộ selection và context budget cho phép. Thiếu phép xem thực, original quá lớn, hoặc chạm stop threshold → `NOT_VERIFIED` cho phần đó; ghi file/encoded bytes và giới hạn thật. Self-review không là independent review/human acceptance. Sheet có thể mất chi tiết; crop chỉ bổ sung vùng đã chọn, không thay xem toàn ảnh hoặc video tốc độ thật.
+
 ## Bàn giao và giới hạn
 
 `final.mp4`, editable source, storyboard, timeline + camera timeline, subtitle, keyframes/contact sheet, technical evaluation, delivery manifest và trạng thái kiểm tra. Media ở đường dẫn cục bộ riêng; source archive có media hay không phải ghi rõ. Report nêu revision, format, duration/frame count, hash, commands và pass/fail/blocked/not-run, phạm vi tự review/độc lập, phần chưa nghe/xem.

@@ -1,0 +1,47 @@
+{
+  "status": "ENGINEERING_COMPLETE_VISUAL_NOT_VERIFIED",
+  "completed_scope": "02.12.2 byte-bounded review helper and N015 local pack",
+  "authorized_scope": "02.12.2 only; no production adoption or .3-.6 execution",
+  "film_id": "bon-phong-mot-can-nha",
+  "revision": 3,
+  "stage": "B",
+  "mode": "pilot-only",
+  "scope": "sequence:n015-threshold",
+  "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+  "review_pack": {
+    "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+    "sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+  },
+  "review_spec": {
+    "path": "docs/phase-02.12.2/n015-spec-r1.json",
+    "sha256": "02649f94a89e599fa9acdf3d5175079b092791acccb30a84857325c353437cc0"
+  },
+  "media_budget": {
+    "file_bytes": 548757,
+    "encoded_bytes": 731680,
+    "cap_encoded_bytes": 2000000,
+    "margin_encoded_bytes": 1268320,
+    "occurrences": 3,
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "actual_ingested_encoded_bytes": 0,
+  "transport_bytes": "NOT_MEASURED",
+  "token_compliance": "NOT_MET: first successful last-input measurement 83328; STOP_LARGE_READS then applied",
+  "remaining_review": "Fresh bounded context: check pinned index before any image load, select occurrences under cap, assess same door/stairs questions; originals too large remain NOT_VERIFIED. No human/design acceptance from helper.",
+  "future_packet": ".3 canonical layout/design freeze — not started or authorized by this packet",
+  "blockers": [
+    "R4 design approval NOT_VERIFIED",
+    "Source full-film approval PENDING; only exact pilot authority",
+    "R2 proof has two stale inputs; segments/manifest/MP4 missing",
+    "No canonical layout or preview/production parity proof",
+    "Unknown ownership of historical unregistered outputs prevents adoption"
+  ],
+  "next_owner": "director for scope/ownership; actual independent reviewer identity required for independent claim",
+  "do_not": [
+    "Import old chat/images/raw logs",
+    "Rebase index hash after changes",
+    "Force compact error session",
+    "Change state/gates, source/profile/classification/authority",
+    "Run render/TTS, install dependency, push/merge, implement .3-.6"
+  ]
+}

@@ -1,0 +1,53 @@
+..EE...E.
+======================================================================
+ERROR: test_build_check_dimensions_pixels_determinism_and_no_state_mutation (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 119, in test_build_check_dimensions_pixels_determinism_and_no_state_mutation
+    receipt = self.build(); result = self.check(receipt)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 222, in build_pack
+    spec, originals, context = validate_spec(root, spec_ref)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 150, in validate_spec
+    need(frame['file'] in {str(path), original['path']}
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py", line 15, in need
+    raise ContractError(message)
+runtime.validation.studio.ContractError: original/capture mismatch
+
+======================================================================
+ERROR: test_cli_returns_only_refs_and_rejects_stale_index (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 178, in test_cli_returns_only_refs_and_rejects_stale_index
+    self.fixture(); receipt=self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 222, in build_pack
+    spec, originals, context = validate_spec(root, spec_ref)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 150, in validate_spec
+    need(frame['file'] in {str(path), original['path']}
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py", line 15, in need
+    raise ContractError(message)
+runtime.validation.studio.ContractError: original/capture mismatch
+
+======================================================================
+ERROR: test_stale_pack_spec_original_derivative_and_context (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 144, in test_stale_pack_spec_original_derivative_and_context
+    self.fixture(); receipt = self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 222, in build_pack
+    spec, originals, context = validate_spec(root, spec_ref)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py", line 150, in validate_spec
+    need(frame['file'] in {str(path), original['path']}
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py", line 15, in need
+    raise ContractError(message)
+runtime.validation.studio.ContractError: original/capture mismatch
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.384s
+
+FAILED (errors=3)

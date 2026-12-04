@@ -1,0 +1,262 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Local image derivation can silently omit detail, exceed packet budget or bind review to stale/wrong media. No production state writer.",
+  "invariants": {
+    "I1": "Every media occurrence is counted from actual base64 bytes under inclusive 2,000,000 cap.",
+    "I2": "Exact state/spec/capture/original/derivative hashes and film/scope/revision remain bound.",
+    "I3": "Only safe local paths and explicit crop coverage; no overwritten inputs or approval/gate change."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/review_pack.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/review_pack.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/.agents/skills/script-to-papercraft-film/references/capture-and-qa.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/README.md"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "images",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Dimensions/crop metadata or pixel mapping wrong",
+      "technique": "integration",
+      "oracle": "Known red/blue PPM fixture, real FFmpeg decode and repeated output hash",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "caps",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "Padding, inclusive boundary, duplicates or carried media undercount",
+      "technique": "contract",
+      "oracle": "RFC4648 4*ceil(n/3), actual base64 oracle, 1,500,000 raw bytes = 2,000,000 encoded",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "stale",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Stale pack/spec/state/original/derivative/refs or unsafe IDs/paths/crops accepted",
+      "technique": "contract",
+      "oracle": "Byte mutations must deny and preserve source/state",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "legacy",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Existing source/profile/classification/authority/gates regress",
+      "technique": "integration",
+      "oracle": "Unmodified project suite and pinned package manifest",
+      "check_ids": [
+        "python",
+        "package"
+      ]
+    },
+    {
+      "id": "n015-pack",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Real still pack oversize/stale or misbound",
+      "technique": "integration",
+      "oracle": "22 fresh capture inputs, four originals and generated pack exact hashes, inclusive byte cap with metadata-only check",
+      "check_ids": [
+        "n015"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/aac440d9e72b4ab489d9c61a75e09a75/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032",
+      "attempt_id": "aac440d9e72b4ab489d9c61a75e09a75",
+      "artifact_sha256": "c2de0aa0fa9d32efda03a9589180891434f106c35287ec36a0d9fb4e6f4af3d3",
+      "attempts": [
+        {
+          "attempt_id": "cf08b904b1354f64b16ef581f1164aab",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/cf08b904b1354f64b16ef581f1164aab/intent.json",
+          "intent_sha256": "f3beed97397ba67677c805e7e9a40db5e40d5b8c881d9517a737c3a33e5ab52d",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/cf08b904b1354f64b16ef581f1164aab/receipt.json",
+          "artifact_sha256": "5ed53dd0f85d63be65403afd6290a52fe4d424fe2bc97a1e48d149e43a431db4",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "aac440d9e72b4ab489d9c61a75e09a75",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/aac440d9e72b4ab489d9c61a75e09a75/intent.json",
+          "intent_sha256": "dbe8c1c0aa3bf5ebcf5b00a1752f854288ad86fb45bbe1e7d9327ec11a88552d",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/aac440d9e72b4ab489d9c61a75e09a75/receipt.json",
+          "artifact_sha256": "c2de0aa0fa9d32efda03a9589180891434f106c35287ec36a0d9fb4e6f4af3d3",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/beb1a3036230492698ac8ed4d1c5a0e4/receipt.json",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032",
+      "attempt_id": "beb1a3036230492698ac8ed4d1c5a0e4",
+      "artifact_sha256": "12df0f429ae190832f7c8af4d252a9184e6edcc8be30af5c8e57517a4f1a7c06",
+      "attempts": [
+        {
+          "attempt_id": "ac994643672c45c8bd47b97cfee6f5ff",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/ac994643672c45c8bd47b97cfee6f5ff/intent.json",
+          "intent_sha256": "24752d4be8ef2e71cc44fc93d2093838c7d308c429c5bd1a5502d50ae7d587cf",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/ac994643672c45c8bd47b97cfee6f5ff/receipt.json",
+          "artifact_sha256": "97a5ae3d19b5eeaa38505eefe78f4e12ddc79b8ea410b50e9d043046a667dc79",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "beb1a3036230492698ac8ed4d1c5a0e4",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/beb1a3036230492698ac8ed4d1c5a0e4/intent.json",
+          "intent_sha256": "468356024ba2d5f67694fa70b7614696cf2781b5179dbc3fa0d36b8876df2e98",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/beb1a3036230492698ac8ed4d1c5a0e4/receipt.json",
+          "artifact_sha256": "12df0f429ae190832f7c8af4d252a9184e6edcc8be30af5c8e57517a4f1a7c06",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "n015",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/review_pack.py",
+        "check",
+        ".",
+        "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+        "--sha256",
+        "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/846688999d0a4ef8bd5aeabe5d28f0a7/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "safe_output_patterns": [],
+      "outcome": "COMPLETED",
+      "record_id": "46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032",
+      "attempt_id": "846688999d0a4ef8bd5aeabe5d28f0a7",
+      "artifact_sha256": "ba791faa0ef98eabf0643b8b1e5c07626cad118126313df8d45d1c34f70b91f5",
+      "attempts": [
+        {
+          "attempt_id": "5973224bdb984ca6b2ed3b13efc7f8d5",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/5973224bdb984ca6b2ed3b13efc7f8d5/intent.json",
+          "intent_sha256": "a779dc3fc7ecec8cc9ad468419d4a02df06e643938d7473209f9fa29e46b91f9",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/5973224bdb984ca6b2ed3b13efc7f8d5/receipt.json",
+          "artifact_sha256": "471b78e9aa8ce4d40a1dc1fec28170214ae4857b40b9f72cc551f8e01eb99c18",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "846688999d0a4ef8bd5aeabe5d28f0a7",
+          "intent": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/846688999d0a4ef8bd5aeabe5d28f0a7/intent.json",
+          "intent_sha256": "8291f86917e84596d9d7f4073a3bcafb97a0ae65c7b6d36e149842827827150e",
+          "artifact": "check-evidence/46c3ee70ab68e9cd96cb6914e0ba1778b2435aa3b88cab3fd6fb0bfa78928032/846688999d0a4ef8bd5aeabe5d28f0a7/receipt.json",
+          "artifact_sha256": "ba791faa0ef98eabf0643b8b1e5c07626cad118126313df8d45d1c34f70b91f5",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Self-review only; no human/design acceptance",
+    "Visual comparison NOT_VERIFIED: 80k context stop reached before image ingestion",
+    "Transport and active context occupancy NOT_MEASURED; no cap-compliance claim for token budget",
+    "Local cooperative paths; no adversarial OS writer or renderer provenance authentication claim"
+  ]
+}

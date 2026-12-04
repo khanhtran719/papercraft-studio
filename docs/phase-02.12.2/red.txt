@@ -1,0 +1,263 @@
+EEEEEEEEE
+======================================================================
+ERROR: test_account_rechecks_hash_and_rejects_unsafe_paths (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 111, in test_account_rechecks_hash_and_rejects_unsafe_paths
+    self.api().account(self.root, [dict(path=path, sha256='0'*64)], 100)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_base64_padding_and_inclusive_cap (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 90, in test_base64_padding_and_inclusive_cap
+    stats = self.api().media_stats(p)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_build_check_dimensions_pixels_determinism_and_no_state_mutation (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 119, in test_build_check_dimensions_pixels_determinism_and_no_state_mutation
+    receipt = self.build(); result = self.check(receipt)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_cli_returns_only_refs_and_rejects_stale_index (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 178, in test_cli_returns_only_refs_and_rejects_stale_index
+    self.fixture(); receipt=self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_cumulative_occurrences_not_unique_files (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 102, in test_cumulative_occurrences_not_unique_files
+    self.assertEqual(self.api().account(self.root, refs, 24)['encoded_bytes'], 24)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (id='../escape')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 168, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(id=bad), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (id='a/b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 168, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(id=bad), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (id='a:b')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 168, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(id=bad), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (id='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 168, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(id=bad), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (id='xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 168, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(id=bad), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (rect=[-1, 0, 10, 10])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 171, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(rect=rect), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (rect=[0, 0, 65, 36])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 171, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(rect=rect), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (rect=[0, 0, 0, 3])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 171, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(rect=rect), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (rect=[0, 0, 1.5, 2])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 171, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(rect=rect), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests) (rect=[0, 0, True, 2])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 171, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.subTest(rect=rect), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_invalid_ids_crops_unknown_refs_and_inline_media_denied (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 173, in test_invalid_ids_crops_unknown_refs_and_inline_media_denied
+    with self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_previous_media_and_current_outputs_share_one_budget (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 140, in test_previous_media_and_current_outputs_share_one_budget
+    with self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_stale_pack_spec_original_derivative_and_context (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 144, in test_stale_pack_spec_original_derivative_and_context
+    self.fixture(); receipt = self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_wrong_exact_bindings_and_camera_are_denied (test_review_pack.ReviewPackTests) (field='film_id')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 158, in test_wrong_exact_bindings_and_camera_are_denied
+    with self.subTest(field=field), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_wrong_exact_bindings_and_camera_are_denied (test_review_pack.ReviewPackTests) (field='revision')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 158, in test_wrong_exact_bindings_and_camera_are_denied
+    with self.subTest(field=field), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_wrong_exact_bindings_and_camera_are_denied (test_review_pack.ReviewPackTests) (field='scope')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 158, in test_wrong_exact_bindings_and_camera_are_denied
+    with self.subTest(field=field), self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+======================================================================
+ERROR: test_wrong_exact_bindings_and_camera_are_denied (test_review_pack.ReviewPackTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 160, in test_wrong_exact_bindings_and_camera_are_denied
+    with self.assertRaises(ContractError): self.build()
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 82, in build
+    return self.api().build_pack(self.root, 'spec.json', out)
+  File "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_review_pack.py", line 22, in api
+    from runtime.validation import review_pack
+ImportError: cannot import name 'review_pack' from 'runtime.validation' (unknown location)
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.360s
+
+FAILED (errors=22)

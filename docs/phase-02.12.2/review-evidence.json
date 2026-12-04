@@ -1,0 +1,178 @@
+{
+  "kind": "self-review",
+  "assessment_scope": "review-pack engineering/metadata only",
+  "image_ingestion": {
+    "occurrences": [],
+    "file_bytes": 0,
+    "encoded_bytes": 0,
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "pack": {
+    "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+    "sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+  },
+  "planned_media_budget": {
+    "file_bytes": 548757,
+    "encoded_bytes": 731680,
+    "cap_encoded_bytes": 2000000,
+    "margin_encoded_bytes": 1268320,
+    "occurrences": 3,
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "questions": [
+    {
+      "id": "door-threshold",
+      "question": "Is the central door/threshold readable, with believable wall and door thickness?",
+      "original": "door",
+      "crop": "door-threshold",
+      "original_status": "NOT_VERIFIED",
+      "sheet_status": "NOT_VERIFIED",
+      "crop_status": "NOT_VERIFIED"
+    },
+    {
+      "id": "stairs-contact",
+      "question": "Can stair/landing connection and paper-edge separation be assessed in the center region?",
+      "original": "stairs",
+      "crop": "stairs-contact",
+      "original_status": "NOT_VERIFIED",
+      "sheet_status": "NOT_VERIFIED",
+      "crop_status": "NOT_VERIFIED"
+    }
+  ],
+  "original_metrics": [
+    {
+      "id": "overview",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+      "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+      "size": [
+        1920,
+        1080
+      ],
+      "file_bytes": 1346922,
+      "encoded_bytes": 1795896
+    },
+    {
+      "id": "door",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/door.png",
+      "sha256": "fbce62866b3520300d9c6f2503d4c957f1c737c306d7d034b3fbe6d896b238c5",
+      "size": [
+        1920,
+        1080
+      ],
+      "file_bytes": 2560223,
+      "encoded_bytes": 3413632
+    },
+    {
+      "id": "stairs",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/stairs.png",
+      "sha256": "e0e2868ef593f7d92cb4974a36895053f77307c92cc23a9b9330ccc700aa847e",
+      "size": [
+        1920,
+        1080
+      ],
+      "file_bytes": 2980769,
+      "encoded_bytes": 3974360
+    },
+    {
+      "id": "kitchen",
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/kitchen.png",
+      "sha256": "5d7e38fc6484f1e39037539c87adae8415d8431caa8ba1226606e1bcefb54b45",
+      "size": [
+        1920,
+        1080
+      ],
+      "file_bytes": 2627585,
+      "encoded_bytes": 3503448
+    }
+  ],
+  "derivative_metrics": [
+    {
+      "id": "contact-sheet",
+      "kind": "sheet",
+      "recipe": {
+        "id": "contact-sheet",
+        "kind": "sheet",
+        "original_ids": [
+          "overview",
+          "door",
+          "stairs",
+          "kitchen"
+        ]
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/contact-sheet.jpg",
+      "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6",
+      "size": [
+        1280,
+        720
+      ],
+      "file_bytes": 132023,
+      "encoded_bytes": 176032
+    },
+    {
+      "id": "door-threshold",
+      "kind": "crop",
+      "recipe": {
+        "id": "door-threshold",
+        "kind": "crop",
+        "original_id": "door",
+        "rect": [
+          480,
+          270,
+          960,
+          540
+        ],
+        "size": [
+          480,
+          270
+        ],
+        "question": "Is the central door/threshold readable, with believable wall and door thickness? Coordinates are a proposed center region, not visually confirmed."
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/door-threshold.png",
+      "sha256": "62dd1c9b6e4e87601df7ffa02f7e06e306f485c3d4a0a479699a5acd46cb1fb8",
+      "size": [
+        480,
+        270
+      ],
+      "file_bytes": 190841,
+      "encoded_bytes": 254456
+    },
+    {
+      "id": "stairs-contact",
+      "kind": "crop",
+      "recipe": {
+        "id": "stairs-contact",
+        "kind": "crop",
+        "original_id": "stairs",
+        "rect": [
+          480,
+          270,
+          960,
+          540
+        ],
+        "size": [
+          480,
+          270
+        ],
+        "question": "Can stair/landing connection and paper-edge separation be assessed in the center region? Coordinates are proposed, not visually confirmed."
+      },
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/stairs-contact.png",
+      "sha256": "96b2fbad76242a357a2d7241c5ef1259ab846e7a96e17df01d17e6a0711563f6",
+      "size": [
+        480,
+        270
+      ],
+      "file_bytes": 225893,
+      "encoded_bytes": 301192
+    }
+  ],
+  "actual_review_quality": "NOT_VERIFIED",
+  "original_comparison": "NOT_VERIFIED",
+  "reasons": [
+    "Last-input telemetry first measured at 83,328 tokens; STOP_LARGE_READS applied before any image ingestion",
+    "Door/stairs/kitchen originals each exceed 2,000,000 encoded bytes individually; overview is 1,795,896 encoded bytes, plus full planned pack exceeds cap",
+    "No image visually inspected, so proposed crop target coverage and JPEG detail preservation are unverified"
+  ],
+  "approval": "NOT_GRANTED",
+  "production_gates": "UNCHANGED",
+  "next_owner": "Fresh reviewer context with explicit budget ledger; director owns production state"
+}
