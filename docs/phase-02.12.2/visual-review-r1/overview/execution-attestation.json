@@ -1,0 +1,66 @@
+{
+  "kind": "tool_execution_attestation",
+  "actor": "generic-independent-film-reviewer:01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+  "context": "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+  "identity_source": "CODEX_THREAD_ID environment",
+  "producer_context": "01a23ef5-d266-7281-96f7-97e91436f6a4",
+  "distinct_context": true,
+  "custom_role_invoked": false,
+  "model_override": false,
+  "targets": [
+    {
+      "path": "films/bon-phong-mot-can-nha/production-state.json",
+      "sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+      "sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+      "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7"
+    },
+    {
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/contact-sheet.jpg",
+      "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6"
+    }
+  ],
+  "view_image_calls": 4,
+  "load_attempts": [
+    {
+      "order": 1,
+      "image": "overview",
+      "emitted": false,
+      "actual_returned_base64_bytes": "NOT_MEASURED",
+      "reason": "Strict data:image MIME guard rejected returned representation; payload not retained."
+    },
+    {
+      "order": 2,
+      "image": "sheet",
+      "emitted": true,
+      "actual_returned_base64_bytes": 176032,
+      "reason": "Payload retained, measured, MIME header normalized, later emitted once."
+    },
+    {
+      "order": 3,
+      "image": "overview",
+      "emitted": false,
+      "actual_returned_base64_bytes": "NOT_MEASURED",
+      "reason": "Agent exec ended after loading without retaining or emitting returned payload."
+    },
+    {
+      "order": 4,
+      "image": "overview",
+      "emitted": true,
+      "actual_returned_base64_bytes": 1795896,
+      "reason": "Actual length equality and cumulative cap checked before single emission; MIME header normalized."
+    }
+  ],
+  "successful_image_emissions": 2,
+  "visual_perception": "Both selected images successfully emitted before comparative observations were written. No additional images or repeated emissions.",
+  "limits": [
+    "Tool-loading attempts exceeded one call per selected image; this deviation is disclosed.",
+    "All-returned base64 across unsuccessful loads was not measured; only successful emitted total is certified.",
+    "No raw logs, histories, or base64 retained in this attestation."
+  ]
+}

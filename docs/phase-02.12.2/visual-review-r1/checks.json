@@ -1,0 +1,55 @@
+{
+  "status": "PASS_FOR_METADATA_INTEGRITY_ONLY",
+  "visual_disposition": "PARTIAL_HOLD",
+  "checks": [
+    {
+      "name": "review_pack.py check pinned index",
+      "result": "PASS",
+      "scope": "local hash/binding/file encoded-byte budget; not visual quality"
+    },
+    {
+      "name": "verify-evidence.py check docs/phase-02.12.2/evidence.json",
+      "result": "PASS",
+      "scope": "existing mechanical engineering evidence receipt"
+    },
+    {
+      "name": "python3 scripts/check_package.py",
+      "result": "PASS",
+      "stdout": "PASS package: 167 pinned files, 79 local links; no copied large media"
+    },
+    {
+      "name": "git diff --check",
+      "result": "PASS",
+      "scope": "run before staging; staged validation performed before commit"
+    },
+    {
+      "name": "new JSON parse, copied receipt hashes, image ledger arithmetic and file hashes, distinct execution IDs",
+      "result": "PASS",
+      "json_files_checked": 13
+    },
+    {
+      "name": "baseline HEAD/tracked files/state/index/user input",
+      "result": "UNCHANGED"
+    },
+    {
+      "name": "python unit suite",
+      "result": "NOT_RUN_THIS_REVIEW",
+      "reason": "No behavior/code changes; prior 216-test receipt remains at same implementation HEAD"
+    },
+    {
+      "name": "overview all-returned payload including failed attempts",
+      "result": "NOT_MEASURED"
+    },
+    {
+      "name": "active context and transport bytes",
+      "result": "NOT_MEASURED"
+    },
+    {
+      "name": "production/human/design acceptance",
+      "result": "NOT_GRANTED"
+    }
+  ],
+  "report_whitespace_words": 512,
+  "report_exact_token_count": "NOT_MEASURED; deliberately compact report",
+  "coordinator_image_ingestion_bytes": 0
+}

@@ -1,0 +1,34 @@
+{
+  "status": "AWAIT_SCOPED_02_12_2_REVIEW_PACK_CORRECTION",
+  "scope": "02.12.2 only; do not start .3-.6",
+  "parent_head": "7ac6221ca3d830ccb9e4eaa7e88828149768e5da",
+  "parent_state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+  "parent_index_sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af",
+  "next_action": "Producer creates a NEW review-pack revision from existing originals with target-aligned crop(s) of door base/jamb/floor and both stair/landing endpoints, then a fresh reviewer checks the same questions under the measured cap. Retain NOT_VERIFIED for occluded targets; no render or geometry alteration inferred.",
+  "owners": {
+    "output": "producer of new review-pack revision",
+    "findings": "fresh visual reviewer",
+    "state": "director only"
+  },
+  "invariants": [
+    "Do not overwrite r1/index/media/receipts or change state/gates/source approval.",
+    "Exact original/spec/state/profile/scope bindings; recheck all hashes.",
+    "No old chat/images; cumulative actual encoded media <=2000000 per fresh context; 60000 checkpoint / 80000 stop new large reads.",
+    "Inspect actual supported image return form without repeated loading/emission; distinguish returned/emitted/transport bytes.",
+    "No production design or G1 approval from survey images."
+  ],
+  "acceptance": [
+    "New crop actually contains entire stated contact target, or records occlusion/unavailable evidence honestly.",
+    "Question-to-crop comparison with actual visual perception, file/emitted byte counts and independent execution evidence.",
+    "Review findings resolved only on exact revised hashes; no blanket PASS from file existence."
+  ],
+  "other_blockers": [
+    "R4 design approval not verified",
+    "Full-film source approval pending",
+    "R2 reuse proof stale and segments/manifest/MP4 missing",
+    "Canonical layout and preview/production parity not verified",
+    "Historical unregistered output ownership unresolved",
+    "OVR-VIS-001 interior layout unavailable in exterior view; future authorized layout packet only"
+  ],
+  "stopped_before": ".3"
+}

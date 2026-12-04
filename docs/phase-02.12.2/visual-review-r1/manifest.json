@@ -1,0 +1,77 @@
+{
+  "kind": "immutable scoped review artifact copies and coordinator reports",
+  "files": {
+    "baseline.json": {
+      "bytes": 678,
+      "sha256": "f58000f4b6f368052a58a6346e3a9a1484f4fed077028489ea50629783f4e031"
+    },
+    "checks.json": {
+      "bytes": 1727,
+      "sha256": "77daa9b908ad144f858bb5b76e042b29f7ce4c63fccd30218ef3fac5ba358173"
+    },
+    "coordination.json": {
+      "bytes": 999,
+      "sha256": "06df2d76e8b84f2dbe955b09abcc0c9a910b2211e941ea700097e3fac3e1f875"
+    },
+    "coordinator-checkpoint-60k.json": {
+      "bytes": 579,
+      "sha256": "659a04876fdc1b42747580a3b5716c726c1b3ed6cab85c79f32fc4367e0af38c"
+    },
+    "coordinator-final-metrics.json": {
+      "bytes": 583,
+      "sha256": "354b27ab0f9bd6282e4bf7864339eafce369d3aeae82125cad7a7e0092e054d7"
+    },
+    "coordinator-stop-large-reads.json": {
+      "bytes": 579,
+      "sha256": "4815bf5e8fa95846359541e39c0dbc227d2b8486f79999562f9aa08aba4f3dcd"
+    },
+    "crops/evidence.json": {
+      "bytes": 19261,
+      "sha256": "30c0664b947f55036290b1d3dcf0a162f4d73a66e8ed10856f92e50ed2097d90"
+    },
+    "crops/review.md": {
+      "bytes": 4359,
+      "sha256": "e883822319c28fee5b70c16a91918ca116ecfb56f288b55c650060d80761510f"
+    },
+    "evidence.json": {
+      "bytes": 7270,
+      "sha256": "6b24ba7c4e75ae60231c37c7e6878b4ca04e777eafd7c304e9101360ff1d463b"
+    },
+    "findings.json": {
+      "bytes": 7967,
+      "sha256": "f148ef366ef7c450a39e32e85b42175b0f6270add524b35cede4d3def07b0291"
+    },
+    "local-byte-check.json": {
+      "bytes": 1303,
+      "sha256": "f5788c372dd59dfc9e623bb88fa45e674ec4cc34dd74d4ddb92a8dc0b7ceb69f"
+    },
+    "next-packet.json": {
+      "bytes": 2131,
+      "sha256": "16062e832a2fa443fae48b70b41926e4265bbaed332962da882afa69880ad809"
+    },
+    "overview/evidence.json": {
+      "bytes": 15723,
+      "sha256": "909784688171d7e84c8cff145dc3fab911e5e5601c9b105ec1308ba8a0a90231"
+    },
+    "overview/execution-attestation.json": {
+      "bytes": 2587,
+      "sha256": "8b453e340ad9445aa137025dbd134a3caa974f2aab2546b6db64c522a49de9fb"
+    },
+    "overview/postflight.json": {
+      "bytes": 1036,
+      "sha256": "155f8edbf3b4077f70efa7ec51cd7562f9d1eda2bb18873222b227994cd8baee"
+    },
+    "overview/preflight.json": {
+      "bytes": 11844,
+      "sha256": "b10ffcfa741d4d6e1dd2fa8e18651813d9fe034f33e89c9691e30887197825e8"
+    },
+    "overview/review.md": {
+      "bytes": 4359,
+      "sha256": "f6e64b5873c8b0886d66c07bfaa9747aca1fe684ae0ec03ee581451e43327e54"
+    },
+    "report.md": {
+      "bytes": 3674,
+      "sha256": "17150394819a500ca8832bdc6c7e95816fb2f07907eb292604997c08b0b18deb"
+    }
+  }
+}

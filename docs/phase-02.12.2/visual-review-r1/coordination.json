@@ -1,0 +1,20 @@
+{
+  "scope": "Phase 02.12.2 visual review only",
+  "coordinator": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "head": "7ac6221ca3d830ccb9e4eaa7e88828149768e5da",
+  "checkpoint": "SOFT_CHECKPOINT_RECORDED_AFTER_60000; no new large reads; coordinator ingested 0 images",
+  "reviewers": [
+    {
+      "thread": "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+      "selection": "overview + sheet",
+      "output": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview"
+    },
+    {
+      "thread": "01a23f08-2799-72f2-9a32-bdcac389f909",
+      "selection": "sheet + two crops",
+      "output": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/crops"
+    }
+  ],
+  "next_action": "Await separate reviewer results; verify unchanged repo and image ledgers; append scoped evidence/report only; no state adoption, gates or phase .3",
+  "telemetry_limits": "active context and transport NOT_MEASURED; previous context violations remain NOT_MET"
+}

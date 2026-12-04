@@ -1,0 +1,188 @@
+{
+  "scope": "visual review evidence only; no production-state change",
+  "findings": [
+    {
+      "id": "OVR-VIS-001",
+      "severity": "MAJOR",
+      "blocking": true,
+      "blocking_scope": "Only the claim that this selection establishes room arrangement and major internal circulation/stair location.",
+      "category": "visual_evidence_coverage",
+      "status": "OPEN",
+      "locators": [
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+          "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+          "region_normalized_xyxy": [
+            0.34,
+            0.24,
+            0.76,
+            0.84
+          ]
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/contact-sheet.jpg",
+          "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6",
+          "tile": "top-left overview",
+          "region_normalized_xyxy": [
+            0.17,
+            0.12,
+            0.38,
+            0.42
+          ]
+        }
+      ],
+      "observation": "Opaque roofs and exterior walls hide room boundaries and the internal stair in the original as well as its sheet tile. The stairs tile supplies broad interior context but no spatial anchor back to the house overview.",
+      "consequence": "Cannot count/map rooms, locate the stair within the house, or trace internal circulation from these selected views. This does not establish incorrect geometry.",
+      "requested_revision": "Before claiming those questions reviewed, supply a separate plan/cutaway or registered stair-location reference in an authorized future packet; producer/director owns that decision. No canonical layout edit requested from this evidence.",
+      "review_context": "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+      "registration": "UNREGISTERED_DIRECTOR_RECONCILIATION_REQUIRED"
+    },
+    {
+      "id": "OVR-VIS-002",
+      "severity": "MINOR",
+      "blocking": false,
+      "category": "sheet_scale_readability",
+      "status": "OPEN",
+      "locators": [
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+          "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+          "region_normalized_xyxy": [
+            0.415,
+            0.782,
+            0.465,
+            0.857
+          ],
+          "feature": "front entrance steps"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/contact-sheet.jpg",
+          "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6",
+          "tile": "top-left overview",
+          "region_normalized_xyxy": [
+            0.2075,
+            0.391,
+            0.2325,
+            0.4285
+          ],
+          "feature": "same entrance steps at sheet scale"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/background-r4/pass04/overview.png",
+          "sha256": "7a51ce229c70d539bd189c844ab2c0b73b16b02b7855ac720b0f2cbceb4df5a7",
+          "region_normalized_xyxy": [
+            0.355,
+            0.365,
+            0.52,
+            0.58
+          ],
+          "feature": "front window frames and visible floor band"
+        },
+        {
+          "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/contact-sheet.jpg",
+          "sha256": "d4b7fd915b7c36b7bf801a6be781a1c8385d84c632079ed4b0cddaeee6b1a0a6",
+          "tile": "top-left overview",
+          "region_normalized_xyxy": [
+            0.1775,
+            0.1825,
+            0.26,
+            0.29
+          ],
+          "feature": "corresponding facade detail"
+        }
+      ],
+      "observation": "Sheet preserves the path, porch, roof silhouettes and major wall faces. Separate front-step strokes, thin window-frame members and material texture visible in the original become much harder to distinguish at one-third linear scale.",
+      "consequence": "Sheet is useful for orientation and broad massing, insufficient alone for fine edge/step-separation assessment.",
+      "requested_revision": "Keep the full overview as a required companion for those fine-detail questions; label the sheet as an overview. If a future review must rely solely on a small image, select a dedicated detail view then.",
+      "causal_limit": "Combined reduction/JPEG output observed; scaling versus compression contribution was not isolated.",
+      "review_context": "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+      "registration": "UNREGISTERED_DIRECTOR_RECONCILIATION_REQUIRED"
+    },
+    {
+      "id": "VIS-02122-CROP-001",
+      "severity": "MAJOR",
+      "category": "evidence_coverage_gap",
+      "status": "OPEN",
+      "blocking_scope": "Complete verification of door/threshold question only; no production gate mutation",
+      "affected": [
+        "contact-sheet",
+        "door-threshold"
+      ],
+      "locators": [
+        {
+          "image": "door-threshold",
+          "bbox": [
+            125,
+            0,
+            278,
+            270
+          ],
+          "region": "Visible door/jamb; lower cutoff [135,228,278,270] excludes floor junction"
+        },
+        {
+          "image": "contact-sheet",
+          "bbox": [
+            910,
+            295,
+            982,
+            342
+          ],
+          "region": "Door base / floor junction partly behind railing; below crop footprint [800,90,1120,270]"
+        }
+      ],
+      "observation": "Door leaf and layered jamb read clearly. Crop excludes the threshold and floor junction; sheet has partial railing occlusion. Visible trim suggests depth but does not establish full wall/leaf thickness.",
+      "consequence": "Threshold readability and complete thickness plausibility NOT_VERIFIED.",
+      "requested_revision": "Producer to provide target-aligned crop including door base, jamb/leaf edges and adjoining floor. If occlusion persists, retain NOT_VERIFIED. No geometry repair inferred.",
+      "review_context": "01a23f08-2799-72f2-9a32-bdcac389f909",
+      "registration": "UNREGISTERED_DIRECTOR_RECONCILIATION_REQUIRED"
+    },
+    {
+      "id": "VIS-02122-CROP-002",
+      "severity": "MAJOR",
+      "category": "evidence_coverage_gap",
+      "status": "OPEN",
+      "blocking_scope": "Complete verification of stair/landing connection question only; no production gate mutation",
+      "affected": [
+        "contact-sheet",
+        "stairs-contact"
+      ],
+      "locators": [
+        {
+          "image": "stairs-contact",
+          "bbox": [
+            376,
+            160,
+            480,
+            270
+          ],
+          "region": "Lower right flight terminates at image boundary and foreground railing; no complete landing junction"
+        },
+        {
+          "image": "contact-sheet",
+          "bbox": [
+            108,
+            376,
+            254,
+            460
+          ],
+          "region": "Upper landing area, mostly outside crop footprint [160,450,480,630]"
+        },
+        {
+          "image": "contact-sheet",
+          "bbox": [
+            438,
+            570,
+            537,
+            670
+          ],
+          "region": "Lower right turn/connection area, not wholly included in crop"
+        }
+      ],
+      "observation": "Midflight paper tread edges, riser gaps and railing layers are readable. Crop does not show either complete landing transition. Sheet supplies orientation but limited detail.",
+      "consequence": "Exposed midflight paper-edge separation assessed; complete landing connection NOT_VERIFIED.",
+      "requested_revision": "Producer to select separate endpoint crops with entire landing and neighboring treads. Preserve enough surrounding context; do not infer physical intersection or alter source from these stills alone.",
+      "review_context": "01a23f08-2799-72f2-9a32-bdcac389f909",
+      "registration": "UNREGISTERED_DIRECTOR_RECONCILIATION_REQUIRED"
+    }
+  ]
+}

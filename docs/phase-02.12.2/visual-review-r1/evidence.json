@@ -1,0 +1,160 @@
+{
+  "status": "PARTIAL_HOLD",
+  "scope": "02.12.2 visual review completion only",
+  "coordinator": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "head_reviewed": "7ac6221ca3d830ccb9e4eaa7e88828149768e5da",
+  "film": {
+    "id": "bon-phong-mot-can-nha",
+    "revision": 3,
+    "stage": "B",
+    "mode": "pilot-only",
+    "scope": "sequence:n015-threshold",
+    "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+    "canonical_layout": "NOT_VERIFIED",
+    "source_full_film_approval": "PENDING"
+  },
+  "pack": {
+    "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r1/index.json",
+    "sha256": "a5c2202cb90107f32bcfaee8f6e41d3853d9c0c5df350470caeca74f7944c9af"
+  },
+  "reviews": [
+    {
+      "context": "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+      "producer_context": "01a23ef5-d266-7281-96f7-97e91436f6a4",
+      "kind": "actual fresh independent AI visual review",
+      "evidence_path": "overview/evidence.json",
+      "verdict": {
+        "status": "HOLD",
+        "assessed_scope_only": true,
+        "reason": "Exterior massing/navigation readable; room arrangement and main internal circulation/stair placement not established. Fine details need original. Tool-attempt and all-returned-byte limitations also prevent a clean bounded-execution compliance claim.",
+        "not_a_geometry_failure": true,
+        "source_approval": "NOT_GRANTED",
+        "design_approval": "NOT_GRANTED",
+        "production_approval": "NOT_GRANTED",
+        "human_approval": "NOT_GRANTED"
+      }
+    },
+    {
+      "context": "01a23f08-2799-72f2-9a32-bdcac389f909",
+      "producer_context": "01a23ef5-d266-7281-96f7-97e91436f6a4",
+      "kind": "actual fresh independent AI visual review",
+      "evidence_path": "crops/evidence.json",
+      "verdict": {
+        "overall": "PARTIAL",
+        "door_leaf_and_jamb_readability": "ASSESSED_READABLE",
+        "threshold_and_complete_wall_door_thickness": "NOT_VERIFIED",
+        "exposed_midflight_paper_edges": "ASSESSED_READABLE",
+        "complete_stair_landing_connections": "NOT_VERIFIED",
+        "crop_relevance": "Both crops partially relevant but miss complete requested endpoint targets",
+        "approval": "NOT_GRANTED",
+        "production_gate_decision": "NONE"
+      }
+    }
+  ],
+  "creation_evidence": {
+    "tool": "mcp__codex_app__create_thread",
+    "host": "local",
+    "threads": [
+      "01a23f07-cce2-73f1-99a2-e72a3a5af75e",
+      "01a23f08-2799-72f2-9a32-bdcac389f909"
+    ],
+    "turns": [
+      "01a23f07-ce7f-79b2-87cf-29fc3cc6b896",
+      "01a23f08-285c-7cb2-8deb-dfb7ef1611ec"
+    ],
+    "both_observed_completed": true,
+    "custom_role_or_model_override": false
+  },
+  "raw_reviewer_files": [
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview/review.md",
+      "path": "docs/phase-02.12.2/visual-review-r1/overview/review.md",
+      "sha256": "f6e64b5873c8b0886d66c07bfaa9747aca1fe684ae0ec03ee581451e43327e54",
+      "bytes": 4359
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview/evidence.json",
+      "path": "docs/phase-02.12.2/visual-review-r1/overview/evidence.json",
+      "sha256": "909784688171d7e84c8cff145dc3fab911e5e5601c9b105ec1308ba8a0a90231",
+      "bytes": 15723
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview/execution-attestation.json",
+      "path": "docs/phase-02.12.2/visual-review-r1/overview/execution-attestation.json",
+      "sha256": "8b453e340ad9445aa137025dbd134a3caa974f2aab2546b6db64c522a49de9fb",
+      "bytes": 2587
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview/preflight.json",
+      "path": "docs/phase-02.12.2/visual-review-r1/overview/preflight.json",
+      "sha256": "b10ffcfa741d4d6e1dd2fa8e18651813d9fe034f33e89c9691e30887197825e8",
+      "bytes": 11844
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/overview/postflight.json",
+      "path": "docs/phase-02.12.2/visual-review-r1/overview/postflight.json",
+      "sha256": "155f8edbf3b4077f70efa7ec51cd7562f9d1eda2bb18873222b227994cd8baee",
+      "bytes": 1036
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/crops/review.md",
+      "path": "docs/phase-02.12.2/visual-review-r1/crops/review.md",
+      "sha256": "e883822319c28fee5b70c16a91918ca116ecfb56f288b55c650060d80761510f",
+      "bytes": 4359
+    },
+    {
+      "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-visual-dh0sdz0w/crops/evidence.json",
+      "path": "docs/phase-02.12.2/visual-review-r1/crops/evidence.json",
+      "sha256": "30c0664b947f55036290b1d3dcf0a162f4d73a66e8ed10856f92e50ed2097d90",
+      "bytes": 19261
+    }
+  ],
+  "relocation": "Byte-identical copies; raw receipt absolute temporary paths are preserved. Use this mapping for durable repository copies.",
+  "image_payload": {
+    "overview_emitted_base64_bytes": 1971928,
+    "overview_margin": 28072,
+    "crops_emitted_base64_bytes": 731680,
+    "crops_margin": 1268320,
+    "cap_per_context": 2000000,
+    "coordinator_ingested_bytes": 0,
+    "overview_failed_nonemitting_load_attempts": 2,
+    "overview_all_returned_bytes_including_failures": "NOT_MEASURED",
+    "overview_all_load_budget_compliance": "NOT_VERIFIED",
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "context": {
+    "historical_phase_token_policy": "NOT_MET; not retroactively repaired",
+    "coordinator": "Soft checkpoint and STOP_LARGE_READS files retained; no visual ingestion",
+    "active_context_tokens": "NOT_MEASURED",
+    "reviewer_metrics": "See raw reviewer receipts; last-input proxies are not active occupancy or cumulative usage."
+  },
+  "checks": {
+    "review_pack_check": "PASS on pinned actual local bytes",
+    "prior_engineering_receipt_validator": "PASS re-executed; mechanical contract only",
+    "code_changes": false,
+    "python_suite": "NOT_RERUN: reuse existing 216-test receipt at unchanged implementation HEAD",
+    "package_check": "See checks.json"
+  },
+  "prewrite_observation": {
+    "checked_at_utc": "2026-12-04T03:18:30.471503+00:00",
+    "relevant_processes": [],
+    "index_and_state_locks": "ABSENT",
+    "voice_lock": "Existing zero-byte pilot-r1 sentinel; no lsof holder observed at preflight; left untouched.",
+    "workspace_baseline": "UNCHANGED"
+  },
+  "authority": {
+    "production_state": "UNCHANGED",
+    "gates": "UNCHANGED",
+    "design_approval": "NOT_GRANTED",
+    "human_acceptance": "NOT_GRANTED",
+    "render": "NOT_RUN",
+    "push_merge": "NOT_RUN"
+  },
+  "limits": [
+    "Coordinator integrated reviewer results without viewing images.",
+    "Original door/stairs/kitchen were not visually ingested; derivative review does not establish their full detail.",
+    "No geometry/runtime/preview-production parity or full narrative review.",
+    "Finding OVR-VIS-001 concerns visibility already absent in original; it is not a sheet regression or confirmed layout defect.",
+    "Findings remain unregistered in production state; director reconciliation required."
+  ]
+}
