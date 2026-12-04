@@ -1,0 +1,58 @@
+{
+  "basis": "r1 independent visual locators, 640x360 sheet tiles representing 1920x1080 originals; map x3 after subtracting tile origin",
+  "source_findings": "docs/phase-02.12.2/visual-review-r1/findings.json",
+  "checks": [
+    {
+      "id": "door-base-jamb",
+      "prior_sheet_target_mapped_to_original_xyxy": [
+        810,
+        885,
+        1026,
+        1026
+      ],
+      "new_rect_xywh": [
+        630,
+        120,
+        720,
+        960
+      ],
+      "contains_prior_target_bbox": true,
+      "actual_visibility": "NOT_VERIFIED"
+    },
+    {
+      "id": "stairs-upper-landing",
+      "prior_sheet_target_mapped_to_original_xyxy": [
+        324,
+        48,
+        762,
+        300
+      ],
+      "new_rect_xywh": [
+        240,
+        0,
+        660,
+        450
+      ],
+      "contains_prior_target_bbox": true,
+      "actual_visibility": "NOT_VERIFIED"
+    },
+    {
+      "id": "stairs-lower-landing",
+      "prior_sheet_target_mapped_to_original_xyxy": [
+        1314,
+        630,
+        1611,
+        930
+      ],
+      "new_rect_xywh": [
+        1110,
+        540,
+        630,
+        540
+      ],
+      "contains_prior_target_bbox": true,
+      "actual_visibility": "NOT_VERIFIED"
+    }
+  ],
+  "limits": "BBox containment is not proof of visual relevance, visibility, contact or geometry."
+}

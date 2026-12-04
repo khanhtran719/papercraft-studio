@@ -1,0 +1,84 @@
+{
+  "files": {
+    "baseline.json": {
+      "bytes": 3842,
+      "sha256": "bf0431d5aa42796b791902c624e9da3176bf2797a09d81ac25bcbbaebacd32c7"
+    },
+    "build-receipt.json": {
+      "bytes": 376,
+      "sha256": "71adcbc220ca875e0c73b58eed38cd97d95edb5392853cd06571502ccaec6976"
+    },
+    "checks.json": {
+      "bytes": 2102,
+      "sha256": "00a349ae663fdcd633c059d3c40258ce9a82fe260348d43902c665ea949bdcec"
+    },
+    "coordinator-final-metrics.json": {
+      "bytes": 583,
+      "sha256": "10d1af4c6512f303dbbbb23155198e68f572f829d0bdcec732cf24c53d0bf308"
+    },
+    "coordinator-start-metrics.json": {
+      "bytes": 583,
+      "sha256": "4717c0a19e8a8038cf212cec68a3605a4f77cf7f9ccfd425a400540648b75d72"
+    },
+    "crop-selection.json": {
+      "bytes": 1323,
+      "sha256": "353cf47a4ab024eff5d1b77cdb65350a02034c13c28e2274f091510f0fb6c79d"
+    },
+    "dispatch.json": {
+      "bytes": 585,
+      "sha256": "21b341329565cd0b112fe7feab0800c1107501513e447526f387e18491391896"
+    },
+    "evidence.json": {
+      "bytes": 4797,
+      "sha256": "a8e660bdeb63dc72d7fd3d004b4c87d8f4c40c729e8a9cfa3364240037d636b7"
+    },
+    "local-byte-check.json": {
+      "bytes": 1104,
+      "sha256": "f7c3965b779ee0b901cd37acc202e62cf34180e9b4f975de14184e7c1727f045"
+    },
+    "next-packet.json": {
+      "bytes": 2097,
+      "sha256": "0a09018dbc1c01a4f41335342e6d8c677f63c882aff6d9503787090638d86512"
+    },
+    "pack-check.json": {
+      "bytes": 460,
+      "sha256": "cb4275a2ce0edd4554503938a634a8d4a8069cbc45d32c15e6565fc766555a59"
+    },
+    "process-observation.json": {
+      "bytes": 263,
+      "sha256": "5e12adfc42cb7ca9067832588bfdfb967be0c4069ed09afb98d32b123e0408f2"
+    },
+    "r1-preservation-check.json": {
+      "bytes": 459,
+      "sha256": "3bf63a69111b9381f721df0b7dbcda6ea04040f650e16e4bddc28e9a41e449ef"
+    },
+    "report.md": {
+      "bytes": 3395,
+      "sha256": "42c8161f40a45cd3d5ff51459bec720eef2c4277135d2f92d178c01f49c6ccc7"
+    },
+    "resolution.json": {
+      "bytes": 967,
+      "sha256": "6eda3467cd41bc5e913f657f0436a2ae58cfb254732ccc776ff41f870c719b6a"
+    },
+    "reviewer/evidence.json": {
+      "bytes": 6657,
+      "sha256": "48443b2a2a6e7c772b957e3ed8c5d159d0ee767f730dffa9ae4ac925b63797ce"
+    },
+    "reviewer/review.md": {
+      "bytes": 2660,
+      "sha256": "0829a0fa1f92f1866da5731525c91a6bec071cb98ab44ae79009740c30801311"
+    },
+    "spec.json": {
+      "bytes": 5650,
+      "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+    },
+    "state-handoff-observed.json": {
+      "bytes": 4210,
+      "sha256": "d678b0d4588b506605f380b14443e3f42d712e8b7535906625297e21d38e65fd"
+    },
+    "state-handoff.json": {
+      "bytes": 4238,
+      "sha256": "6f6fefe88593811a09d43dbd62fdfe0a1ff3d9e29cf79707ce415c6816fd0784"
+    }
+  }
+}

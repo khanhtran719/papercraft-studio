@@ -1,0 +1,41 @@
+{
+  "status": "AWAIT_NEW_SCOPED_PACKET",
+  "canonical_state_projection": "state-handoff-observed.json",
+  "canonical_action": "AWAIT_PACKET_REGISTRATION",
+  "dispatch": false,
+  "parent_film_revision": 3,
+  "parent_state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+  "review_pack": {
+    "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/index.json",
+    "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+  },
+  "review_spec": {
+    "path": "docs/phase-02.12.2/crop-correction-r2/spec.json",
+    "sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0"
+  },
+  "completed": "New door-base crop and separate upper/lower stair endpoint crops, actually reviewed in fresh context; framing findings resolved within that scope.",
+  "one_next_action": "Director prepares the next bounded packet against exact current state and reconciles/registers known r2 outputs/review identities through the existing validated contract before claiming an actionable production resume. Packet .3 design/layout work remains plan-only until a new user instruction.",
+  "required_refs": [
+    "baseline.json",
+    "spec.json",
+    "reviewer/evidence.json",
+    "resolution.json",
+    "state-handoff-observed.json"
+  ],
+  "invariants": [
+    "Existing production-state is sole source of truth; this file is a proposed packet reference, not edited state.",
+    "Refresh process observation and hashes; current observation expires after 300 seconds.",
+    "Do not infer physical contacts behind rails or R4 design approval from these crops.",
+    "Keep unresolved historical output ownership, source approval, R2 proof/media and canonical layout/parity separate.",
+    "No overwrite of prior media/receipts, no render/TTS, push or merge."
+  ],
+  "owner": "director",
+  "future_packet": ".3 canonical layout/design-first, NOT_STARTED",
+  "acceptance_not_granted": [
+    "Full geometry/contact visibility",
+    "R4 design approval",
+    "Source full-film approval",
+    "G2-G4",
+    "Overall phase context-policy compliance"
+  ]
+}

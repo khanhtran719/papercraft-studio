@@ -1,0 +1,15 @@
+{
+  "thread": {
+    "threadId": "01a23f43-cc88-7022-b3db-922e1d75da31",
+    "hostId": "local",
+    "afterCursor": "e4d10ae4-99ee-4f42-a67e-649297f11099:4"
+  },
+  "setup": {
+    "stage": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-crops-r2-bj5q7w9l",
+    "spec": "docs/phase-02.12.2/crop-correction-r2/spec.json",
+    "spec_sha256": "922ac695c0225c19318eff1b1ca43a381b68feb4b8d2e8c6e72bc61b166ae5e0",
+    "rect_checks": 3,
+    "coordinator_policy": "STOP_LARGE_READS, no image ingestion"
+  },
+  "scope": ".2 only, fresh reviewer; parent does not ingest images"
+}

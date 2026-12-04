@@ -1,0 +1,29 @@
+{
+  "scope": "Crop framing only; raw previous findings and production state unchanged",
+  "prior_findings": {
+    "path": "docs/phase-02.12.2/visual-review-r1/findings.json",
+    "sha256": "f148ef366ef7c450a39e32e85b42175b0f6270add524b35cede4d3def07b0291"
+  },
+  "reviewer_evidence": "reviewer/evidence.json",
+  "resolutions": [
+    {
+      "id": "VIS-02122-CROP-001",
+      "status": "RESOLVED_CROP_FRAMING",
+      "hidden_contact": "NOT_VERIFIED"
+    },
+    {
+      "id": "VIS-02122-CROP-002",
+      "status": "RESOLVED_CROP_FRAMING",
+      "hidden_contact": "NOT_VERIFIED"
+    }
+  ],
+  "new_framing_findings": [],
+  "not_resolved": [
+    "Hidden contacts and physical thickness NOT_VERIFIED",
+    "OVR-VIS-001 interior layout visibility",
+    "OVR-VIS-002 sheet fine-detail limits",
+    "Source/design/human approval",
+    "Historical context-policy failures"
+  ],
+  "registration": "CANDIDATE_ONLY; director has not adopted these records into production state"
+}

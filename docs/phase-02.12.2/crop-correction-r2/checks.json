@@ -1,0 +1,75 @@
+{
+  "status": "PASS_SCOPED_DOCUMENT_AND_PACKET_CHECKS",
+  "checks": [
+    {
+      "name": "review-pack r2 full pinned binding and byte checks",
+      "result": "PASS",
+      "evidence": "pack-check.json"
+    },
+    {
+      "name": "review-pack r1 preservation",
+      "result": "PASS",
+      "evidence": "r1-preservation-check.json"
+    },
+    {
+      "name": "image ledger vs actual file base64 bytes",
+      "result": "PASS",
+      "encoded_bytes": 1443192,
+      "cap": 2000000,
+      "occurrences": 4
+    },
+    {
+      "name": "crop rectangle target containment",
+      "result": "PASS_RECTANGLES_ONLY",
+      "evidence": "crop-selection.json"
+    },
+    {
+      "name": "actual fresh visual review",
+      "result": "RESOLVED_CROP_FRAMING_ONLY",
+      "evidence": "reviewer/evidence.json"
+    },
+    {
+      "name": "python3 scripts/check_package.py",
+      "result": "PASS",
+      "stdout": "PASS package: 167 pinned files, 79 local links; no copied large media"
+    },
+    {
+      "name": "existing engineering receipt validator",
+      "result": "PASS",
+      "scope": "mechanical contract only; docs/phase-02.12.2/evidence.json"
+    },
+    {
+      "name": "new JSON parsing, local report links, exact copied reviewer receipts, original input hashes",
+      "result": "PASS"
+    },
+    {
+      "name": "git diff --check",
+      "result": "PASS"
+    },
+    {
+      "name": "unit suite",
+      "result": "NOT_RERUN",
+      "reason": "No implementation change; existing 216-test receipt retained, not claimed as a new run"
+    },
+    {
+      "name": "original full-size door/stairs/kitchen quality comparison",
+      "result": "NOT_VERIFIED"
+    },
+    {
+      "name": "hidden contacts, geometry, runtime parity",
+      "result": "NOT_VERIFIED"
+    },
+    {
+      "name": "human/design/source approval",
+      "result": "NOT_GRANTED"
+    },
+    {
+      "name": "historical phase context-policy compliance",
+      "result": "NOT_MET_UNCHANGED"
+    }
+  ],
+  "report_whitespace_words": 461,
+  "report_exact_tokens": "NOT_MEASURED",
+  "state": "UNCHANGED",
+  "coordinator_images_ingested_bytes": 0
+}

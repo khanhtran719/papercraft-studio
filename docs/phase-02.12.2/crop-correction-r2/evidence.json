@@ -1,0 +1,132 @@
+{
+  "status": "CROP_FRAMING_CORRECTION_VERIFIED_WITH_LIMITATIONS",
+  "phase_disposition": "PARTIAL; not blanket phase/design/geometry acceptance",
+  "scope": "02.12.2 review-pack output revision 2, film revision 3, sequence:n015-threshold",
+  "head_reviewed": "0b5e161b175294e830082d3f0119c15e21ea1a95",
+  "producer_context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "reviewer_execution": {
+    "thread_id": "01a23f43-cc88-7022-b3db-922e1d75da31",
+    "turn_id": "01a23f43-cd8e-7ef0-aac2-4784c817b25e",
+    "observed_status": "completed",
+    "generic_independent_AI_reviewer": true,
+    "custom_role_or_model_override": false,
+    "raw_files": [
+      {
+        "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-crops-r2-bj5q7w9l/reviewer/review.md",
+        "path": "docs/phase-02.12.2/crop-correction-r2/reviewer/review.md",
+        "sha256": "0829a0fa1f92f1866da5731525c91a6bec071cb98ab44ae79009740c30801311",
+        "bytes": 2660
+      },
+      {
+        "source": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02122-crops-r2-bj5q7w9l/reviewer/evidence.json",
+        "path": "docs/phase-02.12.2/crop-correction-r2/reviewer/evidence.json",
+        "sha256": "48443b2a2a6e7c772b957e3ed8c5d159d0ee767f730dffa9ae4ac925b63797ce",
+        "bytes": 6657
+      }
+    ]
+  },
+  "pack": {
+    "index": {
+      "path": "films/bon-phong-mot-can-nha/media/review-pack-02.12.2-r2/index.json",
+      "sha256": "c39b5b4250cf634900eaa69388dbfdc754dce7ed8282247b309467ca6535eea5"
+    },
+    "budget": {
+      "file_bytes": 1082391,
+      "encoded_bytes": 1443192,
+      "cap_encoded_bytes": 2000000,
+      "margin_encoded_bytes": 556808,
+      "occurrences": 4,
+      "transport_bytes": "NOT_MEASURED"
+    },
+    "status": "BUILT",
+    "review_status": "NOT_VERIFIED"
+  },
+  "visual_outcome": {
+    "crop_framing": "RESOLVED for supplied prior IDs",
+    "geometry": "NOT_VERIFIED",
+    "runtime_parity": "NOT_VERIFIED",
+    "full_contact": "NOT_VERIFIED",
+    "approval": "NOT_GRANTED",
+    "source_design_approval": "NOT_GRANTED",
+    "G4": "NOT_GRANTED; human acceptance required"
+  },
+  "resolutions": "resolution.json",
+  "telemetry": {
+    "meaning": "last-input proxy, not occupancy; cumulative tokens not used as occupancy",
+    "start": [
+      "2026-12-04T04:15:42.242Z",
+      29485
+    ],
+    "before_images": [
+      "2026-12-04T04:16:20.750Z",
+      35733
+    ],
+    "after_images": [
+      "2026-12-04T04:18:21.419Z",
+      51264
+    ],
+    "pre_output": [
+      "2026-12-04T04:19:47.703Z",
+      58597
+    ],
+    "before_final": [
+      "2026-12-04T04:21:43.175Z",
+      62786
+    ],
+    "active_context_tokens": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "checkpoint": "Compact handoff; no further large reads",
+    "stop_large_reads_threshold": 80000
+  },
+  "budgets": {
+    "cap_encoded_bytes": 2000000,
+    "file_bytes": 1082391,
+    "file_encoded_bytes": 1443192,
+    "returned_encoded_bytes": 1443192,
+    "emitted_encoded_bytes": 1443192,
+    "margin_encoded_bytes": 556808,
+    "loads": 4,
+    "returns": 4,
+    "emissions": 4,
+    "repeats": 0,
+    "transport_bytes": "NOT_MEASURED"
+  },
+  "coordinator": {
+    "ingested_image_bytes": 0,
+    "context_policy": "STOP_LARGE_READS from inherited over-budget session; bounded metadata only",
+    "active_context_tokens": "NOT_MEASURED"
+  },
+  "technical_checks": {
+    "full_pack_hash_binding_check": "PASS",
+    "actual_base64_counts_and_reviewer_ledger": "PASS",
+    "crop_boxes_contain_prior_target_boxes": "PASS_GEOMETRIC_RECTANGLES_ONLY",
+    "python_unit_suite": "NOT_RERUN; unchanged helper implementation, retain 216-test receipt from 7ac6221",
+    "prior_engineering_evidence_validator": "PASS_REEXECUTED_MECHANICAL_ONLY",
+    "package": "See checks.json"
+  },
+  "canonical_state_handoff": {
+    "path": "state-handoff-observed.json",
+    "action": "AWAIT_PACKET_REGISTRATION",
+    "dispatch": false,
+    "revision": 3,
+    "state_sha256": "36a9e000e8863236eeadf31228fdffeb5e855c4a6ccaf1aa0f3cb23da1991cf8",
+    "note": "Read-only generated projection; does not register new outputs or grant approval. Process observation is short-lived, not permanent state."
+  },
+  "unchanged": [
+    "r1 pack and historical receipts",
+    "original R4/pass04 images",
+    "production-state, source/classification/profile/authority and G1-G4",
+    "user final-report.md"
+  ],
+  "not_done": [
+    "Scene render",
+    "Runtime geometry/contact test",
+    "Preview-production parity proof",
+    "Original full-size door/stairs/kitchen perception",
+    "Source/design/human approval",
+    "Production-state registration",
+    "Phase .3-.6",
+    "Push/merge"
+  ],
+  "context_history": "Earlier context-policy failures remain NOT_MET; this fresh review does not retroactively repair them."
+}
