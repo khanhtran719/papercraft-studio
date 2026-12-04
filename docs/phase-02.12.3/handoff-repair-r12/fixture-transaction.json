@@ -1,0 +1,10 @@
+{
+  "transaction": {
+    "status": "COMMITTED",
+    "revision": 12,
+    "sha256": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+    "previous": "history/production-state.r11.8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a.json"
+  },
+  "wrong_hash_rejected": "file hash mismatch: production/phase-02.12.3/r12/handoff-resolution-assessment.json",
+  "previous_snapshot_exact": true
+}

@@ -1,0 +1,38 @@
+{
+  "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+  "kind": "director_assessment",
+  "parent_revision": 11,
+  "parent_state_sha256": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+  "scope": "sequence:n015-threshold",
+  "targets": {
+    "p02123-helper-report": {
+      "version": 1,
+      "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+    }
+  },
+  "result": "PASS",
+  "code_sha256": {
+    "runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+    "studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+    "tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a"
+  },
+  "integrated_verification_sha256": "393505ed1cf9b655ad8bfef9710a75884436489cdac444d73f824309de846e50",
+  "independent_review_sha256": "e8871c80db8cc50874eed0d760428c3fd82db54eefe8625455744a5f956e304d",
+  "independent_fix_review_sha256": "34d4e2daa446a01372e856e44b8c5fe07c65e0be3742fc960a5d798f0ae90b79",
+  "actual_rev11": {
+    "guard_json_bytes": 3132,
+    "action": "RESOLVE_FINDINGS",
+    "state_sha256": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a"
+  },
+  "checks": [
+    "Real rev11 standard handoff <=16000 with same blockers/source/authority/gates.",
+    "243 project tests, package check and engineering receipt validator pass on exact integrated bytes.",
+    "Independent review found two P2 defects; regression RED/GREEN and independent follow-up retained."
+  ],
+  "limitations": [
+    "Assessment resolves helper byte-cap finding only; not visual/source/G1 approval.",
+    "Fresh actual CLI consumer after reconciliation recorded separately, not assumed here.",
+    "Source PENDING; G1 HOLD; no renders/images/animation/TTS/full film; no Phase .4–.6."
+  ]
+}

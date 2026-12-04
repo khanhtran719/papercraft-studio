@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "record_id": "727c38cc8915cae4e03acfd9375df1bf34fa12afe06ff2e3ad8878d85e3da217",
+  "check_id": "red",
+  "attempt_id": "bffff57917544e8ab47d1ca3e9a6a525",
+  "command": [
+    "python3",
+    "-m",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]",
+    "-s",
+    "[REDACTED ARG]",
+    "-p",
+    "[REDACTED ARG]",
+    "-v"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+  "started": "2026-12-04T06:52:22.401492+00:00",
+  "finished": "2026-12-04T06:52:22.579740+00:00",
+  "exit_code": 1,
+  "scope_hashes": {
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/tests/test_handoff_projection.py": "b75c186bf510ab0602e31f6906396a1af6341b5165cfd69146299c315e0e78c0"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "    need(len(encoded) <= maximum, 'handoff exceeds byte budget; narrow explicit scope')\nruntime.validation.studio.ContractError: handoff exceeds byte budget; narrow explicit scope\nRan 5 tests in 0.104s\nFAILED (failures=3, errors=2)",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 69
+}

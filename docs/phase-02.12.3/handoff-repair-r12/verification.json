@@ -1,0 +1,203 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Read-only projection changes consumer payload; whole graph validation and all writers remain unchanged.",
+  "invariants": {
+    "P": "Exact rev11 state, authority, source/profile and all blockers survive bounded projection",
+    "S": "Relevant task snapshots, outputs and ownership are exact and appear once",
+    "F": "Invalid/stale/missing/unknown inputs and truly oversized relevant packets refuse or block"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_handoff_projection.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "rev11",
+      "category": "changed-behavior",
+      "invariants": [
+        "P"
+      ],
+      "failure_mode": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "technique": "contract",
+      "oracle": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "task",
+      "category": "boundary",
+      "invariants": [
+        "S"
+      ],
+      "failure_mode": "Canonical task snapshots/reservation and exact owner fields",
+      "technique": "contract",
+      "oracle": "Canonical task snapshots/reservation and exact owner fields",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "guard",
+      "category": "failure",
+      "invariants": [
+        "F"
+      ],
+      "failure_mode": "Production-state contract denial rules and oversize refusal",
+      "technique": "contract",
+      "oracle": "Production-state contract denial rules and oversize refusal",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "package",
+      "category": "boundary",
+      "invariants": [
+        "S"
+      ],
+      "failure_mode": "Package/consumer regression",
+      "technique": "contract",
+      "oracle": "Existing repository package checker",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "focused",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-p",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771",
+      "attempt_id": "a478df931e844947a96d2920a3006680",
+      "artifact": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/a478df931e844947a96d2920a3006680/receipt.json",
+      "artifact_sha256": "773a38e10ea88b7757a064c6b97ea63922c50e4fb90f232a4766aa47109b9029",
+      "attempts": [
+        {
+          "attempt_id": "a478df931e844947a96d2920a3006680",
+          "intent": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/a478df931e844947a96d2920a3006680/intent.json",
+          "intent_sha256": "6d0714ac95c4b1dabed8c452e4d47171bc56dc189a7455672d0685dd3efda6e4",
+          "artifact": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/a478df931e844947a96d2920a3006680/receipt.json",
+          "artifact_sha256": "773a38e10ea88b7757a064c6b97ea63922c50e4fb90f232a4766aa47109b9029",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "suite",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "record_id": "f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771",
+      "attempt_id": "e53f334bc57647669fbf0e4e20a1161d",
+      "artifact": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/e53f334bc57647669fbf0e4e20a1161d/receipt.json",
+      "artifact_sha256": "e4dd1d1d826db8c89751794bbd631c6cbc358ac26f1d973446388d952f626f66",
+      "attempts": [
+        {
+          "attempt_id": "e53f334bc57647669fbf0e4e20a1161d",
+          "intent": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/e53f334bc57647669fbf0e4e20a1161d/intent.json",
+          "intent_sha256": "0213da6954bc9bf728dbbb6db4dfd913300f1938e80773c1cc5cea7a308c13df",
+          "artifact": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/e53f334bc57647669fbf0e4e20a1161d/receipt.json",
+          "artifact_sha256": "e4dd1d1d826db8c89751794bbd631c6cbc358ac26f1d973446388d952f626f66",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "command": [
+        "python3",
+        "[REDACTED ARG]"
+      ],
+      "record_id": "605de37d053611fc9cfeaf75cb3d6b98db8bcb2a4009147d82977508a7c015fa",
+      "attempt_id": "51d49b77db4e42b6b5786430c28e5bb7",
+      "artifact": "check-evidence/605de37d053611fc9cfeaf75cb3d6b98db8bcb2a4009147d82977508a7c015fa/51d49b77db4e42b6b5786430c28e5bb7/receipt.json",
+      "artifact_sha256": "430939e0633fb6cdecbdfef5ae05fa5955343cbf2f30063930a487d1bb22b63f",
+      "attempts": [
+        {
+          "attempt_id": "d7ca064dced4475586297e2e06658e78",
+          "intent": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/d7ca064dced4475586297e2e06658e78/intent.json",
+          "intent_sha256": "01de64e3872d6353e6229533c4861e07418187fa55761134dca9a5cb7ae1936f",
+          "artifact": "check-evidence/f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771/d7ca064dced4475586297e2e06658e78/receipt.json",
+          "artifact_sha256": "5867b15fa648405ee85681ac9339af195e5dd0d0040d98616a6bcf2a70adce85",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "51d49b77db4e42b6b5786430c28e5bb7",
+          "intent": "check-evidence/605de37d053611fc9cfeaf75cb3d6b98db8bcb2a4009147d82977508a7c015fa/51d49b77db4e42b6b5786430c28e5bb7/intent.json",
+          "intent_sha256": "a59ca1754fe8e535f2e4fd079bad321ddb38098507b847154c35cd1817dbae1c",
+          "artifact": "check-evidence/605de37d053611fc9cfeaf75cb3d6b98db8bcb2a4009147d82977508a7c015fa/51d49b77db4e42b6b5786430c28e5bb7/receipt.json",
+          "artifact_sha256": "430939e0633fb6cdecbdfef5ae05fa5955343cbf2f30063930a487d1bb22b63f",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No rendered views/design approval, geometry clearance, animation, TTS, full-film or phase completion.",
+    "Fresh actual integrated CLI resume will be recorded separately after state reconciliation."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "encoded_images_bytes": 0,
+  "active_context": "NOT_MEASURED",
+  "transport_bytes": "NOT_MEASURED",
+  "primary_checkpoint": {
+    "last_input_proxy": 81742,
+    "active_context": "NOT_MEASURED",
+    "transport_bytes": "NOT_MEASURED",
+    "encoded_images": 0,
+    "policy": "Stop new large reads; compact results only; no forced compaction",
+    "observed_at_unix": 1796368051.483018
+  },
+  "author_budget_stop": {
+    "input_proxy": 79856,
+    "reason": "stop new large reads",
+    "signal": "SIGINT"
+  },
+  "aborted_review_budget_stop": {
+    "input_proxy": 81643,
+    "reason": "stop new large reads",
+    "signal": "SIGINT"
+  },
+  "cli": {
+    "review2": {
+      "thread_id": "01a23fe2-c49b-75d0-a60f-2fd70dd1c8a6",
+      "last_input_proxy": 64029,
+      "active_context": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_images": 0
+    },
+    "review3": {
+      "thread_id": "01a23fe6-8bb5-7dd1-a405-85d422418732",
+      "last_input_proxy": 54946,
+      "active_context": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_images": 0
+    },
+    "consumer": {
+      "thread_id": "01a23feb-21c8-77c2-a03e-3b51ff3f3e45",
+      "last_input_proxy": 27683,
+      "active_context": "NOT_MEASURED",
+      "transport_bytes": "NOT_MEASURED",
+      "encoded_images": 0
+    }
+  },
+  "policy_compliance": "NOT_CLAIMED: primary and one review crossed 80k proxy; stopped new large primary reads and terminated review, no forced compaction.",
+  "primary_latest_input_proxy": 169640
+}

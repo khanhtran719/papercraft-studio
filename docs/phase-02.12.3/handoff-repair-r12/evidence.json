@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "status": "PARTIAL/HOLD for Phase02.12.3; handoff repair tested",
+  "parent_head": "dd92d38260da0f722770455d6aa5d61f311da7f3",
+  "state_revision": 12,
+  "state_sha256": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+  "code_sha256": {
+    "runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+    "studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+    "tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a"
+  },
+  "integrated_checks": {
+    "suite": "PASS 243 tests",
+    "focused": "PASS 7 tests",
+    "package": "PASS 167 pinned files, 79 local links",
+    "receipt_validator": "PASS"
+  },
+  "independent_review": [
+    "review2/result.json",
+    "review3/result.json"
+  ],
+  "actual_fresh_cli": "consumer/result.json",
+  "transaction": "r12-transaction.json",
+  "fixture_transaction": "fixture-transaction.json",
+  "metrics": "metrics.json",
+  "next_packet": "next-packet.json",
+  "red_receipts_preserved": true,
+  "baseline_files_verified": 2309,
+  "baseline_manifest_local": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/baseline.json",
+  "baseline_manifest_sha256": "d7a7f69077bba252d070f68a7bc5a5ba87dba2f331987de23ec97ea4f4e7f0d1",
+  "unrelated_final_report_sha256": "72adcc30518e65e01f43498f72d7a9f81d18948e0c4e50175638519dbda7e084",
+  "limitations": [
+    "No static visual production, no layout/cast/look review acceptance or freeze.",
+    "Source PENDING/G1 HOLD; G2-G4 NOT_RUN.",
+    "Fresh CLI is actual read-only handoff consumption, not execution of a production task.",
+    "No complete phase acceptance, full-film render, .4-.6 or Phase03.",
+    "No cap-compliance claim for coordinator; tokens/bytes/transport measured separately."
+  ]
+}

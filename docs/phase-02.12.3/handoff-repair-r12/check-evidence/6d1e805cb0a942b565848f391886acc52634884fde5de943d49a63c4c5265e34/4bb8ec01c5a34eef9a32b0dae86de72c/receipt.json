@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "record_id": "6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34",
+  "check_id": "suite",
+  "attempt_id": "4bb8ec01c5a34eef9a32b0dae86de72c",
+  "command": [
+    "python3",
+    "-m",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]",
+    "-s",
+    "[REDACTED ARG]",
+    "-v"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+  "started": "2026-12-04T07:05:45.119120+00:00",
+  "finished": "2026-12-04T07:05:59.908727+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/runtime/validation/state_io.py": "bac570dc722581e448efc2ce71ad33023daaddfec2f879f35251dc0fe728456f",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/studio/contracts/production-state.md": "0f48f550f87095aabdcc323666e71d41153a0e83712c199cb7092108a260b128",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/tests/test_handoff_projection.py": "b75c186bf510ab0602e31f6906396a1af6341b5165cfd69146299c315e0e78c0"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 241 tests in 14.645s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 244
+}

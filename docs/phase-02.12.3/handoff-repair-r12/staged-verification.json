@@ -1,0 +1,266 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Read-only projection changes consumer payload; whole graph validation and all writers remain unchanged.",
+  "invariants": {
+    "P": "Exact rev11 state, authority, source/profile and all blockers survive bounded projection",
+    "S": "Relevant task snapshots, outputs and ownership are exact and appear once",
+    "F": "Invalid/stale/missing/unknown inputs and truly oversized relevant packets refuse or block"
+  },
+  "scope_files": [
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/runtime/validation/state_io.py",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/studio/contracts/production-state.md",
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/tests/test_handoff_projection.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "rev11",
+      "category": "changed-behavior",
+      "invariants": [
+        "P"
+      ],
+      "failure_mode": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "technique": "contract",
+      "oracle": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "task",
+      "category": "boundary",
+      "invariants": [
+        "S"
+      ],
+      "failure_mode": "Canonical task snapshots/reservation and exact owner fields",
+      "technique": "contract",
+      "oracle": "Canonical task snapshots/reservation and exact owner fields",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "guard",
+      "category": "failure",
+      "invariants": [
+        "F"
+      ],
+      "failure_mode": "Production-state contract denial rules and oversize refusal",
+      "technique": "contract",
+      "oracle": "Production-state contract denial rules and oversize refusal",
+      "check_ids": [
+        "focused",
+        "suite"
+      ]
+    },
+    {
+      "id": "package",
+      "category": "boundary",
+      "invariants": [
+        "S"
+      ],
+      "failure_mode": "Package/consumer regression",
+      "technique": "contract",
+      "oracle": "Existing repository package checker",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "focused",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-p",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34",
+      "attempt_id": "cbda79b122c74dd285c480a8a70d97fb",
+      "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/cbda79b122c74dd285c480a8a70d97fb/receipt.json",
+      "artifact_sha256": "17f70cbc71fdf762c63b27c53d3d22229e5cce4ab36ac3f4faa7b8dc75b8f5cb",
+      "attempts": [
+        {
+          "attempt_id": "3ffced8097f24a1a8741c0e152fe326f",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/3ffced8097f24a1a8741c0e152fe326f/intent.json",
+          "intent_sha256": "7218f225f7707d5487730e8830bc1defcb032f5b42c3e717f7cbbcf5ada86e7e",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/3ffced8097f24a1a8741c0e152fe326f/receipt.json",
+          "artifact_sha256": "310f89c34d681089a2d91b0f608e1158c5cb40e62ebd08715cdbaa0f4d82bb6d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "083c5e7058314d048218f88e273004c6",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/083c5e7058314d048218f88e273004c6/intent.json",
+          "intent_sha256": "fee4a4738768c77fab305680e2ee126626d61659742895be18a7d042809bbe3a",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/083c5e7058314d048218f88e273004c6/receipt.json",
+          "artifact_sha256": "c8481940a2a34a8d765222091634e47680d73e827a7003f564e9fae10e107565",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "e5012d6eed6d454abe7ee93d0e5eae9f",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/e5012d6eed6d454abe7ee93d0e5eae9f/intent.json",
+          "intent_sha256": "b8808692dec1748bb380ca1eb5c2bbb4a45fa2a477977f1c9c660d7b06e7e0fe",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/e5012d6eed6d454abe7ee93d0e5eae9f/receipt.json",
+          "artifact_sha256": "3da867c1bdac47122ff578ed71e3a7b429e2e6232a6d5d2bfc620e4bb4087561",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "cbda79b122c74dd285c480a8a70d97fb",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/cbda79b122c74dd285c480a8a70d97fb/intent.json",
+          "intent_sha256": "b90a193132bfc96d9f71d660ee735857fa57e8493a08ab75e8beb7c2fc313dc1",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/cbda79b122c74dd285c480a8a70d97fb/receipt.json",
+          "artifact_sha256": "17f70cbc71fdf762c63b27c53d3d22229e5cce4ab36ac3f4faa7b8dc75b8f5cb",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "suite",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34",
+      "attempt_id": "45ef3854ac1f4d6faa187ccc86f0a274",
+      "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/45ef3854ac1f4d6faa187ccc86f0a274/receipt.json",
+      "artifact_sha256": "9b214ef23a27b21bf64d503e58ec5f81d16bf9595c06974b147bdb9cbe73976b",
+      "attempts": [
+        {
+          "attempt_id": "bdbd92c0bf504ad7b0e6a8d951eb3b5e",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/bdbd92c0bf504ad7b0e6a8d951eb3b5e/intent.json",
+          "intent_sha256": "049484c9b9c7010cb32ed758726d849ef4938d1e22a133799f233b2ee26f67ef",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/bdbd92c0bf504ad7b0e6a8d951eb3b5e/receipt.json",
+          "artifact_sha256": "2291b623f96b485b278d16fa8a8a523c7efc705955b388bed73c030cbe7fec14",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "4bb8ec01c5a34eef9a32b0dae86de72c",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/4bb8ec01c5a34eef9a32b0dae86de72c/intent.json",
+          "intent_sha256": "698c367bc038ba213c65ceffca49949dd2f6fcae1454ec6d9b019844db71404d",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/4bb8ec01c5a34eef9a32b0dae86de72c/receipt.json",
+          "artifact_sha256": "af725e4194863dfb0960c25eee4bb18f598f7535a0f4e0eacf5ef61f33d9cbd8",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "aa91a07e5f504fefb5285900e2baf1aa",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/aa91a07e5f504fefb5285900e2baf1aa/intent.json",
+          "intent_sha256": "748b8bbd23e52a9c02ed364f1538e49f4f90a933212a0e2bd341dffcd016ed9d",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/aa91a07e5f504fefb5285900e2baf1aa/receipt.json",
+          "artifact_sha256": "a49445c904d767d5ba2c6166e1846537bce156a4505af5813034ce558803678f",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "45ef3854ac1f4d6faa187ccc86f0a274",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/45ef3854ac1f4d6faa187ccc86f0a274/intent.json",
+          "intent_sha256": "6a40a52ebccc63dcb854cd21be1511bc6aabf13f8845ad904facfe315d20bd9f",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/45ef3854ac1f4d6faa187ccc86f0a274/receipt.json",
+          "artifact_sha256": "9b214ef23a27b21bf64d503e58ec5f81d16bf9595c06974b147bdb9cbe73976b",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "[REDACTED ARG]"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+      "safe_output_patterns": [
+        "Ran [0-9]+ tests? in [0-9.]+s",
+        "OK",
+        "PASS package: .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34",
+      "attempt_id": "b06c130bda014865ac4153da2afbe70d",
+      "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/b06c130bda014865ac4153da2afbe70d/receipt.json",
+      "artifact_sha256": "fae4157cf3e468ebb29e1f82fe6d3730507ec1bf1d32e4314163d8f2d64ac514",
+      "attempts": [
+        {
+          "attempt_id": "0969f8d6812e477691936b90585447be",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/0969f8d6812e477691936b90585447be/intent.json",
+          "intent_sha256": "0c4fad3d326b00744a06acae502306fc43fe2434a49e838a869c4947c66f7b6d",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/0969f8d6812e477691936b90585447be/receipt.json",
+          "artifact_sha256": "099ea343903e19f3bd4eb1dfb4d0a481f32005deb206942301c93f72e5421177",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "450270ffabb24171b8fe8b12eb702a75",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/450270ffabb24171b8fe8b12eb702a75/intent.json",
+          "intent_sha256": "c33c2a1ad5cc8ea28da844850afecb8dfd9d21013c213c60b78218cb4b76c824",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/450270ffabb24171b8fe8b12eb702a75/receipt.json",
+          "artifact_sha256": "850f6ee3b4ab7785bac06b9222ae9ecf635d23023630467d34bb17740ab5d2d5",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "b06c130bda014865ac4153da2afbe70d",
+          "intent": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/b06c130bda014865ac4153da2afbe70d/intent.json",
+          "intent_sha256": "8da4825576df38c23eda3adf343152de3d9f7b9838d2d59e4cedd2c123d71d4b",
+          "artifact": "check-evidence/6d1e805cb0a942b565848f391886acc52634884fde5de943d49a63c4c5265e34/b06c130bda014865ac4153da2afbe70d/receipt.json",
+          "artifact_sha256": "fae4157cf3e468ebb29e1f82fe6d3730507ec1bf1d32e4314163d8f2d64ac514",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "Required checks pending; no production resume/adoption or independent review.",
+    "Author CLI stopped by context guard at last-input proxy79856 before receipt runs/final report; checks below executed by coordinator on unchanged staged bytes."
+  ]
+}

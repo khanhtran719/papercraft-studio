@@ -1,0 +1,20 @@
+{
+  "error": "handoff exceeds byte budget; narrow explicit scope",
+  "measurements": [
+    {
+      "bytes": 1167,
+      "maximum": 16000,
+      "action": null
+    },
+    {
+      "bytes": 872,
+      "maximum": 16000,
+      "action": null
+    },
+    {
+      "bytes": 18161,
+      "maximum": 16000,
+      "action": "RESOLVE_FINDINGS"
+    }
+  ]
+}

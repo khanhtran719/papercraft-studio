@@ -1,0 +1,53 @@
+{
+  "probes": [
+    {
+      "case": "stale_reservation_expected_snapshot_lost",
+      "reproduced": true,
+      "validation": "PASS",
+      "expected_snapshot": {
+        "version": 1,
+        "sha256": "a7ca45de4e0808b63c55b9a84c0c4f7fbb6bab66d0b4460f40aa86d916c6336f"
+      },
+      "projected_profile": {
+        "id": "profile",
+        "path": "profile.txt",
+        "kind": "profile",
+        "owner": "producer",
+        "version": 2,
+        "sha256": "3ed56ed95a513e1938fa6d7f70a7762ce6b46dd8bded8ae8972d37f4977b089d",
+        "status": "READY"
+      },
+      "action": "RECONCILE_TASK",
+      "inspect_retains_expected_snapshot": true,
+      "handoff_and_reconcile_omit_expected_snapshot": true,
+      "canonical_bytes_unchanged": true
+    },
+    {
+      "case": "validation_failure_projection_crash",
+      "reproduced": true,
+      "inspect_validation": {
+        "status": "BLOCKED",
+        "error": "finding missing affected"
+      },
+      "inspect_blockers": [
+        {
+          "code": "RECONCILE_INPUTS",
+          "refs": [
+            "finding missing affected"
+          ]
+        },
+        {
+          "code": "RESOLVE_FINDINGS",
+          "refs": [
+            "broken"
+          ]
+        }
+      ],
+      "errors": {
+        "handoff": "KeyError('affected')",
+        "reconcile_plan": "KeyError('affected')"
+      },
+      "canonical_bytes_unchanged": true
+    }
+  ]
+}

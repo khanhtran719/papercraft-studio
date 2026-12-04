@@ -1,0 +1,194 @@
+{
+  "CODEX_THREAD_ID": "01a23feb-21c8-77c2-a03e-3b51ff3f3e45",
+  "actual_resume_kind": "fresh independent CLI consuming integrated production state read-only",
+  "command": [
+    "python3",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py",
+    "handoff",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha",
+    "--expected-revision",
+    "12",
+    "--scope",
+    "sequence:n015-threshold",
+    "--observation",
+    "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/continue-dpc3t5bd/consumer/observation.json"
+  ],
+  "command_exit": 0,
+  "packet": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": 12,
+    "stage": "A",
+    "mode": "pilot-only",
+    "scope": "sequence:n015-threshold",
+    "state_sha256": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+    "source_approval": "PENDING",
+    "authority": {
+      "actor": "user",
+      "external_provenance": "Current chat 2026-12-03: “Dùng FLAGSHIP-015, cho phép đến pilot G2”; details pilot/authorization.json.",
+      "film_id": "bon-phong-mot-can-nha",
+      "source": {
+        "version": 1,
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8"
+      },
+      "scope": "sequence:n015-threshold"
+    },
+    "artifacts": [
+      {
+        "id": "source",
+        "path": "source.txt",
+        "kind": "source",
+        "owner": "intake",
+        "version": 1,
+        "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+        "status": "FROZEN"
+      },
+      {
+        "id": "profile",
+        "path": "effective-profile.json",
+        "kind": "profile",
+        "owner": "coordinator-n015",
+        "version": 1,
+        "sha256": "2c2f54c496cbfa0241fbd7716e615c5d0835422272164eaeaaf6b2b60bd45a71",
+        "status": "READY"
+      }
+    ],
+    "gates": {
+      "G1": {
+        "status": "HOLD",
+        "scope": "full-film",
+        "evidence_ids": []
+      },
+      "G2": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G3": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G4": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      }
+    },
+    "blockers": [],
+    "candidates": [],
+    "validation": {
+      "status": "PASS",
+      "claim": "mechanical-contract-only",
+      "artifacts": 39,
+      "stale_tasks": [],
+      "limitations": [
+        "No artistic quality, execution authenticity, OS writer lock or render validation"
+      ]
+    },
+    "output_reservations": [],
+    "dispatch": false,
+    "limitations": [
+      "Explicit candidate paths only; no recursive discovery.",
+      "Process observation is operator evidence, not global process surveillance.",
+      "No approval, render or independent-review claim."
+    ],
+    "budgets": {
+      "soft_tokens": 60000,
+      "stop_tokens": 80000,
+      "encoded_image_bytes": 2000000,
+      "handoff_bytes": 16000
+    },
+    "metrics": {
+      "active_tokens": "NOT_MEASURED",
+      "encoded_image_bytes": 0,
+      "transport_bytes": "NOT_MEASURED"
+    },
+    "budget_status": "NOT_MEASURED",
+    "task": null,
+    "action": "AWAIT_PACKET_REGISTRATION",
+    "next_step": {
+      "action": "AWAIT_PACKET_REGISTRATION",
+      "owner": "director",
+      "instruction": "Reconcile this blocker or await the explicit decision; do not dispatch or retry."
+    },
+    "findings": [],
+    "outstanding_decisions": []
+  },
+  "current_checkpoint.next_action": "Director registers ONE fresh visual producer and absent output reservations for N015 floorplan → greybox → cast/lookdev → production camera/light stills using design-r1. Source remains PENDING, G1 HOLD; no .4–.6 or full-film render.",
+  "state_path": "/Users/trankhanh/MyFolder/Tools/papercraft-studio/films/bon-phong-mot-can-nha/production-state.json",
+  "hash_before": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+  "hash_after": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+  "root_state_unchanged": true,
+  "expected_parent_state_binding": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+  "matches_expected_parent_state_binding": true,
+  "byte_metrics": {
+    "stdout_bytes": 2212,
+    "json_dumps_ensure_ascii_false_conservative_bytes": 2352,
+    "transport": "NOT_MEASURED",
+    "active_context": "NOT_MEASURED",
+    "images": 0
+  },
+  "stderr": "",
+  "elapsed_seconds": 0.07443825000000001,
+  "observed_limitations": [
+    "Read-only acceptance check; no future task executed or approval granted.",
+    "Does not establish visual or user acceptance.",
+    "Only production-state file hash compared; no repository-wide hash scan.",
+    "Explicit candidate paths only; no recursive discovery.",
+    "Process observation is operator evidence, not global process surveillance.",
+    "No approval, render or independent-review claim.",
+    "No artistic quality, execution authenticity, OS writer lock or render validation"
+  ],
+  "packet_binding_matches_current_state": true,
+  "parsed_fields": {
+    "revision": 12,
+    "state_sha256": "d19dec4f36418ec8916378b9e5c3503d78e90260725df01b1a8f603f6e5a6f53",
+    "scope": "sequence:n015-threshold",
+    "blockers": [],
+    "source_approval": "PENDING",
+    "gates": {
+      "G1": {
+        "status": "HOLD",
+        "scope": "full-film",
+        "evidence_ids": []
+      },
+      "G2": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G3": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      },
+      "G4": {
+        "status": "NOT_RUN",
+        "scope": "sequence:n015-threshold",
+        "evidence_ids": []
+      }
+    },
+    "action": "AWAIT_PACKET_REGISTRATION",
+    "next_step": {
+      "action": "AWAIT_PACKET_REGISTRATION",
+      "owner": "director",
+      "instruction": "Reconcile this blocker or await the explicit decision; do not dispatch or retry."
+    },
+    "dispatch": false,
+    "validation": {
+      "status": "PASS",
+      "claim": "mechanical-contract-only",
+      "artifacts": 39,
+      "stale_tasks": [],
+      "limitations": [
+        "No artistic quality, execution authenticity, OS writer lock or render validation"
+      ]
+    }
+  },
+  "next_permissible_action": {
+    "packet_action": "AWAIT_PACKET_REGISTRATION",
+    "owner": "director",
+    "detail": "Director registers ONE fresh visual producer and absent output reservations for N015 floorplan → greybox → cast/lookdev → production camera/light stills using design-r1. Source remains PENDING, G1 HOLD; no .4–.6 or full-film render.",
+    "execution_authorized_by_this_check": false
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "film_id": "bon-phong-mot-can-nha",
-  "revision": 11,
+  "revision": 12,
   "mode": "pilot-only",
   "stage": "A",
   "source_id": "source",
@@ -1541,6 +1541,31 @@
         "Source PENDING, G1 HOLD; no visual freeze/render/geometry clearance/user acceptance.",
         "CLI turn failure cause UNKNOWN; no confirmed 413."
       ]
+    },
+    {
+      "id": "p02123-handoff-resolution",
+      "path": "production/phase-02.12.3/r12/handoff-resolution-assessment.json",
+      "sha256": "1586d72fce1960cff8db841b3d95eab61a5f2e3a0a615c8118941fce108b2b2d",
+      "kind": "assessment",
+      "actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "context": "01a23ee4-a039-7390-bc6d-3b9951e53238",
+      "targets": {
+        "p02123-helper-report": {
+          "version": 1,
+          "sha256": "a853acfa17196dec9d6df84ae2faa20f0b094a28f9234e1511331638ebeda238"
+        }
+      },
+      "result": "PASS",
+      "checks": [
+        "Real rev11 standard handoff <=16000 with same blockers/source/authority/gates.",
+        "243 project tests, package check and engineering receipt validator pass on exact integrated bytes.",
+        "Independent review found two P2 defects; regression RED/GREEN and independent follow-up retained."
+      ],
+      "limitations": [
+        "Assessment resolves helper byte-cap finding only; not visual/source/G1 approval.",
+        "Fresh actual CLI consumer after reconciliation recorded separately, not assumed here.",
+        "Source PENDING; G1 HOLD; no renders/images/animation/TTS/full film; no Phase .4–.6."
+      ]
     }
   ],
   "findings": [
@@ -1562,11 +1587,14 @@
       "id": "p02123-handoff-whole-registry-cap",
       "severity": "MAJOR",
       "blocking": true,
-      "status": "OPEN",
+      "status": "RESOLVED",
       "summary": "Standard handoff includes full artifact inventory plus duplicated reservations and exceeds 16000 UTF-8 JSON bytes on actual current state. Fix task-bounded projection while preserving all blockers/authority; no cap increase.",
       "locator": "production/phase-02.12.3/r11/handoff-cap-assessment.json",
       "affected": [
         "p02123-helper-report"
+      ],
+      "resolution_evidence_ids": [
+        "p02123-handoff-resolution"
       ]
     }
   ],
@@ -1640,6 +1668,13 @@
       "stage": "A",
       "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
       "next_action": "Repair only bounded handoff projection using this exact state in a fresh CLI context; reproduce oversize RED, preserve all blockers/authority, test ≤16000-byte GREEN before assigning visual outputs."
+    },
+    {
+      "id": "p02123-handoff-r12",
+      "revision": 12,
+      "stage": "A",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "next_action": "Director registers ONE fresh visual producer and absent output reservations for N015 floorplan → greybox → cast/lookdev → production camera/light stills using design-r1. Source remains PENDING, G1 HOLD; no .4–.6 or full-film render."
     }
   ],
   "outstanding_decisions": [
@@ -1686,7 +1721,7 @@
     "scope": "sequence:n015-threshold"
   },
   "director_actor": "01a23ee4-a039-7390-bc6d-3b9951e53238",
-  "revision_reason": "Record actual standard handoff byte-cap failure; preserve successful technical module transfer and all approval holds.",
+  "revision_reason": "Resolve independently reviewed bounded handoff projection after exact integrated tests; no design/source/gate approval.",
   "output_reservations": [
     {
       "id": "reserve-p02123-canonical-layout",

@@ -1,0 +1,109 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Read-only projection changes consumer payload; whole graph validation and all writers remain unchanged.",
+  "invariants": {
+    "P": "Exact rev11 state, authority, source/profile and all blockers survive bounded projection",
+    "S": "Relevant task snapshots, outputs and ownership are exact and appear once",
+    "F": "Invalid/stale/missing/unknown inputs and truly oversized relevant packets refuse or block"
+  },
+  "scope_files": [
+    "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work/tests/test_handoff_projection.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "rev11",
+      "category": "changed-behavior",
+      "invariants": [
+        "P"
+      ],
+      "failure_mode": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "technique": "contract",
+      "oracle": "Pinned state hash/revision and user requirement <=16000, RESOLVE_FINDINGS",
+      "check_ids": [
+        "red"
+      ]
+    },
+    {
+      "id": "task",
+      "category": "boundary",
+      "invariants": [
+        "S"
+      ],
+      "failure_mode": "Canonical task snapshots/reservation and exact owner fields",
+      "technique": "contract",
+      "oracle": "Canonical task snapshots/reservation and exact owner fields",
+      "check_ids": [
+        "red"
+      ]
+    },
+    {
+      "id": "guard",
+      "category": "failure",
+      "invariants": [
+        "F"
+      ],
+      "failure_mode": "Production-state contract denial rules and oversize refusal",
+      "technique": "contract",
+      "oracle": "Production-state contract denial rules and oversize refusal",
+      "check_ids": [
+        "red"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "red",
+      "required": true,
+      "status": "fail",
+      "command": [
+        "python3",
+        "-m",
+        "[REDACTED ARG]",
+        "[REDACTED ARG]",
+        "-s",
+        "[REDACTED ARG]",
+        "-p",
+        "[REDACTED ARG]",
+        "-v"
+      ],
+      "cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/work",
+      "safe_output_patterns": [
+        ".*handoff exceeds byte budget.*",
+        "Ran .*",
+        "FAILED .*",
+        "OK"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "727c38cc8915cae4e03acfd9375df1bf34fa12afe06ff2e3ad8878d85e3da217",
+      "attempt_id": "bffff57917544e8ab47d1ca3e9a6a525",
+      "artifact": "check-evidence/727c38cc8915cae4e03acfd9375df1bf34fa12afe06ff2e3ad8878d85e3da217/bffff57917544e8ab47d1ca3e9a6a525/receipt.json",
+      "artifact_sha256": "5f3577fb9707398e99556ac063b9469c649a96ec7a38211e8b54143235ca56c1",
+      "attempts": [
+        {
+          "attempt_id": "bffff57917544e8ab47d1ca3e9a6a525",
+          "intent": "check-evidence/727c38cc8915cae4e03acfd9375df1bf34fa12afe06ff2e3ad8878d85e3da217/bffff57917544e8ab47d1ca3e9a6a525/intent.json",
+          "intent_sha256": "6a4c6596cd37c2970286ff77e754ac69c4b1f1f17e27de52eb6fe74d07c93a94",
+          "artifact": "check-evidence/727c38cc8915cae4e03acfd9375df1bf34fa12afe06ff2e3ad8878d85e3da217/bffff57917544e8ab47d1ca3e9a6a525/receipt.json",
+          "artifact_sha256": "5f3577fb9707398e99556ac063b9469c649a96ec7a38211e8b54143235ca56c1",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "implemented",
+  "unverified": [
+    "Pre-change reproduction expected to fail."
+  ]
+}

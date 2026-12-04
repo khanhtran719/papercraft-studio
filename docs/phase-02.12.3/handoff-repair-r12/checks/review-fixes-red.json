@@ -1,0 +1,11 @@
+{
+  "exit_code": 1,
+  "diagnostics": [
+    "ERROR: test_invalid_finding_keeps_diagnostics_without_crashing (test_handoff_projection.ProjectionTests)",
+    "KeyError: 'affected'",
+    "ERROR: test_stale_reserved_task_keeps_expected_and_current_snapshots (test_handoff_projection.ReservedProjectionTests)",
+    "KeyError: 'inputs'",
+    "Ran 7 tests in 0.203s",
+    "FAILED (errors=2)"
+  ]
+}

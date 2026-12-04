@@ -338,6 +338,7 @@ def handoff(root, *, tokens=None, encoded_image_bytes=0, **kwargs):
         tasks = [t for t in state['tasks'] if t['status'] not in {'COMPLETE', 'CANCELLED'}]
         result['action'] = 'AWAIT_PACKET_REGISTRATION'
         for task in tasks:
+            result['task_id'] = task['id']
             p = task.get('packet')
             if (task['status'] != 'PENDING' or p is None or p['revision'] != state['revision']
                     or not current(task['inputs'], artifacts)):
@@ -354,7 +355,9 @@ def handoff(root, *, tokens=None, encoded_image_bytes=0, **kwargs):
                 if any(path_at(root, r['path']).exists() for r in pending):
                     result['action'] = 'AWAIT_OUTPUT_ADOPTION'; break
             outputs = {k: artifact_ref(artifacts[k]) for k in task['outputs'] if k in artifacts}
-            outputs.update({r['artifact_id']: r for r in pending})
+            # Reservation inputs are exactly the task inputs (validated above).
+            outputs.update({r['artifact_id']: {k: v for k, v in r.items() if k != 'inputs'}
+                            for r in pending})
             result['task'] = dict(id=task['id'], role=task['role'], actor=task['actor'], context=task['context'],
                                   **p, inputs=[artifact_ref(artifacts[k]) for k in task['inputs']],
                                   outputs=[outputs[k] for k in task['outputs']],
@@ -370,14 +373,60 @@ def handoff(root, *, tokens=None, encoded_image_bytes=0, **kwargs):
     result['next_step'] = (dict(action='Execute only the projected task scope', task_id=result['task']['id'])
                            if result['action'] in {'WORK_PACKET', 'RESERVED_WRITE'} else
                            dict(action=result['action'], owner='director', instruction='Reconcile this blocker or await the explicit decision; do not dispatch or retry.'))
+    _project_handoff_refs(result, state)
     return compact(result, result['budgets']['handoff_bytes'])
+
+
+def _project_handoff_refs(result, state):
+    """Keep diagnostics complete in inspect; hand off one task or all blockers.
+
+    Task inputs/outputs remain the consumer API. Other refs occur only at root;
+    published/cancelled reservation history is never a second output inventory.
+    No blocker, candidate issue or required ref is shortened to meet the cap.
+    """
+    # Rejected state may lack required fields; retain inspect diagnostics verbatim.
+    # The unchanged cap still refuses an oversized invalid inventory.
+    if result['validation']['status'] != 'PASS':
+        return
+    result['findings'] = [f for f in state['findings']
+                          if f['blocking'] and f['status'] != 'RESOLVED']
+    result['outstanding_decisions'] = [d for d in state['outstanding_decisions'] if d['blocking']]
+    relevant = {state['source_id']}
+    relevant.update(a['id'] for a in state['artifacts'] if a['kind'] == 'profile')
+    for f in result['findings']: relevant.update(f['affected'])
+    for d in result['outstanding_decisions']: relevant.update(d.get('scope', []))
+    for b in result['blockers']: relevant.update(b['refs'])
+    relevant.update(c['artifact_id'] for c in result['candidates'] if c['artifact_id'])
+    # A blocked/reconciliation task still needs its exact input/output refs,
+    # but never becomes an executable task packet.
+    selected = {t['id'] for t in state['tasks'] if t['id'] in relevant}
+    if result.get('task_id'): selected.add(result['task_id'])
+    candidate_paths = {c['path'] for c in result['candidates']}
+    for r in state.get('output_reservations', []):
+        if r['status'] == 'RESERVED' and (r['artifact_id'] in relevant or r['path'] in candidate_paths):
+            selected.add(r['task_id'])
+    for t in state['tasks']:
+        if t['id'] in selected:
+            relevant.update(t['inputs']); relevant.update(t['outputs'])
+    projected = result['task']
+    represented = set()
+    if projected:
+        represented.update(a['id'] for a in projected['inputs'])
+        represented.update(a.get('artifact_id', a.get('id')) for a in projected['outputs'])
+    result['artifacts'] = [a for a in result['artifacts']
+                           if a['id'] in relevant and a['id'] not in represented]
+    result['output_reservations'] = [
+        r for r in result['output_reservations']
+        if r['status'] == 'RESERVED' and r['artifact_id'] not in represented
+        and (r['artifact_id'] in relevant or r['task_id'] in selected
+             or any(c['path'] == r['path'] for c in result['candidates']))]
 
 
 def reconcile_plan(root, **kwargs):
     result = handoff(root, **kwargs)
     result['plan_only'] = True
     result['adoption'] = 'Director must verify owner, dependencies, scope and authority before a validated transaction.'
-    return compact(result)
+    return compact(result, result['budgets']['handoff_bytes'])
 
 
 def _sync_dir(path):

@@ -1,0 +1,99 @@
+{
+  "reviewer": "Generic Codex CLI carrying code_reviewer remit; fresh independent sequential review",
+  "CODEX_THREAD_ID": "01a23fe2-c49b-75d0-a60f-2fd70dd1c8a6",
+  "baseline_head_declared_by_user": "dd92d38260da0f722770455d6aa5d61f311da7f3",
+  "reviewed_hashes": {
+    "runtime/validation/state_io.py": "bac570dc722581e448efc2ce71ad33023daaddfec2f879f35251dc0fe728456f",
+    "studio/contracts/production-state.md": "0f48f550f87095aabdcc323666e71d41153a0e83712c199cb7092108a260b128",
+    "tests/test_handoff_projection.py": "72a10b7cd0cf14bb9f62837a2d69e294189a9dc9468e5681a91bce1a30399f0c"
+  },
+  "hashes_match_scope": true,
+  "findings": [
+    {
+      "id": "R1",
+      "path": "runtime/validation/state_io.py",
+      "line": 415,
+      "severity": "P2",
+      "title": "Preserve expected input snapshots when the task is blocked",
+      "trigger": "A persisted state passes validate, but a RESERVED task and its matching reservation retain profile snapshot v1 while the registry contains current profile v2. handoff selects RECONCILE_TASK with task=null.",
+      "consequence": "The projection always removes reservation.inputs. With no task.inputs, only current registry artifact refs survive; the expected v1 version/hash disappears from both handoff and reconcile_plan. The director cannot compare expected versus current snapshots from the bounded reconciliation packet, contrary to the requested preservation contract.",
+      "fix": "Only deduplicate reservation inputs when an equivalent expected snapshot is actually represented elsewhere. For blocked tasks retain reservation.inputs or explicit per-task expected snapshots, and refuse a relevant oversize packet instead of dropping them.",
+      "evidence": {
+        "artifact": "review-checks.json",
+        "case": "stale_reservation_expected_snapshot_lost",
+        "validation": "PASS",
+        "action": "RECONCILE_TASK",
+        "expected_profile_version": 1,
+        "projected_profile_version": 2,
+        "expected_sha256_absent_from_both_projections": true,
+        "inspect_retains_original_inputs": true
+      },
+      "reproduce": "From work/: TMPDIR=\"$PWD/.review-tmp\" PYTHONDONTWRITEBYTECODE=1 python3 ../review_checks.py",
+      "qualification": "The probe constructs a persisted stale state accepted by validate; it does not assert that the profile update was performed by a permitted commit_state transition."
+    },
+    {
+      "id": "R2",
+      "path": "runtime/validation/state_io.py",
+      "line": 392,
+      "severity": "P2",
+      "title": "Keep validation failures from crashing the diagnostic projection",
+      "trigger": "An otherwise inspectable state contains an OPEN blocking finding with required affected omitted. validate raises ContractError(\"finding missing affected\"), which inspect_state catches and reports as BLOCKED.",
+      "consequence": "_project_handoff_refs unconditionally indexes f[\"affected\"] on the rejected finding. handoff and reconcile_plan raise KeyError instead of returning the existing RECONCILE_INPUTS and RESOLVE_FINDINGS blockers and validation diagnostics. This newly introduced projection breaks the supported validation-failure path.",
+      "fix": "When validation has failed, avoid assuming newly accessed schema fields are valid. Extract refs defensively while retaining the original validation error and blockers, keeping task non-actionable and respecting the byte cap.",
+      "evidence": {
+        "artifact": "review-checks.json",
+        "case": "validation_failure_projection_crash",
+        "inspect_validation": {
+          "status": "BLOCKED",
+          "error": "finding missing affected"
+        },
+        "handoff_error": "KeyError(affected)",
+        "reconcile_plan_error": "KeyError(affected)"
+      },
+      "reproduce": "From work/: TMPDIR=\"$PWD/.review-tmp\" PYTHONDONTWRITEBYTECODE=1 python3 ../review_checks.py"
+    }
+  ],
+  "performed_checks": [
+    {
+      "check": "Exact scope SHA-256 comparison",
+      "status": "PASS",
+      "details": "All three candidate files match scope-hashes.json at intake and report generation."
+    },
+    {
+      "check": "Review packet",
+      "status": "PERFORMED",
+      "details": "Read review-packet.txt once; used targeted source excerpts for validators, fixture setup, isolated regression test and line locations. One small test excerpt was truncated by tool output and inspected directly in the candidate."
+    },
+    {
+      "check": "Focused regression tests",
+      "status": "PASS",
+      "command": "TMPDIR=\"$PWD/.review-tmp\" PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tests python3 -m unittest test_handoff_projection test_studio_packets test_output_reservations -v",
+      "cwd": "work",
+      "tests": 43,
+      "duration_seconds": 1.607
+    },
+    {
+      "check": "Independent stale snapshot and validation-failure probes",
+      "status": "PASS",
+      "details": "Both suspected defects reproduced with assertions. Each verifies its fixture canonical state bytes remain unchanged by inspection/projection. Evidence in review-checks.json; reproduction in review_checks.py."
+    },
+    {
+      "check": "Revision/test isolation inspection",
+      "status": "PASS",
+      "details": "Large-inventory regression uses self.root and an isolated filesystem fixture at revision 1, with no hardcoded production revision 11 dependency."
+    },
+    {
+      "check": "Full suite / packaging / real revision-11 CLI proof",
+      "status": "NOT_RUN",
+      "details": "Outside this focused review; no claim made from prior coordinator evidence or raw logs."
+    }
+  ],
+  "limits": [
+    "Review-only: no candidate implementation changes, merge, release or production approval.",
+    "No network, apps, plugins, subagents, render, voice, dependency installation, historical review context or GitNexus used.",
+    "Prior full-suite results and separate real revision-11 proof were not independently verified; ignored WAV environment limitation was not investigated.",
+    "The packet command output clipped a small test fragment; necessary excerpts were read from the hash-verified candidate within the source-line limit.",
+    "The main coordinator selected the role; no claim is made that a separate custom-role runtime or requested model setting was invoked.",
+    "This is a bounded code review, not exhaustive proof of all states, compatibility paths or integration outcomes."
+  ]
+}

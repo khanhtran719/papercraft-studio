@@ -1,0 +1,224 @@
+{
+  "reviewer": "Generic Codex CLI carrying code_reviewer remit; fresh independent sequential verification",
+  "CODEX_THREAD_ID": "01a23fe6-8bb5-7dd1-a405-85d422418732",
+  "settings_statement": "User-supplied remit; no claim of custom-role/model invocation or configuration changes.",
+  "scope": "Only delta.patch against prior-findings.json candidate; no full Phase02.12.3 or production acceptance.",
+  "candidate_root": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/continue-dpc3t5bd/review3/work",
+  "read_only_root": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "reviewed_hashes": {
+    "runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+    "studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+    "tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a"
+  },
+  "hashes_match_scope": true,
+  "delta_reconstructs_prior_reviewed_hashes": true,
+  "before_hashes": {
+    "R": {
+      "runtime/validation/state_io.py": "58dbca937c202ca9d50dfc19eb32760a96b8f0d392ec29b5bee2422cb71851bb",
+      "studio/contracts/production-state.md": "a7bc2ee716d41050fce8d92bacdf6fcd1215e9c5b4a3f0b006fcc51aa9197fcb",
+      "tests/test_handoff_projection.py": null,
+      "production-state.json": null,
+      "films/validation-retail/production-state.json": "fc2ce4da4b47529f01ffaa4621afee337baeb94811ceecfa79e63c18a78a41b1",
+      "films/bon-phong-mot-can-nha/production-state.json": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+      "films/nguoi-viet-phan-tiep-theo/production-state.json": "92c75a3ac1c714a865ceb95b1f2ed5fb6f22f24db32d7f0363c2149ceae8f188",
+      "films/validation-transport/production-state.json": "bd6e45f6e6829a0b2b12399268ad0b6e68602d9f88fdd56d5a4866f8393d3003"
+    },
+    "candidate": {
+      "runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+      "studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+      "tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a",
+      "production-state.json": null,
+      "films/validation-retail/production-state.json": "fc2ce4da4b47529f01ffaa4621afee337baeb94811ceecfa79e63c18a78a41b1",
+      "films/bon-phong-mot-can-nha/production-state.json": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+      "films/nguoi-viet-phan-tiep-theo/production-state.json": "92c75a3ac1c714a865ceb95b1f2ed5fb6f22f24db32d7f0363c2149ceae8f188",
+      "films/validation-transport/production-state.json": "bd6e45f6e6829a0b2b12399268ad0b6e68602d9f88fdd56d5a4866f8393d3003"
+    }
+  },
+  "after_hashes": {
+    "R": {
+      "runtime/validation/state_io.py": "58dbca937c202ca9d50dfc19eb32760a96b8f0d392ec29b5bee2422cb71851bb",
+      "studio/contracts/production-state.md": "a7bc2ee716d41050fce8d92bacdf6fcd1215e9c5b4a3f0b006fcc51aa9197fcb",
+      "tests/test_handoff_projection.py": null,
+      "production-state.json": null,
+      "films/validation-retail/production-state.json": "fc2ce4da4b47529f01ffaa4621afee337baeb94811ceecfa79e63c18a78a41b1",
+      "films/bon-phong-mot-can-nha/production-state.json": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+      "films/nguoi-viet-phan-tiep-theo/production-state.json": "92c75a3ac1c714a865ceb95b1f2ed5fb6f22f24db32d7f0363c2149ceae8f188",
+      "films/validation-transport/production-state.json": "bd6e45f6e6829a0b2b12399268ad0b6e68602d9f88fdd56d5a4866f8393d3003"
+    },
+    "candidate": {
+      "runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+      "studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+      "tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a",
+      "production-state.json": null,
+      "films/validation-retail/production-state.json": "fc2ce4da4b47529f01ffaa4621afee337baeb94811ceecfa79e63c18a78a41b1",
+      "films/bon-phong-mot-can-nha/production-state.json": "8c9db93972879993838c05e0358c36047d9c0194b0d5c090018f3f66cb77cf7a",
+      "films/nguoi-viet-phan-tiep-theo/production-state.json": "92c75a3ac1c714a865ceb95b1f2ed5fb6f22f24db32d7f0363c2149ceae8f188",
+      "films/validation-transport/production-state.json": "bd6e45f6e6829a0b2b12399268ad0b6e68602d9f88fdd56d5a4866f8393d3003"
+    }
+  },
+  "monitored_bytes_preserved": true,
+  "outcomes": [
+    {
+      "id": "R1",
+      "status": "RESOLVED",
+      "location": "runtime/validation/state_io.py:418-422",
+      "evidence": "Independent persisted stale-profile fixture passes validation. Both APIs return RECONCILE_TASK, task=null, dispatch=false. Complete reservation.inputs retain expected profile v1; root artifact retains current v2 with a different hash. State bytes unchanged. Observed snapshots in work/review-checks.json.",
+      "qualification": "Persisted fixture accepted by validate; no claim that profile update used a permitted commit_state transition."
+    },
+    {
+      "id": "R2",
+      "status": "RESOLVED",
+      "location": "runtime/validation/state_io.py:387-390",
+      "evidence": "Independent finding missing affected returns BLOCKED diagnostics. Both APIs preserve every inspect_state field including blockers, artifacts and validation; RECONCILE_INPUTS, task=null, dispatch=false. Oversized invalid inventory is refused by both with ContractError: handoff exceeds byte budget; narrow explicit scope. Fixture bytes unchanged.",
+      "qualification": "Only invalid states that inspect_state itself can diagnose; no claim every malformed state is inspectable."
+    }
+  ],
+  "new_findings": [],
+  "performed_checks": [
+    {
+      "check": "R2 independent complete inspect-field preservation",
+      "status": "PASS",
+      "evidence": {
+        "handoff": {
+          "validation": {
+            "status": "BLOCKED",
+            "error": "finding missing affected"
+          },
+          "action": "RECONCILE_INPUTS",
+          "blockers": [
+            {
+              "code": "RECONCILE_INPUTS",
+              "refs": [
+                "finding missing affected"
+              ]
+            },
+            {
+              "code": "RESOLVE_FINDINGS",
+              "refs": [
+                "broken"
+              ]
+            },
+            {
+              "code": "AWAIT_PROCESS_CHECK",
+              "refs": []
+            }
+          ]
+        },
+        "reconcile_plan": {
+          "validation": {
+            "status": "BLOCKED",
+            "error": "finding missing affected"
+          },
+          "action": "RECONCILE_INPUTS",
+          "blockers": [
+            {
+              "code": "RECONCILE_INPUTS",
+              "refs": [
+                "finding missing affected"
+              ]
+            },
+            {
+              "code": "RESOLVE_FINDINGS",
+              "refs": [
+                "broken"
+              ]
+            },
+            {
+              "code": "AWAIT_PROCESS_CHECK",
+              "refs": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": "R2 oversized invalid inventory refuses without mutation",
+      "status": "PASS",
+      "evidence": {
+        "handoff": "handoff exceeds byte budget; narrow explicit scope",
+        "reconcile_plan": "handoff exceeds byte budget; narrow explicit scope"
+      }
+    },
+    {
+      "check": "R1 independent expected/current snapshot comparison",
+      "status": "PASS",
+      "evidence": {
+        "handoff": {
+          "action": "RECONCILE_TASK",
+          "expected_profile": {
+            "version": 1,
+            "sha256": "a7ca45de4e0808b63c55b9a84c0c4f7fbb6bab66d0b4460f40aa86d916c6336f"
+          },
+          "current_profile": {
+            "id": "profile",
+            "path": "profile.txt",
+            "kind": "profile",
+            "owner": "producer",
+            "version": 2,
+            "sha256": "a45bafbb4dfeffd13170fdaddcb4e79e7c4056a920987585d1c1daa891bc0970",
+            "status": "READY"
+          },
+          "packet_bytes": 2525
+        },
+        "reconcile_plan": {
+          "action": "RECONCILE_TASK",
+          "expected_profile": {
+            "version": 1,
+            "sha256": "a7ca45de4e0808b63c55b9a84c0c4f7fbb6bab66d0b4460f40aa86d916c6336f"
+          },
+          "current_profile": {
+            "id": "profile",
+            "path": "profile.txt",
+            "kind": "profile",
+            "owner": "producer",
+            "version": 2,
+            "sha256": "a45bafbb4dfeffd13170fdaddcb4e79e7c4056a920987585d1c1daa891bc0970",
+            "status": "READY"
+          },
+          "packet_bytes": 2653
+        }
+      }
+    },
+    {
+      "check": "Focused projection regression classes",
+      "status": "PASS",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "diagnostics": null
+    },
+    {
+      "check": "Exact final scope hashes",
+      "status": "PASS"
+    },
+    {
+      "check": "Reverse delta reconstructs prior reviewed hashes",
+      "status": "PASS",
+      "reconstructed_hashes": {
+        "runtime/validation/state_io.py": "bac570dc722581e448efc2ce71ad33023daaddfec2f879f35251dc0fe728456f",
+        "studio/contracts/production-state.md": "0f48f550f87095aabdcc323666e71d41153a0e83712c199cb7092108a260b128",
+        "tests/test_handoff_projection.py": "72a10b7cd0cf14bb9f62837a2d69e294189a9dc9468e5681a91bce1a30399f0c"
+      }
+    },
+    {
+      "check": "Monitored before/after hashes unchanged",
+      "status": "PASS",
+      "evidence": [
+        "before-hashes.json",
+        "after-hashes.json"
+      ]
+    }
+  ],
+  "test_command": "TMPDIR=\"$PWD/.review-tmp\" PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=.:tests python3 review_followup_checks.py",
+  "test_cwd": "/private/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/papercraft-02123-handoff-fix-xeusz4nr/continue-dpc3t5bd/review3/work",
+  "limits": [
+    "No source edits. Tests/fixtures confined to work/. R and author staging not modified. Preservation hashes cover three scoped paths and four film state paths in each root, including absent paths, not an exhaustive tree manifest.",
+    "7 focused projection tests passed, zero failure/error/skip; three independent probes share existing fixture setup helpers. Parent test results were not used as evidence.",
+    "Historical-media/full suite, packaging, production CLI and full Phase02.12.3 acceptance not run. No production/release approval.",
+    "No child agents, network, server, render, TTS, dependencies, global configuration edits, prior history/raw log/image inspection. Only targeted code excerpts, no more than 160 source lines per excerpt call.",
+    "Unnecessary provenance metadata read produced truncated output; no referenced media contents were read. Shell startup emitted denied ps from existing RVM initialization; tests exited successfully.",
+    "R is distinct from candidate: scoped source hashes differ and projection test file is absent there. work matches all three final scope hashes.",
+    "A local reverse-delta verification helper initially mishandled blank context lines; corrected in memory and rerun successfully, requiring one additional tool call. No candidate edits."
+  ]
+}

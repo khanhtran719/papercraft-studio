@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "record_id": "f4476f131e6f595d1579d397b9dbcc084f3a5a55f7ae7528e9df8348cb14c771",
+  "check_id": "suite",
+  "attempt_id": "e53f334bc57647669fbf0e4e20a1161d",
+  "command": [
+    "python3",
+    "-m",
+    "[REDACTED ARG]",
+    "[REDACTED ARG]",
+    "-s",
+    "[REDACTED ARG]",
+    "-v"
+  ],
+  "command_values_redacted": true,
+  "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+  "started": "2026-12-04T07:16:56.612920+00:00",
+  "finished": null,
+  "exit_code": null,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py": "5f6c8ba8c61740ab42476147f314167e18b97071da5cc4dec1ac69358996fec0",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md": "96de1f0f629d51aec104be5ae0d08efcbbf510c509f91aea64398758e9c297ae",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_handoff_projection.py": "4cd0af48a2dd73c8d940463426d416d3c3f5455023254d30050e75f64e3c9a0a"
+  },
+  "outcome": "UNKNOWN",
+  "stdout": "",
+  "stderr": "",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted"
+}
