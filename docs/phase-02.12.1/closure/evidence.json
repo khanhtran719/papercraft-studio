@@ -1,0 +1,253 @@
+{
+  "risk": "HIGH",
+  "risk_reason": "State persistence/concurrency and stale evidence may authorize incorrect production.",
+  "invariants": {
+    "I1": "Only exact current revision/scope/inputs can produce an actionable bounded packet; unknowns block.",
+    "I2": "Director CAS is atomic for cooperative local writers, retains previous bytes and immutable evidence.",
+    "I3": "Source/classification/profile/authority/gates and historical media remain preserved."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/runtime/validation/state_io.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/scripts/studio.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/tests/test_studio_packets.py",
+    "/Users/trankhanh/MyFolder/Tools/papercraft-studio/studio/contracts/production-state.md"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "packet",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Wrong revision/scope, ownership/source spans, unknown/unregistered/missing/stale output or decision concealed",
+      "technique": "contract",
+      "oracle": "Explicit fixture states require HOLD/exact one task, no writes",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "caps",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "60k/80k and 2 MB thresholds or inline history accepted",
+      "technique": "unit",
+      "oracle": "Exact inclusive numerical boundaries from user policy",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "deny",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "authorization",
+      "failure_mode": "Worker/wrong actor, source approval/classification or scope bypass",
+      "technique": "contract",
+      "oracle": "Original source/scope/profile suites plus director denial; no permission from source",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "writers",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Two processes publish same parent revision",
+      "technique": "concurrency",
+      "oracle": "Two real subprocesses; exactly one revision 2, immutable one parent snapshot",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "crash",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "recovery",
+      "failure_mode": "Process exits before or after replace, stale lock, history conflict",
+      "technique": "recovery",
+      "oracle": "Actual subprocess exit leaves exact old/new bytes and blocks retry",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "inputs",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "failure",
+      "failure_mode": "Hash mismatch, missing files, stale observation, invalid snapshot",
+      "technique": "contract",
+      "oracle": "Expected errors preserve original bytes",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "legacy",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Legacy state/gates/profile/source/capture contracts regress",
+      "technique": "integration",
+      "oracle": "Existing whole Python suite and package checker",
+      "check_ids": [
+        "python"
+      ]
+    },
+    {
+      "id": "package",
+      "invariants": [
+        "I3"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Broken packaging or historical source integrity",
+      "technique": "integration",
+      "oracle": "Pinned package hashes and checked references",
+      "check_ids": [
+        "package"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "python",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/ba065ee58d0546128be147e29c3d1bd1/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS .*"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45",
+      "attempt_id": "ba065ee58d0546128be147e29c3d1bd1",
+      "artifact_sha256": "e870374201cf9e3943e58ebd7907d630d6c649310d4474cf6cb2f6acc2bed21e",
+      "attempts": [
+        {
+          "attempt_id": "ba065ee58d0546128be147e29c3d1bd1",
+          "intent": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/ba065ee58d0546128be147e29c3d1bd1/intent.json",
+          "intent_sha256": "6c449d17f9a4796f78f73b46fe067fdcf2c2e44683952e9079d0994150f17405",
+          "artifact": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/ba065ee58d0546128be147e29c3d1bd1/receipt.json",
+          "artifact_sha256": "e870374201cf9e3943e58ebd7907d630d6c649310d4474cf6cb2f6acc2bed21e",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "package",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "scripts/check_package.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/Tools/papercraft-studio",
+      "artifact": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/b0622572fe3c48c9a82fd5909fc857e1/receipt.json",
+      "safe_argv_indices": [
+        1
+      ],
+      "safe_output_patterns": [
+        "Ran \\d+ tests in [0-9.]+s",
+        "OK",
+        "PASS package: .*",
+        "PASS .*",
+        "FAIL package: large media/archive copied into toolkit: papercraft-phase-02.12-audit.zip"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45",
+      "attempt_id": "b0622572fe3c48c9a82fd5909fc857e1",
+      "artifact_sha256": "be215b3f63adb094d585e3cd5de1b9c7b85850d1b3f983a72de52ee6da25da40",
+      "attempts": [
+        {
+          "attempt_id": "b0622572fe3c48c9a82fd5909fc857e1",
+          "intent": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/b0622572fe3c48c9a82fd5909fc857e1/intent.json",
+          "intent_sha256": "290e036b1ad23c0e1f7b6ee19a0e7ee5eab9fbe7cb79a8f6c6a32c3b40c30cd2",
+          "artifact": "check-evidence/9beab17fe864c93db77b52faf8c670df2e263a913976d745f2d725338e026c45/b0622572fe3c48c9a82fd5909fc857e1/receipt.json",
+          "artifact_sha256": "be215b3f63adb094d585e3cd5de1b9c7b85850d1b3f983a72de52ee6da25da40",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "Self-review, not independent review or human acceptance",
+    "No production-state adoption or render",
+    "Cooperative filesystem lock is not OS authentication or surveillance",
+    "Actual fresh-agent resume recorded separately; not implied by subprocess tests",
+    "Experimental telemetry counters require truthful caller measurements",
+    "New closure evidence namespace requires fresh receipts; prior failed package and passing tests remain immutable."
+  ]
+}
