@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "actions": [
+    {
+      "id": "act-c01-main",
+      "actor_id": "an",
+      "prop_id": "to-lich-xuong",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c01-s01",
+        "c01-s02",
+        "c01-s03",
+        "c01-s04",
+        "c01-s05"
+      ]
+    },
+    {
+      "id": "act-c02-main",
+      "actor_id": "duy",
+      "prop_id": "dien-thoai-duy",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c02-s01",
+        "c02-s02",
+        "c02-s03",
+        "c02-s04",
+        "c02-s05"
+      ]
+    },
+    {
+      "id": "act-c03-main",
+      "actor_id": "an",
+      "prop_id": "dan-truong-1",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c03-s01",
+        "c03-s02",
+        "c03-s03",
+        "c03-s04",
+        "c03-s05"
+      ]
+    },
+    {
+      "id": "act-c04-main",
+      "actor_id": "ha",
+      "prop_id": "dan-truong-1",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c04-s01",
+        "c04-s02",
+        "c04-s03",
+        "c04-s04",
+        "c04-s05"
+      ]
+    },
+    {
+      "id": "act-c05-main",
+      "actor_id": "thu",
+      "prop_id": "bao-gia",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c05-s01",
+        "c05-s02",
+        "c05-s03",
+        "c05-s04",
+        "c05-s05"
+      ]
+    },
+    {
+      "id": "act-c06-main",
+      "actor_id": "duy",
+      "prop_id": "dien-thoai-duy",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c06-s01",
+        "c06-s02",
+        "c06-s03",
+        "c06-s04",
+        "c06-s05"
+      ]
+    },
+    {
+      "id": "act-c07-main",
+      "actor_id": "an",
+      "prop_id": "bo-may-dan",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c07-s01",
+        "c07-s02",
+        "c07-s03",
+        "c07-s04",
+        "c07-s05"
+      ]
+    },
+    {
+      "id": "act-c08-main",
+      "actor_id": "duy",
+      "prop_id": "dan-truong-1",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c08-s01",
+        "c08-s02",
+        "c08-s03",
+        "c08-s04",
+        "c08-s05"
+      ]
+    },
+    {
+      "id": "act-c09-main",
+      "actor_id": "an",
+      "prop_id": "dan-mau-24tr",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c09-s01",
+        "c09-s02",
+        "c09-s03",
+        "c09-s04",
+        "c09-s05"
+      ]
+    },
+    {
+      "id": "act-c10-main",
+      "actor_id": "duy",
+      "prop_id": "dan-chi-van",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c10-s01",
+        "c10-s02",
+        "c10-s03",
+        "c10-s04",
+        "c10-s05"
+      ]
+    },
+    {
+      "id": "act-c11-main",
+      "actor_id": "thu",
+      "prop_id": "bao-gia",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c11-s01",
+        "c11-s02",
+        "c11-s03",
+        "c11-s04",
+        "c11-s05"
+      ]
+    },
+    {
+      "id": "act-c12-main",
+      "actor_id": "duy",
+      "prop_id": "dien-thoai-duy",
+      "clock": "sequence-absolute",
+      "phases": [
+        "intent",
+        "anticipation",
+        "action",
+        "contact",
+        "reaction",
+        "settle"
+      ],
+      "shot_ids": [
+        "c12-s01",
+        "c12-s02",
+        "c12-s03",
+        "c12-s04",
+        "c12-s05"
+      ]
+    }
+  ]
+}

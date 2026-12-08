@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "timing": "audio",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 4242,
+  "total_samples": 6787200,
+  "cues": [
+    {
+      "id": "c10-c0001",
+      "source_unit_ids": [
+        "u158"
+      ],
+      "text": "Trong tuần cuối tháng sáu, Duy đến nhà chị Vân, người được cô Hòa giới thiệu.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0001.wav",
+      "samples": 186576,
+      "audio_sha256": "eb6294298f42810420af4909a042da3f6889998cccaf460dea0a6a0d04acf72a",
+      "pause_after_frames": 10,
+      "start_frame": 120,
+      "end_frame": 237,
+      "start_sample": 192000
+    },
+    {
+      "id": "c10-c0002",
+      "source_unit_ids": [
+        "u158"
+      ],
+      "text": "Anh đã nói rõ với cô giáo rằng đây sẽ là việc riêng, không qua xưởng.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0002.wav",
+      "samples": 176039,
+      "audio_sha256": "d48071a387ca758daa3d1a092c6b0a3d165efbdceb4ab8a635b558511114def6",
+      "pause_after_frames": 10,
+      "start_frame": 247,
+      "end_frame": 358,
+      "start_sample": 395200
+    },
+    {
+      "id": "c10-c0003",
+      "source_unit_ids": [
+        "u158"
+      ],
+      "text": "Chị Vân cũng biết điều đó khi gọi hẹn.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0003.wav",
+      "samples": 100816,
+      "audio_sha256": "eca56414d1051295aed74244a04eb84f8c801849f5981cd72abe93c85e1aaed4",
+      "pause_after_frames": 10,
+      "start_frame": 368,
+      "end_frame": 432,
+      "start_sample": 588800
+    },
+    {
+      "id": "c10-c0004",
+      "source_unit_ids": [
+        "u159"
+      ],
+      "text": "Cây đàn nhà chị không cần trở thành một cây trưng bày đẹp.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0004.wav",
+      "samples": 154954,
+      "audio_sha256": "24a84122878c34159244490c7e196f79640463bc28b0d433b055e43b012d1545",
+      "pause_after_frames": 10,
+      "start_frame": 442,
+      "end_frame": 539,
+      "start_sample": 707200
+    },
+    {
+      "id": "c10-c0005",
+      "source_unit_ids": [
+        "u159"
+      ],
+      "text": "Chị muốn chơi lại sau nhiều năm, muốn biết những phím nào gây khó cho mình và phần nào chỉ do tay đã quên.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0005.wav",
+      "samples": 279242,
+      "audio_sha256": "be820d7a06dddaffb6410ab49c31b947527270949b51e6f8ebe234a506ec857e",
+      "pause_after_frames": 10,
+      "start_frame": 549,
+      "end_frame": 724,
+      "start_sample": 878400
+    },
+    {
+      "id": "c10-c0006",
+      "source_unit_ids": [
+        "u159"
+      ],
+      "text": "Duy nghe câu ấy, nhớ Hà đã cười khi chơi sai.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0006.wav",
+      "samples": 155190,
+      "audio_sha256": "b4d547cad245ff2ce2449df21ac67b4a5a3436afe1a50af623abc12afdc17c58",
+      "pause_after_frames": 10,
+      "start_frame": 734,
+      "end_frame": 831,
+      "start_sample": 1174400
+    },
+    {
+      "id": "c10-c0007",
+      "source_unit_ids": [
+        "u160"
+      ],
+      "text": "Anh không hứa sẽ phân biệt hết trong một buổi.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0007.wav",
+      "samples": 120673,
+      "audio_sha256": "9250ed3bc523ec4435d79911266abb46b4d5fb8539b5c6574a19b38981c40d0d",
+      "pause_after_frames": 10,
+      "start_frame": 841,
+      "end_frame": 917,
+      "start_sample": 1345600
+    },
+    {
+      "id": "c10-c0008",
+      "source_unit_ids": [
+        "u160"
+      ],
+      "text": "Anh xem, để chị thử rồi hỏi chị thường chơi vào lúc nào.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0008.wav",
+      "samples": 193728,
+      "audio_sha256": "8cf57f7aee11b17b284ccf74f5e1076220d05d9b17e58df7dfbce87981fad1d3",
+      "pause_after_frames": 10,
+      "start_frame": 927,
+      "end_frame": 1049,
+      "start_sample": 1483200
+    },
+    {
+      "id": "c10-c0009",
+      "source_unit_ids": [
+        "u160"
+      ],
+      "text": "Căn phòng dùng chung với chỗ làm việc của chồng; khoảng trống cho thợ tới không nhiều như anh tưởng từ cuộc gọi.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0009.wav",
+      "samples": 277710,
+      "audio_sha256": "e4f1d95419ca21618945999bc2365bb8f9dee2fd9598d129b44a222b509da12b",
+      "pause_after_frames": 10,
+      "start_frame": 1059,
+      "end_frame": 1233,
+      "start_sample": 1694400
+    },
+    {
+      "id": "c10-c0010",
+      "source_unit_ids": [
+        "u161"
+      ],
+      "text": "Chị Vân hỏi anh có thể gửi hai phương án không.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0010.wav",
+      "samples": 107968,
+      "audio_sha256": "806daddee75185e993e33c81a2986c96136421b0b33ffccbe9f66195d4d3c7fe",
+      "pause_after_frames": 10,
+      "start_frame": 1243,
+      "end_frame": 1311,
+      "start_sample": 1988800
+    },
+    {
+      "id": "c10-c0011",
+      "source_unit_ids": [
+        "u161"
+      ],
+      "text": "Một phương án cho các việc cần làm trước, một phương án rộng hơn nếu chị thật sự tập tiếp.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0011.wav",
+      "samples": 248459,
+      "audio_sha256": "a1933cb5a7bf8a4076fb3731dcd136640e46dcb6830602f971a7f7d9432b63b7",
+      "pause_after_frames": 10,
+      "start_frame": 1321,
+      "end_frame": 1477,
+      "start_sample": 2113600
+    },
+    {
+      "id": "c10-c0012",
+      "source_unit_ids": [
+        "u161"
+      ],
+      "text": "Chị chưa muốn chi tiền sửa những vết ngoài vỏ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0012.wav",
+      "samples": 114640,
+      "audio_sha256": "c68529299c68e2befb1b9d75935d4e877fcf7738cf6f80a2a2079a8a0a717cbc",
+      "pause_after_frames": 10,
+      "start_frame": 1487,
+      "end_frame": 1559,
+      "start_sample": 2379200
+    },
+    {
+      "id": "c10-c0013",
+      "source_unit_ids": [
+        "u162"
+      ],
+      "text": "Duy đồng ý.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0013.wav",
+      "samples": 30829,
+      "audio_sha256": "4efcbc73ce9b9fd09bb5255c7a6f4a39b2d3a51bd4b11d6196c99989b8c878d8",
+      "pause_after_frames": 10,
+      "start_frame": 1569,
+      "end_frame": 1589,
+      "start_sample": 2510400
+    },
+    {
+      "id": "c10-c0014",
+      "source_unit_ids": [
+        "u162"
+      ],
+      "text": "Đó đúng là kiểu trao đổi anh từng muốn được tự làm.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0014.wav",
+      "samples": 121940,
+      "audio_sha256": "1878e3acd525dead638ae7db2683ab820fa8f5b107fa95368795896dcf55479f",
+      "pause_after_frames": 10,
+      "start_frame": 1599,
+      "end_frame": 1676,
+      "start_sample": 2558400
+    },
+    {
+      "id": "c10-c0015",
+      "source_unit_ids": [
+        "u162"
+      ],
+      "text": "Trên đường về, anh dừng lại mua một quyển sổ vì trong thùng đồ chỉ còn những tờ giấy có sẵn tên xưởng của An.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0015.wav",
+      "samples": 291205,
+      "audio_sha256": "c4143a3a0d64f159b7b5890657c5eb4fab7bfe980ace79fe2871cd10e2dc4b5b",
+      "pause_after_frames": 10,
+      "start_frame": 1686,
+      "end_frame": 1869,
+      "start_sample": 2697600
+    },
+    {
+      "id": "c10-c0016",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Tối ấy anh ngồi viết lâu hơn dự tính.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0016.wav",
+      "samples": 88985,
+      "audio_sha256": "49780c17508218de2ba9677dbe63055ec91de069127844c41f8389798fcfaaff",
+      "pause_after_frames": 10,
+      "start_frame": 1879,
+      "end_frame": 1935,
+      "start_sample": 3006400
+    },
+    {
+      "id": "c10-c0017",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Mỗi dòng kỹ thuật rõ trong đầu khi đứng trước đàn, tới lúc viết cho người khác đọc lại sinh thêm một câu hỏi.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0017.wav",
+      "samples": 293631,
+      "audio_sha256": "cb118401e913fdfe01f22ea1765a66b92ba29d54f0afd52e6a96676ba951c290",
+      "pause_after_frames": 10,
+      "start_frame": 1945,
+      "end_frame": 2129,
+      "start_sample": 3112000
+    },
+    {
+      "id": "c10-c0018",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Phần nào đã kiểm tra, phần nào phải tháo xem mới biết?",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0018.wav",
+      "samples": 154177,
+      "audio_sha256": "c50711827f6ba2a07ea9e248d9591ef9b0f54655d7d12f0f4841eae0b34978a9",
+      "pause_after_frames": 10,
+      "start_frame": 2139,
+      "end_frame": 2236,
+      "start_sample": 3422400
+    },
+    {
+      "id": "c10-c0019",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Giá này gồm mấy lần tới?",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0019.wav",
+      "samples": 66054,
+      "audio_sha256": "4bf9198b8740887218ef58866a592a75eb7c8bd8db6b446f11ea8f521d89aa02",
+      "pause_after_frames": 10,
+      "start_frame": 2246,
+      "end_frame": 2288,
+      "start_sample": 3593600
+    },
+    {
+      "id": "c10-c0020",
+      "source_unit_ids": [
+        "u163"
+      ],
+      "text": "Nếu chị Vân chọn phương án nhỏ rồi muốn làm tiếp, anh tính buổi sau ra sao?",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0020.wav",
+      "samples": 241390,
+      "audio_sha256": "4630d6bc7e86bc3e7b823893e51f2b14163dfdc8f4927c184d3c0a28ed792165",
+      "pause_after_frames": 10,
+      "start_frame": 2298,
+      "end_frame": 2449,
+      "start_sample": 3676800
+    },
+    {
+      "id": "c10-c0021",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "text": "Anh mở tin nhắn cũ của Thu, xem cách chị đã tách những việc trong hợp đồng trường.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0021.wav",
+      "samples": 235185,
+      "audio_sha256": "3e361b96a51dab7f40391d061077bc9e398e37fd09630466b6fc74271a0a880c",
+      "pause_after_frames": 10,
+      "start_frame": 2459,
+      "end_frame": 2606,
+      "start_sample": 3934400
+    },
+    {
+      "id": "c10-c0022",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "text": "Anh lấy giấy mới, tự viết lại cho đúng công việc này, rồi nhắn cảm ơn chị vì mẫu chia mục.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0022.wav",
+      "samples": 261087,
+      "audio_sha256": "5d689cbf54f78eb4a12bd7c30dd6cced93bf928f6a0af17665e9e46f17d84a3b",
+      "pause_after_frames": 10,
+      "start_frame": 2616,
+      "end_frame": 2780,
+      "start_sample": 4185600
+    },
+    {
+      "id": "c10-c0023",
+      "source_unit_ids": [
+        "u164"
+      ],
+      "text": "Thu trả lời bằng một câu: “Nhớ để chị ấy biết cái gì chưa nằm trong giá.”",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0023.wav",
+      "samples": 208008,
+      "audio_sha256": "c62822a168d1c544d838ecff5b46aed282bc087f5f5e772f484af7e6f6934de3",
+      "pause_after_frames": 10,
+      "start_frame": 2790,
+      "end_frame": 2921,
+      "start_sample": 4464000
+    },
+    {
+      "id": "c10-c0024",
+      "source_unit_ids": [
+        "u165"
+      ],
+      "text": "Chị Vân chọn phương án nhỏ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0024.wav",
+      "samples": 84718,
+      "audio_sha256": "a41f092cdfeda707904335f45a6bed0232a445e5b82f8f120046eb7766583313",
+      "pause_after_frames": 10,
+      "start_frame": 2931,
+      "end_frame": 2984,
+      "start_sample": 4689600
+    },
+    {
+      "id": "c10-c0025",
+      "source_unit_ids": [
+        "u165"
+      ],
+      "text": "Chị còn hỏi bớt một lần đến có giảm được không.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0025.wav",
+      "samples": 115809,
+      "audio_sha256": "c1c3cb6484512a980ca2dbf53a73f265e674165c2ec4644db2f33c1b4afa2e52",
+      "pause_after_frames": 10,
+      "start_frame": 2994,
+      "end_frame": 3067,
+      "start_sample": 4790400
+    },
+    {
+      "id": "c10-c0026",
+      "source_unit_ids": [
+        "u165"
+      ],
+      "text": "Duy gọi giải thích lần ấy để kiểm gì; nếu đổi phạm vi, anh sẽ báo lại, không bỏ một bước rồi giữ nguyên lời hứa cũ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0026.wav",
+      "samples": 344874,
+      "audio_sha256": "4ad83e0cfbdaf5915f7f447050703f6759ad5e83342f11a9493d088d1ba43a31",
+      "pause_after_frames": 10,
+      "start_frame": 3077,
+      "end_frame": 3293,
+      "start_sample": 4923200
+    },
+    {
+      "id": "c10-c0027",
+      "source_unit_ids": [
+        "u165"
+      ],
+      "text": "Hai người chốt lịch sau vài cuộc trao đổi, không phải sau một câu đồng ý đẹp đẽ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0027.wav",
+      "samples": 211273,
+      "audio_sha256": "7661fdb4965cf4ca68fa3832e358f03274c1c16b0a52ba64234b6115bca90a34",
+      "pause_after_frames": 10,
+      "start_frame": 3303,
+      "end_frame": 3436,
+      "start_sample": 5284800
+    },
+    {
+      "id": "c10-c0028",
+      "source_unit_ids": [
+        "u166"
+      ],
+      "text": "Anh ghi tên khách vào sổ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0028.wav",
+      "samples": 57283,
+      "audio_sha256": "17602e9023de5a9f9a8e1d276d78cc2ac9e240172ad00da0a136990210dfcbf7",
+      "pause_after_frames": 10,
+      "start_frame": 3446,
+      "end_frame": 3482,
+      "start_sample": 5513600
+    },
+    {
+      "id": "c10-c0029",
+      "source_unit_ids": [
+        "u166"
+      ],
+      "text": "Công việc chưa làm, tiền chưa kiếm được.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0029.wav",
+      "samples": 102461,
+      "audio_sha256": "06644e0cb61d825344e85844c01d61b91b41c4eb48e8e23f5ee8ac0bd0e5f792",
+      "pause_after_frames": 10,
+      "start_frame": 3492,
+      "end_frame": 3557,
+      "start_sample": 5587200
+    },
+    {
+      "id": "c10-c0030",
+      "source_unit_ids": [
+        "u166"
+      ],
+      "text": "Duy thấy mệt và vẫn muốn có thêm những cuộc gọi như vậy.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0030.wav",
+      "samples": 171884,
+      "audio_sha256": "9485b80f90595d5adf9448c13c9d1ebfc223ebabd654c75f4cb27a7b33795f00",
+      "pause_after_frames": 10,
+      "start_frame": 3567,
+      "end_frame": 3675,
+      "start_sample": 5707200
+    },
+    {
+      "id": "c10-c0031",
+      "source_unit_ids": [
+        "u167"
+      ],
+      "text": "Trước khi ngủ, anh tìm quyển tập đàn cũ trên giá.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0031.wav",
+      "samples": 144793,
+      "audio_sha256": "7ced5e7287005ac7a9e56b471bca8e85ede4d92555c3661dc3c01e9c3e20d929",
+      "pause_after_frames": 10,
+      "start_frame": 3685,
+      "end_frame": 3776,
+      "start_sample": 5896000
+    },
+    {
+      "id": "c10-c0032",
+      "source_unit_ids": [
+        "u167"
+      ],
+      "text": "Bài từng bỏ dở có dấu chì ở ngay chỗ hai tay đi khác nhau.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0032.wav",
+      "samples": 151055,
+      "audio_sha256": "231144950ec576567ae65582209ff327dfbd0349a02afb61c472f5b2ed222855",
+      "pause_after_frames": 10,
+      "start_frame": 3786,
+      "end_frame": 3881,
+      "start_sample": 6057600
+    },
+    {
+      "id": "c10-c0033",
+      "source_unit_ids": [
+        "u167"
+      ],
+      "text": "Anh đặt sách cạnh thùng đồ để sáng hôm sau không quên mang tới căn phòng tập thuê theo giờ.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0033.wav",
+      "samples": 235835,
+      "audio_sha256": "3bf4a4cf51b219b3c7088d0fc23b6315a391bf74cbcb74556dc21922ca6f8a27",
+      "pause_after_frames": 10,
+      "start_frame": 3891,
+      "end_frame": 4039,
+      "start_sample": 6225600
+    },
+    {
+      "id": "c10-c0034",
+      "source_unit_ids": [
+        "u167"
+      ],
+      "text": "Lần này anh muốn học hết bài, dù chẳng khách nào cần biết anh chơi được nó.",
+      "audio": "films/ai-giu-lich-hen/full/media/chapters_v7/c10/voice-48k/c0034.wav",
+      "samples": 186663,
+      "audio_sha256": "9408d202f4da346d29036c688b4ad95ee0d76aaf8099273fae3b9e37cfb740d5",
+      "pause_after_frames": 10,
+      "start_frame": 4049,
+      "end_frame": 4166,
+      "start_sample": 6478400
+    }
+  ],
+  "shots": [
+    {
+      "id": "c10-reveal",
+      "chapter": "c10",
+      "kind": "reveal",
+      "location": "nha-chi-van",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "id": "c10-s01",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 120,
+      "end_frame": 247
+    },
+    {
+      "id": "c10-s02",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 247,
+      "end_frame": 442
+    },
+    {
+      "id": "c10-s03",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 442,
+      "end_frame": 549
+    },
+    {
+      "id": "c10-s04",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 549,
+      "end_frame": 734
+    },
+    {
+      "id": "c10-s05",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 734,
+      "end_frame": 927
+    },
+    {
+      "id": "c10-s06",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 927,
+      "end_frame": 1059
+    },
+    {
+      "id": "c10-s07",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1059,
+      "end_frame": 1243
+    },
+    {
+      "id": "c10-s08",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1243,
+      "end_frame": 1365
+    },
+    {
+      "id": "c10-s09",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1365,
+      "end_frame": 1487
+    },
+    {
+      "id": "c10-s10",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1487,
+      "end_frame": 1686
+    },
+    {
+      "id": "c10-s11",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1686,
+      "end_frame": 1879
+    },
+    {
+      "id": "c10-s12",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 1879,
+      "end_frame": 2009
+    },
+    {
+      "id": "c10-s13",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2009,
+      "end_frame": 2139
+    },
+    {
+      "id": "c10-s14",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2139,
+      "end_frame": 2298
+    },
+    {
+      "id": "c10-s15",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2298,
+      "end_frame": 2459
+    },
+    {
+      "id": "c10-s16",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2459,
+      "end_frame": 2616
+    },
+    {
+      "id": "c10-s17",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2616,
+      "end_frame": 2790
+    },
+    {
+      "id": "c10-s18",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2790,
+      "end_frame": 2994
+    },
+    {
+      "id": "c10-s19",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 2994,
+      "end_frame": 3148
+    },
+    {
+      "id": "c10-s20",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 3148,
+      "end_frame": 3303
+    },
+    {
+      "id": "c10-s21",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 3303,
+      "end_frame": 3492
+    },
+    {
+      "id": "c10-s22",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 3492,
+      "end_frame": 3685
+    },
+    {
+      "id": "c10-s23",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 3685,
+      "end_frame": 3891
+    },
+    {
+      "id": "c10-s24",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 3891,
+      "end_frame": 4049
+    },
+    {
+      "id": "c10-s25",
+      "chapter": "c10",
+      "kind": "live",
+      "location": "nha-chi-van",
+      "start_frame": 4049,
+      "end_frame": 4176
+    },
+    {
+      "id": "c10-outro",
+      "chapter": "c10",
+      "kind": "outro",
+      "location": "nha-chi-van",
+      "start_frame": 4176,
+      "end_frame": 4242
+    }
+  ],
+  "actions": [
+    {
+      "id": "act-c10-main",
+      "start_frame": 0,
+      "end_frame": 4176,
+      "clock": "sequence-absolute"
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 1920,
+  "height": 1080,
+  "chapter": "c10",
+  "location": "nha-chi-van",
+  "review_frames": [
+    0,
+    60,
+    183,
+    344,
+    495,
+    641,
+    830,
+    993,
+    1151,
+    1304,
+    1426,
+    1586,
+    1782,
+    1944,
+    2074,
+    2218,
+    2378,
+    2537,
+    2703,
+    2892,
+    3071,
+    3225,
+    3397,
+    3588,
+    3788,
+    3970,
+    4112,
+    4209,
+    4241
+  ]
+}

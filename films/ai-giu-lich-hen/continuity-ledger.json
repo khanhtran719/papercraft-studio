@@ -1,0 +1,1130 @@
+{
+  "schema_version": 1,
+  "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+  "scope": "full-film",
+  "chapters": [
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "c11",
+    "c12"
+  ],
+  "milestones": [
+    {
+      "shot_id": "c01-s01",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": false,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "events": [
+        {
+          "key": "to-lich-xuong.crossed_line",
+          "from": false,
+          "to": true,
+          "reason": "An kéo nét ngang nối tên mình và Duy",
+          "source_unit_ids": [
+            "u004"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c01-s02",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "events": [
+        {
+          "key": "an.gaze",
+          "from": "desk",
+          "to": "thu",
+          "reason": "An quay sang ra hiệu cho Thu gửi trước",
+          "source_unit_ids": [
+            "u006"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c01-s03",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "events": [
+        {
+          "key": "to-lich-in.owner",
+          "from": "may-in",
+          "to": "thu",
+          "reason": "Thu cầm tờ lịch vừa in nhưng chưa đưa lên bàn",
+          "source_unit_ids": [
+            "u007"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c01-s04",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "events": [
+        {
+          "key": "dien-thoai-an.owner",
+          "from": "ban-lam-viec",
+          "to": "an",
+          "reason": "An nhấc điện thoại chụp tờ lịch gửi Duy",
+          "source_unit_ids": [
+            "u011"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c01-s05",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "desk"
+      },
+      "events": [
+        {
+          "key": "an.gaze",
+          "from": "thu",
+          "to": "desk",
+          "reason": "An nhìn màn hình tin nhắn của Duy và khựng lại",
+          "source_unit_ids": [
+            "u013"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c02-s01",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c02-s02",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c02-s03",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c02-s04",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "events": [
+        {
+          "key": "dan-truong-1.state",
+          "from": "closed",
+          "to": "playing",
+          "reason": "Cô Hòa chơi thử đoạn tay trái cho An và Duy nghe",
+          "source_unit_ids": [
+            "u030"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c02-s05",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "truong-nhac",
+        "dan-truong-1.state": "playing"
+      },
+      "events": [
+        {
+          "key": "thung-do-duy.owner",
+          "from": "duy",
+          "to": "truong-nhac",
+          "reason": "Duy đặt thùng đồ nghề xuống sàn phòng học",
+          "source_unit_ids": [
+            "u033"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c03-s01",
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c03-s02",
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "events": [
+        {
+          "key": "dan-truong-2.state",
+          "from": "untested",
+          "to": "diagnosed_action_needed",
+          "reason": "An tách riêng phần kiểm tra bộ máy cho cây đàn thứ hai",
+          "source_unit_ids": [
+            "u040"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c03-s03",
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c03-s04",
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "events": [
+        {
+          "key": "an.location_state",
+          "from": "at_school",
+          "to": "leaving_for_workshop",
+          "reason": "An rời trường lúc 11 giờ về nhận bộ máy ở xưởng",
+          "source_unit_ids": [
+            "u048"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c03-s05",
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c04-s01",
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c04-s02",
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c04-s03",
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "events": [
+        {
+          "key": "duy.boundary_state",
+          "from": "listening",
+          "to": "holding_boundary",
+          "reason": "Duy chọn gửi ghi chú chung về xưởng thay vì nhận riêng ngay",
+          "source_unit_ids": [
+            "u063"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c04-s04",
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c04-s05",
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c05-s01",
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c05-s02",
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c05-s03",
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c05-s04",
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "events": [
+        {
+          "key": "but-bi.owner",
+          "from": "thu",
+          "to": "an",
+          "reason": "An cầm bút cân nhắc rồi đặt trả Thu",
+          "source_unit_ids": [
+            "u084"
+          ]
+        },
+        {
+          "key": "an.decision_state",
+          "from": "pushing_scope",
+          "to": "aligned_scope",
+          "reason": "An chấp nhận chốt phạm vi theo ghi chú",
+          "source_unit_ids": [
+            "u084"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c05-s05",
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.decision_state": "aligned_scope"
+      },
+      "events": [
+        {
+          "key": "but-bi.owner",
+          "from": "an",
+          "to": "ban-lam-viec",
+          "reason": "Bút đặt xuống cạnh báo giá đã thêm buổi nghe thử",
+          "source_unit_ids": [
+            "u088"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c06-s01",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c06-s02",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c06-s03",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c06-s04",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c06-s05",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "named_on_paper"
+      },
+      "events": [
+        {
+          "key": "duy.agreement_state",
+          "from": "reviewing",
+          "to": "named_on_paper",
+          "reason": "Cả hai thống nhất ghi rõ tên từng người trên biên bản bàn giao",
+          "source_unit_ids": [
+            "u106"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c07-s01",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c07-s02",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c07-s03",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c07-s04",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c07-s05",
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": [
+        {
+          "key": "an.schedule_habit",
+          "from": "fill_first",
+          "to": "ask_then_write",
+          "reason": "An để hai ô trống cho Duy chọn trước khi ghi tên",
+          "source_unit_ids": [
+            "u123"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c08-s01",
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c08-s02",
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c08-s03",
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "events": [
+        {
+          "key": "dan-truong-1.state",
+          "from": "moved_to_floor1",
+          "to": "accepted_scope",
+          "reason": "Cô Hòa giữ âm sắc hiện tại và nghiệm thu đúng phạm vi đã thống nhất",
+          "source_unit_ids": [
+            "u133"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c08-s04",
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c08-s05",
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "paid_8m_jun18"
+      },
+      "events": [
+        {
+          "key": "duy.payment_state",
+          "from": "pending",
+          "to": "paid_8m_jun18",
+          "reason": "Xưởng thanh toán đủ 8 triệu cho Duy đúng ngày 18/6",
+          "source_unit_ids": [
+            "u138"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c09-s01",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c09-s02",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c09-s03",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c09-s04",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "events": [
+        {
+          "key": "an.purchase_decision",
+          "from": "considering",
+          "to": "declined_june_purchase",
+          "reason": "An không mua nóng cây đàn 24 triệu để bảo toàn lịch chi trả tháng 6",
+          "source_unit_ids": [
+            "u151"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c09-s05",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c10-s01",
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c10-s02",
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c10-s03",
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "events": [
+        {
+          "key": "so-duy.owner",
+          "from": "nha-chi-van",
+          "to": "duy",
+          "reason": "Duy tự viết báo giá mang tên mình vào quyển sổ mới",
+          "source_unit_ids": [
+            "u162"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c10-s04",
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "events": [
+        {
+          "key": "duy.quote_state",
+          "from": "inspecting",
+          "to": "agreed_small_option",
+          "reason": "Chị Vân và Duy chốt phương án nhỏ và lịch hẹn",
+          "source_unit_ids": [
+            "u164"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c10-s05",
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "events": [
+        {
+          "key": "sach-tap-dan.owner",
+          "from": "nha-chi-van",
+          "to": "duy",
+          "reason": "Duy đặt quyển tập đàn cũ cạnh thùng đồ nghề",
+          "source_unit_ids": [
+            "u166"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c11-s01",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c11-s02",
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": [
+        {
+          "key": "dan-mau-24tr.state",
+          "from": "for_sale",
+          "to": "sold_to_other",
+          "reason": "Cây đàn cũ 24 triệu đã được người khác mua",
+          "source_unit_ids": [
+            "u171"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c11-s03",
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c11-s04",
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": [
+        {
+          "key": "dien-thoai-an.owner",
+          "from": "ban-lam-viec",
+          "to": "an",
+          "reason": "An nhận cuộc gọi từ cô Hòa do Thu chuyển máy",
+          "source_unit_ids": [
+            "u176"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c11-s05",
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c12-s01",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c12-s02",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c12-s03",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "events": []
+    },
+    {
+      "shot_id": "c12-s04",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "events": [
+        {
+          "key": "duy.ending_state",
+          "from": "reading_invite",
+          "to": "schedule_written_open_hour",
+          "reason": "Duy ghi tên mình ở dòng đầu và để trống giờ chờ lịch nhà chị Vân",
+          "source_unit_ids": [
+            "u189"
+          ]
+        }
+      ]
+    },
+    {
+      "shot_id": "c12-s05",
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "events": []
+    }
+  ]
+}

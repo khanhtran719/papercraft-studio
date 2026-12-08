@@ -34,13 +34,13 @@
       "version": "1.0.0"
     },
     {
-      "id": "FLAGSHIP-015",
+      "id": "bon-phong-mot-can-nha",
       "kind": "film",
       "provenance": {
-        "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435",
-        "source": "films/bon-phong-mot-can-nha/creative-direction.md"
+        "sha256": "129ee6958ad5017b2365a48b92f340dcd7b55a6235c70804d0c8e324b9bf32b8",
+        "source": "films/bon-phong-mot-can-nha/brief.md"
       },
-      "sha256": "a5c61e1da3ae1df9b5e25bdc3f879b0c7ca3531866ed5751c9cb1ece8e87f15e",
+      "sha256": "46a5df8be644d769d1bf286376040d18cfc3982f095c398d6d865c87dc71ae27",
       "status": "CANDIDATE",
       "version": "1.0.0"
     }
@@ -62,13 +62,13 @@
     "camera.max_speed": "channel:narrative@1.1.0",
     "camera.style": "channel:narrative@1.1.0",
     "character.design": "channel:narrative@1.1.0",
-    "color.palette": "film:FLAGSHIP-015@1.0.0",
-    "creative.mood": "film:FLAGSHIP-015@1.0.0",
-    "creative.theme": "film:FLAGSHIP-015@1.0.0",
+    "color.palette": "film:bon-phong-mot-can-nha@1.0.0",
+    "creative.mood": "film:bon-phong-mot-can-nha@1.0.0",
+    "creative.theme": "film:bon-phong-mot-can-nha@1.0.0",
     "editing.principles": "channel:narrative@1.1.0",
     "environment.design": "channel:narrative@1.1.0",
     "identity.channel_id": "channel:narrative@1.1.0",
-    "identity.film_id": "film:FLAGSHIP-015@1.0.0",
+    "identity.film_id": "film:bon-phong-mot-can-nha@1.0.0",
     "identity.format_id": "format:cinematic-story@1.0.0",
     "language": "channel:narrative@1.1.0",
     "lighting.style": "channel:narrative@1.1.0",
@@ -93,7 +93,7 @@
   "resolver_version": "1.1.0",
   "schema_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
   "schema_version": 1,
-  "sha256": "4920f93c71aaa6f06dcb3a264ffa2e5d96df2e8cd1332197b790053e55ef4fdd",
+  "sha256": "ff35c34d8702f4d80ee8946327ad1fcd73c6b746ad35fa77dd5c0d7b53af459e",
   "status": "CANDIDATE",
   "values": {
     "animation": {
@@ -114,16 +114,16 @@
     },
     "color": {
       "palette": [
-        "#E6DCC7",
-        "#403F46",
-        "#A66F5B",
-        "#71877B",
-        "#D5CDBA"
+        "#EFE6D5",
+        "#2D3338",
+        "#9A6B49",
+        "#3F5E52",
+        "#7E99A3"
       ]
     },
     "creative": {
-      "mood": "reflective-domestic",
-      "theme": "hospitality-and-boundaries"
+      "mood": "warm-highland-intimacy-to-quiet-clarity",
+      "theme": "hospitality-home-boundaries-and-self-reliance"
     },
     "editing": {
       "principles": [
@@ -137,7 +137,7 @@
     },
     "identity": {
       "channel_id": "narrative",
-      "film_id": "FLAGSHIP-015",
+      "film_id": "bon-phong-mot-can-nha",
       "format_id": "cinematic-story"
     },
     "language": "vi",

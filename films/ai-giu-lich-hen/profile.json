@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "kind": "film",
+  "id": "ai-giu-lich-hen",
+  "version": "1.0.0",
+  "channel_id": "narrative",
+  "status": "CANDIDATE",
+  "provenance": {
+    "source": "films/ai-giu-lich-hen/brief.md",
+    "sha256": "e6c8d6737975e67f2ab2ab5f9298b02f5a2b9942fd27c6c6aaed6460f9c393de"
+  },
+  "values": {
+    "identity": {
+      "film_id": "ai-giu-lich-hen"
+    },
+    "color": {
+      "palette": [
+        "#E5D8C1",
+        "#2F353B",
+        "#8E5B3E",
+        "#4E6E6B",
+        "#C8B89E"
+      ]
+    },
+    "creative": {
+      "theme": "shared-craft-and-boundaries",
+      "mood": "quiet-precision-to-measured-tension"
+    }
+  },
+  "overrides": [
+    "color.palette"
+  ],
+  "locks": []
+}

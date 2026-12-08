@@ -1,0 +1,712 @@
+{
+  "binding": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": "full-v7-c04",
+    "scope": "sequence:seq-c04",
+    "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+  },
+  "input_manifest_sha256": "45b95dbcf026050f7f46bb9611b921eb3f415b3cda84ad3c4ad9f1d6b54b2f12",
+  "expected_frames": [
+    0,
+    60,
+    198,
+    360,
+    524,
+    665,
+    793,
+    918,
+    1034,
+    1162,
+    1323,
+    1478,
+    1621,
+    1761,
+    1895,
+    2045,
+    2193,
+    2345,
+    2509,
+    2663,
+    2812,
+    2951,
+    3081,
+    3262,
+    3458,
+    3610,
+    3777,
+    3941,
+    4075,
+    4255,
+    4429,
+    4551,
+    4692,
+    4845,
+    4976,
+    5091,
+    5232,
+    5399,
+    5550,
+    5685,
+    5854,
+    6045,
+    6240,
+    6398,
+    6486,
+    6521
+  ],
+  "anchors": [
+    {
+      "frame": 0,
+      "chapter": "c04",
+      "shot": "c04-reveal",
+      "shotKind": "reveal",
+      "angleKind": "reveal",
+      "location": "phong-ngu-homestay",
+      "tLive": 0,
+      "cam": [
+        6.2,
+        4.5,
+        6.2
+      ]
+    },
+    {
+      "frame": 60,
+      "chapter": "c04",
+      "shot": "c04-reveal",
+      "shotKind": "reveal",
+      "angleKind": "reveal",
+      "location": "phong-ngu-homestay",
+      "tLive": 0,
+      "cam": [
+        5.800000000000001,
+        4.4,
+        5.800000000000001
+      ]
+    },
+    {
+      "frame": 198,
+      "chapter": "c04",
+      "shot": "c04-s01",
+      "shotKind": "live",
+      "angleKind": "bed-desk-work",
+      "location": "phong-ngu-homestay",
+      "tLive": 2.6,
+      "cam": [
+        -0.10286620327745488,
+        3.275238850273121,
+        4.153343903823697
+      ]
+    },
+    {
+      "frame": 360,
+      "chapter": "c04",
+      "shot": "c04-s02",
+      "shotKind": "live",
+      "angleKind": "bed-wide-right",
+      "location": "phong-ngu-homestay",
+      "tLive": 8,
+      "cam": [
+        5.603592771429424,
+        4.300898192857356,
+        5.354041867858102
+      ]
+    },
+    {
+      "frame": 524,
+      "chapter": "c04",
+      "shot": "c04-s03",
+      "shotKind": "live",
+      "angleKind": "bed-desk-work",
+      "location": "phong-ngu-homestay",
+      "tLive": 13.466666666666667,
+      "cam": [
+        -0.10279499511295792,
+        3.275232916259413,
+        4.153260827631784
+      ]
+    },
+    {
+      "frame": 665,
+      "chapter": "c04",
+      "shot": "c04-s04",
+      "shotKind": "live",
+      "angleKind": "int-dining-low",
+      "location": "bep-phong-khach",
+      "tLive": 18.166666666666668,
+      "cam": [
+        -6.454338744192269,
+        2.9,
+        2.404958564791164
+      ]
+    },
+    {
+      "frame": 793,
+      "chapter": "c04",
+      "shot": "c04-s05",
+      "shotKind": "live",
+      "angleKind": "bed-bed-detail",
+      "location": "phong-ngu-homestay",
+      "tLive": 22.433333333333334,
+      "cam": [
+        -4.5,
+        3.45,
+        3.4
+      ]
+    },
+    {
+      "frame": 918,
+      "chapter": "c04",
+      "shot": "c04-s06",
+      "shotKind": "live",
+      "angleKind": "int-wide-front",
+      "location": "bep-phong-khach",
+      "tLive": 26.6,
+      "cam": [
+        -5.800000000000001,
+        4.5,
+        9.3
+      ]
+    },
+    {
+      "frame": 1034,
+      "chapter": "c04",
+      "shot": "c04-s07",
+      "shotKind": "live",
+      "angleKind": "int-closeup-mom",
+      "location": "bep-phong-khach",
+      "tLive": 30.466666666666665,
+      "cam": [
+        0.40256404012704694,
+        3.175320505015881,
+        1.7038460601905703
+      ]
+    },
+    {
+      "frame": 1162,
+      "chapter": "c04",
+      "shot": "c04-s08",
+      "shotKind": "live",
+      "angleKind": "int-reverse-vy",
+      "location": "bep-phong-khach",
+      "tLive": 34.733333333333334,
+      "cam": [
+        6.503237354218897,
+        3.550539559036483,
+        4.204316472291862
+      ]
+    },
+    {
+      "frame": 1323,
+      "chapter": "c04",
+      "shot": "c04-s09",
+      "shotKind": "live",
+      "angleKind": "bed-wide-right",
+      "location": "phong-ngu-homestay",
+      "tLive": 40.1,
+      "cam": [
+        5.6,
+        4.300000000000001,
+        5.35
+      ]
+    },
+    {
+      "frame": 1478,
+      "chapter": "c04",
+      "shot": "c04-s10",
+      "shotKind": "live",
+      "angleKind": "bed-desk-work",
+      "location": "phong-ngu-homestay",
+      "tLive": 45.266666666666666,
+      "cam": [
+        -0.10348830221797378,
+        3.275290691851498,
+        4.15406968592097
+      ]
+    },
+    {
+      "frame": 1621,
+      "chapter": "c04",
+      "shot": "c04-s11",
+      "shotKind": "live",
+      "angleKind": "bed-outlet-insert",
+      "location": "phong-ngu-homestay",
+      "tLive": 50.03333333333333,
+      "cam": [
+        0.8,
+        2.55,
+        3.15
+      ]
+    },
+    {
+      "frame": 1761,
+      "chapter": "c04",
+      "shot": "c04-s12",
+      "shotKind": "live",
+      "angleKind": "bed-window-pines",
+      "location": "phong-ngu-homestay",
+      "tLive": 54.7,
+      "cam": [
+        3.9000000000000004,
+        3.275,
+        -1.9000000000000001
+      ]
+    },
+    {
+      "frame": 1895,
+      "chapter": "c04",
+      "shot": "c04-s13",
+      "shotKind": "live",
+      "angleKind": "int-calendar-insert",
+      "location": "bep-phong-khach",
+      "tLive": 59.166666666666664,
+      "cam": [
+        4.5,
+        4.25,
+        -1.175
+      ]
+    },
+    {
+      "frame": 2045,
+      "chapter": "c04",
+      "shot": "c04-s14",
+      "shotKind": "live",
+      "angleKind": "bed-bed-detail",
+      "location": "phong-ngu-homestay",
+      "tLive": 64.16666666666667,
+      "cam": [
+        -4.5028662032774545,
+        3.4504777005462426,
+        3.4038216043699396
+      ]
+    },
+    {
+      "frame": 2193,
+      "chapter": "c04",
+      "shot": "c04-s15",
+      "shotKind": "live",
+      "angleKind": "int-ledger-top",
+      "location": "bep-phong-khach",
+      "tLive": 69.1,
+      "cam": [
+        3.675,
+        3.925,
+        2.325
+      ]
+    },
+    {
+      "frame": 2345,
+      "chapter": "c04",
+      "shot": "c04-s16",
+      "shotKind": "live",
+      "angleKind": "int-kitchen-detail",
+      "location": "bep-phong-khach",
+      "tLive": 74.16666666666667,
+      "cam": [
+        -0.7044909642867802,
+        3.550449096428678,
+        0.9540418678581022
+      ]
+    },
+    {
+      "frame": 2509,
+      "chapter": "c04",
+      "shot": "c04-s17",
+      "shotKind": "live",
+      "angleKind": "int-closeup-vy",
+      "location": "bep-phong-khach",
+      "tLive": 79.63333333333334,
+      "cam": [
+        1.8476708374058686,
+        3.2504658325188265,
+        3.7027949951129577
+      ]
+    },
+    {
+      "frame": 2663,
+      "chapter": "c04",
+      "shot": "c04-s18",
+      "shotKind": "live",
+      "angleKind": "ext-slope",
+      "location": "hien-vuon-ngo",
+      "tLive": 84.76666666666667,
+      "cam": [
+        10.100000000000001,
+        3.2,
+        14.2
+      ]
+    },
+    {
+      "frame": 2812,
+      "chapter": "c04",
+      "shot": "c04-s19",
+      "shotKind": "live",
+      "angleKind": "ext-aerial",
+      "location": "hien-vuon-ngo",
+      "tLive": 89.73333333333333,
+      "cam": [
+        -10.361274349260116,
+        11.003921512786128,
+        16.361274349260118
+      ]
+    },
+    {
+      "frame": 2951,
+      "chapter": "c04",
+      "shot": "c04-s20",
+      "shotKind": "live",
+      "angleKind": "int-closeup-vy",
+      "location": "bep-phong-khach",
+      "tLive": 94.36666666666666,
+      "cam": [
+        1.85,
+        3.25,
+        3.7
+      ]
+    },
+    {
+      "frame": 3081,
+      "chapter": "c04",
+      "shot": "c04-s21",
+      "shotKind": "live",
+      "angleKind": "int-ledger-top",
+      "location": "bep-phong-khach",
+      "tLive": 98.7,
+      "cam": [
+        3.675,
+        3.925,
+        2.325
+      ]
+    },
+    {
+      "frame": 3262,
+      "chapter": "c04",
+      "shot": "c04-s22",
+      "shotKind": "live",
+      "angleKind": "bed-window-pines",
+      "location": "phong-ngu-homestay",
+      "tLive": 104.73333333333333,
+      "cam": [
+        3.9000000000000004,
+        3.275,
+        -1.9000000000000001
+      ]
+    },
+    {
+      "frame": 3458,
+      "chapter": "c04",
+      "shot": "c04-s23",
+      "shotKind": "live",
+      "angleKind": "int-reverse-vy",
+      "location": "bep-phong-khach",
+      "tLive": 111.26666666666667,
+      "cam": [
+        6.5,
+        3.55,
+        4.199999999999999
+      ]
+    },
+    {
+      "frame": 3610,
+      "chapter": "c04",
+      "shot": "c04-s24",
+      "shotKind": "live",
+      "angleKind": "ext-porch-hero",
+      "location": "hien-vuon-ngo",
+      "tLive": 116.33333333333333,
+      "cam": [
+        -2.955935149401311,
+        4.150539559036483,
+        8.206474708437794
+      ]
+    },
+    {
+      "frame": 3777,
+      "chapter": "c04",
+      "shot": "c04-s25",
+      "shotKind": "live",
+      "angleKind": "ext-slope",
+      "location": "hien-vuon-ngo",
+      "tLive": 121.9,
+      "cam": [
+        10.102307672078087,
+        3.1992307759739713,
+        14.210769136364403
+      ]
+    },
+    {
+      "frame": 3941,
+      "chapter": "c04",
+      "shot": "c04-s26",
+      "shotKind": "live",
+      "angleKind": "ext-vy-porch",
+      "location": "hien-vuon-ngo",
+      "tLive": 127.36666666666666,
+      "cam": [
+        5.0045111931844986,
+        3.9505638991480625,
+        2.305638991480624
+      ]
+    },
+    {
+      "frame": 4075,
+      "chapter": "c04",
+      "shot": "c04-s27",
+      "shotKind": "live",
+      "angleKind": "ext-garden-mom",
+      "location": "hien-vuon-ngo",
+      "tLive": 131.83333333333334,
+      "cam": [
+        -8,
+        3.55,
+        5.6
+      ]
+    },
+    {
+      "frame": 4255,
+      "chapter": "c04",
+      "shot": "c04-s28",
+      "shotKind": "live",
+      "angleKind": "int-calendar-insert",
+      "location": "bep-phong-khach",
+      "tLive": 137.83333333333334,
+      "cam": [
+        4.498017633969084,
+        4.250330394338486,
+        -1.1745044084922711
+      ]
+    },
+    {
+      "frame": 4429,
+      "chapter": "c04",
+      "shot": "c04-s29",
+      "shotKind": "live",
+      "angleKind": "int-closeup-vy",
+      "location": "bep-phong-khach",
+      "tLive": 143.63333333333333,
+      "cam": [
+        1.8469008970055223,
+        3.2506198205988954,
+        3.703718923593373
+      ]
+    },
+    {
+      "frame": 4551,
+      "chapter": "c04",
+      "shot": "c04-s30",
+      "shotKind": "live",
+      "angleKind": "int-ledger-top",
+      "location": "bep-phong-khach",
+      "tLive": 147.7,
+      "cam": [
+        3.675,
+        3.925,
+        2.325
+      ]
+    },
+    {
+      "frame": 4692,
+      "chapter": "c04",
+      "shot": "c04-s31",
+      "shotKind": "live",
+      "angleKind": "int-reverse-vy",
+      "location": "bep-phong-khach",
+      "tLive": 152.4,
+      "cam": [
+        6.5,
+        3.55,
+        4.199999999999999
+      ]
+    },
+    {
+      "frame": 4845,
+      "chapter": "c04",
+      "shot": "c04-s32",
+      "shotKind": "live",
+      "angleKind": "bed-wide-right",
+      "location": "phong-ngu-homestay",
+      "tLive": 157.5,
+      "cam": [
+        5.604081569691137,
+        4.301020392422784,
+        5.354591765902529
+      ]
+    },
+    {
+      "frame": 4976,
+      "chapter": "c04",
+      "shot": "c04-s33",
+      "shotKind": "live",
+      "angleKind": "int-closeup-vy",
+      "location": "bep-phong-khach",
+      "tLive": 161.86666666666667,
+      "cam": [
+        1.8467392126243118,
+        3.2506521574751375,
+        3.703912944850826
+      ]
+    },
+    {
+      "frame": 5091,
+      "chapter": "c04",
+      "shot": "c04-s34",
+      "shotKind": "live",
+      "angleKind": "int-calendar-insert",
+      "location": "bep-phong-khach",
+      "tLive": 165.7,
+      "cam": [
+        4.496087055149174,
+        4.2506521574751375,
+        -1.1740217637872936
+      ]
+    },
+    {
+      "frame": 5232,
+      "chapter": "c04",
+      "shot": "c04-s35",
+      "shotKind": "live",
+      "angleKind": "int-wide-front",
+      "location": "bep-phong-khach",
+      "tLive": 170.4,
+      "cam": [
+        -5.805389157144137,
+        4.500898192857356,
+        9.304490964286781
+      ]
+    },
+    {
+      "frame": 5399,
+      "chapter": "c04",
+      "shot": "c04-s36",
+      "shotKind": "live",
+      "angleKind": "int-kitchen-detail",
+      "location": "bep-phong-khach",
+      "tLive": 175.96666666666667,
+      "cam": [
+        -0.7044909642867802,
+        3.550449096428678,
+        0.9540418678581022
+      ]
+    },
+    {
+      "frame": 5550,
+      "chapter": "c04",
+      "shot": "c04-s37",
+      "shotKind": "live",
+      "angleKind": "bed-bed-detail",
+      "location": "phong-ngu-homestay",
+      "tLive": 181,
+      "cam": [
+        -4.503333272367017,
+        3.450555545394503,
+        3.404444363156023
+      ]
+    },
+    {
+      "frame": 5685,
+      "chapter": "c04",
+      "shot": "c04-s38",
+      "shotKind": "live",
+      "angleKind": "bed-outlet-insert",
+      "location": "phong-ngu-homestay",
+      "tLive": 185.5,
+      "cam": [
+        0.7966667276329829,
+        2.550555545394503,
+        3.152777726972514
+      ]
+    },
+    {
+      "frame": 5854,
+      "chapter": "c04",
+      "shot": "c04-s39",
+      "shotKind": "live",
+      "angleKind": "ext-porch-hero",
+      "location": "hien-vuon-ngo",
+      "tLive": 191.13333333333333,
+      "cam": [
+        -2.95406400653547,
+        4.150369455139588,
+        8.204433461675059
+      ]
+    },
+    {
+      "frame": 6045,
+      "chapter": "c04",
+      "shot": "c04-s40",
+      "shotKind": "live",
+      "angleKind": "ext-garden-mom",
+      "location": "hien-vuon-ngo",
+      "tLive": 197.5,
+      "cam": [
+        -8,
+        3.55,
+        5.6
+      ]
+    },
+    {
+      "frame": 6240,
+      "chapter": "c04",
+      "shot": "c04-s41",
+      "shotKind": "live",
+      "angleKind": "am-stain-closeup",
+      "location": "phong-sat-vuon-am",
+      "tLive": 204,
+      "cam": [
+        -2.6482394495548602,
+        2.550352110089028,
+        1.8028168807122236
+      ]
+    },
+    {
+      "frame": 6398,
+      "chapter": "c04",
+      "shot": "c04-s42",
+      "shotKind": "live",
+      "angleKind": "am-wide-rain",
+      "location": "phong-sat-vuon-am",
+      "tLive": 209.26666666666668,
+      "cam": [
+        5.307281324612643,
+        4.301456264922529,
+        5.507281324612643
+      ]
+    },
+    {
+      "frame": 6486,
+      "chapter": "c04",
+      "shot": "c04-outro",
+      "shotKind": "outro",
+      "angleKind": "outro",
+      "location": "phong-ngu-homestay",
+      "tLive": 212.2,
+      "cam": [
+        6.05,
+        4.6,
+        6.4
+      ]
+    },
+    {
+      "frame": 6521,
+      "chapter": "c04",
+      "shot": "c04-outro",
+      "shotKind": "outro",
+      "angleKind": "outro",
+      "location": "phong-ngu-homestay",
+      "tLive": 213.36666666666667,
+      "cam": [
+        6.599369320130315,
+        4.799770661865569,
+        7.199082647462277
+      ]
+    }
+  ],
+  "pixel_seek_repeat": "PASS",
+  "pixel_sha256": "afb720373d99d72de7059acaad30d7755ee9299f3fad31774c92221c517b00ca",
+  "errors": [],
+  "browser": "158.0.8127.108",
+  "contact": {
+    "status": "PASS",
+    "samples": 46
+  }
+}

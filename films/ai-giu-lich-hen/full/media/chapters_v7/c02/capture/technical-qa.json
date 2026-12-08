@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "sha256": "6ed45ee0e4830c4c42bdea2df9118fa8b906f49905dea07fbddff6a793e50d11",
+  "frames": 4233,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "pts_max_error": 3.333333467026023e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9997139330637052,
+        "rmse": 0.0021502061565102913
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9997074180866999,
+        "rmse": 0.0021739022048100367
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "244855a854618c0aaa78864bcb07356ab3616725b3c4ccf63fda9a9db7202c4c",
+  "master_samples": 6772800,
+  "decoded_samples": 6772800,
+  "aac_tail_samples": 0,
+  "subtitle_policy": "required",
+  "subtitle_cues": 43,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "binding": {
+    "film_id": "ai-giu-lich-hen",
+    "revision": "full-v7-c02",
+    "scope": "sequence:seq-c02",
+    "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+    "profile_sha256": "224c729aa14b3bca1d2e2ad2f04c2dd8cda8bd8b818b311818717f7b41c33d54"
+  },
+  "input_manifest_sha256": "042c9be93019799a7a32e56c3fa737859d148abdc07478af97b698c6fea7ed73",
+  "post_input_manifest_sha256": "09fcd6db144cd59476a69b30dd5ff1990798056697da3c484d0be9d4aa7b832b",
+  "media": "films/ai-giu-lich-hen/full/media/chapters_v7/c02/capture/pilot.mp4",
+  "mix_gain_db": 1.0899999999999999,
+  "mix_measurement": {
+    "input_i": "-19.09",
+    "input_tp": "-3.07",
+    "input_lra": "4.20",
+    "input_thresh": "-29.73",
+    "output_i": "-17.71",
+    "output_tp": "-1.50",
+    "output_lra": "3.40",
+    "output_thresh": "-28.28",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.29"
+  },
+  "elapsed_seconds": 69.82301641700178
+}

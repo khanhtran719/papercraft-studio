@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "shots": [
+    {
+      "id": "c01-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Viết tên Duy và kéo nét ngang",
+        "movement": "Slow push-in về mặt bàn và tờ lịch",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c01-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu đứng chờ bên máy in",
+        "movement": "Pan nhẹ sang phải lộ Thu bên máy in",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c01-s03",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tờ lịch dừng trên tay Thu",
+        "movement": "Static hold nhấn mạnh cử chỉ dừng tay của Thu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c01-s04",
+      "shot_type": "over-the-shoulder",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bác xe ôm ngoài cửa và ảnh lịch gửi Duy",
+        "movement": "OTS qua vai An ra cửa kính rồi thu về bàn",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c01-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Xưởng năm đầu và tin nhắn hỏi ngược của Duy",
+        "movement": "Slow pull-back lộ toàn xưởng và bộ máy đàn trên giá",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c02-s01",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy phóng to ảnh lịch có chữ kỹ thuật",
+        "movement": "Subtle push-in vào ánh nhìn Duy trên điện thoại",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c02-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Sáng thứ năm trước cổng trường nhạc",
+        "movement": "Locked medium giữ rõ ranh giới hai người thợ",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c02-s03",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hành lang tầng hai và tiếng đàn vọng ra",
+        "movement": "Slow lateral track theo bước đi hành lang",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c02-s04",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa chơi thử cây đàn đầu tiên",
+        "movement": "Slow pan từ tay cô Hòa sang ánh mắt quan sát của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c02-s05",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy đặt thùng đồ xuống, An hỏi về sự đồng đều",
+        "movement": "Hold cân bằng hai góc nhìn khác nhau của An và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c03-s01",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa: không cần giống tiếng nhau",
+        "movement": "Static two-shot giữ nguyên phản ứng của cô Hòa và An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c03-s02",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây đàn thứ hai có phím không đáp lại",
+        "movement": "Push nhẹ vào thao tác kiểm tra phím của An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c03-s03",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây thứ ba và trao đổi nghề ở hành lang",
+        "movement": "Locked two-shot hành lang tạo đối đầu nhẹ",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c03-s04",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mười một giờ An phải về xưởng",
+        "movement": "Slow pan nhẹ khi An bước về phía cầu thang",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c03-s05",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ghi cho ai đọc?",
+        "movement": "Static close trên khuôn mặt An và Duy trước khi tách nhau",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c04-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Học sinh Hà tập và bật cười khi đánh vấp",
+        "movement": "Gentle push-in vào nụ cười tự nhiên của Hà và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c04-s02",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Đừng làm nó kêu to như cây phòng bên",
+        "movement": "Close vào động tác ghi chép cẩn trọng của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c04-s03",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa hỏi giao riêng cây đàn cho Duy",
+        "movement": "Static hold giữ khoảnh khắc ngập ngừng của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c04-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chụp hai mặt tờ giấy gửi An",
+        "movement": "Over-desk close trên hai mặt tờ giấy và điện thoại Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c04-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ngồi chờ phòng học trống và nhắn cho Thu",
+        "movement": "Slow pull-back nhấn mạnh tư thế chờ việc của thợ độc lập",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c05-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Báo giá 32 triệu cạnh ghi chú của Duy",
+        "movement": "Slow push-in xuống hai tờ giấy đặt song song trên bàn",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c05-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu khoanh phần sửa bộ máy hai cây",
+        "movement": "Static two-shot đối diện qua bàn làm việc",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c05-s03",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bảng phân công và hai chữ ký 120 triệu",
+        "movement": "Subtle hold trên ánh nhìn An dừng ở tờ bảng phân công",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c05-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong An trả lại bút cho Thu",
+        "movement": "Match-on-action tay An đặt bút lại cho Thu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c05-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thêm buổi nghe thử trước bàn giao",
+        "movement": "Slow pull-back cân bằng cả hai người ở bàn xưởng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c06-s01",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cuộc gọi khách quen đã gọi thợ khác",
+        "movement": "Static hold chậm kéo dài cảm giác hụt hẫng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c06-s02",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Đặt điện thoại xuống tiếp tục đi làm",
+        "movement": "Slow pan theo bước đứng dậy điềm tĩnh của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c06-s03",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Dự thảo thỏa thuận 8 triệu từ Thu",
+        "movement": "Calm medium shot tách rõ không gian làm việc của Thu và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c06-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tên tao trên giấy bàn giao",
+        "movement": "Alternating axis-safe close giữa Duy và An qua cuộc gọi",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c06-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thế ghi cả hai",
+        "movement": "Gentle pull-back khép lại thỏa thuận rõ ràng đầu tiên",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c07-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Buổi chiều yên trong xưởng",
+        "movement": "Slow drift ấm áp qua không gian xưởng đang vận hành nhịp nhàng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c07-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu ngồi thử phím đàn và cười khi đánh sai",
+        "movement": "Warm medium two-shot tôn trọng khoảnh khắc nghề nghiệp bình dị",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c07-s03",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bữa trưa ở bàn gấp sau xưởng",
+        "movement": "Locked two-shot gần gũi giữa hai người bạn thợ",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c07-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hôm sau tao còn quay lại tới trưa",
+        "movement": "Static close nhấn mạnh sự thấu hiểu mới giữa hai người",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c07-s05",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Để hai ô trống cho Duy tự chọn",
+        "movement": "Push nhẹ xuống tờ lịch đối chiếu motif C01",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c08-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Nghe lại đàn trong phòng mới tầng một",
+        "movement": "Establishing phòng mới có ánh sáng khác tầng hai",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c08-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hà thử đàn và khác biệt ý muốn với cô Hòa",
+        "movement": "Observational medium giữ đủ ba nhân vật quanh cây đàn",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c08-s03",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy thử lại cây đàn An vừa sửa xong",
+        "movement": "Slow push-in vào bàn tay Duy thử phím đàn của An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c08-s04",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Biên bản nghiệm thu ngày 17 tháng 6",
+        "movement": "Locked two-shot bình thản và tôn trọng lẫn nhau",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c08-s05",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tám triệu ngày 18/6 và tin nhắn sửa thành 'cô Hòa'",
+        "movement": "Close trên nụ cười nhẹ của Duy khi gửi tin nhắn",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c09-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây đàn cũ 24 triệu đáng xem kỹ",
+        "movement": "Slow push-in vào cây đàn mẫu và ánh mắt thích thú của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c09-s02",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu hỏi đã hẹn xem hay nhận mua",
+        "movement": "Static medium-close giữ nhịp căng thẳng thực tế",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c09-s03",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Lịch tiền mặt tháng sáu: còn đúng sáu triệu",
+        "movement": "Measured over-desk framing cho thấy lịch dòng tiền gắn với hai người",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c09-s04",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Nếu bán mất? Thì mình mất cây này.",
+        "movement": "Hold tĩnh lặng tôn trọng quyết định khó khăn của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c09-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mở trang mới ghi ý tưởng cây đàn mẫu",
+        "movement": "Warm pull-back khép lại bài học tài chính không kịch tính hóa",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c10-s01",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Khảo sát cây đàn nhà chị Vân",
+        "movement": "Establishing phòng khách gia đình ấm áp và hẹp hơn dự tính",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c10-s02",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chị Vân đề nghị hai phương án",
+        "movement": "Calm two-shot bên cây đàn gia đình",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c10-s03",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mua sổ mới và tối viết báo giá theo mẫu của Thu",
+        "movement": "Close trên bàn viết đèn vàng ấm của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c10-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chốt phương án nhỏ không bỏ bước kiểm tra",
+        "movement": "Steady medium-close cho thấy sự trưởng thành nghề độc lập",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c10-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Quyển tập đàn cũ đặt cạnh thùng đồ",
+        "movement": "Gentle pull-back ấm áp khép chương 10",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c11-s01",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tiền trường về đủ và tài khoản 50 triệu",
+        "movement": "Clean two-shot tại bàn làm việc xưởng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c11-s02",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tin báo cây đàn mẫu đã bán",
+        "movement": "Static hold trên khuôn mặt tiếc nhẹ nhưng tỉnh táo của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c11-s03",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bàn về buổi nghe thử cho khách tại xưởng",
+        "movement": "Observational wide trong xưởng đàn đầy chiều sâu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c11-s04",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa gọi vào số xưởng",
+        "movement": "Pan nhẹ từ Thu chuyển điện thoại sang An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c11-s05",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Không tự thêm tên Duy vào lịch nữa",
+        "movement": "Close trên tờ lịch mở sạch — đối xứng trọn vẹn với C01",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c12-s01",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tin nhắn hỏi trước của An tối cuối tháng",
+        "movement": "Soft evening push-in vào bàn làm việc của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c12-s02",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ừ. Tao đang hỏi trước đây.",
+        "movement": "Hold ấm áp trên nụ cười nhẹ của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c12-s03",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cuộc gọi giữa hai người thợ ngang hàng",
+        "movement": "Balanced framing thể hiện hai ngã rẽ song hành không hơn thua",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c12-s04",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tự ghi tên mình vào dòng hẹn đầu tiên cho chị Vân",
+        "movement": "Insert bàn tay Duy viết rõ tên mình trên sổ, để trống ô giờ",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    },
+    {
+      "id": "c12-s05",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Điện thoại cạnh quyển tập đàn — lời hẹn còn mở",
+        "movement": "Slow calm pull-back khép trọn bộ phim bằng khoảng lặng mở",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      }
+    }
+  ]
+}

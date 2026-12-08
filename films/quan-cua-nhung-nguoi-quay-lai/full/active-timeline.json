@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "timing": "audio",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 6310,
+  "total_samples": 10096000,
+  "cues": [
+    {
+      "id": "c01-c0001",
+      "source_unit_ids": [
+        "u004"
+      ],
+      "text": "Chiếc ly còn quá nửa khi người khách đứng dậy.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0001.wav",
+      "samples": 111173,
+      "audio_sha256": "7743af6fbe84cab9647f159550bd6e1010c9a78bf5697caf4436958a87c3ab9e",
+      "pause_after_frames": 10,
+      "start_frame": 294,
+      "end_frame": 364,
+      "start_sample": 470400
+    },
+    {
+      "id": "c01-c0002",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "text": "Bạn đợi ông bước ra khỏi quán mới cầm nó lên.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0002.wav",
+      "samples": 119517,
+      "audio_sha256": "59c1b08ce84ea731357c63e5a35cb12b460b1d01409193dcdd796f24b0c224a1",
+      "pause_after_frames": 10,
+      "start_frame": 374,
+      "end_frame": 449,
+      "start_sample": 598400
+    },
+    {
+      "id": "c01-c0003",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "text": "Không có gì lạ ở màu cà phê.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0003.wav",
+      "samples": 88689,
+      "audio_sha256": "da3523688a8333f1fa88be936f07a3f89e8ade371e0b0d49ea49027d17b53a4e",
+      "pause_after_frames": 10,
+      "start_frame": 459,
+      "end_frame": 515,
+      "start_sample": 734400
+    },
+    {
+      "id": "c01-c0004",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "text": "Bạn nhớ mình đã cân hạt, chỉnh máy, nếm thử đầu ca.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0004.wav",
+      "samples": 173303,
+      "audio_sha256": "f8ff60ed4e4232c76c6a8396d578f9748cd81c4e8c2be98bb108c961f13979dc",
+      "pause_after_frames": 10,
+      "start_frame": 525,
+      "end_frame": 634,
+      "start_sample": 840000
+    },
+    {
+      "id": "c01-c0005",
+      "source_unit_ids": [
+        "u005"
+      ],
+      "text": "Một mẻ rang mới, có vị chua nhẹ mà cả nhóm pha chế vừa thích thú nói với nhau.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0005.wav",
+      "samples": 217739,
+      "audio_sha256": "56dd1f3fe809fd4d2e82b6bce75659ea821b37402a661f17173ca9307bbcad73",
+      "pause_after_frames": 10,
+      "start_frame": 644,
+      "end_frame": 781,
+      "start_sample": 1030400
+    },
+    {
+      "id": "c01-c0006",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "text": "Ông khách quay lại lấy chiếc nón bỏ quên.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0006.wav",
+      "samples": 99797,
+      "audio_sha256": "6017dd00ef78cd3b284c9e184603e1a0ca28ef74f270517de2578e6ed66d744c",
+      "pause_after_frames": 10,
+      "start_frame": 791,
+      "end_frame": 854,
+      "start_sample": 1265600
+    },
+    {
+      "id": "c01-c0007",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "text": "Bạn hỏi ly vừa rồi có chỗ nào chưa được.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0007.wav",
+      "samples": 105489,
+      "audio_sha256": "639ad24fa197fc83a5057047ec47be5bc8e57fa27e146f903d50e75156519490",
+      "pause_after_frames": 10,
+      "start_frame": 864,
+      "end_frame": 930,
+      "start_sample": 1382400
+    },
+    {
+      "id": "c01-c0008",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "text": "“Chú muốn đắng hơn.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0008.wav",
+      "samples": 47021,
+      "audio_sha256": "b582c1d9287a9a6204a57d88756a1436c85b02cfbe1b6bfbb46c57d3e8827c76",
+      "pause_after_frames": 10,
+      "start_frame": 940,
+      "end_frame": 970,
+      "start_sample": 1504000
+    },
+    {
+      "id": "c01-c0009",
+      "source_unit_ids": [
+        "u007"
+      ],
+      "text": "Với lại cho chú ít sữa.”",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0009.wav",
+      "samples": 71528,
+      "audio_sha256": "b25d46cddd4ef42cfa744da0010a9f62c77a676bae13405b8b0792ef79b5a910",
+      "pause_after_frames": 10,
+      "start_frame": 980,
+      "end_frame": 1025,
+      "start_sample": 1568000
+    },
+    {
+      "id": "c01-c0010",
+      "source_unit_ids": [
+        "u008"
+      ],
+      "text": "Bạn đã định giải thích rằng loại hạt này uống như vậy mới thấy rõ vị.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0010.wav",
+      "samples": 170461,
+      "audio_sha256": "b0a939fb5571fe21664b56978c8ea18bab67cc4b6375373f7e47f4b38afba6a0",
+      "pause_after_frames": 10,
+      "start_frame": 1035,
+      "end_frame": 1142,
+      "start_sample": 1656000
+    },
+    {
+      "id": "c01-c0011",
+      "source_unit_ids": [
+        "u008"
+      ],
+      "text": "Chị quản lý đi ngang, lấy một chiếc ly khác.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0011.wav",
+      "samples": 109440,
+      "audio_sha256": "8e346b032625f9b8f4ef3c2ae6dcac075682921bb5da6ca22b341c87527ab2b7",
+      "pause_after_frames": 10,
+      "start_frame": 1152,
+      "end_frame": 1221,
+      "start_sample": 1843200
+    },
+    {
+      "id": "c01-c0012",
+      "source_unit_ids": [
+        "u009"
+      ],
+      "text": "“Để em làm lại kiểu chú hay uống.”",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0012.wav",
+      "samples": 81848,
+      "audio_sha256": "8a8ec7b721a780f512c63bf89bc5652d2e0897ccf79494e516d332c5b48a305c",
+      "pause_after_frames": 10,
+      "start_frame": 1231,
+      "end_frame": 1283,
+      "start_sample": 1969600
+    },
+    {
+      "id": "c01-c0013",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "text": "Bạn mang ly cũ vào trong, hơi tiếc phần cà phê bị bỏ.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0013.wav",
+      "samples": 166605,
+      "audio_sha256": "4268f3b661e17b4d51611d64cc229ef1dec667aa15d2663dbbf258fe5871f5fa",
+      "pause_after_frames": 10,
+      "start_frame": 1293,
+      "end_frame": 1398,
+      "start_sample": 2068800
+    },
+    {
+      "id": "c01-c0014",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "text": "Chị quản lý không hỏi hạt ấy được trồng ở đâu.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0014.wav",
+      "samples": 109394,
+      "audio_sha256": "64201e4240e89e41dad84df8292cab7742d991c926f8097d8196e7f29d04c3c8",
+      "pause_after_frames": 10,
+      "start_frame": 1408,
+      "end_frame": 1477,
+      "start_sample": 2252800
+    },
+    {
+      "id": "c01-c0015",
+      "source_unit_ids": [
+        "u010"
+      ],
+      "text": "Chị hỏi ông có kịp chuyến xe không.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0015.wav",
+      "samples": 85895,
+      "audio_sha256": "a2be3ca198c7f614d9d9b8caad6fc22f95b2b181de3bf11e7a311bfd34691cd8",
+      "pause_after_frames": 10,
+      "start_frame": 1487,
+      "end_frame": 1541,
+      "start_sample": 2379200
+    },
+    {
+      "id": "c01-c0016",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "text": "Mùa hè năm 2023, bạn tên Linh, hai mươi chín tuổi, đang dẫn ca ở một quán cà phê tại Đà Lạt.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0016.wav",
+      "samples": 304710,
+      "audio_sha256": "e772568904ba7977bf7a5a876ce8b79fe2107da1c863348624a51dedae2f2995",
+      "pause_after_frames": 10,
+      "start_frame": 1551,
+      "end_frame": 1742,
+      "start_sample": 2481600
+    },
+    {
+      "id": "c01-c0017",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "text": "Bốn năm trước, công việc đầu tiên của bạn là rửa ly và ghi món.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0017.wav",
+      "samples": 187364,
+      "audio_sha256": "a3d5083eed94787f3b5b41dcb12a0d2b9bb7f84da64f05789b4149c4355ff78b",
+      "pause_after_frames": 10,
+      "start_frame": 1752,
+      "end_frame": 1870,
+      "start_sample": 2803200
+    },
+    {
+      "id": "c01-c0018",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "text": "Bạn từng làm sữa trào ra mặt bàn, nhầm hai đơn mang đi, lau vòi hơi chậm tới mức người đứng cạnh phải nhắc.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0018.wav",
+      "samples": 291365,
+      "audio_sha256": "ae715f3808712c4dd9faae3cc68dccfd84a604614e0ce896d7e14c8ac2b1f5a0",
+      "pause_after_frames": 10,
+      "start_frame": 1880,
+      "end_frame": 2063,
+      "start_sample": 3008000
+    },
+    {
+      "id": "c01-c0019",
+      "source_unit_ids": [
+        "u011"
+      ],
+      "text": "Bây giờ bạn có thể nghe tiếng máy xay khác đi, nhìn dòng cà phê chảy rồi biết cần kiểm lại chỗ nào.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0019.wav",
+      "samples": 261089,
+      "audio_sha256": "7403db51b5d6dab8d255cff09567a141d634446c6ca2ee1f7666eb2615cef247",
+      "pause_after_frames": 10,
+      "start_frame": 2073,
+      "end_frame": 2237,
+      "start_sample": 3316800
+    },
+    {
+      "id": "c01-c0020",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "text": "Bạn thích lúc một thứ vừa lệch được đưa về đúng.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0020.wav",
+      "samples": 149781,
+      "audio_sha256": "40988ffd29de2403c136856e35517983a6c2e553940830b49781cd9d0ae230e6",
+      "pause_after_frames": 10,
+      "start_frame": 2247,
+      "end_frame": 2341,
+      "start_sample": 3595200
+    },
+    {
+      "id": "c01-c0021",
+      "source_unit_ids": [
+        "u012"
+      ],
+      "text": "Cùng túi hạt ấy, cùng chiếc máy ấy, chỉ cần làm cẩn thận hơn, ly sau đã khác ly trước.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0021.wav",
+      "samples": 287332,
+      "audio_sha256": "db2db9cd3c71a21986f61b8cd6cca6e9775b8343110b5ee1ef12bc80373d7bbd",
+      "pause_after_frames": 10,
+      "start_frame": 2351,
+      "end_frame": 2531,
+      "start_sample": 3761600
+    },
+    {
+      "id": "c01-c0022",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Tiền lương chín triệu mỗi tháng không khiến bạn muốn bỏ việc ngay.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0022.wav",
+      "samples": 166390,
+      "audio_sha256": "146f3dbb447f5512ab2480540950bc35e39cb8d0aaa221b90cd4a3a905417c0d",
+      "pause_after_frames": 10,
+      "start_frame": 2541,
+      "end_frame": 2645,
+      "start_sample": 4065600
+    },
+    {
+      "id": "c01-c0023",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Bạn có ca làm, có đồng nghiệp thay mình, có buổi tối đi ăn cùng bạn bè.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0023.wav",
+      "samples": 198700,
+      "audio_sha256": "e40fb75620edad770b3b44bb79d7b5151b98be49686bc6bbfed48af344f601f5",
+      "pause_after_frames": 10,
+      "start_frame": 2655,
+      "end_frame": 2780,
+      "start_sample": 4248000
+    },
+    {
+      "id": "c01-c0024",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Nhưng ở quán, những món bạn muốn thử thường phải nhường chỗ cho món bán nhanh.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0024.wav",
+      "samples": 209117,
+      "audio_sha256": "403519e94d03f37358e2376237828e3ec6de5f35007b60b4ce001c7c96ee19c0",
+      "pause_after_frames": 10,
+      "start_frame": 2790,
+      "end_frame": 2921,
+      "start_sample": 4464000
+    },
+    {
+      "id": "c01-c0025",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Khách cuối tuần đứng đợi.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0025.wav",
+      "samples": 64554,
+      "audio_sha256": "81c84f2b612fd3e88b28202b7438e69ce2670626884cad9994ddea0a3b1abdf0",
+      "pause_after_frames": 10,
+      "start_frame": 2931,
+      "end_frame": 2972,
+      "start_sample": 4689600
+    },
+    {
+      "id": "c01-c0026",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Khách trong đoàn nhìn đồng hồ.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0026.wav",
+      "samples": 78025,
+      "audio_sha256": "e035891104b7c8c8cf68fe2628f8612e1fccd1890dbaaf886d954bdbe4123875",
+      "pause_after_frames": 10,
+      "start_frame": 2982,
+      "end_frame": 3031,
+      "start_sample": 4771200
+    },
+    {
+      "id": "c01-c0027",
+      "source_unit_ids": [
+        "u013"
+      ],
+      "text": "Một ly cà phê lọc làm kỹ có thể chiếm tay bạn trong lúc bốn tờ ghi món khác đã nằm trước mặt.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0027.wav",
+      "samples": 267565,
+      "audio_sha256": "4415fc5e769a82f809032e86e8f1d766b3733f0495b6045112b134cffd2b55b3",
+      "pause_after_frames": 10,
+      "start_frame": 3041,
+      "end_frame": 3209,
+      "start_sample": 4865600
+    },
+    {
+      "id": "c01-c0028",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "text": "Bạn bắt đầu nghĩ về một quán của riêng mình.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0028.wav",
+      "samples": 103438,
+      "audio_sha256": "da6d248aaa260e8d3301cdaec98d4059596c95f2161b8dd8f662809b8146a421",
+      "pause_after_frames": 10,
+      "start_frame": 3219,
+      "end_frame": 3284,
+      "start_sample": 5150400
+    },
+    {
+      "id": "c01-c0029",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "text": "Không cần vườn rộng, không cần một góc chụp ảnh phải thay theo mùa.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0029.wav",
+      "samples": 161092,
+      "audio_sha256": "01196345a0c9319f805920f6d21058617e6a25e33ff9e68d34321db92398502e",
+      "pause_after_frames": 10,
+      "start_frame": 3294,
+      "end_frame": 3395,
+      "start_sample": 5270400
+    },
+    {
+      "id": "c01-c0030",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "text": "Bạn muốn người sống quanh đó có một chỗ ghé thường xuyên.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0030.wav",
+      "samples": 118908,
+      "audio_sha256": "06ff0dc89f348c53d1d8898cd0a17dfc2eade87a30df79288e32ac2a623016b9",
+      "pause_after_frames": 10,
+      "start_frame": 3405,
+      "end_frame": 3480,
+      "start_sample": 5448000
+    },
+    {
+      "id": "c01-c0031",
+      "source_unit_ids": [
+        "u014"
+      ],
+      "text": "Ai muốn tìm hiểu cà phê thì có người kể; ai chỉ cần một ly trước giờ làm cũng được uống tử tế.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0031.wav",
+      "samples": 269131,
+      "audio_sha256": "daa13ea5ad51782f22cda354b85e1cd8feab5d6508741dfdbd6825ba00a02311",
+      "pause_after_frames": 10,
+      "start_frame": 3490,
+      "end_frame": 3659,
+      "start_sample": 5584000
+    },
+    {
+      "id": "c01-c0032",
+      "source_unit_ids": [
+        "u015"
+      ],
+      "text": "Trong đầu bạn, hai việc ấy ở cạnh nhau rất dễ.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0032.wav",
+      "samples": 134079,
+      "audio_sha256": "ee0b9b5eca92afb7720e5184f31e1417da5cd8d2c7cf5c4ec9b5772b9e3034e0",
+      "pause_after_frames": 10,
+      "start_frame": 3669,
+      "end_frame": 3753,
+      "start_sample": 5870400
+    },
+    {
+      "id": "c01-c0033",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "text": "Bạn dành buổi nghỉ tới chỗ anh Thành, người rang hạt quen của quán.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0033.wav",
+      "samples": 160748,
+      "audio_sha256": "acf3db7aea12acb8f0befa63fa8d52cee10fb860c2476e5dc5b1a8077199ca93",
+      "pause_after_frames": 10,
+      "start_frame": 3763,
+      "end_frame": 3864,
+      "start_sample": 6020800
+    },
+    {
+      "id": "c01-c0034",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "text": "Anh đặt mấy mẫu lên bàn.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0034.wav",
+      "samples": 72881,
+      "audio_sha256": "be26c1182d675e533d62c7107c260ef808637937683f46eaa482aae1d5d76e0a",
+      "pause_after_frames": 10,
+      "start_frame": 3874,
+      "end_frame": 3920,
+      "start_sample": 6198400
+    },
+    {
+      "id": "c01-c0035",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "text": "Có mẫu bạn thích khi uống đen, nhưng thêm sữa vào thì vị gần như biến mất.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0035.wav",
+      "samples": 232379,
+      "audio_sha256": "35c80d7a466be90e573d8d1c7cf471d876d3b5a4c2337316656387f9802d8d06",
+      "pause_after_frames": 10,
+      "start_frame": 3930,
+      "end_frame": 4076,
+      "start_sample": 6288000
+    },
+    {
+      "id": "c01-c0036",
+      "source_unit_ids": [
+        "u016"
+      ],
+      "text": "Có mẫu uống riêng không làm bạn chú ý, tới khi pha cùng sữa lại rõ ràng hơn.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0036.wav",
+      "samples": 260561,
+      "audio_sha256": "67c5fae3faf317e4c164c4976e3c3f35e74dbf661acf9c5de5922d217f5857de",
+      "pause_after_frames": 10,
+      "start_frame": 4086,
+      "end_frame": 4249,
+      "start_sample": 6537600
+    },
+    {
+      "id": "c01-c0037",
+      "source_unit_ids": [
+        "u017"
+      ],
+      "text": "Bạn hỏi anh loại nào ngon nhất để mở quán.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0037.wav",
+      "samples": 112371,
+      "audio_sha256": "5418bd61f854f1451326b5213072618053169fc250df38ee1cf8c1adbeb479d5",
+      "pause_after_frames": 10,
+      "start_frame": 4259,
+      "end_frame": 4330,
+      "start_sample": 6814400
+    },
+    {
+      "id": "c01-c0038",
+      "source_unit_ids": [
+        "u018"
+      ],
+      "text": "Anh kéo hai chiếc ly về phía bạn:",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0038.wav",
+      "samples": 79397,
+      "audio_sha256": "8303ea6d1811daacc5addc09cb7c59275b1b59e417349c07386f8ad01bf6c670",
+      "pause_after_frames": 10,
+      "start_frame": 4340,
+      "end_frame": 4390,
+      "start_sample": 6944000
+    },
+    {
+      "id": "c01-c0039",
+      "source_unit_ids": [
+        "u019"
+      ],
+      "text": "“Em định bán ly nào?”",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0039.wav",
+      "samples": 45975,
+      "audio_sha256": "8e2d7d73754636091de637744ac11e650dbe8b129ae1dd8331f9ddd07d0b4b68",
+      "pause_after_frames": 10,
+      "start_frame": 4400,
+      "end_frame": 4429,
+      "start_sample": 7040000
+    },
+    {
+      "id": "c01-c0040",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "text": "Lần ấy, bạn uống lại cả hai khi đã nguội.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0040.wav",
+      "samples": 139326,
+      "audio_sha256": "065e267d523f0a4d68cf46c9b33ecc16726ea08170c6ea9e8e8d98ee81d680f4",
+      "pause_after_frames": 10,
+      "start_frame": 4439,
+      "end_frame": 4527,
+      "start_sample": 7102400
+    },
+    {
+      "id": "c01-c0041",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "text": "Bạn bắt đầu ghi nhớ người sẽ uống, chứ không chỉ tên hạt.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0041.wav",
+      "samples": 157991,
+      "audio_sha256": "d414cd930d9a54e6aa50f93ffa2ad8399a78efc56bd8e85b7012f5fe83b2ed25",
+      "pause_after_frames": 10,
+      "start_frame": 4537,
+      "end_frame": 4636,
+      "start_sample": 7259200
+    },
+    {
+      "id": "c01-c0042",
+      "source_unit_ids": [
+        "u020"
+      ],
+      "text": "Nhưng lúc phác thực đơn cho mình, bạn vẫn dành nhiều chỗ nhất cho những món bản thân thích làm.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0042.wav",
+      "samples": 247304,
+      "audio_sha256": "6145655ddd7dc47239c2a9e6a35079420768fd89170eb29dcf3f8f8d4b415fb6",
+      "pause_after_frames": 10,
+      "start_frame": 4646,
+      "end_frame": 4801,
+      "start_sample": 7433600
+    },
+    {
+      "id": "c01-c0043",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "text": "Bạn có ba trăm sáu mươi triệu tích lũy.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0043.wav",
+      "samples": 101135,
+      "audio_sha256": "0bb4c3c645e8006746801e9eb9de78ef50f36adab4ef5a844f0ee6fe9a8255d1",
+      "pause_after_frames": 10,
+      "start_frame": 4811,
+      "end_frame": 4875,
+      "start_sample": 7697600
+    },
+    {
+      "id": "c01-c0044",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "text": "Số tiền ấy đến chậm, qua nhiều năm ở trọ, đi làm và nhận thêm ca.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0044.wav",
+      "samples": 226980,
+      "audio_sha256": "a06fb0b86d53a3307c78d4d219e431504f15759efa8dba3305fb648b28d845ec",
+      "pause_after_frames": 10,
+      "start_frame": 4885,
+      "end_frame": 5027,
+      "start_sample": 7816000
+    },
+    {
+      "id": "c01-c0045",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "text": "Bạn định dùng hai trăm chín mươi triệu cho quán, giữ bảy mươi triệu riêng cho đời sống.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0045.wav",
+      "samples": 220019,
+      "audio_sha256": "a95580b678bb8e202e088a119aa6947ee5e7b57d8c3f067d7943ea222488df41",
+      "pause_after_frames": 10,
+      "start_frame": 5037,
+      "end_frame": 5175,
+      "start_sample": 8059200
+    },
+    {
+      "id": "c01-c0046",
+      "source_unit_ids": [
+        "u021"
+      ],
+      "text": "Nếu thử, bạn sẽ thuê một chỗ vừa phải, không vay thêm để có mặt tiền lớn.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0046.wav",
+      "samples": 235148,
+      "audio_sha256": "642c82ea6e275857e1d9911400d3d7109e0da9c5cf7f0d11853d19fdd811a95f",
+      "pause_after_frames": 10,
+      "start_frame": 5185,
+      "end_frame": 5332,
+      "start_sample": 8296000
+    },
+    {
+      "id": "c01-c0047",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "text": "Chị quản lý biết chuyện khi bạn hỏi có thể bán thử một menu nhỏ vào những chiều vắng không.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0047.wav",
+      "samples": 209316,
+      "audio_sha256": "228a0a06f2e29d18751e299306f57573e8bf9a3a0b44788976edc5bb24a89b7b",
+      "pause_after_frames": 10,
+      "start_frame": 5342,
+      "end_frame": 5473,
+      "start_sample": 8547200
+    },
+    {
+      "id": "c01-c0048",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "text": "Quán đứng ra bán, thu tiền và tính phần nguyên liệu theo thỏa thuận với bạn.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0048.wav",
+      "samples": 204885,
+      "audio_sha256": "8250c3b26812c2c82c48a74c4274ebd981d7a2cd700ec4d255ff39f8ef4539c1",
+      "pause_after_frames": 10,
+      "start_frame": 5483,
+      "end_frame": 5612,
+      "start_sample": 8772800
+    },
+    {
+      "id": "c01-c0049",
+      "source_unit_ids": [
+        "u022"
+      ],
+      "text": "Chị đồng ý thử vài buổi.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0049.wav",
+      "samples": 77186,
+      "audio_sha256": "0912298a56a8aa6d714818fab72b997e3ead58456892b4acdfe2c7159b7c35f1",
+      "pause_after_frames": 10,
+      "start_frame": 5622,
+      "end_frame": 5671,
+      "start_sample": 8995200
+    },
+    {
+      "id": "c01-c0050",
+      "source_unit_ids": [
+        "u023"
+      ],
+      "text": "“Đừng chỉ mời bạn bè tới khen.”",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0050.wav",
+      "samples": 72536,
+      "audio_sha256": "d918803c2b5bb202633aeb095ffe2e6f6ccd188f78590a9858eefa19c7665e51",
+      "pause_after_frames": 10,
+      "start_frame": 5681,
+      "end_frame": 5727,
+      "start_sample": 9089600
+    },
+    {
+      "id": "c01-c0051",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "text": "Bạn gửi lời mời cho cả những khách thường hỏi về hạt.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0051.wav",
+      "samples": 127649,
+      "audio_sha256": "5eb8cad4ba2bafeb83c42977b0b1245295b036b06477f983feb91766dd552399",
+      "pause_after_frames": 10,
+      "start_frame": 5737,
+      "end_frame": 5817,
+      "start_sample": 9179200
+    },
+    {
+      "id": "c01-c0052",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "text": "Buổi đầu, họ ngồi lâu, hỏi nhiều, uống hết ly.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0052.wav",
+      "samples": 176667,
+      "audio_sha256": "7ba31d507d65eb84ee2f259c835c4c4cae89a7788de26203403da22a4098b5a5",
+      "pause_after_frames": 10,
+      "start_frame": 5827,
+      "end_frame": 5938,
+      "start_sample": 9323200
+    },
+    {
+      "id": "c01-c0053",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "text": "Có người mua thêm một món để so vị.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0053.wav",
+      "samples": 104450,
+      "audio_sha256": "bcd8aff9966db50f641289d1295839a0b8ad694b675ddad95015e81ec17e3f80",
+      "pause_after_frames": 10,
+      "start_frame": 5948,
+      "end_frame": 6014,
+      "start_sample": 9516800
+    },
+    {
+      "id": "c01-c0054",
+      "source_unit_ids": [
+        "u024"
+      ],
+      "text": "Khi rửa những chiếc ly trống, bạn nhớ chiếc ly còn quá nửa hồi đầu hè.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0054.wav",
+      "samples": 202626,
+      "audio_sha256": "0af4e70cc92ae36bdfd92228bf516f36ae648fccb7e5f99cb35b7369da6a8390",
+      "pause_after_frames": 10,
+      "start_frame": 6024,
+      "end_frame": 6151,
+      "start_sample": 9638400
+    },
+    {
+      "id": "c01-c0055",
+      "source_unit_ids": [
+        "u025"
+      ],
+      "text": "Bạn nghĩ mình đã tìm được người uống của mình.",
+      "audio": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/voice-48k/c0055.wav",
+      "samples": 106384,
+      "audio_sha256": "28032862339d0e4978cdbde94c9edaf3034562d202ca9042a193b848903063b7",
+      "pause_after_frames": 10,
+      "start_frame": 6161,
+      "end_frame": 6228,
+      "start_sample": 9857600
+    }
+  ],
+  "shots": [
+    {
+      "id": "opening",
+      "chapter": "c01",
+      "kind": "opening",
+      "location": "pho-quan-ca-phe",
+      "start_frame": 0,
+      "end_frame": 180
+    },
+    {
+      "id": "c01-reveal",
+      "chapter": "c01",
+      "kind": "reveal",
+      "location": "pho-quan-ca-phe",
+      "start_frame": 180,
+      "end_frame": 294
+    },
+    {
+      "id": "c01-s01",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 294,
+      "end_frame": 459
+    },
+    {
+      "id": "c01-s02",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 459,
+      "end_frame": 644
+    },
+    {
+      "id": "c01-s03",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 644,
+      "end_frame": 791
+    },
+    {
+      "id": "c01-s04",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 791,
+      "end_frame": 980
+    },
+    {
+      "id": "c01-s05",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 980,
+      "end_frame": 1152
+    },
+    {
+      "id": "c01-s06",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1152,
+      "end_frame": 1293
+    },
+    {
+      "id": "c01-s07",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1293,
+      "end_frame": 1487
+    },
+    {
+      "id": "c01-s08",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1487,
+      "end_frame": 1619
+    },
+    {
+      "id": "c01-s09",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1619,
+      "end_frame": 1752
+    },
+    {
+      "id": "c01-s10",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1752,
+      "end_frame": 1880
+    },
+    {
+      "id": "c01-s11",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 1880,
+      "end_frame": 2073
+    },
+    {
+      "id": "c01-s12",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2073,
+      "end_frame": 2247
+    },
+    {
+      "id": "c01-s13",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2247,
+      "end_frame": 2394
+    },
+    {
+      "id": "c01-s14",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2394,
+      "end_frame": 2541
+    },
+    {
+      "id": "c01-s15",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2541,
+      "end_frame": 2655
+    },
+    {
+      "id": "c01-s16",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2655,
+      "end_frame": 2790
+    },
+    {
+      "id": "c01-s17",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2790,
+      "end_frame": 2982
+    },
+    {
+      "id": "c01-s18",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 2982,
+      "end_frame": 3100
+    },
+    {
+      "id": "c01-s19",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3100,
+      "end_frame": 3219
+    },
+    {
+      "id": "c01-s20",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3219,
+      "end_frame": 3405
+    },
+    {
+      "id": "c01-s21",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3405,
+      "end_frame": 3537
+    },
+    {
+      "id": "c01-s22",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3537,
+      "end_frame": 3669
+    },
+    {
+      "id": "c01-s23",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3669,
+      "end_frame": 3874
+    },
+    {
+      "id": "c01-s24",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 3874,
+      "end_frame": 4086
+    },
+    {
+      "id": "c01-s25",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 4086,
+      "end_frame": 4259
+    },
+    {
+      "id": "c01-s26",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 4259,
+      "end_frame": 4439
+    },
+    {
+      "id": "c01-s27",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 4439,
+      "end_frame": 4646
+    },
+    {
+      "id": "c01-s28",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 4646,
+      "end_frame": 4811
+    },
+    {
+      "id": "c01-s29",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 4811,
+      "end_frame": 5037
+    },
+    {
+      "id": "c01-s30",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5037,
+      "end_frame": 5185
+    },
+    {
+      "id": "c01-s31",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5185,
+      "end_frame": 5342
+    },
+    {
+      "id": "c01-s32",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5342,
+      "end_frame": 5483
+    },
+    {
+      "id": "c01-s33",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5483,
+      "end_frame": 5681
+    },
+    {
+      "id": "c01-s34",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5681,
+      "end_frame": 5827
+    },
+    {
+      "id": "c01-s35",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 5827,
+      "end_frame": 6024
+    },
+    {
+      "id": "c01-s36",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 6024,
+      "end_frame": 6161
+    },
+    {
+      "id": "c01-s37",
+      "chapter": "c01",
+      "kind": "live",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 6161,
+      "end_frame": 6238
+    },
+    {
+      "id": "c01-outro",
+      "chapter": "c01",
+      "kind": "outro",
+      "location": "quan-cu-nha-linh",
+      "start_frame": 6238,
+      "end_frame": 6310
+    }
+  ],
+  "actions": [
+    {
+      "id": "act-c01-main",
+      "start_frame": 0,
+      "end_frame": 6238,
+      "clock": "sequence-absolute"
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 1920,
+  "height": 1080,
+  "chapter": "c01",
+  "location": "quan-cu-nha-linh",
+  "review_frames": [
+    0,
+    90,
+    237,
+    376,
+    551,
+    717,
+    885,
+    1066,
+    1222,
+    1390,
+    1553,
+    1685,
+    1816,
+    1976,
+    2160,
+    2320,
+    2467,
+    2598,
+    2722,
+    2886,
+    3041,
+    3159,
+    3312,
+    3471,
+    3603,
+    3771,
+    3980,
+    4172,
+    4349,
+    4542,
+    4728,
+    4924,
+    5111,
+    5263,
+    5412,
+    5582,
+    5754,
+    5925,
+    6092,
+    6199,
+    6274,
+    6309
+  ]
+}

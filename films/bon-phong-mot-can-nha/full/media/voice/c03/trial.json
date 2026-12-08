@@ -1,0 +1,1558 @@
+{
+  "plan": {
+    "schema": "lucylab-trial-v1",
+    "endpoint": "https://api.lucylab.io/json-rpc",
+    "model": "lucyV1",
+    "block_version": 0,
+    "voice_id": "vobfq29MDccJJPpsVLHZxV",
+    "speed": 1,
+    "source_sha256": "fa49edd93603e7656efd5f1fa5993886c4304d6644a2a368a3dd8b40c1b45f1d",
+    "total_sentences": 44,
+    "cues": [
+      {
+        "id": "c0001",
+        "start": 0,
+        "end": 40,
+        "text": "Bạn bắt đầu hạ giá vào những ngày trống.",
+        "key": "ba50b7410b7e36f59a1394b02f10b1fc88c141ec8610645bf425cc5039bc7c2f"
+      },
+      {
+        "id": "c0002",
+        "start": 42,
+        "end": 136,
+        "text": "Một phòng từng để năm trăm nghìn được đưa xuống ba trăm năm mươi nghìn qua bên nhận đặt phòng.",
+        "key": "4b1f701651a760736af2c9aec7840edb88b5efb4ad3a0f40dc1727263349effc"
+      },
+      {
+        "id": "c0003",
+        "start": 137,
+        "end": 192,
+        "text": "Bạn còn phòng, đồ đã mua, nhà không phải trả tiền thuê.",
+        "key": "03853e80b3e226dad806d3bf8bcac0eeaec01e01cd4886d771a9efc9d66df89b"
+      },
+      {
+        "id": "c0004",
+        "start": 193,
+        "end": 229,
+        "text": "Để trống thì cũng chẳng thu được gì.",
+        "key": "73bfd70c4a8f65f58c6e95308da43a08945982098613eb54a4099ee1a5c97166"
+      },
+      {
+        "id": "c0005",
+        "start": 231,
+        "end": 249,
+        "text": "Có thêm người hỏi.",
+        "key": "87e75503d2f05507a77a7a19a8366f07da625d8ab871a2219ccd60932a91243f"
+      },
+      {
+        "id": "c0006",
+        "start": 250,
+        "end": 296,
+        "text": "Một đôi khách đặt giữa tuần, ở một đêm rồi đi.",
+        "key": "4f7a2033b2bd618f118c7d851c5cecc474f50e6bfbd67bdfa7eb5da4269d646a"
+      },
+      {
+        "id": "c0007",
+        "start": 297,
+        "end": 358,
+        "text": "Bạn vẫn phải đón, kiểm phòng, thay đồ vải, làm lại phòng tắm.",
+        "key": "8920f9e43d416910bf20b4d492506893426917d19ac90f97e3599d09a8742bb6"
+      },
+      {
+        "id": "c0008",
+        "start": 359,
+        "end": 459,
+        "text": "Hôm ấy, sau khi họ rời nhà, thời gian bạn dành cho căn phòng không ngắn hơn một ngày bán giá thường.",
+        "key": "bfe12d246cd8008d96e899a3a9b02ad6d3f14454afe15d79ac90bd33da1ab036"
+      },
+      {
+        "id": "c0009",
+        "start": 461,
+        "end": 483,
+        "text": "Bạn mở khoản đối soát.",
+        "key": "3277d325e14ade98f6d909830615888264fa678a404cc4f0da8bef861e168023"
+      },
+      {
+        "id": "c0010",
+        "start": 484,
+        "end": 544,
+        "text": "Ba trăm năm mươi nghìn chưa phải số tiền mình được dùng hết.",
+        "key": "28fdf9f5b5a09d384ff81bf58ad462f843e5eca9d1961afe56d6fd3099b4b174"
+      },
+      {
+        "id": "c0011",
+        "start": 545,
+        "end": 738,
+        "text": "Trừ phí kênh đặt, tiền dành riêng cho thuế và phần giặt dọn, vật dụng, điện nước tăng thêm, bạn còn khoảng một trăm tám mươi nghìn để góp vào những khoản cả tháng vẫn phải chi—và công của mình.",
+        "key": "99fcc30b8360a51dfe0814cee64342bbcf49be8a5a126133fd67e890e390d2dd"
+      },
+      {
+        "id": "c0012",
+        "start": 740,
+        "end": 830,
+        "text": "Đón thêm lượt này vẫn tốt hơn để trống, nếu không mất một khách khác sẵn sàng trả cao hơn.",
+        "key": "09d17a9d07a5d757ca62bd12cb9cfd52a677627d0f917abfd51397a2dd4a74da"
+      },
+      {
+        "id": "c0013",
+        "start": 831,
+        "end": 899,
+        "text": "Nhưng chỉ một lượt khách như thế không làm tháng ba giống tháng hai.",
+        "key": "6dec41670e5a9458d2b5cfe5d6ff065ee601c6de024268a51824460b9ba5b2b7"
+      },
+      {
+        "id": "c0014",
+        "start": 901,
+        "end": 927,
+        "text": "Bạn thử giữ giá thấp thêm.",
+        "key": "841bbdeb82187110b46a5b3e985b6ed2787da8450c54b91eb48d10454870aaa6"
+      },
+      {
+        "id": "c0015",
+        "start": 928,
+        "end": 976,
+        "text": "Một khách nhắn hỏi có chỗ đỗ ô tô sát cửa không.",
+        "key": "07ffa9b1722a5885c73975eb353fcf1b91099276d963576b703e3108fc3d227e"
+      },
+      {
+        "id": "c0016",
+        "start": 977,
+        "end": 1011,
+        "text": "Bạn gửi ảnh lối vào và giải thích.",
+        "key": "d889630d930c6291d4e17a68c27822e18cd0af4aa462bc3fce1c4bdfa859eb26"
+      },
+      {
+        "id": "c0017",
+        "start": 1012,
+        "end": 1035,
+        "text": "Người ấy chọn nơi khác.",
+        "key": "7ea58d4ac7a88528e81290add65d67294ac644bb2220c0a11dd9d867b05c24cd"
+      },
+      {
+        "id": "c0018",
+        "start": 1036,
+        "end": 1075,
+        "text": "Một nhóm muốn đi bộ xuống chợ buổi tối.",
+        "key": "1de215b1fa057b68eacdba7b24a00d75ab30dc55534ed984ac05a53bb47f358f"
+      },
+      {
+        "id": "c0019",
+        "start": 1076,
+        "end": 1127,
+        "text": "Một gia đình cần người lớn tuổi không phải leo dốc.",
+        "key": "039a51b95d9f1c1a5bddf4451041b8f5b2ad5f38d020552b417fd0bd7d954165"
+      },
+      {
+        "id": "c0020",
+        "start": 1128,
+        "end": 1168,
+        "text": "Những cuộc hỏi giá không kết thúc ở giá.",
+        "key": "edc1be3909f2a041c43911db81e51148c9dcbee28c0c5e591cd78b7db9f44cd0"
+      },
+      {
+        "id": "c0021",
+        "start": 1170,
+        "end": 1252,
+        "text": "Có buổi bạn nhìn một nhà gần trung tâm còn phòng, giá chỉ nhỉnh hơn mình một chút.",
+        "key": "e56fdd6372f54f8aab42b6cdd9c7cbc6eb2bdfa2b1033e49a81ba3e35a3b28e6"
+      },
+      {
+        "id": "c0022",
+        "start": 1253,
+        "end": 1344,
+        "text": "Bạn không biết họ lời bao nhiêu, có những chi phí nào, hay đang chấp nhận rẻ trong bao lâu.",
+        "key": "676579d84131c7f31e85ffe82e24645ab3ef8d905157f48be5b9692b7db67b64"
+      },
+      {
+        "id": "c0023",
+        "start": 1345,
+        "end": 1397,
+        "text": "Điều bạn biết là khách có quyền chọn sự tiện của họ.",
+        "key": "27e935937928ef299b624c479ddddd4b5152e4b76c633e7146832406df852948"
+      },
+      {
+        "id": "c0024",
+        "start": 1399,
+        "end": 1447,
+        "text": "Cuối tháng, nhà bán được hai mươi tám đêm phòng.",
+        "key": "ce785d995097ce3e479fa7770a0270d608e7f893450cff38db984fa39d5f1227"
+      },
+      {
+        "id": "c0025",
+        "start": 1448,
+        "end": 1577,
+        "text": "Hơn mười hai triệu doanh thu không đủ bù hết chi vận hành cùng khoản trích dự phòng thuế của tháng ấy, dù còn chưa tính công bạn.",
+        "key": "d2a4fbbc97aa70ce00155447942789007a1e15e591350f9e9fe17dc9471f7f38"
+      },
+      {
+        "id": "c0026",
+        "start": 1578,
+        "end": 1612,
+        "text": "Phần thiếu lấy từ tiền đệm để sẵn.",
+        "key": "b53501ae9b37a5095dc83781922a039407530d1fe8ee4fb3ed54fe271d8d310b"
+      },
+      {
+        "id": "c0027",
+        "start": 1614,
+        "end": 1636,
+        "text": "Không phải cảnh vỡ nợ.",
+        "key": "93bbdd942a7d1815c81ff7d1553a0f3921f5c78194c137b1e8e0a7c8a9cd6f14"
+      },
+      {
+        "id": "c0028",
+        "start": 1637,
+        "end": 1689,
+        "text": "Bạn vẫn trả được người giặt, mua vật dụng và ăn cơm.",
+        "key": "3f858f742c405be92792eff1469a0a0475a37171e46e5ea0487cfc3e25569fa2"
+      },
+      {
+        "id": "c0029",
+        "start": 1690,
+        "end": 1838,
+        "text": "Chính vì thế mà buổi kiểm lại số tiền khó chịu theo một cách khác: bạn đã bận gần như mỗi ngày, nhưng căn nhà chưa tạo được phần thu nhập bạn tưởng.",
+        "key": "45d1690081fd8cf64b57c968a3e007997db17d0c2f5acf8c77f3acc2e29ee57e"
+      },
+      {
+        "id": "c0030",
+        "start": 1840,
+        "end": 1897,
+        "text": "Buổi chiều, bạn cất tấm biển giảm giá bên bàn tiếp khách.",
+        "key": "b4fdb4d9b6754577c8824dfe24ca6e02e2efb250a277a679bebdd458a5dafa1e"
+      },
+      {
+        "id": "c0031",
+        "start": 1898,
+        "end": 1939,
+        "text": "Không phải vì đã tìm ra một mức giá đúng.",
+        "key": "f31d161064aae1d5e82069dc9080761b2c8f289d6257cd5bfeb5c3264b1ddf81"
+      },
+      {
+        "id": "c0032",
+        "start": 1940,
+        "end": 1986,
+        "text": "Bạn cần biết mình đang giảm cho chuyến đi nào.",
+        "key": "329a513a54d479529c3255ee26ab9207010240c13ad6588a025b9e19e2383e31"
+      },
+      {
+        "id": "c0033",
+        "start": 1988,
+        "end": 2017,
+        "text": "Bạn gọi lại vài người từng ở.",
+        "key": "e6b68959c8c384391220e1af94de6dedf2d8ba50e4e474aa10e76d22d2d54fac"
+      },
+      {
+        "id": "c0034",
+        "start": 2018,
+        "end": 2041,
+        "text": "Một người nhớ góc vườn.",
+        "key": "ce5faee3ecf682b440b960372e84a228b418ce1596abf5fcff4a944039b24d04"
+      },
+      {
+        "id": "c0035",
+        "start": 2042,
+        "end": 2112,
+        "text": "Một người nói phòng sạch nhưng hôm đó chỉ cần chỗ ngủ gần điểm đón xe.",
+        "key": "b0ad35ad89fd999f28a426eb139c27a60c909421c950af8e5bad4959529c89e2"
+      },
+      {
+        "id": "c0036",
+        "start": 2113,
+        "end": 2168,
+        "text": "Một người chưa quay lại Đà Lạt, dù lần trước rất thích.",
+        "key": "d3d3023bc793146b5e4e9ee9cccf32536dd0601e0e5a5795526ba828a0ba2e1b"
+      },
+      {
+        "id": "c0037",
+        "start": 2169,
+        "end": 2216,
+        "text": "Lời khen không tự biến thành lần đặt tiếp theo.",
+        "key": "9d88394291ae4ddd285eb2eff11c1e45f2a98a826e3a0dd66cc1210da8922ca8"
+      },
+      {
+        "id": "c0038",
+        "start": 2218,
+        "end": 2244,
+        "text": "Rồi có tin nhắn của Quỳnh.",
+        "key": "19197a31ce4828ada2a58e2fb9b702665b4e955edbdd0c4c38a0c2df8e054c28"
+      },
+      {
+        "id": "c0039",
+        "start": 2245,
+        "end": 2314,
+        "text": "Chị làm biên tập, muốn ở vài ngày trong tuần, vẫn làm việc buổi sáng.",
+        "key": "febea0998e1ea5bfab489cda8dabcd68c56f316cab9ad181f1c96c1bdb68db01"
+      },
+      {
+        "id": "c0040",
+        "start": 2315,
+        "end": 2361,
+        "text": "Chị không hỏi căn phòng nào chụp ảnh đẹp nhất.",
+        "key": "aba4443e2b3b00a4b7b6ceada18214731030275a9ef9d3179cc5958e7b2585b2"
+      },
+      {
+        "id": "c0041",
+        "start": 2363,
+        "end": 2391,
+        "text": "“Có bàn ngồi lâu được không?",
+        "key": "a493df1c3957ab0d3b584c0d561d6bbb87b0029b1f09e85e66cf2cf1d60fa74c"
+      },
+      {
+        "id": "c0042",
+        "start": 2392,
+        "end": 2422,
+        "text": "Ban ngày nhà có yên không em?”",
+        "key": "8ca9910cbd9e20c9b57a75adaa17c4301794262d4523c98a6fc7855ec0e95802"
+      },
+      {
+        "id": "c0043",
+        "start": 2424,
+        "end": 2465,
+        "text": "Bạn nhìn chiếc bàn nhỏ đang đặt bình hoa.",
+        "key": "7f2d544e9f43dee694c28106e2716b23c87291785221e2697116865e7026541b"
+      },
+      {
+        "id": "c0044",
+        "start": 2466,
+        "end": 2543,
+        "text": "Lần đầu tiên, bạn đo khoảng trống cho hai khuỷu tay thay vì góc đặt máy chụp.",
+        "key": "0bcedcffb0c92bac553cec480839ecabf5aceb40154a3617a5fedb43f6cc74ec"
+      }
+    ],
+    "identity": "9b795a73694522db0c6e39d2e6f718f164c587752ead7a921d019a610e760a75"
+  },
+  "started_at": "2026-12-08T03:38:22.780477+00:00",
+  "cues": [
+    {
+      "id": "c0001",
+      "start": 0,
+      "end": 40,
+      "text": "Bạn bắt đầu hạ giá vào những ngày trống.",
+      "key": "ba50b7410b7e36f59a1394b02f10b1fc88c141ec8610645bf425cc5039bc7c2f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:22.781890+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/944d4ddf153ef93db5d05f7dc7cb51b222f7d1c03c21d00eaecf0a5260bb9bae.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 88963,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a884e4a243637cc10aeef9f9e17785b72136e0e3258f87c6a2c8e4df3a4cff5d"
+      },
+      "file": "c0001.wav",
+      "duration_seconds": 1.8533958333333334
+    },
+    {
+      "id": "c0002",
+      "start": 42,
+      "end": 136,
+      "text": "Một phòng từng để năm trăm nghìn được đưa xuống ba trăm năm mươi nghìn qua bên nhận đặt phòng.",
+      "key": "4b1f701651a760736af2c9aec7840edb88b5efb4ad3a0f40dc1727263349effc",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:23.742497+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/63c2ad031e15539f9447329984a1d188e6d6145a28910add8c23d4f4b70e359b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 218337,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "91c364c1d4922006c112e820a88c9ecfc23404a7fbfb96cdf201a31417007b50"
+      },
+      "file": "c0002.wav",
+      "duration_seconds": 4.5486875
+    },
+    {
+      "id": "c0003",
+      "start": 137,
+      "end": 192,
+      "text": "Bạn còn phòng, đồ đã mua, nhà không phải trả tiền thuê.",
+      "key": "03853e80b3e226dad806d3bf8bcac0eeaec01e01cd4886d771a9efc9d66df89b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:25.382678+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/08c0f6c968bd38a0cdfc675dc2823ec9f94e05a4856fa853880f12650c7e84cf.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 171825,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4163ae40c65a3c39d6d5ec04e65a5cafadfd309d4e0dec4202e0137355bbed37"
+      },
+      "file": "c0003.wav",
+      "duration_seconds": 3.5796875
+    },
+    {
+      "id": "c0004",
+      "start": 193,
+      "end": 229,
+      "text": "Để trống thì cũng chẳng thu được gì.",
+      "key": "73bfd70c4a8f65f58c6e95308da43a08945982098613eb54a4099ee1a5c97166",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:27.372238+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/15d9d9bba295bd3465d1a13e038414d2ae8415054c9270a9f3b6bd3016113abc.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 103394,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "fdddefd8801e47aa4b75dcc1977b4c996daa2efda9bcee6bddd2964a994fa50f"
+      },
+      "file": "c0004.wav",
+      "duration_seconds": 2.1540416666666666
+    },
+    {
+      "id": "c0005",
+      "start": 231,
+      "end": 249,
+      "text": "Có thêm người hỏi.",
+      "key": "87e75503d2f05507a77a7a19a8366f07da625d8ab871a2219ccd60932a91243f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:28.438997+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/eb2019ae9f502d3c66eeadc3d202df452d9f163705be7e983b4f43c8c2ad94c1.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 43806,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0633ec426a1caa3e269d83f0c6f75afaafe9e286ce69b11202d6407714759ec1"
+      },
+      "file": "c0005.wav",
+      "duration_seconds": 0.912625
+    },
+    {
+      "id": "c0006",
+      "start": 250,
+      "end": 296,
+      "text": "Một đôi khách đặt giữa tuần, ở một đêm rồi đi.",
+      "key": "4f7a2033b2bd618f118c7d851c5cecc474f50e6bfbd67bdfa7eb5da4269d646a",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:29.397848+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/6d7fb13c0065826b372068c4270e57bea45c27cba0d92af8ce95e9ad270f9a90.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 115741,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "863b2dddc07c01a8073385a06b40ced9089912fe1a409ba1df43e2fb2bf794b2"
+      },
+      "file": "c0006.wav",
+      "duration_seconds": 2.4112708333333335
+    },
+    {
+      "id": "c0007",
+      "start": 297,
+      "end": 358,
+      "text": "Bạn vẫn phải đón, kiểm phòng, thay đồ vải, làm lại phòng tắm.",
+      "key": "8920f9e43d416910bf20b4d492506893426917d19ac90f97e3599d09a8742bb6",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:30.455640+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/a3fea2b7fc7f29eb69e4ee133c535e32e261d074f2167f8584beff133fb50a76.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 195630,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e9f729a7f96e0b0c4d9807d396f4aabcb746f1d135c775c0916b930de2d72efb"
+      },
+      "file": "c0007.wav",
+      "duration_seconds": 4.075625
+    },
+    {
+      "id": "c0008",
+      "start": 359,
+      "end": 459,
+      "text": "Hôm ấy, sau khi họ rời nhà, thời gian bạn dành cho căn phòng không ngắn hơn một ngày bán giá thường.",
+      "key": "bfe12d246cd8008d96e899a3a9b02ad6d3f14454afe15d79ac90bd33da1ab036",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:31.779700+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9cfaf0b5b077e7f98505ad6afe15913ccbaa3fae520cd8f01d50ddd88f49511e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 274981,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0a2948c2d053750c5d6343fc6c982871a0fd597fe552fe625e477ade01748501"
+      },
+      "file": "c0008.wav",
+      "duration_seconds": 5.728770833333333
+    },
+    {
+      "id": "c0009",
+      "start": 461,
+      "end": 483,
+      "text": "Bạn mở khoản đối soát.",
+      "key": "3277d325e14ade98f6d909830615888264fa678a404cc4f0da8bef861e168023",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:33.318883+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/795b54d6d63da0dfea8073a83d5cd6eb0250cb8b3212ba4558b66b42e9306e25.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 52124,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e34bc8fd149c0d6950299434a6dbcf8d74065e9dd5cab8e96ca1359f3a011e21"
+      },
+      "file": "c0009.wav",
+      "duration_seconds": 1.0859166666666666
+    },
+    {
+      "id": "c0010",
+      "start": 484,
+      "end": 544,
+      "text": "Ba trăm năm mươi nghìn chưa phải số tiền mình được dùng hết.",
+      "key": "28fdf9f5b5a09d384ff81bf58ad462f843e5eca9d1961afe56d6fd3099b4b174",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:34.253489+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/5e59b22b18da213d606304ba3d156e46a68101caa0b87c80da0841bf04091c6f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 135843,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "5501ef6d747da19092712abd1c78be646f3aa250f9efe1b696e1141c260e1fb0"
+      },
+      "file": "c0010.wav",
+      "duration_seconds": 2.8300625
+    },
+    {
+      "id": "c0011",
+      "start": 545,
+      "end": 738,
+      "text": "Trừ phí kênh đặt, tiền dành riêng cho thuế và phần giặt dọn, vật dụng, điện nước tăng thêm, bạn còn khoảng một trăm tám mươi nghìn để góp vào những khoản cả tháng vẫn phải chi—và công của mình.",
+      "key": "99fcc30b8360a51dfe0814cee64342bbcf49be8a5a126133fd67e890e390d2dd",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:35.509256+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/145cac20dee6d9b968fe18a6472fe5d36a2dca55908222bbea2cf6fe2aaeed41.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 556715,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4e0e12466bb2ccc9bb6453d0ec86bc69ce2a1bc8a0e08d5bbf8e2be843be0084"
+      },
+      "file": "c0011.wav",
+      "duration_seconds": 11.598229166666666
+    },
+    {
+      "id": "c0012",
+      "start": 740,
+      "end": 830,
+      "text": "Đón thêm lượt này vẫn tốt hơn để trống, nếu không mất một khách khác sẵn sàng trả cao hơn.",
+      "key": "09d17a9d07a5d757ca62bd12cb9cfd52a677627d0f917abfd51397a2dd4a74da",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:37.643433+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/6cf318c317b67e4a0eca6188ae8e759bf9932d5d1a47b0d945d633f145769d8c.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 268828,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1a50a96ae522e2dd206354cf95479ee68795c74f7fecbdf663b08804867d21a4"
+      },
+      "file": "c0012.wav",
+      "duration_seconds": 5.600583333333334
+    },
+    {
+      "id": "c0013",
+      "start": 831,
+      "end": 899,
+      "text": "Nhưng chỉ một lượt khách như thế không làm tháng ba giống tháng hai.",
+      "key": "6dec41670e5a9458d2b5cfe5d6ff065ee601c6de024268a51824460b9ba5b2b7",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:40.783122+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/bee470a98034009bee99a26e074cae1a5ac7dd5293369d83fc862c17521c92e1.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 163705,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "001fe8a0871aac5ede6641808c29521f79e22d3dbdde5f9ae7b53f3cbe77f1b5"
+      },
+      "file": "c0013.wav",
+      "duration_seconds": 3.4105208333333334
+    },
+    {
+      "id": "c0014",
+      "start": 901,
+      "end": 927,
+      "text": "Bạn thử giữ giá thấp thêm.",
+      "key": "841bbdeb82187110b46a5b3e985b6ed2787da8450c54b91eb48d10454870aaa6",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:41.995686+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/8a5098cd4a2b638f578430cc769ded37384d7d67767e582faa10a4f2a5bf0ce9.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 79676,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6aba41cfea94a4a62d0fefd742a4e250a53a5cac856a92ee2c7e6df98de0a569"
+      },
+      "file": "c0014.wav",
+      "duration_seconds": 1.6599166666666667
+    },
+    {
+      "id": "c0015",
+      "start": 928,
+      "end": 976,
+      "text": "Một khách nhắn hỏi có chỗ đỗ ô tô sát cửa không.",
+      "key": "07ffa9b1722a5885c73975eb353fcf1b91099276d963576b703e3108fc3d227e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:42.913504+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7d9891a3309fecb89c062237fb5969926febfaa9bdfaf10ff685d9972e1056bd.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 122094,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "5dd95238c64add7210afc6d47c80d4da6b9ff05a7cb9f057425db76710a72d48"
+      },
+      "file": "c0015.wav",
+      "duration_seconds": 2.543625
+    },
+    {
+      "id": "c0016",
+      "start": 977,
+      "end": 1011,
+      "text": "Bạn gửi ảnh lối vào và giải thích.",
+      "key": "d889630d930c6291d4e17a68c27822e18cd0af4aa462bc3fce1c4bdfa859eb26",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:44.107005+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/789800b7772207bb3e75aea00fecedd7da0db9a3944262f5fa23b4c44a733bd3.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 72970,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "632d52174a79a8c3b94d179e694e88979bf08426641ba34be4f373fd8f8e832e"
+      },
+      "file": "c0016.wav",
+      "duration_seconds": 1.5202083333333334
+    },
+    {
+      "id": "c0017",
+      "start": 1012,
+      "end": 1035,
+      "text": "Người ấy chọn nơi khác.",
+      "key": "7ea58d4ac7a88528e81290add65d67294ac644bb2220c0a11dd9d867b05c24cd",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:45.277577+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/bfca39090c4d301bba5d5b217bd7917f7129c6151e822449e25ccc8f73f257bb.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 55765,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "55308c2bdb0b152420df62bcb5b7a1d1b3910125ede33c89875a33cd10473263"
+      },
+      "file": "c0017.wav",
+      "duration_seconds": 1.1617708333333334
+    },
+    {
+      "id": "c0018",
+      "start": 1036,
+      "end": 1075,
+      "text": "Một nhóm muốn đi bộ xuống chợ buổi tối.",
+      "key": "1de215b1fa057b68eacdba7b24a00d75ab30dc55534ed984ac05a53bb47f358f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:46.153428+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/db09d0c23ec737e629fc9ae28507cbaca6f606ec6aa7c9077cdf845b9611e411.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 98693,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a6db30eac82235198973253ce1cc5c4794f9ae6ca5ea56aa55cbcc8064c107e4"
+      },
+      "file": "c0018.wav",
+      "duration_seconds": 2.0561041666666666
+    },
+    {
+      "id": "c0019",
+      "start": 1076,
+      "end": 1127,
+      "text": "Một gia đình cần người lớn tuổi không phải leo dốc.",
+      "key": "039a51b95d9f1c1a5bddf4451041b8f5b2ad5f38d020552b417fd0bd7d954165",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:47.199617+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/11cdffde0175f6a78d1d583127eae015a98af305302c85127d76d31b1dab4336.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 106121,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a72d6cb7bb1dfd70380d8fc0418324e44329fe9e2cc4e8d25d166e95223df0c7"
+      },
+      "file": "c0019.wav",
+      "duration_seconds": 2.2108541666666666
+    },
+    {
+      "id": "c0020",
+      "start": 1128,
+      "end": 1168,
+      "text": "Những cuộc hỏi giá không kết thúc ở giá.",
+      "key": "edc1be3909f2a041c43911db81e51148c9dcbee28c0c5e591cd78b7db9f44cd0",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:48.435829+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9fb303c5facc18ccf625f92f6ae552ca9a800092af9028ee3d50321ef1213997.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 101235,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "51ca1d4c63d6956eb72869241de57d51698eab172ea09f5ad5976fe5723d9395"
+      },
+      "file": "c0020.wav",
+      "duration_seconds": 2.1090625
+    },
+    {
+      "id": "c0021",
+      "start": 1170,
+      "end": 1252,
+      "text": "Có buổi bạn nhìn một nhà gần trung tâm còn phòng, giá chỉ nhỉnh hơn mình một chút.",
+      "key": "e56fdd6372f54f8aab42b6cdd9c7cbc6eb2bdfa2b1033e49a81ba3e35a3b28e6",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:49.396749+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/5e62ba92fc8f6c15f1c6f767dface18a68e1c06f00e8a3c453d7c7a2f9b5cb37.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 235623,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "7883f98e08beefac50c297e5ba24e73a8033bcc08b8c0e6e8ed8e67debf8b65f"
+      },
+      "file": "c0021.wav",
+      "duration_seconds": 4.9088125
+    },
+    {
+      "id": "c0022",
+      "start": 1253,
+      "end": 1344,
+      "text": "Bạn không biết họ lời bao nhiêu, có những chi phí nào, hay đang chấp nhận rẻ trong bao lâu.",
+      "key": "676579d84131c7f31e85ffe82e24645ab3ef8d905157f48be5b9692b7db67b64",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:50.820783+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/0fe4963bd18eb8ca99a203fa9244fc81b2bb58e8270806dba123439225a3d547.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 248150,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "7aa3f530d462b069689dbeb52193c097ad30c0e9cfc0ff228660dc0667dcde0a"
+      },
+      "file": "c0022.wav",
+      "duration_seconds": 5.169791666666667
+    },
+    {
+      "id": "c0023",
+      "start": 1345,
+      "end": 1397,
+      "text": "Điều bạn biết là khách có quyền chọn sự tiện của họ.",
+      "key": "27e935937928ef299b624c479ddddd4b5152e4b76c633e7146832406df852948",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:52.398377+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/d5973641314d58be043630ef7c23860c2c815d86e4f352fcf959f4495b147b5e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 162240,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "079d0384dd385d1c2f197dd4e63f7d965da3b51505ba29611b8707c3259e15ef"
+      },
+      "file": "c0023.wav",
+      "duration_seconds": 3.38
+    },
+    {
+      "id": "c0024",
+      "start": 1399,
+      "end": 1447,
+      "text": "Cuối tháng, nhà bán được hai mươi tám đêm phòng.",
+      "key": "ce785d995097ce3e479fa7770a0270d608e7f893450cff38db984fa39d5f1227",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:54.594339+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/600450a739bac315de6e9e86d7bddd403deadcad814347314657310801d81e92.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 133702,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "232ca058732aa407a4e31ae2b6f53f84da2339b93cc57ae06c328de7dc502459"
+      },
+      "file": "c0024.wav",
+      "duration_seconds": 2.785458333333333
+    },
+    {
+      "id": "c0025",
+      "start": 1448,
+      "end": 1577,
+      "text": "Hơn mười hai triệu doanh thu không đủ bù hết chi vận hành cùng khoản trích dự phòng thuế của tháng ấy, dù còn chưa tính công bạn.",
+      "key": "d2a4fbbc97aa70ce00155447942789007a1e15e591350f9e9fe17dc9471f7f38",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:55.680712+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b79cf8f2afc67cd3569c9d3a5b84774afd064ca78e630e85c56c18970b71ae6e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 321881,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "b24655bef63976a6c2688c0d2498bf14d0f07f05edd76b4b633fc41504587001"
+      },
+      "file": "c0025.wav",
+      "duration_seconds": 6.705854166666667
+    },
+    {
+      "id": "c0026",
+      "start": 1578,
+      "end": 1612,
+      "text": "Phần thiếu lấy từ tiền đệm để sẵn.",
+      "key": "b53501ae9b37a5095dc83781922a039407530d1fe8ee4fb3ed54fe271d8d310b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:57.602083+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/789ecb83248d93dc7472ea2dc2f47ef75df9982cdddf31e28b52267ff08f6ad5.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 100901,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "97baff77f387639b0369c36ce2dadd36697cebedcf2a2ffb29e3302b4d61b1e5"
+      },
+      "file": "c0026.wav",
+      "duration_seconds": 2.102104166666667
+    },
+    {
+      "id": "c0027",
+      "start": 1614,
+      "end": 1636,
+      "text": "Không phải cảnh vỡ nợ.",
+      "key": "93bbdd942a7d1815c81ff7d1553a0f3921f5c78194c137b1e8e0a7c8a9cd6f14",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:38:59.723660+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/4ba8c4067fe16c9a1bea36eae268ee25b6fbb1a9f37f3e5ed780de5ac14c2566.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 67324,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "cdef4ac19ebbd5ae8035e77375f587716993c680c9fe6e437fe5e0e4281c03f6"
+      },
+      "file": "c0027.wav",
+      "duration_seconds": 1.4025833333333333
+    },
+    {
+      "id": "c0028",
+      "start": 1637,
+      "end": 1689,
+      "text": "Bạn vẫn trả được người giặt, mua vật dụng và ăn cơm.",
+      "key": "3f858f742c405be92792eff1469a0a0475a37171e46e5ea0487cfc3e25569fa2",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:00.590100+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/0cf4f3bbd2533f34fae4dc1dccf28ab175c86350766b1e2e60748c77eb2fc467.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 144287,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "43e25dc733c4d29c662d580904cdbe8c160596449cfc4cfed6264cb6a9bb4285"
+      },
+      "file": "c0028.wav",
+      "duration_seconds": 3.0059791666666666
+    },
+    {
+      "id": "c0029",
+      "start": 1690,
+      "end": 1838,
+      "text": "Chính vì thế mà buổi kiểm lại số tiền khó chịu theo một cách khác: bạn đã bận gần như mỗi ngày, nhưng căn nhà chưa tạo được phần thu nhập bạn tưởng.",
+      "key": "45d1690081fd8cf64b57c968a3e007997db17d0c2f5acf8c77f3acc2e29ee57e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:01.727224+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ab3ed749bb8fec286b302c203713fe22515441f4740730ef897accaef99e33ad.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 417842,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "736088818c39aeb5e108230024db5194993448482a33e58b3d89a433d70da656"
+      },
+      "file": "c0029.wav",
+      "duration_seconds": 8.705041666666666
+    },
+    {
+      "id": "c0030",
+      "start": 1840,
+      "end": 1897,
+      "text": "Buổi chiều, bạn cất tấm biển giảm giá bên bàn tiếp khách.",
+      "key": "b4fdb4d9b6754577c8824dfe24ca6e02e2efb250a277a679bebdd458a5dafa1e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:03.724019+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/46b7c5dbbba75e685096cd32030056c6821e996a19bc5a6e930cb0e4261a1429.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 153369,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "bb91e6ed3d1ff2162dd7aeb5ff0ee1dbf3dbd5056b37c714af93951f250fa956"
+      },
+      "file": "c0030.wav",
+      "duration_seconds": 3.1951875
+    },
+    {
+      "id": "c0031",
+      "start": 1898,
+      "end": 1939,
+      "text": "Không phải vì đã tìm ra một mức giá đúng.",
+      "key": "f31d161064aae1d5e82069dc9080761b2c8f289d6257cd5bfeb5c3264b1ddf81",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:05.039542+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/509dba3b418a3b61557e50a3cbf98330f2e88f676982ec37489d799c7efa768b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 118150,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "3d6239907a2c390d01a99b91f53edc6b2b1e268682d6a7aac0f66e960558d529"
+      },
+      "file": "c0031.wav",
+      "duration_seconds": 2.4614583333333333
+    },
+    {
+      "id": "c0032",
+      "start": 1940,
+      "end": 1986,
+      "text": "Bạn cần biết mình đang giảm cho chuyến đi nào.",
+      "key": "329a513a54d479529c3255ee26ab9207010240c13ad6588a025b9e19e2383e31",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:06.142253+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9299f0d7d73e1ac6fd9c8c5e58cb8c48ad35fee0f5a0acc68741e8c2f239ff9f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 122402,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "fc1837868f94e53135665f2b345bbf438f5ce2b28c7d186caabe67ddcb569505"
+      },
+      "file": "c0032.wav",
+      "duration_seconds": 2.5500416666666665
+    },
+    {
+      "id": "c0033",
+      "start": 1988,
+      "end": 2017,
+      "text": "Bạn gọi lại vài người từng ở.",
+      "key": "e6b68959c8c384391220e1af94de6dedf2d8ba50e4e474aa10e76d22d2d54fac",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:07.212505+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/a852339ef2ba1d6eb617a1e649c3d012c5118a565f9672f740923a00502ca587.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 80663,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6d30e23e7e8295d424a3bf02b27c2c5cabaec11b9cc85ebcc8ab983a8902337d"
+      },
+      "file": "c0033.wav",
+      "duration_seconds": 1.6804791666666667
+    },
+    {
+      "id": "c0034",
+      "start": 2018,
+      "end": 2041,
+      "text": "Một người nhớ góc vườn.",
+      "key": "ce5faee3ecf682b440b960372e84a228b418ce1596abf5fcff4a944039b24d04",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:08.193922+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/de3ab2b7a0a96f60b0f8458d68c37cde0d5866d1dc5484354962ae400f004fef.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 87241,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "87fd918b6354d96ea7380e4ed2cb5e597bd2a53722ea4c8f4566b3cd7e88b920"
+      },
+      "file": "c0034.wav",
+      "duration_seconds": 1.8175208333333333
+    },
+    {
+      "id": "c0035",
+      "start": 2042,
+      "end": 2112,
+      "text": "Một người nói phòng sạch nhưng hôm đó chỉ cần chỗ ngủ gần điểm đón xe.",
+      "key": "b0ad35ad89fd999f28a426eb139c27a60c909421c950af8e5bad4959529c89e2",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:09.653258+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/d7b2948197e598b7d04c058076e1e5d97985856f2b70d542759f4b47b09bed9c.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 207153,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0305b77bf81adabe1472c67789114a6bc3f982cfa4a87fdd8cabc4f80832f951"
+      },
+      "file": "c0035.wav",
+      "duration_seconds": 4.3156875
+    },
+    {
+      "id": "c0036",
+      "start": 2113,
+      "end": 2168,
+      "text": "Một người chưa quay lại Đà Lạt, dù lần trước rất thích.",
+      "key": "d3d3023bc793146b5e4e9ee9cccf32536dd0601e0e5a5795526ba828a0ba2e1b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:11.058744+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/3d2171760765a28fa052affa4468f18fd7c4df692524b578804e73ad594f1536.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 137636,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "eaccccece7839b23de9a4e47bcb9d9cf65fd4374870b20c7c13a95aa73f80779"
+      },
+      "file": "c0036.wav",
+      "duration_seconds": 2.8674166666666667
+    },
+    {
+      "id": "c0037",
+      "start": 2169,
+      "end": 2216,
+      "text": "Lời khen không tự biến thành lần đặt tiếp theo.",
+      "key": "9d88394291ae4ddd285eb2eff11c1e45f2a98a826e3a0dd66cc1210da8922ca8",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:12.177313+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/f811c7b8c18c107380c38ebb9f3650d86fac5eb00ddcc0c2818f23c320f7d8bb.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 109723,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "49047fc32e95716928485fd5fe59e34321c80c93f864300f89a6cbe1cc3094d9"
+      },
+      "file": "c0037.wav",
+      "duration_seconds": 2.2858958333333335
+    },
+    {
+      "id": "c0038",
+      "start": 2218,
+      "end": 2244,
+      "text": "Rồi có tin nhắn của Quỳnh.",
+      "key": "19197a31ce4828ada2a58e2fb9b702665b4e955edbdd0c4c38a0c2df8e054c28",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:13.274438+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/31965b911ca222d22131a1f3b9d959001fbc2cc2d6b93e43eb76edee4058b2a1.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 70604,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1a5ac9a6cb1b496b864de3b166f588d912b66c30fce019280aa410b97d91b4e0"
+      },
+      "file": "c0038.wav",
+      "duration_seconds": 1.4709166666666667
+    },
+    {
+      "id": "c0039",
+      "start": 2245,
+      "end": 2314,
+      "text": "Chị làm biên tập, muốn ở vài ngày trong tuần, vẫn làm việc buổi sáng.",
+      "key": "febea0998e1ea5bfab489cda8dabcd68c56f316cab9ad181f1c96c1bdb68db01",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:14.313355+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7a518c7dee86f7706ba5d58e91bed5e2c3f6f277ace95e69858ef39f7c692a6a.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 179903,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a6ec6e65729d965bdb2675b7093871f1d48951619f3ca362a4b9f92fa3334d6e"
+      },
+      "file": "c0039.wav",
+      "duration_seconds": 3.7479791666666666
+    },
+    {
+      "id": "c0040",
+      "start": 2315,
+      "end": 2361,
+      "text": "Chị không hỏi căn phòng nào chụp ảnh đẹp nhất.",
+      "key": "aba4443e2b3b00a4b7b6ceada18214731030275a9ef9d3179cc5958e7b2585b2",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:15.648980+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e92eb61fbee8683f6da2fa3e76b35ff8c4f00e3d97b8ceaf4e0f83d14c63d80c.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 91712,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "474edcc01dfa22a7c1b32095d95410673a55acf4ae9eca1237bf12dcf8b3bcb8"
+      },
+      "file": "c0040.wav",
+      "duration_seconds": 1.9106666666666667
+    },
+    {
+      "id": "c0041",
+      "start": 2363,
+      "end": 2391,
+      "text": "“Có bàn ngồi lâu được không?",
+      "key": "a493df1c3957ab0d3b584c0d561d6bbb87b0029b1f09e85e66cf2cf1d60fa74c",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:16.681918+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/cbb33eb766138665f73f19a6dd2fe7aa43a1b9cdabbfedb45774f8d9794e2e8b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 50574,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "39bf821fd4a810b32b722d8e1cf28d160a36f0e2aae73f5f7eb71720fd075803"
+      },
+      "file": "c0041.wav",
+      "duration_seconds": 1.053625
+    },
+    {
+      "id": "c0042",
+      "start": 2392,
+      "end": 2422,
+      "text": "Ban ngày nhà có yên không em?”",
+      "key": "8ca9910cbd9e20c9b57a75adaa17c4301794262d4523c98a6fc7855ec0e95802",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:17.553024+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/60b30e0df1cf26cb1931bdc62a5e86f07e9c8c48918d2acde7c5b6d658371896.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 76059,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "56d84d1a701357805b72c394031e04b10ae7be9036df82da5a6d73102150e7ee"
+      },
+      "file": "c0042.wav",
+      "duration_seconds": 1.5845625
+    },
+    {
+      "id": "c0043",
+      "start": 2424,
+      "end": 2465,
+      "text": "Bạn nhìn chiếc bàn nhỏ đang đặt bình hoa.",
+      "key": "7f2d544e9f43dee694c28106e2716b23c87291785221e2697116865e7026541b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:18.510549+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/cb06b34c31030b4903375e2e3583ee8b2f6a86732584096006bdf79e3bde4725.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 114278,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0d9060c833a8062de2b13c492a34f688fb78a6ebb25289344c6d940cf1c9ae04"
+      },
+      "file": "c0043.wav",
+      "duration_seconds": 2.3807916666666666
+    },
+    {
+      "id": "c0044",
+      "start": 2466,
+      "end": 2543,
+      "text": "Lần đầu tiên, bạn đo khoảng trống cho hai khuỷu tay thay vì góc đặt máy chụp.",
+      "key": "0bcedcffb0c92bac553cec480839ecabf5aceb40154a3617a5fedb43f6cc74ec",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T03:39:19.551436+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9e7c1cac8efca0217a56360dc81e66662374d37885ce37953dca68b0dfdc4e1f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 218705,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "ad2e68151eb433f2624610688273609b6016d1889c4cc4f866b5d18028b52f60"
+      },
+      "file": "c0044.wav",
+      "duration_seconds": 4.556354166666667
+    }
+  ]
+}

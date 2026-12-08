@@ -1,0 +1,5 @@
+# Brief — Quán của những người quay lại (FLAGSHIP-016)
+
+- **Nguồn:** `/Users/trankhanh/MyFolder/narrative-lab/projects/FLAGSHIP-016/final-script.md` (SHA-256 `17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f`, `G1–G4 PASS`, `G5 PENDING`).
+- **Tóm tắt:** Kịch bản hư cấu 8 chương (143 đoạn lời kể, 432 câu LucyLab, ~24–26 phút) tại một con phố dân cư Đà Lạt (2023–2024). Linh (29 tuổi, 4 năm làm pha chế) rời vị trí dẫn ca để mở quán cà phê độc lập 24 chỗ trên phố có tiệm thuốc, cơ sở giặt là và quầy bánh sáng — đi qua bài học chọn hạt cho người uống thay vì cho lưỡi mình, mở cửa từ 6h sáng, mua máy xay thứ hai, ôm lô 40kg hạt tồn, đào tạo Vy đứng quầy, mở buổi cà phê lọc chiều thứ Tư và tổng kết năm đầu (~940tr doanh thu, >85tr số dư vận hành, quán vẫn mở).
+- **Phong cách:** 3D Papercraft kể chuyện ấm áp buổi sáng Đà Lạt; áp dụng đầy đủ 4 chuẩn hình ảnh đã chốt (khóa 1-1 thoại–cảnh, tiêu đề Opening vùng trời & chuyển chương `lower-left`, nhãn tên xéo bám 3D ở lần xuất hiện đầu, hồi ức đen trắng quá khứ 4 năm trước rửa ly/ghi món + đạo cụ sổ/bảng thực đơn động theo chương).

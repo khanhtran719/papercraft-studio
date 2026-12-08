@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "kind": "film",
-  "id": "FLAGSHIP-015",
+  "id": "bon-phong-mot-can-nha",
   "version": "1.0.0",
   "channel_id": "narrative",
   "status": "CANDIDATE",
   "provenance": {
-    "source": "films/bon-phong-mot-can-nha/creative-direction.md",
-    "sha256": "8d8a5697710f8c89c2575949227963568d18775cdecf94effa93ea163659c435"
+    "source": "films/bon-phong-mot-can-nha/brief.md",
+    "sha256": "129ee6958ad5017b2365a48b92f340dcd7b55a6235c70804d0c8e324b9bf32b8"
   },
   "values": {
     "identity": {
-      "film_id": "FLAGSHIP-015"
+      "film_id": "bon-phong-mot-can-nha"
     },
     "color": {
       "palette": [
-        "#E6DCC7",
-        "#403F46",
-        "#A66F5B",
-        "#71877B",
-        "#D5CDBA"
+        "#EFE6D5",
+        "#2D3338",
+        "#9A6B49",
+        "#3F5E52",
+        "#7E99A3"
       ]
     },
     "creative": {
-      "theme": "hospitality-and-boundaries",
-      "mood": "reflective-domestic"
+      "mood": "warm-highland-intimacy-to-quiet-clarity",
+      "theme": "hospitality-home-boundaries-and-self-reliance"
     }
   },
   "overrides": [

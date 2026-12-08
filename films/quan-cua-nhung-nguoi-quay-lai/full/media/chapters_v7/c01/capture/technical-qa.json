@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "sha256": "a928eeeb3cf213fefa637ccced433cbd7fbcb441e5255472f373aac80a122a85",
+  "frames": 6310,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "pts_max_error": 3.333333467026023e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9997353632805736,
+        "rmse": 0.002114675079615701
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9997260672891403,
+        "rmse": 0.002151523406180105
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "a64cd24d475eaddc4260b43b9006c0bb39efe619951f16e49a1e030cf95d78f3",
+  "master_samples": 10096000,
+  "decoded_samples": 10096000,
+  "aac_tail_samples": 0,
+  "subtitle_policy": "required",
+  "subtitle_cues": 55,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "binding": {
+    "film_id": "quan-cua-nhung-nguoi-quay-lai",
+    "revision": "full-v7-c01",
+    "scope": "sequence:seq-c01",
+    "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+    "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+  },
+  "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+  "post_input_manifest_sha256": "e67305a6a7b5e889a60fe9a05c08a76a79ca470064bfed7d5c399adf7480ca5c",
+  "media": "films/quan-cua-nhung-nguoi-quay-lai/full/media/chapters_v7/c01/capture/pilot.mp4",
+  "mix_gain_db": 0.8000000000000007,
+  "mix_measurement": {
+    "input_i": "-18.80",
+    "input_tp": "-3.06",
+    "input_lra": "3.40",
+    "input_thresh": "-29.25",
+    "output_i": "-17.48",
+    "output_tp": "-1.50",
+    "output_lra": "3.20",
+    "output_thresh": "-27.88",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.52"
+  },
+  "elapsed_seconds": 113.0895915420042
+}

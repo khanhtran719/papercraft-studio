@@ -1,0 +1,1550 @@
+{
+  "schema_version": 1,
+  "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+  "source_units": [
+    {
+      "id": "u001",
+      "chapter_id": null,
+      "line_start": 1,
+      "line_end": 1,
+      "kind": "framing",
+      "text_sha256": "4272d3ab8b065d8e3689e53c57297fe03f44b75c63d63b08d9e3b7ea68286f79"
+    },
+    {
+      "id": "u002",
+      "chapter_id": null,
+      "line_start": 3,
+      "line_end": 3,
+      "kind": "framing",
+      "text_sha256": "ae6e89bb7eb1037f2ed4d9c347b972c641c6fe904d2eb046c512e4209522f252"
+    },
+    {
+      "id": "u003",
+      "chapter_id": "c01",
+      "line_start": 5,
+      "line_end": 5,
+      "kind": "heading",
+      "text_sha256": "cad2be4ccec751a00e85d881170088f66a26029074311c3843abaeb8a6ea60ec"
+    },
+    {
+      "id": "u004",
+      "chapter_id": "c01",
+      "line_start": 7,
+      "line_end": 7,
+      "kind": "narration",
+      "text_sha256": "f6a9fc80b4e80c4980d660e18cf125e1553d1c7b9a90dc7587302bf8e6735c51"
+    },
+    {
+      "id": "u005",
+      "chapter_id": "c01",
+      "line_start": 9,
+      "line_end": 9,
+      "kind": "narration",
+      "text_sha256": "37c4ca99886b86f82d32a135969b22ee57f42c32786bf8aff5848339ed5a867e"
+    },
+    {
+      "id": "u006",
+      "chapter_id": "c01",
+      "line_start": 11,
+      "line_end": 11,
+      "kind": "narration",
+      "text_sha256": "ddd85210208d4550e463d664950b372925f92236d68c26d576390394e16e3c42"
+    },
+    {
+      "id": "u007",
+      "chapter_id": "c01",
+      "line_start": 13,
+      "line_end": 13,
+      "kind": "narration",
+      "text_sha256": "ca6c9c2287d4408c18e644685999b6e8ba9c55511ed30d41c45fb9955a2466e9"
+    },
+    {
+      "id": "u008",
+      "chapter_id": "c01",
+      "line_start": 15,
+      "line_end": 15,
+      "kind": "narration",
+      "text_sha256": "c639da449eae2cf15bdafd2557172013f9e4b47bfae69d7ebf3a00da9dd0bb8d"
+    },
+    {
+      "id": "u009",
+      "chapter_id": "c01",
+      "line_start": 17,
+      "line_end": 17,
+      "kind": "narration",
+      "text_sha256": "5fc0f2d05679f518ad95d4fda5065b9dd21c59201bb5f35e157078ac795438cc"
+    },
+    {
+      "id": "u010",
+      "chapter_id": "c01",
+      "line_start": 19,
+      "line_end": 19,
+      "kind": "narration",
+      "text_sha256": "be62a3925ffec75dd5ea6b51b55b7406164698a0af2031e1037d9f7648f843ab"
+    },
+    {
+      "id": "u011",
+      "chapter_id": "c01",
+      "line_start": 21,
+      "line_end": 21,
+      "kind": "narration",
+      "text_sha256": "1376d3e037a8f5836b39d33e1e9a7cebde2d9f853173a1b8ce2a6f28b968aea6"
+    },
+    {
+      "id": "u012",
+      "chapter_id": "c01",
+      "line_start": 23,
+      "line_end": 23,
+      "kind": "narration",
+      "text_sha256": "58ac7d47729be4e9ed8ad18cd862b0e73f8ae96dc6c0557ba5e1d3cb3793649a"
+    },
+    {
+      "id": "u013",
+      "chapter_id": "c01",
+      "line_start": 25,
+      "line_end": 25,
+      "kind": "narration",
+      "text_sha256": "e7f78c104bcbb9ab401fa5dbda548a43617e72731b80877cd796b3222af4b8f4"
+    },
+    {
+      "id": "u014",
+      "chapter_id": "c01",
+      "line_start": 27,
+      "line_end": 27,
+      "kind": "narration",
+      "text_sha256": "14bd4d1dd2a04c38844539cb6e1d0fc4db4bbdc5bc1dca2293cecce9598677b5"
+    },
+    {
+      "id": "u015",
+      "chapter_id": "c01",
+      "line_start": 29,
+      "line_end": 29,
+      "kind": "narration",
+      "text_sha256": "0c45aa3933b1135dc0dcb9c5bdbfa50168764c5cd8e6d21ebe856d6ada54b254"
+    },
+    {
+      "id": "u016",
+      "chapter_id": "c01",
+      "line_start": 31,
+      "line_end": 31,
+      "kind": "narration",
+      "text_sha256": "162abe4bfc10ee4ce10b994367bb880b90697a84ad14c9784c435fdba7892f0f"
+    },
+    {
+      "id": "u017",
+      "chapter_id": "c01",
+      "line_start": 33,
+      "line_end": 33,
+      "kind": "narration",
+      "text_sha256": "0d53cc8ff9f1c3bcdbc89373f884dcb77a8f1b806570addff459531dacc38aa8"
+    },
+    {
+      "id": "u018",
+      "chapter_id": "c01",
+      "line_start": 35,
+      "line_end": 35,
+      "kind": "narration",
+      "text_sha256": "661708bc4192d31da281b11c600eb0cfb0f4cb78ae8d7b559d108560c4731779"
+    },
+    {
+      "id": "u019",
+      "chapter_id": "c01",
+      "line_start": 37,
+      "line_end": 37,
+      "kind": "narration",
+      "text_sha256": "8341a283fbbf6090f5b3a73368c22e732efb8e94b83cf55c7018c1e70c045942"
+    },
+    {
+      "id": "u020",
+      "chapter_id": "c01",
+      "line_start": 39,
+      "line_end": 39,
+      "kind": "narration",
+      "text_sha256": "97a8fb2729052bc4da62a274359d35c50e16a0e5d4132d6937a3d08a404196e1"
+    },
+    {
+      "id": "u021",
+      "chapter_id": "c02",
+      "line_start": 41,
+      "line_end": 41,
+      "kind": "heading",
+      "text_sha256": "49fd46ec667514d607a6230fb260addf9cc0797fa963dddabd776a6de89758f0"
+    },
+    {
+      "id": "u022",
+      "chapter_id": "c02",
+      "line_start": 43,
+      "line_end": 43,
+      "kind": "narration",
+      "text_sha256": "ba2b67f18218e3551923ae0b36f20a02808a03aaad303eead7d0a6ad6e77a2ce"
+    },
+    {
+      "id": "u023",
+      "chapter_id": "c02",
+      "line_start": 45,
+      "line_end": 45,
+      "kind": "narration",
+      "text_sha256": "0aefc378245d8d633653f8be3c6758d20878378d848c421c0ebc020d8829868e"
+    },
+    {
+      "id": "u024",
+      "chapter_id": "c02",
+      "line_start": 47,
+      "line_end": 47,
+      "kind": "narration",
+      "text_sha256": "8e6720778ab1c8271e39e66923622dfa4a07da4dde1eab59abec567721a7b771"
+    },
+    {
+      "id": "u025",
+      "chapter_id": "c02",
+      "line_start": 49,
+      "line_end": 49,
+      "kind": "narration",
+      "text_sha256": "87ad586a11357ea94d47863ea5a808d9c001e6336b1426c559963eca14d6c1cc"
+    },
+    {
+      "id": "u026",
+      "chapter_id": "c02",
+      "line_start": 51,
+      "line_end": 51,
+      "kind": "narration",
+      "text_sha256": "69196efb0c70891335a3a80330be73000f0af7826ea3d4c2862b6042d7b18673"
+    },
+    {
+      "id": "u027",
+      "chapter_id": "c02",
+      "line_start": 53,
+      "line_end": 53,
+      "kind": "narration",
+      "text_sha256": "d1bb8ad612edfe9d14a5590aac3b0153c10c456cb3ce7f869caffe6390c6e22b"
+    },
+    {
+      "id": "u028",
+      "chapter_id": "c02",
+      "line_start": 55,
+      "line_end": 55,
+      "kind": "narration",
+      "text_sha256": "c6aa5f7236e1730ae8d253f05196ca62a7ea71ecd47908dc16c534867ad63805"
+    },
+    {
+      "id": "u029",
+      "chapter_id": "c02",
+      "line_start": 57,
+      "line_end": 57,
+      "kind": "narration",
+      "text_sha256": "5bbf99e82880453c6da838c5d5110584fa5e5471aa4a03456885ce8293a92196"
+    },
+    {
+      "id": "u030",
+      "chapter_id": "c02",
+      "line_start": 59,
+      "line_end": 59,
+      "kind": "narration",
+      "text_sha256": "a0f4b1e35f7fa610d7a26562d6d7aa11ea9df56676ba8b2ce89ffdf35c39e151"
+    },
+    {
+      "id": "u031",
+      "chapter_id": "c02",
+      "line_start": 61,
+      "line_end": 61,
+      "kind": "narration",
+      "text_sha256": "d20b3348bf30f03874edb023b1ff434bf3af5fbeacc2b139f343d5a06668fced"
+    },
+    {
+      "id": "u032",
+      "chapter_id": "c02",
+      "line_start": 63,
+      "line_end": 63,
+      "kind": "narration",
+      "text_sha256": "ed363efeecf5d1d0902fe638551fa0d86ebff2b240bac2edd4f42c72e437885f"
+    },
+    {
+      "id": "u033",
+      "chapter_id": "c02",
+      "line_start": 65,
+      "line_end": 65,
+      "kind": "narration",
+      "text_sha256": "cdb644c1e21defe2a113e468c461fa3176f334f4ce595391d92394384ff06189"
+    },
+    {
+      "id": "u034",
+      "chapter_id": "c02",
+      "line_start": 67,
+      "line_end": 67,
+      "kind": "narration",
+      "text_sha256": "1f6bfbbc5b46a371af5ae3bebb699c8c2d453cf5ee125a2f8bfb7a8d18952bf2"
+    },
+    {
+      "id": "u035",
+      "chapter_id": "c02",
+      "line_start": 69,
+      "line_end": 69,
+      "kind": "narration",
+      "text_sha256": "f48e8cb76cda5b63a27c6984220f6f2ced1f8f507480cbfcc1de4db252cd0802"
+    },
+    {
+      "id": "u036",
+      "chapter_id": "c03",
+      "line_start": 71,
+      "line_end": 71,
+      "kind": "heading",
+      "text_sha256": "75ee11b2091f4cc0244cec4dde2ed04c6b3e84a83bf2891a88618b5f14a0b388"
+    },
+    {
+      "id": "u037",
+      "chapter_id": "c03",
+      "line_start": 73,
+      "line_end": 73,
+      "kind": "narration",
+      "text_sha256": "de4aaef17c7e55f1d3ddad3978ce6d24ccacfeb0afc2956e5152400e66bf2787"
+    },
+    {
+      "id": "u038",
+      "chapter_id": "c03",
+      "line_start": 75,
+      "line_end": 75,
+      "kind": "narration",
+      "text_sha256": "6b5aba8a9695d778226e33ea15401b270363c15d0735e02eb6cc3a4f86f080a6"
+    },
+    {
+      "id": "u039",
+      "chapter_id": "c03",
+      "line_start": 77,
+      "line_end": 77,
+      "kind": "narration",
+      "text_sha256": "837529e95cc150daac6a9d8aef72a1cfbe90f5b0f3ec0b1244c5b8845ab41744"
+    },
+    {
+      "id": "u040",
+      "chapter_id": "c03",
+      "line_start": 79,
+      "line_end": 79,
+      "kind": "narration",
+      "text_sha256": "d67b8e9b0c11ff996693bf6d14b20867e949cec7d01241513e164f292715625e"
+    },
+    {
+      "id": "u041",
+      "chapter_id": "c03",
+      "line_start": 81,
+      "line_end": 81,
+      "kind": "narration",
+      "text_sha256": "48088391847adccbb6b277ab72b4c9c5c801e587270c8d67eb6994e6d8cd0821"
+    },
+    {
+      "id": "u042",
+      "chapter_id": "c03",
+      "line_start": 83,
+      "line_end": 83,
+      "kind": "narration",
+      "text_sha256": "c3ab9bd58563a00a85704f70f22b17faf8452eb6d24f63e89d5a06afd2547eaa"
+    },
+    {
+      "id": "u043",
+      "chapter_id": "c03",
+      "line_start": 85,
+      "line_end": 85,
+      "kind": "narration",
+      "text_sha256": "13aa746885b0b7a4ab9bfd531798b89da118e686b2b820063b63af4d99f953f7"
+    },
+    {
+      "id": "u044",
+      "chapter_id": "c03",
+      "line_start": 87,
+      "line_end": 87,
+      "kind": "narration",
+      "text_sha256": "1dee2833a8b8ae56ad7a4377c26d19a9268a0ac0545faaf5db09047a8a0f809f"
+    },
+    {
+      "id": "u045",
+      "chapter_id": "c03",
+      "line_start": 89,
+      "line_end": 89,
+      "kind": "narration",
+      "text_sha256": "5d7ab72422ff9d2c3352abd498ad38a628b892d3ba3d3ffeb5b5a647775a9f81"
+    },
+    {
+      "id": "u046",
+      "chapter_id": "c03",
+      "line_start": 91,
+      "line_end": 91,
+      "kind": "narration",
+      "text_sha256": "4fb4922fc8a0728a386d7bb5f9caf2a7c448c4bcd4c4e27011592aa09c95813c"
+    },
+    {
+      "id": "u047",
+      "chapter_id": "c03",
+      "line_start": 93,
+      "line_end": 93,
+      "kind": "narration",
+      "text_sha256": "8ddd68a4eecbc02ffabb65ab919b5a81dbbe9a8d11bb1e48cbc2a413835acfc9"
+    },
+    {
+      "id": "u048",
+      "chapter_id": "c03",
+      "line_start": 95,
+      "line_end": 95,
+      "kind": "narration",
+      "text_sha256": "ecb1a59c9cd99fe0518a62f150dfb59a0a2770536c81e04af9589f584c081529"
+    },
+    {
+      "id": "u049",
+      "chapter_id": "c03",
+      "line_start": 97,
+      "line_end": 97,
+      "kind": "narration",
+      "text_sha256": "43dcb1a86f3cdcae436e63b66fc59002f23e4fa81a70824e43c92c2ddea3ef92"
+    },
+    {
+      "id": "u050",
+      "chapter_id": "c03",
+      "line_start": 99,
+      "line_end": 99,
+      "kind": "narration",
+      "text_sha256": "4f6fed3c8e404da32340613b04dcdc7ea2b90163b83996cc7702f9c2ed2c5cc3"
+    },
+    {
+      "id": "u051",
+      "chapter_id": "c03",
+      "line_start": 101,
+      "line_end": 101,
+      "kind": "narration",
+      "text_sha256": "57090e52d80e1eab6d2c7feceb85bfaabeaf77ae14606a54dd7981cbafe7b500"
+    },
+    {
+      "id": "u052",
+      "chapter_id": "c03",
+      "line_start": 103,
+      "line_end": 103,
+      "kind": "narration",
+      "text_sha256": "60e5ce22a127b7249b935fac10918094dfa3f590bd00606c64f554754904decf"
+    },
+    {
+      "id": "u053",
+      "chapter_id": "c03",
+      "line_start": 105,
+      "line_end": 105,
+      "kind": "narration",
+      "text_sha256": "4f83c1185bd0f4a97fabbfa76861819480b0b8e36f9aebc394e9dc3f04ee6bd5"
+    },
+    {
+      "id": "u054",
+      "chapter_id": "c03",
+      "line_start": 107,
+      "line_end": 107,
+      "kind": "narration",
+      "text_sha256": "375162936b8825f0ccb2875a05277b5b44305b95afd061a271e3b5cb22e92ab3"
+    },
+    {
+      "id": "u055",
+      "chapter_id": "c03",
+      "line_start": 109,
+      "line_end": 109,
+      "kind": "narration",
+      "text_sha256": "9771783ae3a0f86e41e28ed6f09c8719c319d01371628fcb27e0b70fc6077d34"
+    },
+    {
+      "id": "u056",
+      "chapter_id": "c04",
+      "line_start": 111,
+      "line_end": 111,
+      "kind": "heading",
+      "text_sha256": "c2fd74c7f4eb282865ecd00590d76c1390781a6f90040654280905584f25d8da"
+    },
+    {
+      "id": "u057",
+      "chapter_id": "c04",
+      "line_start": 113,
+      "line_end": 113,
+      "kind": "narration",
+      "text_sha256": "702df10973a22cb5535f369e4e84af8598ce61c08cea518b89415a43282a8432"
+    },
+    {
+      "id": "u058",
+      "chapter_id": "c04",
+      "line_start": 115,
+      "line_end": 115,
+      "kind": "narration",
+      "text_sha256": "843afaed85b8419a28559aacf3d61910fc895fc06eb3a077f7382bc45380c08b"
+    },
+    {
+      "id": "u059",
+      "chapter_id": "c04",
+      "line_start": 117,
+      "line_end": 117,
+      "kind": "narration",
+      "text_sha256": "29338427be8f9e155d0372f85e4f619cb279323d5f9d9b444d67797ff0a69c84"
+    },
+    {
+      "id": "u060",
+      "chapter_id": "c04",
+      "line_start": 119,
+      "line_end": 119,
+      "kind": "narration",
+      "text_sha256": "a39a01ca0a4bd88eba3102e551306d50dcb4d5f218f9bb45fc4dd2c6366df25c"
+    },
+    {
+      "id": "u061",
+      "chapter_id": "c04",
+      "line_start": 121,
+      "line_end": 121,
+      "kind": "narration",
+      "text_sha256": "5ebc0fba28c8b69d83b6677f2f7aa9b98ed68ec85ac3d24d1b00e68c80b5d31b"
+    },
+    {
+      "id": "u062",
+      "chapter_id": "c04",
+      "line_start": 123,
+      "line_end": 123,
+      "kind": "narration",
+      "text_sha256": "9efa6cea3802894c519805a8b047bd657f4dd911aa25f238c426c654b88ca827"
+    },
+    {
+      "id": "u063",
+      "chapter_id": "c04",
+      "line_start": 125,
+      "line_end": 125,
+      "kind": "narration",
+      "text_sha256": "12ddc7a888e090552d9260685e4f5164670e15811b259603f05671daf215f215"
+    },
+    {
+      "id": "u064",
+      "chapter_id": "c04",
+      "line_start": 127,
+      "line_end": 127,
+      "kind": "narration",
+      "text_sha256": "621f39f9963486ef2361a62ecf8a20257ead1d5c0d52a3c3401ceac62b226ff5"
+    },
+    {
+      "id": "u065",
+      "chapter_id": "c04",
+      "line_start": 129,
+      "line_end": 129,
+      "kind": "narration",
+      "text_sha256": "e36765072838557741de82b7a96bd2960bb580fbed67cc793edf889d38711126"
+    },
+    {
+      "id": "u066",
+      "chapter_id": "c04",
+      "line_start": 131,
+      "line_end": 131,
+      "kind": "narration",
+      "text_sha256": "1d4e16d3f2ad6ac5751109f40dd187895d56cde911052a4b8d1630f342ae78ff"
+    },
+    {
+      "id": "u067",
+      "chapter_id": "c04",
+      "line_start": 133,
+      "line_end": 133,
+      "kind": "narration",
+      "text_sha256": "e50a70f6df1129a721b93a651aeb0cac0054f9acdaaafb9a997dc0be79a02724"
+    },
+    {
+      "id": "u068",
+      "chapter_id": "c04",
+      "line_start": 135,
+      "line_end": 135,
+      "kind": "narration",
+      "text_sha256": "d317a742124454243c9529671e93eece2dc8ae978c4cf0b3f3dd3195c0169c81"
+    },
+    {
+      "id": "u069",
+      "chapter_id": "c04",
+      "line_start": 137,
+      "line_end": 137,
+      "kind": "narration",
+      "text_sha256": "bc2415268f9d89f008c9e0442a3224c9d0c1f87bd5fc74eede1c806ec689666b"
+    },
+    {
+      "id": "u070",
+      "chapter_id": "c04",
+      "line_start": 139,
+      "line_end": 139,
+      "kind": "narration",
+      "text_sha256": "ce865b844c73cda1ca93afdd29bd9f8d9d4f0aac2e6b0da6fe4f263dda29813f"
+    },
+    {
+      "id": "u071",
+      "chapter_id": "c04",
+      "line_start": 141,
+      "line_end": 141,
+      "kind": "narration",
+      "text_sha256": "2304decf92e28e336723398249ac82bfcb74bf3e0a9d46ade19c5bab41a156a9"
+    },
+    {
+      "id": "u072",
+      "chapter_id": "c04",
+      "line_start": 143,
+      "line_end": 143,
+      "kind": "narration",
+      "text_sha256": "fde851f9aef56d169266c4903685f35ed4c980b982de91048323700a6a9d7b2d"
+    },
+    {
+      "id": "u073",
+      "chapter_id": "c05",
+      "line_start": 145,
+      "line_end": 145,
+      "kind": "heading",
+      "text_sha256": "d827e5e76ad3a3149d0b4d129fa59ea03f6065f4d9c15e4e5e8a20d81f4043a9"
+    },
+    {
+      "id": "u074",
+      "chapter_id": "c05",
+      "line_start": 147,
+      "line_end": 147,
+      "kind": "narration",
+      "text_sha256": "9285d3aa66ae03547079f71ac2cbfc08a14d8b83b77c3da28ff6c8efa1a7d9f3"
+    },
+    {
+      "id": "u075",
+      "chapter_id": "c05",
+      "line_start": 149,
+      "line_end": 149,
+      "kind": "narration",
+      "text_sha256": "805b0cb68f4726709200e46c2c358b3045f77368a17cb14694f513e480240430"
+    },
+    {
+      "id": "u076",
+      "chapter_id": "c05",
+      "line_start": 151,
+      "line_end": 151,
+      "kind": "narration",
+      "text_sha256": "2aa71c4d6e187200a1b19b8710943ec01396e676c697e92ce3de2d98b36029b2"
+    },
+    {
+      "id": "u077",
+      "chapter_id": "c05",
+      "line_start": 153,
+      "line_end": 153,
+      "kind": "narration",
+      "text_sha256": "701253359308866ea23da0065f0e254984d2e6900da4a7daaa3e338062e39627"
+    },
+    {
+      "id": "u078",
+      "chapter_id": "c05",
+      "line_start": 155,
+      "line_end": 155,
+      "kind": "narration",
+      "text_sha256": "74af8cf6bc6732374531a79ad5a9c237455e7f726dd1880b307591e70b125134"
+    },
+    {
+      "id": "u079",
+      "chapter_id": "c05",
+      "line_start": 157,
+      "line_end": 157,
+      "kind": "narration",
+      "text_sha256": "b4c7ccb098dd2a907e371babedf7756da073033e0a33627fab554762164f04ea"
+    },
+    {
+      "id": "u080",
+      "chapter_id": "c05",
+      "line_start": 159,
+      "line_end": 159,
+      "kind": "narration",
+      "text_sha256": "14b91b6b7fb06d86a94f1104ff1f2df980aa6170cb05261c7be426eaf8ba3f1e"
+    },
+    {
+      "id": "u081",
+      "chapter_id": "c05",
+      "line_start": 161,
+      "line_end": 161,
+      "kind": "narration",
+      "text_sha256": "6bf22224339ff92c4832f46e6b64d4b57c3793586a43f835f31c598cbc8103d3"
+    },
+    {
+      "id": "u082",
+      "chapter_id": "c05",
+      "line_start": 163,
+      "line_end": 163,
+      "kind": "narration",
+      "text_sha256": "4a7afa3b9a3a39405333346360c99f6424bce83149138450c57e957c0ccf21f2"
+    },
+    {
+      "id": "u083",
+      "chapter_id": "c05",
+      "line_start": 165,
+      "line_end": 165,
+      "kind": "narration",
+      "text_sha256": "4970574901896708ca5574de6690ad34187aa118b05d94f26487924ee812a171"
+    },
+    {
+      "id": "u084",
+      "chapter_id": "c05",
+      "line_start": 167,
+      "line_end": 167,
+      "kind": "narration",
+      "text_sha256": "8e2ac0f87dc85333a2cd97524e9e16c5ac4123f1b2b4b188acd01f26edb09139"
+    },
+    {
+      "id": "u085",
+      "chapter_id": "c05",
+      "line_start": 169,
+      "line_end": 169,
+      "kind": "narration",
+      "text_sha256": "ede84e3a9dae8c379151e379723f62424dcc9c62c1791aaf667c45eed6174fd5"
+    },
+    {
+      "id": "u086",
+      "chapter_id": "c05",
+      "line_start": 171,
+      "line_end": 171,
+      "kind": "narration",
+      "text_sha256": "c6fa4548d2ba5b8f3d3416f449448e36fadbd088a0f9700527a461b9f3f8ebc6"
+    },
+    {
+      "id": "u087",
+      "chapter_id": "c05",
+      "line_start": 173,
+      "line_end": 173,
+      "kind": "narration",
+      "text_sha256": "d2402e61f48181335254cc3b95723935eff6ed8280aef883e9634445aaa471fb"
+    },
+    {
+      "id": "u088",
+      "chapter_id": "c05",
+      "line_start": 175,
+      "line_end": 175,
+      "kind": "narration",
+      "text_sha256": "6c8f2c483af810b5b612a8b9344144fc7642897ab95b2ce49c9ba45d1973a6fb"
+    },
+    {
+      "id": "u089",
+      "chapter_id": "c05",
+      "line_start": 177,
+      "line_end": 177,
+      "kind": "narration",
+      "text_sha256": "88b91f00aed153230930d959e73c858dfec874f25498e3af6ea62e98d8081946"
+    },
+    {
+      "id": "u090",
+      "chapter_id": "c05",
+      "line_start": 179,
+      "line_end": 179,
+      "kind": "narration",
+      "text_sha256": "579d6910dc35e6ca6865582675794a30170fb7d19a4cdc91a05c148a4930d657"
+    },
+    {
+      "id": "u091",
+      "chapter_id": "c05",
+      "line_start": 181,
+      "line_end": 181,
+      "kind": "narration",
+      "text_sha256": "682bed176524bd4e4a821e72d15584ed081886b4b2f514d96167fdc1696111bf"
+    },
+    {
+      "id": "u092",
+      "chapter_id": "c06",
+      "line_start": 183,
+      "line_end": 183,
+      "kind": "heading",
+      "text_sha256": "067934d4cc1e509dc1f8130764e8cbcc288f0dda836a0338ff625e6d94c0d24c"
+    },
+    {
+      "id": "u093",
+      "chapter_id": "c06",
+      "line_start": 185,
+      "line_end": 185,
+      "kind": "narration",
+      "text_sha256": "722c597210a77c52a53cd8cce37d201a0866ce01846a653bcc622da4b5388ae8"
+    },
+    {
+      "id": "u094",
+      "chapter_id": "c06",
+      "line_start": 187,
+      "line_end": 187,
+      "kind": "narration",
+      "text_sha256": "f485fe6697f735a505582ea7fbbc1a47694bd0da63309839f2693b1e414bf326"
+    },
+    {
+      "id": "u095",
+      "chapter_id": "c06",
+      "line_start": 189,
+      "line_end": 189,
+      "kind": "narration",
+      "text_sha256": "ca5736dd1b0717b63985a5065ba4397e87338dc7a9426237c7c98174e93a6bbf"
+    },
+    {
+      "id": "u096",
+      "chapter_id": "c06",
+      "line_start": 191,
+      "line_end": 191,
+      "kind": "narration",
+      "text_sha256": "3681f52fbb1445cad047523d02ee31b72184141b575ae21def1ae8b2b7de173e"
+    },
+    {
+      "id": "u097",
+      "chapter_id": "c06",
+      "line_start": 193,
+      "line_end": 193,
+      "kind": "narration",
+      "text_sha256": "2f11ec3ef893ad80f160fd89ceb7d6a33335cd628568e2e9fbe0c95e5a31c911"
+    },
+    {
+      "id": "u098",
+      "chapter_id": "c06",
+      "line_start": 195,
+      "line_end": 195,
+      "kind": "narration",
+      "text_sha256": "449c9a946758e40607d159a7a768a9834480eaa6e5cd6d89ff58832c204d990f"
+    },
+    {
+      "id": "u099",
+      "chapter_id": "c06",
+      "line_start": 197,
+      "line_end": 197,
+      "kind": "narration",
+      "text_sha256": "11e9ab8b377597f6998d203d0c412907e62d20cbf3b071c0b455fee2bad60e6f"
+    },
+    {
+      "id": "u100",
+      "chapter_id": "c06",
+      "line_start": 199,
+      "line_end": 199,
+      "kind": "narration",
+      "text_sha256": "86081adf0edabe4bee7ef42ad12b4459eea0525c85342355198124d4e02d5429"
+    },
+    {
+      "id": "u101",
+      "chapter_id": "c06",
+      "line_start": 201,
+      "line_end": 201,
+      "kind": "narration",
+      "text_sha256": "7e4bc9b58e355d9cf6ba9899404d072e39a2b93e877b4a4b132dd6fe31cab5c0"
+    },
+    {
+      "id": "u102",
+      "chapter_id": "c06",
+      "line_start": 203,
+      "line_end": 203,
+      "kind": "narration",
+      "text_sha256": "769c08997b8e820aab9e8bde3aeca66c07f18bc7ce5fc610470e17f40799383b"
+    },
+    {
+      "id": "u103",
+      "chapter_id": "c06",
+      "line_start": 205,
+      "line_end": 205,
+      "kind": "narration",
+      "text_sha256": "0ffe76834b239861a7fa56b784ae29da5affd5329725341fd63fb7421114c70a"
+    },
+    {
+      "id": "u104",
+      "chapter_id": "c06",
+      "line_start": 207,
+      "line_end": 207,
+      "kind": "narration",
+      "text_sha256": "4bd5ac11ce15635c9c54e466f00cc576c550e069cfbde279e50b78d3ac0c5d1a"
+    },
+    {
+      "id": "u105",
+      "chapter_id": "c06",
+      "line_start": 209,
+      "line_end": 209,
+      "kind": "narration",
+      "text_sha256": "8269bf75c1607c93903491f613561900a3967a1791007484d14e89e9c506984e"
+    },
+    {
+      "id": "u106",
+      "chapter_id": "c06",
+      "line_start": 211,
+      "line_end": 211,
+      "kind": "narration",
+      "text_sha256": "448b79a81de3e1dcc51b7f7d236b80bbc824baa9f2ab11cdf90707c4bfb9b211"
+    },
+    {
+      "id": "u107",
+      "chapter_id": "c06",
+      "line_start": 213,
+      "line_end": 213,
+      "kind": "narration",
+      "text_sha256": "5ddf2b012be0376e1fbae57b92b5f8a774238b392194a42ab3fbc0a9e0e9b0bb"
+    },
+    {
+      "id": "u108",
+      "chapter_id": "c06",
+      "line_start": 215,
+      "line_end": 215,
+      "kind": "narration",
+      "text_sha256": "bdc999ebf9754ef9129a628bcef641bbc47752781910c4008fa0a696c8ea4b3b"
+    },
+    {
+      "id": "u109",
+      "chapter_id": "c06",
+      "line_start": 217,
+      "line_end": 217,
+      "kind": "narration",
+      "text_sha256": "10f828e8504c767fe9528bb418e41b627307011cf6a9c2eca906ca7a1c221695"
+    },
+    {
+      "id": "u110",
+      "chapter_id": "c07",
+      "line_start": 219,
+      "line_end": 219,
+      "kind": "heading",
+      "text_sha256": "038a24ba8ad4948008e6fabbd26e06612def1f72275dd7c8042f7ce9b111b9e4"
+    },
+    {
+      "id": "u111",
+      "chapter_id": "c07",
+      "line_start": 221,
+      "line_end": 221,
+      "kind": "narration",
+      "text_sha256": "0dbbd9be3b111ee152095d60c8d443058f8f8fdabe1ef4552cac9c0a8c87fde7"
+    },
+    {
+      "id": "u112",
+      "chapter_id": "c07",
+      "line_start": 223,
+      "line_end": 223,
+      "kind": "narration",
+      "text_sha256": "acc7fa3d9b3b8f68979138b9847b4628c512dc416e403dfe806a806bac021c1c"
+    },
+    {
+      "id": "u113",
+      "chapter_id": "c07",
+      "line_start": 225,
+      "line_end": 225,
+      "kind": "narration",
+      "text_sha256": "2d2ca35f49dbee901347d1b79d047b342bf5432f57815b70ae446a872d2d34ef"
+    },
+    {
+      "id": "u114",
+      "chapter_id": "c07",
+      "line_start": 227,
+      "line_end": 227,
+      "kind": "narration",
+      "text_sha256": "171a7d64963463b1ca2f67561a16aa26f32384a541f3719b4c427632400b6323"
+    },
+    {
+      "id": "u115",
+      "chapter_id": "c07",
+      "line_start": 229,
+      "line_end": 229,
+      "kind": "narration",
+      "text_sha256": "cb59502ec9dc7471ff4c30feff315d2062074ab9be2843d1d45351d68d70c6c6"
+    },
+    {
+      "id": "u116",
+      "chapter_id": "c07",
+      "line_start": 231,
+      "line_end": 231,
+      "kind": "narration",
+      "text_sha256": "cf07c9340e785211cc60c2c8ad8f947263dddcb89f9f29c172d76e561a397b6b"
+    },
+    {
+      "id": "u117",
+      "chapter_id": "c07",
+      "line_start": 233,
+      "line_end": 233,
+      "kind": "narration",
+      "text_sha256": "d5faa8c8a5061268223e1976aeb9c4fd1b28eb13ae1cdc6f0fd5d59e39f8bf5a"
+    },
+    {
+      "id": "u118",
+      "chapter_id": "c07",
+      "line_start": 235,
+      "line_end": 235,
+      "kind": "narration",
+      "text_sha256": "82cd46fa25e9ffd1c8fd1be6f58c9f7c47eeacf3e376935569f6ddcbb2754cc1"
+    },
+    {
+      "id": "u119",
+      "chapter_id": "c07",
+      "line_start": 237,
+      "line_end": 237,
+      "kind": "narration",
+      "text_sha256": "db68a7d6c856a30126d8adc474aa9c6ba293716bab654bf562b0f55287cbbaa6"
+    },
+    {
+      "id": "u120",
+      "chapter_id": "c07",
+      "line_start": 239,
+      "line_end": 239,
+      "kind": "narration",
+      "text_sha256": "9ec669832b8e2c187bca1b1f9be14ba92c3ad4a89e1a0bab83c17e45956f7a63"
+    },
+    {
+      "id": "u121",
+      "chapter_id": "c07",
+      "line_start": 241,
+      "line_end": 241,
+      "kind": "narration",
+      "text_sha256": "e53345460fc2c8554b53ab6dac5bf5982982d7df1839ad4d97aa3760f487c37f"
+    },
+    {
+      "id": "u122",
+      "chapter_id": "c07",
+      "line_start": 243,
+      "line_end": 243,
+      "kind": "narration",
+      "text_sha256": "622eb2339a6b9eda2e849dab960120aec460092cec8bc0e876fecdc9fd3449cf"
+    },
+    {
+      "id": "u123",
+      "chapter_id": "c07",
+      "line_start": 245,
+      "line_end": 245,
+      "kind": "narration",
+      "text_sha256": "7cc643a4af4fa945f997e85f3a5e9855dbbabd14be94940b6f611db77f03bc1a"
+    },
+    {
+      "id": "u124",
+      "chapter_id": "c07",
+      "line_start": 247,
+      "line_end": 247,
+      "kind": "narration",
+      "text_sha256": "e8e3bac85d08af24bba184582ab7d837b957846feebb589877f03ea3477bcf6c"
+    },
+    {
+      "id": "u125",
+      "chapter_id": "c07",
+      "line_start": 249,
+      "line_end": 249,
+      "kind": "narration",
+      "text_sha256": "f8b55fb37e96fa8f625439e3bf1021d8c98009d405fbd450ecb5963f3af6ad1c"
+    },
+    {
+      "id": "u126",
+      "chapter_id": "c07",
+      "line_start": 251,
+      "line_end": 251,
+      "kind": "narration",
+      "text_sha256": "02fe96a87b8107903bee5c46f61b540d83d2ef20cbb8757b8bd4c4ceab161fa6"
+    },
+    {
+      "id": "u127",
+      "chapter_id": "c08",
+      "line_start": 253,
+      "line_end": 253,
+      "kind": "heading",
+      "text_sha256": "71db677e9498e37db0b81af315b78ac2f277a746d87105f94f055b95ef90110a"
+    },
+    {
+      "id": "u128",
+      "chapter_id": "c08",
+      "line_start": 255,
+      "line_end": 255,
+      "kind": "narration",
+      "text_sha256": "9655ad8f0a0f455b20791864fd5d586c867e26e873981ea968fb56eeee9ff6fb"
+    },
+    {
+      "id": "u129",
+      "chapter_id": "c08",
+      "line_start": 257,
+      "line_end": 257,
+      "kind": "narration",
+      "text_sha256": "d54b40627d9228fdc3be03c99379770a787471739b8aa17ef29b667e0363808d"
+    },
+    {
+      "id": "u130",
+      "chapter_id": "c08",
+      "line_start": 259,
+      "line_end": 259,
+      "kind": "narration",
+      "text_sha256": "d6c9f987a94576a3780dc5219545e1ccdac15e9e7231e38dc2acc7139116bf2b"
+    },
+    {
+      "id": "u131",
+      "chapter_id": "c08",
+      "line_start": 261,
+      "line_end": 261,
+      "kind": "narration",
+      "text_sha256": "4412ce6c361a7e733cc101645c4cf63ce37492eda8eecbdfcab695c5d72d7a8a"
+    },
+    {
+      "id": "u132",
+      "chapter_id": "c08",
+      "line_start": 263,
+      "line_end": 263,
+      "kind": "narration",
+      "text_sha256": "aedb431f6911bdda1985f8461ca98a66f476158357455dfcb7c24df62baddd2b"
+    },
+    {
+      "id": "u133",
+      "chapter_id": "c08",
+      "line_start": 265,
+      "line_end": 265,
+      "kind": "narration",
+      "text_sha256": "5944071eff2323fbe2345f5411456145e36a7556b37a4ad5bcd99f830b40c774"
+    },
+    {
+      "id": "u134",
+      "chapter_id": "c08",
+      "line_start": 267,
+      "line_end": 267,
+      "kind": "narration",
+      "text_sha256": "1d605d6a90438f15b9a266c0c413d477f7370ffd40b8f71cb3d6d9ca806f9b00"
+    },
+    {
+      "id": "u135",
+      "chapter_id": "c08",
+      "line_start": 269,
+      "line_end": 269,
+      "kind": "narration",
+      "text_sha256": "248f8d548f0ff526562ddcb13da690b56cea62a9a929bc728d0da5172d43db7d"
+    },
+    {
+      "id": "u136",
+      "chapter_id": "c08",
+      "line_start": 271,
+      "line_end": 271,
+      "kind": "narration",
+      "text_sha256": "05a295f4fba4f1c5a4266b92d3c018445c13bb8898f0f7dd3f56ff2697789e3e"
+    },
+    {
+      "id": "u137",
+      "chapter_id": "c08",
+      "line_start": 273,
+      "line_end": 273,
+      "kind": "narration",
+      "text_sha256": "a19729715c9346efceea323e894598b967aaed6a5a6c85fb34ecb392680ec501"
+    },
+    {
+      "id": "u138",
+      "chapter_id": "c08",
+      "line_start": 275,
+      "line_end": 275,
+      "kind": "narration",
+      "text_sha256": "ad46b8d39dd2fe7fc1996527fdd552807931664f9115f0c26b1b7d28fda317f2"
+    },
+    {
+      "id": "u139",
+      "chapter_id": "c08",
+      "line_start": 277,
+      "line_end": 277,
+      "kind": "narration",
+      "text_sha256": "8c203fb9070089306461d3272b0652258023b8551274ad2b2af9ebcba7b2e7da"
+    },
+    {
+      "id": "u140",
+      "chapter_id": "c08",
+      "line_start": 279,
+      "line_end": 279,
+      "kind": "narration",
+      "text_sha256": "9bd0fa58b1507f4f5a6fa1b7a1aeee047ce7402619e122f7d2c52a58fbf5eb3a"
+    },
+    {
+      "id": "u141",
+      "chapter_id": "c09",
+      "line_start": 281,
+      "line_end": 281,
+      "kind": "heading",
+      "text_sha256": "f8b46ab99219a1dece9d865b19199be7f64d54f8ab11bf39a065da2176b17d3e"
+    },
+    {
+      "id": "u142",
+      "chapter_id": "c09",
+      "line_start": 283,
+      "line_end": 283,
+      "kind": "narration",
+      "text_sha256": "ca594fc27c27a7f5a40d1df705211194498c4cadfcccb65aa16b3d9ebf028a0c"
+    },
+    {
+      "id": "u143",
+      "chapter_id": "c09",
+      "line_start": 285,
+      "line_end": 285,
+      "kind": "narration",
+      "text_sha256": "6248e5426276e042887aaf4d7a61b4d5a7f193aa0e97e761806a7c1b0c5ae1b1"
+    },
+    {
+      "id": "u144",
+      "chapter_id": "c09",
+      "line_start": 287,
+      "line_end": 287,
+      "kind": "narration",
+      "text_sha256": "0e9a1aab5b5cc642bae4331fae17443e53ec6d45056e2b0e447f93696e60d807"
+    },
+    {
+      "id": "u145",
+      "chapter_id": "c09",
+      "line_start": 289,
+      "line_end": 289,
+      "kind": "narration",
+      "text_sha256": "1c6adca1cb0c6af134ec32d5ed5040a0eb8eb72b0a0b4ab1908dd463b73763f0"
+    },
+    {
+      "id": "u146",
+      "chapter_id": "c09",
+      "line_start": 291,
+      "line_end": 291,
+      "kind": "narration",
+      "text_sha256": "36386cdeeac2022a4760c6411fb65202e052de7631030cb4355c9e00205ca189"
+    },
+    {
+      "id": "u147",
+      "chapter_id": "c09",
+      "line_start": 293,
+      "line_end": 293,
+      "kind": "narration",
+      "text_sha256": "7818a43bba391bc17f6e1b56a0aa266acf6629b94143a16ea6a29a43bd341c9b"
+    },
+    {
+      "id": "u148",
+      "chapter_id": "c09",
+      "line_start": 295,
+      "line_end": 295,
+      "kind": "narration",
+      "text_sha256": "1e2ccfe67f1a50bcb10512e1bf4db7f4944782c7fe5750948eaaac1891cb6b5a"
+    },
+    {
+      "id": "u149",
+      "chapter_id": "c09",
+      "line_start": 297,
+      "line_end": 297,
+      "kind": "narration",
+      "text_sha256": "a7ac0c84ee898553269979ef42714ef31d7265bcfc616f0a5f8c27727644e6d6"
+    },
+    {
+      "id": "u150",
+      "chapter_id": "c09",
+      "line_start": 299,
+      "line_end": 299,
+      "kind": "narration",
+      "text_sha256": "0a7778b270c7e73891fd89f9d8d5555c2659adc75fca4ea3fb3c4fb33ea8eee7"
+    },
+    {
+      "id": "u151",
+      "chapter_id": "c09",
+      "line_start": 301,
+      "line_end": 301,
+      "kind": "narration",
+      "text_sha256": "95d14911cc593811c587851e6bcf86c08241b0d59e8ed2c0e9113763142fbda5"
+    },
+    {
+      "id": "u152",
+      "chapter_id": "c09",
+      "line_start": 303,
+      "line_end": 303,
+      "kind": "narration",
+      "text_sha256": "84aa7583a47495237b60b353cfd4a6d9821de1dd7023b1071679c3af976165ec"
+    },
+    {
+      "id": "u153",
+      "chapter_id": "c09",
+      "line_start": 305,
+      "line_end": 305,
+      "kind": "narration",
+      "text_sha256": "ed3f7c84a0850bb741fd70af69afba7e47d724b5bed6cfc5aee6edab644b61d7"
+    },
+    {
+      "id": "u154",
+      "chapter_id": "c09",
+      "line_start": 307,
+      "line_end": 307,
+      "kind": "narration",
+      "text_sha256": "a25c2145192a811e6790aaa470f9b67d419312196bef0a75118ae9e1d5dbc825"
+    },
+    {
+      "id": "u155",
+      "chapter_id": "c09",
+      "line_start": 309,
+      "line_end": 309,
+      "kind": "narration",
+      "text_sha256": "1f4731f8c36ea7e16b700671c3a2c3e6db30e1c9deca137e6abdbb6c7e895a80"
+    },
+    {
+      "id": "u156",
+      "chapter_id": "c09",
+      "line_start": 311,
+      "line_end": 311,
+      "kind": "narration",
+      "text_sha256": "6cb30116fc45518b85d4706f58cb0bd1b098274237b4fcee4854cd5fad72c7a1"
+    },
+    {
+      "id": "u157",
+      "chapter_id": "c10",
+      "line_start": 313,
+      "line_end": 313,
+      "kind": "heading",
+      "text_sha256": "ae57ad3f04b7b9160512c43a266b273e3e20f29a6c43fb293aa9cf0f33de0ce6"
+    },
+    {
+      "id": "u158",
+      "chapter_id": "c10",
+      "line_start": 315,
+      "line_end": 315,
+      "kind": "narration",
+      "text_sha256": "5e2a2ba4cd47f5757d01809cbd6a6d78555e799cc049efa0eb8c4406da3c63f4"
+    },
+    {
+      "id": "u159",
+      "chapter_id": "c10",
+      "line_start": 317,
+      "line_end": 317,
+      "kind": "narration",
+      "text_sha256": "b15d91ba5f5874b294b9fdd975ed82fab6c24381db5908452d7dc85c2735dd65"
+    },
+    {
+      "id": "u160",
+      "chapter_id": "c10",
+      "line_start": 319,
+      "line_end": 319,
+      "kind": "narration",
+      "text_sha256": "1abb4b2cbb7f2aa114130c0cabe75c7a968394d9b844902fb7acc2dc2ec7b6c5"
+    },
+    {
+      "id": "u161",
+      "chapter_id": "c10",
+      "line_start": 321,
+      "line_end": 321,
+      "kind": "narration",
+      "text_sha256": "edb174b1788c3c96d7de0f77c7ba101d127c9e592d10e2808fc9aa83052b3ecc"
+    },
+    {
+      "id": "u162",
+      "chapter_id": "c10",
+      "line_start": 323,
+      "line_end": 323,
+      "kind": "narration",
+      "text_sha256": "0bc779c6a3e9a43df2f466d4decd7da9870a9837a5652340ffe3af1d34eeff81"
+    },
+    {
+      "id": "u163",
+      "chapter_id": "c10",
+      "line_start": 325,
+      "line_end": 325,
+      "kind": "narration",
+      "text_sha256": "586c49732ac130695b38ea69fa06e78a9e34091575372685d53c50f6ac2d67ee"
+    },
+    {
+      "id": "u164",
+      "chapter_id": "c10",
+      "line_start": 327,
+      "line_end": 327,
+      "kind": "narration",
+      "text_sha256": "da824f6fc51954d81df29eec353f9d02efef287bd5a2a43e2a1442f2c205dd66"
+    },
+    {
+      "id": "u165",
+      "chapter_id": "c10",
+      "line_start": 329,
+      "line_end": 329,
+      "kind": "narration",
+      "text_sha256": "40436e62d7d7a544de9f01bc8baa61bb6b9bbaf6a511e2c7c931c7e4d2a664c8"
+    },
+    {
+      "id": "u166",
+      "chapter_id": "c10",
+      "line_start": 331,
+      "line_end": 331,
+      "kind": "narration",
+      "text_sha256": "3fcde2a7b90851be5aafee08d667163c6b930fec3666efb2d8ec926acd84fa71"
+    },
+    {
+      "id": "u167",
+      "chapter_id": "c10",
+      "line_start": 333,
+      "line_end": 333,
+      "kind": "narration",
+      "text_sha256": "8ef43f45a19fd61eb0d0b9ea15710448f98395311021be9999d4e5db6d1c0d00"
+    },
+    {
+      "id": "u168",
+      "chapter_id": "c11",
+      "line_start": 335,
+      "line_end": 335,
+      "kind": "heading",
+      "text_sha256": "98dedda9d5ae2e4d32c2d69377b9c4799a0b061a72eec581c4504cb12c8a5013"
+    },
+    {
+      "id": "u169",
+      "chapter_id": "c11",
+      "line_start": 337,
+      "line_end": 337,
+      "kind": "narration",
+      "text_sha256": "43c86549c2ab7a26a39ba78260234a78c6c92ce2fae1d75e2c6c2226cfbbc844"
+    },
+    {
+      "id": "u170",
+      "chapter_id": "c11",
+      "line_start": 339,
+      "line_end": 339,
+      "kind": "narration",
+      "text_sha256": "60a9e17f212efe75773e1916272907a086097525039b9174b3e3e5f450a55b4b"
+    },
+    {
+      "id": "u171",
+      "chapter_id": "c11",
+      "line_start": 341,
+      "line_end": 341,
+      "kind": "narration",
+      "text_sha256": "478d56d16b68adc228e2834e1839e286442c5732710c28cd442d28cfa490241e"
+    },
+    {
+      "id": "u172",
+      "chapter_id": "c11",
+      "line_start": 343,
+      "line_end": 343,
+      "kind": "narration",
+      "text_sha256": "ac558fa8aeddbc26924c2b20d67ab0e737d30db49a8b6c5ca2ea7b947fe47779"
+    },
+    {
+      "id": "u173",
+      "chapter_id": "c11",
+      "line_start": 345,
+      "line_end": 345,
+      "kind": "narration",
+      "text_sha256": "336c83fe7b4a754d25cff4ba1c54a266bc7bb34cf96e717667f0b428079368c8"
+    },
+    {
+      "id": "u174",
+      "chapter_id": "c11",
+      "line_start": 347,
+      "line_end": 347,
+      "kind": "narration",
+      "text_sha256": "f0b0a28e9b32ac5dfbb47aae74de43e1e3c9cc83ab61e6f76707ce87c6a38e63"
+    },
+    {
+      "id": "u175",
+      "chapter_id": "c11",
+      "line_start": 349,
+      "line_end": 349,
+      "kind": "narration",
+      "text_sha256": "3ad4e87d3549e20d01198be7c9e5b823a94d69a89e1ca20090b0657777f8cd96"
+    },
+    {
+      "id": "u176",
+      "chapter_id": "c11",
+      "line_start": 351,
+      "line_end": 351,
+      "kind": "narration",
+      "text_sha256": "a66cbab041816158579918e4889583b49980d656f2310d9e380b18a8293b225f"
+    },
+    {
+      "id": "u177",
+      "chapter_id": "c11",
+      "line_start": 353,
+      "line_end": 353,
+      "kind": "narration",
+      "text_sha256": "870e5a5626ac1fc9c412845a45042963077516fcb4ccaffa76826ea2a4eaafd3"
+    },
+    {
+      "id": "u178",
+      "chapter_id": "c11",
+      "line_start": 355,
+      "line_end": 355,
+      "kind": "narration",
+      "text_sha256": "3c4046debabf74b6562da28c3b9526ae7ea2c7591d9f5969d326b16cfc330891"
+    },
+    {
+      "id": "u179",
+      "chapter_id": "c11",
+      "line_start": 357,
+      "line_end": 357,
+      "kind": "narration",
+      "text_sha256": "12810ced99bccd6fa848421707f00a485e834a054f2bb4e9a70c9012c9139b1b"
+    },
+    {
+      "id": "u180",
+      "chapter_id": "c11",
+      "line_start": 359,
+      "line_end": 359,
+      "kind": "narration",
+      "text_sha256": "8d766ba4dace9b707c21cbe38ac3d922d5aae1f6be0d5d50a5f1f9dddcad2c06"
+    },
+    {
+      "id": "u181",
+      "chapter_id": "c12",
+      "line_start": 361,
+      "line_end": 361,
+      "kind": "heading",
+      "text_sha256": "be7b10dc63a06e56bc4d104b2195adcb6a2989c0c45922a1393d6ca6473c3ecf"
+    },
+    {
+      "id": "u182",
+      "chapter_id": "c12",
+      "line_start": 363,
+      "line_end": 363,
+      "kind": "narration",
+      "text_sha256": "946e72a6e65b9817ea3191bca468a4d471fd31a74aaaad855f4f32d079b66843"
+    },
+    {
+      "id": "u183",
+      "chapter_id": "c12",
+      "line_start": 365,
+      "line_end": 365,
+      "kind": "narration",
+      "text_sha256": "e2e3814c92a4f21c88b5f41ae6f0ed09fa6a7c7474b4b813ddf2782be8859dbe"
+    },
+    {
+      "id": "u184",
+      "chapter_id": "c12",
+      "line_start": 367,
+      "line_end": 367,
+      "kind": "narration",
+      "text_sha256": "4f103fa0d8b822fd06f703ff3c780c5b7e8eb3bd99b37a5093465ebad08c4b7d"
+    },
+    {
+      "id": "u185",
+      "chapter_id": "c12",
+      "line_start": 369,
+      "line_end": 369,
+      "kind": "narration",
+      "text_sha256": "5364d87dadf342fc1c714c227b9b4b9f96a9170292712699bbe1fc3799c780bd"
+    },
+    {
+      "id": "u186",
+      "chapter_id": "c12",
+      "line_start": 371,
+      "line_end": 371,
+      "kind": "narration",
+      "text_sha256": "5520c3d148d5ea5a06aa35d6bfa353d8d34d94ee1e288bd6c3fdba537ee5e881"
+    },
+    {
+      "id": "u187",
+      "chapter_id": "c12",
+      "line_start": 373,
+      "line_end": 373,
+      "kind": "narration",
+      "text_sha256": "ad2ba112470c8a9ceff5943b26621a3d723a1b28784c955ea9832e9b567e7f37"
+    },
+    {
+      "id": "u188",
+      "chapter_id": "c12",
+      "line_start": 375,
+      "line_end": 375,
+      "kind": "narration",
+      "text_sha256": "45eec6d5c4ba5abca23301d4f65d594fa073634fc520e5528124e57f35a9302b"
+    },
+    {
+      "id": "u189",
+      "chapter_id": "c12",
+      "line_start": 377,
+      "line_end": 377,
+      "kind": "narration",
+      "text_sha256": "e22dd50861966a40eeb84a1457f690375c19d7c2d727c98483c97e84efbda0c2"
+    },
+    {
+      "id": "u190",
+      "chapter_id": "c12",
+      "line_start": 379,
+      "line_end": 379,
+      "kind": "narration",
+      "text_sha256": "da971016776377e36932497df864dcdf1eebbcc92799b452c2c36141abcf9c6d"
+    },
+    {
+      "id": "u191",
+      "chapter_id": "c12",
+      "line_start": 381,
+      "line_end": 381,
+      "kind": "narration",
+      "text_sha256": "b0f7f3d2f9470c312f789c85912273cc5674c457f0a5779fa4ebbdc8459e3a75"
+    },
+    {
+      "id": "u192",
+      "chapter_id": "c12",
+      "line_start": 383,
+      "line_end": 383,
+      "kind": "narration",
+      "text_sha256": "0842ae18ae06ca2327c97685b2ff328a4cf9e8c5c708c57d232858f19901f561"
+    },
+    {
+      "id": "u193",
+      "chapter_id": "c12",
+      "line_start": 385,
+      "line_end": 385,
+      "kind": "narration",
+      "text_sha256": "aaeb2a355d666abb8360d5e6c1a97ff57c16406a2032e19bf74cca11b4aa690c"
+    }
+  ]
+}

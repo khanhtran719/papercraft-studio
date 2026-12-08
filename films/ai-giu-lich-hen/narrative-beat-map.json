@@ -1,0 +1,1892 @@
+{
+  "schema_version": 1,
+  "beats": [
+    {
+      "id": "b-c01-s01",
+      "scene_id": "sc-c01",
+      "source_unit_ids": [
+        "u004",
+        "u005"
+      ],
+      "story_event": "Viết tên Duy và kéo nét ngang: An viết tên Duy vào ô thứ năm rồi kéo nét ngang qua hai dòng trên tờ lịch xưởng.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c01-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "new_information": "Dữ kiện nguyên văn từ u004, u005.",
+      "visual_representation": "An viết tên Duy vào ô thứ năm rồi kéo nét ngang qua hai dòng trên tờ lịch xưởng.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u004..u005)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": false,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "b-c01-s02",
+      "scene_id": "sc-c01",
+      "source_unit_ids": [
+        "u006"
+      ],
+      "story_event": "Thu đứng chờ bên máy in: Thu chờ xác nhận giờ gửi chị Mai; An gật ra hiệu gửi trước, Thu bấm máy in.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c01-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "new_information": "Dữ kiện nguyên văn từ u006.",
+      "visual_representation": "Thu chờ xác nhận giờ gửi chị Mai; An gật ra hiệu gửi trước, Thu bấm máy in.",
+      "required_facts": [
+        "Giữ nguyên văn 1 đoạn narration (u006..u006)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "dependencies": [
+        "b-c01-s01"
+      ]
+    },
+    {
+      "id": "b-c01-s03",
+      "scene_id": "sc-c01",
+      "source_unit_ids": [
+        "u007",
+        "u008",
+        "u009",
+        "u010"
+      ],
+      "story_event": "Tờ lịch dừng trên tay Thu: Thu hỏi 'Anh ấy nhận rồi à?', An đáp 'Để tôi gọi.'; tờ lịch in ra, Thu cầm giữ chưa đặt lên bàn.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c01-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "new_information": "Dữ kiện nguyên văn từ u007, u008, u009, u010.",
+      "visual_representation": "Thu hỏi 'Anh ấy nhận rồi à?', An đáp 'Để tôi gọi.'; tờ lịch in ra, Thu cầm giữ chưa đặt lên bàn.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u007..u010)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "dependencies": [
+        "b-c01-s02"
+      ]
+    },
+    {
+      "id": "b-c01-s04",
+      "scene_id": "sc-c01",
+      "source_unit_ids": [
+        "u011",
+        "u012"
+      ],
+      "story_event": "Bác xe ôm ngoài cửa và ảnh lịch gửi Duy: An nhìn ra bác xe ôm ngồi chờ khách ngoài cửa kính, quay lại chụp tờ lịch gửi riêng cho Duy.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c01-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "new_information": "Dữ kiện nguyên văn từ u011, u012.",
+      "visual_representation": "An nhìn ra bác xe ôm ngồi chờ khách ngoài cửa kính, quay lại chụp tờ lịch gửi riêng cho Duy.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u011..u012)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "dependencies": [
+        "b-c01-s03"
+      ]
+    },
+    {
+      "id": "b-c01-s05",
+      "scene_id": "sc-c01",
+      "source_unit_ids": [
+        "u013",
+        "u014",
+        "u015",
+        "u016",
+        "u017",
+        "u018",
+        "u019",
+        "u020"
+      ],
+      "story_event": "Xưởng năm đầu và tin nhắn hỏi ngược của Duy: Không gian xưởng An–Thu có bộ máy đàn trên giá; điện thoại sáng lên tin Duy hỏi giờ về và danh sách việc cần làm.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c01-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "new_information": "Dữ kiện nguyên văn từ u013, u014, u015, u016, u017, u018, u019, u020.",
+      "visual_representation": "Không gian xưởng An–Thu có bộ máy đàn trên giá; điện thoại sáng lên tin Duy hỏi giờ về và danh sách việc cần làm.",
+      "required_facts": [
+        "Giữ nguyên văn 8 đoạn narration (u013..u020)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "desk"
+      },
+      "dependencies": [
+        "b-c01-s04"
+      ]
+    },
+    {
+      "id": "b-c02-s01",
+      "scene_id": "sc-c02",
+      "source_unit_ids": [
+        "u022",
+        "u023"
+      ],
+      "story_event": "Duy phóng to ảnh lịch có chữ kỹ thuật: Duy nhìn màn hình điện thoại phóng to tấm ảnh tờ lịch xưởng, dừng ngón tay rồi xóa câu định nhắn.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c02-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "new_information": "Dữ kiện nguyên văn từ u022, u023.",
+      "visual_representation": "Duy nhìn màn hình điện thoại phóng to tấm ảnh tờ lịch xưởng, dừng ngón tay rồi xóa câu định nhắn.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u022..u023)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "dependencies": [
+        "b-c01-s05"
+      ]
+    },
+    {
+      "id": "b-c02-s02",
+      "scene_id": "sc-c02",
+      "source_unit_ids": [
+        "u024",
+        "u025",
+        "u026"
+      ],
+      "story_event": "Sáng thứ năm trước cổng trường nhạc: Duy đến sớm 10 phút; chị Mai hỏi ai là người của xưởng, An giơ tay chào, Duy tự giới thiệu đi cùng An.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c02-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "new_information": "Dữ kiện nguyên văn từ u024, u025, u026.",
+      "visual_representation": "Duy đến sớm 10 phút; chị Mai hỏi ai là người của xưởng, An giơ tay chào, Duy tự giới thiệu đi cùng An.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u024..u026)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "dependencies": [
+        "b-c02-s01"
+      ]
+    },
+    {
+      "id": "b-c02-s03",
+      "scene_id": "sc-c02",
+      "source_unit_ids": [
+        "u027",
+        "u028",
+        "u029"
+      ],
+      "story_event": "Hành lang tầng hai và tiếng đàn vọng ra: Hành lang có hàng giày trẻ con và ghế thấp; An hỏi đường chuyển đàn, Duy dừng nghe tiếng đàn từ phòng cuối.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c02-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "new_information": "Dữ kiện nguyên văn từ u027, u028, u029.",
+      "visual_representation": "Hành lang có hàng giày trẻ con và ghế thấp; An hỏi đường chuyển đàn, Duy dừng nghe tiếng đàn từ phòng cuối.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u027..u029)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "dependencies": [
+        "b-c02-s02"
+      ]
+    },
+    {
+      "id": "b-c02-s04",
+      "scene_id": "sc-c02",
+      "source_unit_ids": [
+        "u030",
+        "u031",
+        "u032"
+      ],
+      "story_event": "Cô Hòa chơi thử cây đàn đầu tiên: Cô Hòa mở nắp đàn chơi một đoạn ngắn, dừng lại thử nhẹ một phím ở tay trái.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c02-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "new_information": "Dữ kiện nguyên văn từ u030, u031, u032.",
+      "visual_representation": "Cô Hòa mở nắp đàn chơi một đoạn ngắn, dừng lại thử nhẹ một phím ở tay trái.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u030..u032)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "dependencies": [
+        "b-c02-s03"
+      ]
+    },
+    {
+      "id": "b-c02-s05",
+      "scene_id": "sc-c02",
+      "source_unit_ids": [
+        "u033",
+        "u034",
+        "u035"
+      ],
+      "story_event": "Duy đặt thùng đồ xuống, An hỏi về sự đồng đều: Duy đặt thùng đồ xuống sàn muốn ngồi vào ghế đàn; An hỏi trường có muốn cả bốn cây đều nhau không.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c02-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "new_information": "Dữ kiện nguyên văn từ u033, u034, u035.",
+      "visual_representation": "Duy đặt thùng đồ xuống sàn muốn ngồi vào ghế đàn; An hỏi trường có muốn cả bốn cây đều nhau không.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u033..u035)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "truong-nhac",
+        "dan-truong-1.state": "playing"
+      },
+      "dependencies": [
+        "b-c02-s04"
+      ]
+    },
+    {
+      "id": "b-c03-s01",
+      "scene_id": "sc-c03",
+      "source_unit_ids": [
+        "u037",
+        "u038",
+        "u039"
+      ],
+      "story_event": "Cô Hòa: không cần giống tiếng nhau: An đề nghị làm 4 cây đồng đều; cô Hòa quay lại đáp đều tay thì tốt nhưng không cần giống tiếng nhau.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c03-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "new_information": "Dữ kiện nguyên văn từ u037, u038, u039.",
+      "visual_representation": "An đề nghị làm 4 cây đồng đều; cô Hòa quay lại đáp đều tay thì tốt nhưng không cần giống tiếng nhau.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u037..u039)"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "dependencies": [
+        "b-c02-s05"
+      ]
+    },
+    {
+      "id": "b-c03-s02",
+      "scene_id": "sc-c03",
+      "source_unit_ids": [
+        "u040",
+        "u041",
+        "u042",
+        "u043"
+      ],
+      "story_event": "Cây đàn thứ hai có phím không đáp lại: An ấn thử phím nặng và các phím cạnh; chị Mai đứng ở cửa hỏi chỉ lên dây trước có dùng được không.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c03-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "new_information": "Dữ kiện nguyên văn từ u040, u041, u042, u043.",
+      "visual_representation": "An ấn thử phím nặng và các phím cạnh; chị Mai đứng ở cửa hỏi chỉ lên dây trước có dùng được không.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u040..u043)"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "dependencies": [
+        "b-c03-s01"
+      ]
+    },
+    {
+      "id": "b-c03-s03",
+      "scene_id": "sc-c03",
+      "source_unit_ids": [
+        "u044",
+        "u045",
+        "u046",
+        "u047"
+      ],
+      "story_event": "Cây thứ ba và trao đổi nghề ở hành lang: Ra hành lang, An hỏi Duy về làm thêm âm sắc; Duy đáp hãy hỏi người chơi trước.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c03-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "new_information": "Dữ kiện nguyên văn từ u044, u045, u046, u047.",
+      "visual_representation": "Ra hành lang, An hỏi Duy về làm thêm âm sắc; Duy đáp hãy hỏi người chơi trước.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u044..u047)"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "dependencies": [
+        "b-c03-s02"
+      ]
+    },
+    {
+      "id": "b-c03-s04",
+      "scene_id": "sc-c03",
+      "source_unit_ids": [
+        "u048",
+        "u049",
+        "u050",
+        "u051"
+      ],
+      "story_event": "Mười một giờ An phải về xưởng: An xem đồng hồ chuẩn bị xuống cầu thang về nhận bộ máy; nhờ Duy ở lại ghi hộ chỗ cần lưu ý.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c03-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "new_information": "Dữ kiện nguyên văn từ u048, u049, u050, u051.",
+      "visual_representation": "An xem đồng hồ chuẩn bị xuống cầu thang về nhận bộ máy; nhờ Duy ở lại ghi hộ chỗ cần lưu ý.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u048..u051)"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "dependencies": [
+        "b-c03-s03"
+      ]
+    },
+    {
+      "id": "b-c03-s05",
+      "scene_id": "sc-c03",
+      "source_unit_ids": [
+        "u052",
+        "u053",
+        "u054",
+        "u055"
+      ],
+      "story_event": "Ghi cho ai đọc?: Duy hỏi 'Ghi cho ai đọc?', An dừng lại đáp chậm hơn: cho cả tao, Thu và cô Hòa xem có đúng ý cô không.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c03-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "new_information": "Dữ kiện nguyên văn từ u052, u053, u054, u055.",
+      "visual_representation": "Duy hỏi 'Ghi cho ai đọc?', An dừng lại đáp chậm hơn: cho cả tao, Thu và cô Hòa xem có đúng ý cô không.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u052..u055)"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "dependencies": [
+        "b-c03-s04"
+      ]
+    },
+    {
+      "id": "b-c04-s01",
+      "scene_id": "sc-c04",
+      "source_unit_ids": [
+        "u057",
+        "u058",
+        "u059"
+      ],
+      "story_event": "Học sinh Hà tập và bật cười khi đánh vấp: Hà ngồi đàn đánh vấp đúng chỗ cũ rồi cười bảo cây nào em cũng sai; Duy bật cười theo.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c04-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "new_information": "Dữ kiện nguyên văn từ u057, u058, u059.",
+      "visual_representation": "Hà ngồi đàn đánh vấp đúng chỗ cũ rồi cười bảo cây nào em cũng sai; Duy bật cười theo.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u057..u059)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "dependencies": [
+        "b-c03-s05"
+      ]
+    },
+    {
+      "id": "b-c04-s02",
+      "scene_id": "sc-c04",
+      "source_unit_ids": [
+        "u060",
+        "u061",
+        "u062"
+      ],
+      "story_event": "Đừng làm nó kêu to như cây phòng bên: Hà nhờ đừng làm cây đàn kêu to quá; Duy ghi nguyên ý của em vào mặt sau tờ lịch.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c04-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "new_information": "Dữ kiện nguyên văn từ u060, u061, u062.",
+      "visual_representation": "Hà nhờ đừng làm cây đàn kêu to quá; Duy ghi nguyên ý của em vào mặt sau tờ lịch.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u060..u062)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "dependencies": [
+        "b-c04-s01"
+      ]
+    },
+    {
+      "id": "b-c04-s03",
+      "scene_id": "sc-c04",
+      "source_unit_ids": [
+        "u063",
+        "u064",
+        "u065"
+      ],
+      "story_event": "Cô Hòa hỏi giao riêng cây đàn cho Duy: Cô Hòa hỏi nếu giao riêng cây này thì Duy làm ra sao; Duy dừng lại cân nhắc ranh giới với xưởng An.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c04-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "new_information": "Dữ kiện nguyên văn từ u063, u064, u065.",
+      "visual_representation": "Cô Hòa hỏi nếu giao riêng cây này thì Duy làm ra sao; Duy dừng lại cân nhắc ranh giới với xưởng An.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u063..u065)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "dependencies": [
+        "b-c04-s02"
+      ]
+    },
+    {
+      "id": "b-c04-s04",
+      "scene_id": "sc-c04",
+      "source_unit_ids": [
+        "u066",
+        "u067",
+        "u068"
+      ],
+      "story_event": "Chụp hai mặt tờ giấy gửi An: Lúc ra về Duy chụp hai mặt tờ lịch ghi chú, nhắn An muốn làm hai cây tại trường nhưng cần rõ phạm vi.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c04-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "new_information": "Dữ kiện nguyên văn từ u066, u067, u068.",
+      "visual_representation": "Lúc ra về Duy chụp hai mặt tờ lịch ghi chú, nhắn An muốn làm hai cây tại trường nhưng cần rõ phạm vi.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u066..u068)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "dependencies": [
+        "b-c04-s03"
+      ]
+    },
+    {
+      "id": "b-c04-s05",
+      "scene_id": "sc-c04",
+      "source_unit_ids": [
+        "u069",
+        "u070",
+        "u071",
+        "u072"
+      ],
+      "story_event": "Ngồi chờ phòng học trống và nhắn cho Thu: Chiều ở nhà khách khác, Duy ngồi chờ phòng trống, lướt ảnh xưởng của An rồi soạn tin hỏi Thu về tiền công và ngày nghiệm thu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c04-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "new_information": "Dữ kiện nguyên văn từ u069, u070, u071, u072.",
+      "visual_representation": "Chiều ở nhà khách khác, Duy ngồi chờ phòng trống, lướt ảnh xưởng của An rồi soạn tin hỏi Thu về tiền công và ngày nghiệm thu.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u069..u072)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "dependencies": [
+        "b-c04-s04"
+      ]
+    },
+    {
+      "id": "b-c05-s01",
+      "scene_id": "sc-c05",
+      "source_unit_ids": [
+        "u074",
+        "u075",
+        "u076"
+      ],
+      "story_event": "Báo giá 32 triệu cạnh ghi chú của Duy: Thu đặt bản báo giá 32 triệu cạnh ghi chú của Duy trên bàn xưởng, tách rõ phần xưởng và phần tại trường.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c05-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "new_information": "Dữ kiện nguyên văn từ u074, u075, u076.",
+      "visual_representation": "Thu đặt bản báo giá 32 triệu cạnh ghi chú của Duy trên bàn xưởng, tách rõ phần xưởng và phần tại trường.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u074..u076)"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "dependencies": [
+        "b-c04-s05"
+      ]
+    },
+    {
+      "id": "b-c05-s02",
+      "scene_id": "sc-c05",
+      "source_unit_ids": [
+        "u077",
+        "u078",
+        "u079",
+        "u080"
+      ],
+      "story_event": "Thu khoanh phần sửa bộ máy hai cây: An phản đối viết mở phần âm sắc; Thu dùng bút khoanh hai cây sửa bộ máy và hỏi phần làm thêm là của ai.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c05-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "new_information": "Dữ kiện nguyên văn từ u077, u078, u079, u080.",
+      "visual_representation": "An phản đối viết mở phần âm sắc; Thu dùng bút khoanh hai cây sửa bộ máy và hỏi phần làm thêm là của ai.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u077..u080)"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "dependencies": [
+        "b-c05-s01"
+      ]
+    },
+    {
+      "id": "b-c05-s03",
+      "scene_id": "sc-c05",
+      "source_unit_ids": [
+        "u081",
+        "u082",
+        "u083"
+      ],
+      "story_event": "Bảng phân công và hai chữ ký 120 triệu: Thu mở ngăn kéo lấy bảng phân công năm trước; An nhìn lại chữ ký của mình và nhớ ranh giới vốn góp 120/120 triệu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c05-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "new_information": "Dữ kiện nguyên văn từ u081, u082, u083.",
+      "visual_representation": "Thu mở ngăn kéo lấy bảng phân công năm trước; An nhìn lại chữ ký của mình và nhớ ranh giới vốn góp 120/120 triệu.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u081..u083)"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "dependencies": [
+        "b-c05-s02"
+      ]
+    },
+    {
+      "id": "b-c05-s04",
+      "scene_id": "sc-c05",
+      "source_unit_ids": [
+        "u084",
+        "u085",
+        "u086",
+        "u087"
+      ],
+      "story_event": "An trả lại bút cho Thu: An trả lại cây bút cho Thu, đồng ý giữ phần sửa hai cây và gửi đúng ghi chú của Duy cho hai cây kia.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c05-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "new_information": "Dữ kiện nguyên văn từ u084, u085, u086, u087.",
+      "visual_representation": "An trả lại cây bút cho Thu, đồng ý giữ phần sửa hai cây và gửi đúng ghi chú của Duy cho hai cây kia.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u084..u087)"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "dependencies": [
+        "b-c05-s03"
+      ]
+    },
+    {
+      "id": "b-c05-s05",
+      "scene_id": "sc-c05",
+      "source_unit_ids": [
+        "u088",
+        "u089",
+        "u090",
+        "u091"
+      ],
+      "story_event": "Thêm buổi nghe thử trước bàn giao: An kéo tờ báo giá lại thêm một buổi nghe thử trước bàn giao ngay từ đầu; ngoài cửa bác xe ôm đổi chỗ có nắng.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c05-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "new_information": "Dữ kiện nguyên văn từ u088, u089, u090, u091.",
+      "visual_representation": "An kéo tờ báo giá lại thêm một buổi nghe thử trước bàn giao ngay từ đầu; ngoài cửa bác xe ôm đổi chỗ có nắng.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u088..u091)"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.decision_state": "aligned_scope"
+      },
+      "dependencies": [
+        "b-c05-s04"
+      ]
+    },
+    {
+      "id": "b-c06-s01",
+      "scene_id": "sc-c06",
+      "source_unit_ids": [
+        "u093",
+        "u094",
+        "u095"
+      ],
+      "story_event": "Cuộc gọi khách quen đã gọi thợ khác: Duy cầm điện thoại nghe khách quen báo đã nhờ thợ khác gần nhà; màn hình tối đi mà anh vẫn cầm máy trên tay.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c06-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "new_information": "Dữ kiện nguyên văn từ u093, u094, u095.",
+      "visual_representation": "Duy cầm điện thoại nghe khách quen báo đã nhờ thợ khác gần nhà; màn hình tối đi mà anh vẫn cầm máy trên tay.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u093..u095)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "dependencies": [
+        "b-c05-s05"
+      ]
+    },
+    {
+      "id": "b-c06-s02",
+      "scene_id": "sc-c06",
+      "source_unit_ids": [
+        "u096",
+        "u097",
+        "u098"
+      ],
+      "story_event": "Đặt điện thoại xuống tiếp tục đi làm: Duy nhớ lại câu cô Hòa từng hỏi riêng mình, đặt điện thoại xuống rồi xách thùng đồ đi tiếp hai nơi còn lại.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c06-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "new_information": "Dữ kiện nguyên văn từ u096, u097, u098.",
+      "visual_representation": "Duy nhớ lại câu cô Hòa từng hỏi riêng mình, đặt điện thoại xuống rồi xách thùng đồ đi tiếp hai nơi còn lại.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u096..u098)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "dependencies": [
+        "b-c06-s01"
+      ]
+    },
+    {
+      "id": "b-c06-s03",
+      "scene_id": "sc-c06",
+      "source_unit_ids": [
+        "u099",
+        "u100",
+        "u101",
+        "u102"
+      ],
+      "story_event": "Dự thảo thỏa thuận 8 triệu từ Thu: Tối, Thu gửi dự thảo 8 triệu trả đúng 18/6 độc lập với tiến độ trường trả tiền; Duy đọc kỹ con số 8 triệu bên tổng gói 32 triệu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c06-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "new_information": "Dữ kiện nguyên văn từ u099, u100, u101, u102.",
+      "visual_representation": "Tối, Thu gửi dự thảo 8 triệu trả đúng 18/6 độc lập với tiến độ trường trả tiền; Duy đọc kỹ con số 8 triệu bên tổng gói 32 triệu.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u099..u102)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "dependencies": [
+        "b-c06-s02"
+      ]
+    },
+    {
+      "id": "b-c06-s04",
+      "scene_id": "sc-c06",
+      "source_unit_ids": [
+        "u103",
+        "u104",
+        "u105"
+      ],
+      "story_event": "Tên tao trên giấy bàn giao: An gọi hỏi còn gì chưa rõ; Duy yêu cầu ghi đúng tên mình cho phần việc tại trường, không ghi chung tổ kỹ thuật.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c06-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "new_information": "Dữ kiện nguyên văn từ u103, u104, u105.",
+      "visual_representation": "An gọi hỏi còn gì chưa rõ; Duy yêu cầu ghi đúng tên mình cho phần việc tại trường, không ghi chung tổ kỹ thuật.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u103..u105)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "dependencies": [
+        "b-c06-s03"
+      ]
+    },
+    {
+      "id": "b-c06-s05",
+      "scene_id": "sc-c06",
+      "source_unit_ids": [
+        "u106",
+        "u107",
+        "u108",
+        "u109"
+      ],
+      "story_event": "Thế ghi cả hai: An hỏi có ghi tên người sửa bộ máy không, Duy đáp có chứ; cả hai cùng bật cười nhẹ khi điều khó nói đã nằm trên giấy.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c06-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "new_information": "Dữ kiện nguyên văn từ u106, u107, u108, u109.",
+      "visual_representation": "An hỏi có ghi tên người sửa bộ máy không, Duy đáp có chứ; cả hai cùng bật cười nhẹ khi điều khó nói đã nằm trên giấy.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u106..u109)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "named_on_paper"
+      },
+      "dependencies": [
+        "b-c06-s04"
+      ]
+    },
+    {
+      "id": "b-c07-s01",
+      "scene_id": "sc-c07",
+      "source_unit_ids": [
+        "u111",
+        "u112",
+        "u113"
+      ],
+      "story_event": "Buổi chiều yên trong xưởng: An chỉnh bộ máy đàn trên giá, Thu kiểm giấy linh kiện ở bàn bên trong buổi chiều yên tĩnh.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c07-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "new_information": "Dữ kiện nguyên văn từ u111, u112, u113.",
+      "visual_representation": "An chỉnh bộ máy đàn trên giá, Thu kiểm giấy linh kiện ở bàn bên trong buổi chiều yên tĩnh.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u111..u113)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "dependencies": [
+        "b-c06-s05"
+      ]
+    },
+    {
+      "id": "b-c07-s02",
+      "scene_id": "sc-c07",
+      "source_unit_ids": [
+        "u114",
+        "u115",
+        "u116"
+      ],
+      "story_event": "Thu ngồi thử phím đàn và cười khi đánh sai: Thu ngồi thử đoạn phím vừa chỉnh, khen nhẹ hơn thật rồi đánh sai đúng chỗ cũ và bật cười.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c07-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "new_information": "Dữ kiện nguyên văn từ u114, u115, u116.",
+      "visual_representation": "Thu ngồi thử đoạn phím vừa chỉnh, khen nhẹ hơn thật rồi đánh sai đúng chỗ cũ và bật cười.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u114..u116)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "dependencies": [
+        "b-c07-s01"
+      ]
+    },
+    {
+      "id": "b-c07-s03",
+      "scene_id": "sc-c07",
+      "source_unit_ids": [
+        "u117",
+        "u118",
+        "u119"
+      ],
+      "story_event": "Bữa trưa ở bàn gấp sau xưởng: Cuối tuần Duy ghé lấy bản xác nhận cuối; hai người ăn trưa tại bàn gấp, nhắc lại chuyện sửa đàn tối muộn năm xưa.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c07-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "new_information": "Dữ kiện nguyên văn từ u117, u118, u119.",
+      "visual_representation": "Cuối tuần Duy ghé lấy bản xác nhận cuối; hai người ăn trưa tại bàn gấp, nhắc lại chuyện sửa đàn tối muộn năm xưa.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u117..u119)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "dependencies": [
+        "b-c07-s02"
+      ]
+    },
+    {
+      "id": "b-c07-s04",
+      "scene_id": "sc-c07",
+      "source_unit_ids": [
+        "u120",
+        "u121",
+        "u122"
+      ],
+      "story_event": "Hôm sau tao còn quay lại tới trưa: An kể chuyện hôm sau quay lại giải thích cho khách tới trưa; Duy ngừng đũa hỏi sao hồi đó không bảo mình.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c07-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "new_information": "Dữ kiện nguyên văn từ u120, u121, u122.",
+      "visual_representation": "An kể chuyện hôm sau quay lại giải thích cho khách tới trưa; Duy ngừng đũa hỏi sao hồi đó không bảo mình.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u120..u122)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "dependencies": [
+        "b-c07-s03"
+      ]
+    },
+    {
+      "id": "b-c07-s05",
+      "scene_id": "sc-c07",
+      "source_unit_ids": [
+        "u123",
+        "u124",
+        "u125",
+        "u126"
+      ],
+      "story_event": "Để hai ô trống cho Duy tự chọn: An mở lịch tháng sáu để hai ô trống cho Duy chọn buổi nghe thử cùng cô Hòa rồi mới cầm bút điền tên.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c07-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "new_information": "Dữ kiện nguyên văn từ u123, u124, u125, u126.",
+      "visual_representation": "An mở lịch tháng sáu để hai ô trống cho Duy chọn buổi nghe thử cùng cô Hòa rồi mới cầm bút điền tên.",
+      "required_facts": [
+        "Giữ nguyên văn 4 đoạn narration (u123..u126)"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c07-s04"
+      ]
+    },
+    {
+      "id": "b-c08-s01",
+      "scene_id": "sc-c08",
+      "source_unit_ids": [
+        "u128",
+        "u129"
+      ],
+      "story_event": "Nghe lại đàn trong phòng mới tầng một: Duy đứng cùng cô Hòa trong phòng học mới tầng một, nghe lại tiếng đàn trước khi mở thùng đồ nghề.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c08-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "new_information": "Dữ kiện nguyên văn từ u128, u129.",
+      "visual_representation": "Duy đứng cùng cô Hòa trong phòng học mới tầng một, nghe lại tiếng đàn trước khi mở thùng đồ nghề.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u128..u129)"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "dependencies": [
+        "b-c07-s05"
+      ]
+    },
+    {
+      "id": "b-c08-s02",
+      "scene_id": "sc-c08",
+      "source_unit_ids": [
+        "u130",
+        "u131",
+        "u132"
+      ],
+      "story_event": "Hà thử đàn và khác biệt ý muốn với cô Hòa: Hà đánh qua đoạn từng vấp rồi lần hai vẫn vấp; cô Hòa muốn sáng tiếng hơn chút, Duy gọi An sang thống nhất phạm vi.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c08-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "new_information": "Dữ kiện nguyên văn từ u130, u131, u132.",
+      "visual_representation": "Hà đánh qua đoạn từng vấp rồi lần hai vẫn vấp; cô Hòa muốn sáng tiếng hơn chút, Duy gọi An sang thống nhất phạm vi.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u130..u132)"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "dependencies": [
+        "b-c08-s01"
+      ]
+    },
+    {
+      "id": "b-c08-s03",
+      "scene_id": "sc-c08",
+      "source_unit_ids": [
+        "u133",
+        "u134"
+      ],
+      "story_event": "Duy thử lại cây đàn An vừa sửa xong: Cô Hòa chạm nhẹ phím từng nặng ở tháng hai và thấy đáp lại ngay; Duy ngồi thử lại, nghe khoảng giữa liền hơn.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c08-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "new_information": "Dữ kiện nguyên văn từ u133, u134.",
+      "visual_representation": "Cô Hòa chạm nhẹ phím từng nặng ở tháng hai và thấy đáp lại ngay; Duy ngồi thử lại, nghe khoảng giữa liền hơn.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u133..u134)"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "dependencies": [
+        "b-c08-s02"
+      ]
+    },
+    {
+      "id": "b-c08-s04",
+      "scene_id": "sc-c08",
+      "source_unit_ids": [
+        "u135",
+        "u136",
+        "u137"
+      ],
+      "story_event": "Biên bản nghiệm thu ngày 17 tháng 6: Ngày 17/6, An và cô Hòa kiểm xong phần Duy làm; Duy đọc tên mình rồi đọc xuống tên An trên biên bản.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c08-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "new_information": "Dữ kiện nguyên văn từ u135, u136, u137.",
+      "visual_representation": "Ngày 17/6, An và cô Hòa kiểm xong phần Duy làm; Duy đọc tên mình rồi đọc xuống tên An trên biên bản.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u135..u137)"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "dependencies": [
+        "b-c08-s03"
+      ]
+    },
+    {
+      "id": "b-c08-s05",
+      "scene_id": "sc-c08",
+      "source_unit_ids": [
+        "u138",
+        "u139",
+        "u140"
+      ],
+      "story_event": "Tám triệu ngày 18/6 và tin nhắn sửa thành 'cô Hòa': Ngày 18/6 nhận đủ 8 triệu, Duy rút điện thoại viết tin khen cây bên trái An làm tốt, sửa 'Hòa' thành 'cô Hòa' rồi gửi.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c08-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "new_information": "Dữ kiện nguyên văn từ u138, u139, u140.",
+      "visual_representation": "Ngày 18/6 nhận đủ 8 triệu, Duy rút điện thoại viết tin khen cây bên trái An làm tốt, sửa 'Hòa' thành 'cô Hòa' rồi gửi.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u138..u140)"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "paid_8m_jun18"
+      },
+      "dependencies": [
+        "b-c08-s04"
+      ]
+    },
+    {
+      "id": "b-c09-s01",
+      "scene_id": "sc-c09",
+      "source_unit_ids": [
+        "u142",
+        "u143",
+        "u144"
+      ],
+      "story_event": "Cây đàn cũ 24 triệu đáng xem kỹ: An đọc tin của Duy khi đứng trước cây đàn cũ 24 triệu, vuốt vỏ đàn rồi chụp ảnh gửi Thu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c09-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "new_information": "Dữ kiện nguyên văn từ u142, u143, u144.",
+      "visual_representation": "An đọc tin của Duy khi đứng trước cây đàn cũ 24 triệu, vuốt vỏ đàn rồi chụp ảnh gửi Thu.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u142..u144)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "dependencies": [
+        "b-c08-s05"
+      ]
+    },
+    {
+      "id": "b-c09-s02",
+      "scene_id": "sc-c09",
+      "source_unit_ids": [
+        "u145",
+        "u146",
+        "u147"
+      ],
+      "story_event": "Thu hỏi đã hẹn xem hay nhận mua: Thu gọi lại hỏi ngay, đề nghị hỏi người bán chờ cuối tháng vì cần đối chiếu lịch tiền đã chốt.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c09-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "new_information": "Dữ kiện nguyên văn từ u145, u146, u147.",
+      "visual_representation": "Thu gọi lại hỏi ngay, đề nghị hỏi người bán chờ cuối tháng vì cần đối chiếu lịch tiền đã chốt.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u145..u147)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "dependencies": [
+        "b-c09-s01"
+      ]
+    },
+    {
+      "id": "b-c09-s03",
+      "scene_id": "sc-c09",
+      "source_unit_ids": [
+        "u148",
+        "u149",
+        "u150"
+      ],
+      "story_event": "Lịch tiền mặt tháng sáu: còn đúng sáu triệu: Trên bàn xưởng, Thu chỉ rõ từng dòng: đầu tháng 34, ứng 12, vật tư -6, thuê -8, công -18, trả Duy -8 → còn đúng 6 triệu, ngày 22 còn chi 4 triệu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c09-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "new_information": "Dữ kiện nguyên văn từ u148, u149, u150.",
+      "visual_representation": "Trên bàn xưởng, Thu chỉ rõ từng dòng: đầu tháng 34, ứng 12, vật tư -6, thuê -8, công -18, trả Duy -8 → còn đúng 6 triệu, ngày 22 còn chi 4 triệu.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u148..u150)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "dependencies": [
+        "b-c09-s02"
+      ]
+    },
+    {
+      "id": "b-c09-s04",
+      "scene_id": "sc-c09",
+      "source_unit_ids": [
+        "u151",
+        "u152",
+        "u153"
+      ],
+      "story_event": "Nếu bán mất? Thì mình mất cây này.: An nhìn cây đàn, cân nhắc cái giá của việc giữ lời hứa chi trả đúng hạn rồi nhắn người bán chưa nhận mua.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c09-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "new_information": "Dữ kiện nguyên văn từ u151, u152, u153.",
+      "visual_representation": "An nhìn cây đàn, cân nhắc cái giá của việc giữ lời hứa chi trả đúng hạn rồi nhắn người bán chưa nhận mua.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u151..u153)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "dependencies": [
+        "b-c09-s03"
+      ]
+    },
+    {
+      "id": "b-c09-s05",
+      "scene_id": "sc-c09",
+      "source_unit_ids": [
+        "u154",
+        "u155",
+        "u156"
+      ],
+      "story_event": "Mở trang mới ghi ý tưởng cây đàn mẫu: Về xưởng, An mở trang giấy mới ghi những việc một cây đàn mẫu có thể làm được rồi gọi Thu sang nghe ý thứ nhất.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c09-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "new_information": "Dữ kiện nguyên văn từ u154, u155, u156.",
+      "visual_representation": "Về xưởng, An mở trang giấy mới ghi những việc một cây đàn mẫu có thể làm được rồi gọi Thu sang nghe ý thứ nhất.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u154..u156)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "dependencies": [
+        "b-c09-s04"
+      ]
+    },
+    {
+      "id": "b-c10-s01",
+      "scene_id": "sc-c10",
+      "source_unit_ids": [
+        "u158",
+        "u159"
+      ],
+      "story_event": "Khảo sát cây đàn nhà chị Vân: Duy xem cây đàn đặt trong phòng dùng chung bàn làm việc của chồng chị Vân; chị muốn chơi lại sau nhiều năm.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c10-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "new_information": "Dữ kiện nguyên văn từ u158, u159.",
+      "visual_representation": "Duy xem cây đàn đặt trong phòng dùng chung bàn làm việc của chồng chị Vân; chị muốn chơi lại sau nhiều năm.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u158..u159)"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "dependencies": [
+        "b-c09-s05"
+      ]
+    },
+    {
+      "id": "b-c10-s02",
+      "scene_id": "sc-c10",
+      "source_unit_ids": [
+        "u160",
+        "u161"
+      ],
+      "story_event": "Chị Vân đề nghị hai phương án: Chị Vân hỏi hai phương án làm trước và mở rộng; Duy đồng ý vì đúng kiểu trao đổi anh mong muốn.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c10-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "new_information": "Dữ kiện nguyên văn từ u160, u161.",
+      "visual_representation": "Chị Vân hỏi hai phương án làm trước và mở rộng; Duy đồng ý vì đúng kiểu trao đổi anh mong muốn.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u160..u161)"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "dependencies": [
+        "b-c10-s01"
+      ]
+    },
+    {
+      "id": "b-c10-s03",
+      "scene_id": "sc-c10",
+      "source_unit_ids": [
+        "u162",
+        "u163"
+      ],
+      "story_event": "Mua sổ mới và tối viết báo giá theo mẫu của Thu: Tối, Duy ngồi viết vào quyển sổ mới, mở tin cũ của Thu xem cách chia mục và nhận câu nhắn: nhớ để chị ấy biết cái gì chưa nằm trong giá.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c10-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "new_information": "Dữ kiện nguyên văn từ u162, u163.",
+      "visual_representation": "Tối, Duy ngồi viết vào quyển sổ mới, mở tin cũ của Thu xem cách chia mục và nhận câu nhắn: nhớ để chị ấy biết cái gì chưa nằm trong giá.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u162..u163)"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "dependencies": [
+        "b-c10-s02"
+      ]
+    },
+    {
+      "id": "b-c10-s04",
+      "scene_id": "sc-c10",
+      "source_unit_ids": [
+        "u164",
+        "u165"
+      ],
+      "story_event": "Chốt phương án nhỏ không bỏ bước kiểm tra: Chị Vân hỏi bớt một lần đến; Duy gọi giải thích rõ không bỏ bước mà giữ lời hứa cũ, rồi ghi tên khách vào sổ.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c10-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "new_information": "Dữ kiện nguyên văn từ u164, u165.",
+      "visual_representation": "Chị Vân hỏi bớt một lần đến; Duy gọi giải thích rõ không bỏ bước mà giữ lời hứa cũ, rồi ghi tên khách vào sổ.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u164..u165)"
+      ],
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "dependencies": [
+        "b-c10-s03"
+      ]
+    },
+    {
+      "id": "b-c10-s05",
+      "scene_id": "sc-c10",
+      "source_unit_ids": [
+        "u166",
+        "u167"
+      ],
+      "story_event": "Quyển tập đàn cũ đặt cạnh thùng đồ: Trước khi ngủ, Duy lấy quyển tập đàn có dấu chì chỗ hai tay đi khác nhau, đặt cạnh thùng đồ để sáng mai mang đi tập.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c10-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "new_information": "Dữ kiện nguyên văn từ u166, u167.",
+      "visual_representation": "Trước khi ngủ, Duy lấy quyển tập đàn có dấu chì chỗ hai tay đi khác nhau, đặt cạnh thùng đồ để sáng mai mang đi tập.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u166..u167)"
+      ],
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "dependencies": [
+        "b-c10-s04"
+      ]
+    },
+    {
+      "id": "b-c11-s01",
+      "scene_id": "sc-c11",
+      "source_unit_ids": [
+        "u169",
+        "u170"
+      ],
+      "story_event": "Tiền trường về đủ và tài khoản 50 triệu: Ngày 28/6, Thu báo tiền còn lại của trường đã về và ghi số dư 50 triệu cạnh danh sách nghĩa vụ sắp tới, không lấy làm lãi chia.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c11-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "new_information": "Dữ kiện nguyên văn từ u169, u170.",
+      "visual_representation": "Ngày 28/6, Thu báo tiền còn lại của trường đã về và ghi số dư 50 triệu cạnh danh sách nghĩa vụ sắp tới, không lấy làm lãi chia.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u169..u170)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c10-s05"
+      ]
+    },
+    {
+      "id": "b-c11-s02",
+      "scene_id": "sc-c11",
+      "source_unit_ids": [
+        "u171",
+        "u172"
+      ],
+      "story_event": "Tin báo cây đàn mẫu đã bán: Người bán nhắn cây đàn cũ đã có người nhận; An đặt điện thoại xuống, giữ lại trang ý tưởng cùng giá 24 triệu làm mốc tham chiếu.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c11-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "new_information": "Dữ kiện nguyên văn từ u171, u172.",
+      "visual_representation": "Người bán nhắn cây đàn cũ đã có người nhận; An đặt điện thoại xuống, giữ lại trang ý tưởng cùng giá 24 triệu làm mốc tham chiếu.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u171..u172)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c11-s01"
+      ]
+    },
+    {
+      "id": "b-c11-s03",
+      "scene_id": "sc-c11",
+      "source_unit_ids": [
+        "u173",
+        "u174",
+        "u175"
+      ],
+      "story_event": "Bàn về buổi nghe thử cho khách tại xưởng: Hai người bàn ý tưởng mở buổi nghe thử trước khi chọn cách sửa; chưa mua gì và chưa vội kết luận.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c11-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "new_information": "Dữ kiện nguyên văn từ u173, u174, u175.",
+      "visual_representation": "Hai người bàn ý tưởng mở buổi nghe thử trước khi chọn cách sửa; chưa mua gì và chưa vội kết luận.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u173..u175)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c11-s02"
+      ]
+    },
+    {
+      "id": "b-c11-s04",
+      "scene_id": "sc-c11",
+      "source_unit_ids": [
+        "u176",
+        "u177"
+      ],
+      "story_event": "Cô Hòa gọi vào số xưởng: Chiều, cô Hòa gọi vào số xưởng hẹn kiểm tra lại sau thời gian sử dụng; Thu chuyển máy cho An bàn phạm vi trước.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c11-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "new_information": "Dữ kiện nguyên văn từ u176, u177.",
+      "visual_representation": "Chiều, cô Hòa gọi vào số xưởng hẹn kiểm tra lại sau thời gian sử dụng; Thu chuyển máy cho An bàn phạm vi trước.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u176..u177)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c11-s03"
+      ]
+    },
+    {
+      "id": "b-c11-s05",
+      "scene_id": "sc-c11",
+      "source_unit_ids": [
+        "u178",
+        "u179",
+        "u180"
+      ],
+      "story_event": "Không tự thêm tên Duy vào lịch nữa: Gác máy, An ghi lại phần cô Hòa nói và hẹn xác nhận người và giờ sau khi đối chiếu lịch; lần này anh không tự điền tên Duy.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c11-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "new_information": "Dữ kiện nguyên văn từ u178, u179, u180.",
+      "visual_representation": "Gác máy, An ghi lại phần cô Hòa nói và hẹn xác nhận người và giờ sau khi đối chiếu lịch; lần này anh không tự điền tên Duy.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u178..u180)"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "dependencies": [
+        "b-c11-s04"
+      ]
+    },
+    {
+      "id": "b-c12-s01",
+      "scene_id": "sc-c12",
+      "source_unit_ids": [
+        "u182",
+        "u183"
+      ],
+      "story_event": "Tin nhắn hỏi trước của An tối cuối tháng: Tối cuối tháng, Duy đọc tin An hỏi muốn tham gia bàn về cây đàn mẫu tháng sau không; Duy mở lịch thấy những khoảng trống thực tế của nghề độc lập.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c12-s01.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "new_information": "Dữ kiện nguyên văn từ u182, u183.",
+      "visual_representation": "Tối cuối tháng, Duy đọc tin An hỏi muốn tham gia bàn về cây đàn mẫu tháng sau không; Duy mở lịch thấy những khoảng trống thực tế của nghề độc lập.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u182..u183)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "dependencies": [
+        "b-c11-s05"
+      ]
+    },
+    {
+      "id": "b-c12-s02",
+      "scene_id": "sc-c12",
+      "source_unit_ids": [
+        "u184",
+        "u185"
+      ],
+      "story_event": "Ừ. Tao đang hỏi trước đây.: Duy nhắn hỏi buổi bàn bao lâu và công riêng; An đáp 'Ừ. Tao đang hỏi trước đây.' Duy bật cười, không gửi lại ảnh lịch tháng hai.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c12-s02.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "new_information": "Dữ kiện nguyên văn từ u184, u185.",
+      "visual_representation": "Duy nhắn hỏi buổi bàn bao lâu và công riêng; An đáp 'Ừ. Tao đang hỏi trước đây.' Duy bật cười, không gửi lại ảnh lịch tháng hai.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u184..u185)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "dependencies": [
+        "b-c12-s01"
+      ]
+    },
+    {
+      "id": "b-c12-s03",
+      "scene_id": "sc-c12",
+      "source_unit_ids": [
+        "u186",
+        "u187",
+        "u188"
+      ],
+      "story_event": "Cuộc gọi giữa hai người thợ ngang hàng: Duy gọi An nói về cây đàn mẫu đã bán và cách làm thứ nghe ra là việc của xưởng; dặn tìm được cây khác thì gửi ảnh xem.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c12-s03.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "new_information": "Dữ kiện nguyên văn từ u186, u187, u188.",
+      "visual_representation": "Duy gọi An nói về cây đàn mẫu đã bán và cách làm thứ nghe ra là việc của xưởng; dặn tìm được cây khác thì gửi ảnh xem.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u186..u188)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "dependencies": [
+        "b-c12-s02"
+      ]
+    },
+    {
+      "id": "b-c12-s04",
+      "scene_id": "sc-c12",
+      "source_unit_ids": [
+        "u189",
+        "u190"
+      ],
+      "story_event": "Tự ghi tên mình vào dòng hẹn đầu tiên cho chị Vân: Sau cuộc gọi, Duy sửa báo giá chị Vân, ghi tên mình ở dòng hẹn đầu tiên và để trống giờ cho lần nghe lại.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c12-s04.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "new_information": "Dữ kiện nguyên văn từ u189, u190.",
+      "visual_representation": "Sau cuộc gọi, Duy sửa báo giá chị Vân, ghi tên mình ở dòng hẹn đầu tiên và để trống giờ cho lần nghe lại.",
+      "required_facts": [
+        "Giữ nguyên văn 2 đoạn narration (u189..u190)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "dependencies": [
+        "b-c12-s03"
+      ]
+    },
+    {
+      "id": "b-c12-s05",
+      "scene_id": "sc-c12",
+      "source_unit_ids": [
+        "u191",
+        "u192",
+        "u193"
+      ],
+      "story_event": "Điện thoại cạnh quyển tập đàn — lời hẹn còn mở: Đã muộn, Duy đặt điện thoại xuống cạnh quyển tập đàn; ngày mai sẽ tập chỗ hai tay đi khác nhau rồi mới gọi chị Vân.",
+      "goal": "Thể hiện rõ lựa chọn nghề nghiệp và quan hệ nhân vật trong c12-s05.",
+      "emotion": "Trầm tĩnh, giữ căng thẳng tự nhiên theo diễn biến kịch bản",
+      "conflict": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "new_information": "Dữ kiện nguyên văn từ u191, u192, u193.",
+      "visual_representation": "Đã muộn, Duy đặt điện thoại xuống cạnh quyển tập đàn; ngày mai sẽ tập chỗ hai tay đi khác nhau rồi mới gọi chị Vân.",
+      "required_facts": [
+        "Giữ nguyên văn 3 đoạn narration (u191..u193)"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "dependencies": [
+        "b-c12-s04"
+      ]
+    }
+  ]
+}

@@ -18,6 +18,10 @@ source facts, registry, shots, action runs, timeline mode, continuity ledger. Th
 3. Run action theo clock tuyệt đối; cắt giữa grasp/transfer không restart. Prop một owner tại mỗi state; chuyển owner là event với from/to và lý do.
 4. Shot exit → shot entry phải giữ fields không có transition event. Time jump/montage được phép nhưng nêu rõ interval và event thay đổi.
 5. Với production: sample trước/tại/sau contact/cut; seek đảo thứ tự; xem real clip tay/vật, eyeline và audio bridge. Spec-only chỉ review kế hoạch, không khẳng định motion mượt.
+6. **Chi tiết di chuyển & animation tự nhiên:**
+   - Tránh chu kỳ bọc cứng (`% T`) làm đầu hoặc tay giật đột ngột khi vượt biên chu kỳ; dùng sóng liên tục (sin/cos mượt) hoặc nội suy theo tiến độ shot.
+   - Giữ tư thế khuỷu tay IK mềm tự nhiên khi nghe/nói/suy tư, tránh góc khuỷu chĩa ngang cứng kiểu chữ `< >`.
+   - Nhân vật đi bộ phải tịnh tiến tọa độ thực (`posFrom → posTo`) bám đúng cao độ sàn/dốc và nhịp nhún bước nhẹ — không đi bộ tại chỗ, không lơ lửng hay lún chân; giữ tầm nhìn máy quay thông thoáng, không để màn hình/đạo cụ che mặt hoặc quay mặt sau về phía ống kính.
 
 ## Ví dụ áp dụng
 

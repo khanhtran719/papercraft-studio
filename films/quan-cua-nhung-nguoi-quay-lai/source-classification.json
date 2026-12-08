@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+  "source_units_sha256": "ce84f2bfb13c114ec8ff811d8a934862d29515615112a64c23b952880d71f10b",
+  "actor": "coordinator",
+  "context": "stage-a-full-film-source-classification",
+  "provenance": "films/quan-cua-nhung-nguoi-quay-lai/source.txt",
+  "decisions": [
+    {
+      "source_unit_id": "u001",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị bằng tiêu đề 3D mở màn, giữ nguyên trong nguồn."
+    },
+    {
+      "source_unit_id": "u002",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị bằng tiêu đề 3D mở màn, giữ nguyên trong nguồn."
+    },
+    {
+      "source_unit_id": "u003",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u026",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u046",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u063",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u080",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u100",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u119",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    },
+    {
+      "source_unit_id": "u136",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Hiển thị tiêu đề chuyển chương lower-left trên nền 3D."
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "binding": {
+    "film_id": "quan-cua-nhung-nguoi-quay-lai",
+    "revision": "full-v7-c01",
+    "scope": "sequence:seq-c01",
+    "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+    "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+  },
+  "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+  "expected_frames": [
+    0,
+    90,
+    237,
+    376,
+    551,
+    717,
+    885,
+    1066,
+    1222,
+    1390,
+    1553,
+    1685,
+    1816,
+    1976,
+    2160,
+    2320,
+    2467,
+    2598,
+    2722,
+    2886,
+    3041,
+    3159,
+    3312,
+    3471,
+    3603,
+    3771,
+    3980,
+    4172,
+    4349,
+    4542,
+    4728,
+    4924,
+    5111,
+    5263,
+    5412,
+    5582,
+    5754,
+    5925,
+    6092,
+    6199,
+    6274,
+    6309
+  ],
+  "anchors": [
+    {
+      "frame": 0,
+      "chapter": "c01",
+      "shot": "opening",
+      "shotKind": "opening",
+      "angleKind": "opening",
+      "location": "pho-quan-ca-phe",
+      "tLive": 0,
+      "cam": [
+        12.5,
+        5.2,
+        22
+      ]
+    },
+    {
+      "frame": 90,
+      "chapter": "c01",
+      "shot": "opening",
+      "shotKind": "opening",
+      "angleKind": "opening",
+      "location": "pho-quan-ca-phe",
+      "tLive": 0,
+      "cam": [
+        11.85,
+        5.050000000000001,
+        20.8
+      ]
+    },
+    {
+      "frame": 237,
+      "chapter": "c01",
+      "shot": "c01-reveal",
+      "shotKind": "reveal",
+      "angleKind": "reveal",
+      "location": "pho-quan-ca-phe",
+      "tLive": 0,
+      "cam": [
+        -2.0999999999999996,
+        3.7,
+        12.8
+      ]
+    },
+    {
+      "frame": 376,
+      "chapter": "c01",
+      "shot": "c01-s01",
+      "shotKind": "live",
+      "angleKind": "old-cup-table",
+      "location": "quan-cu-nha-linh",
+      "tLive": 2.7333333333333334,
+      "cam": [
+        -4.102727239335504,
+        3.150454539889251,
+        7.203636319114005
+      ]
+    },
+    {
+      "frame": 551,
+      "chapter": "c01",
+      "shot": "c01-s02",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 8.566666666666666,
+      "cam": [
+        -0.10243240874183163,
+        3.1504054014569722,
+        3.6528378101988035
+      ]
+    },
+    {
+      "frame": 717,
+      "chapter": "c01",
+      "shot": "c01-s03",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 14.1,
+      "cam": [
+        -6.2061223545367055,
+        4.101020392422784,
+        7.3051019621139215
+      ]
+    },
+    {
+      "frame": 885,
+      "chapter": "c01",
+      "shot": "c01-s04",
+      "shotKind": "live",
+      "angleKind": "old-cup-table",
+      "location": "quan-cu-nha-linh",
+      "tLive": 19.7,
+      "cam": [
+        -4.102380930162907,
+        3.150396821693818,
+        7.203174573550543
+      ]
+    },
+    {
+      "frame": 1066,
+      "chapter": "c01",
+      "shot": "c01-s05",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 25.733333333333334,
+      "cam": [
+        -0.09999999999999998,
+        3.1500000000000004,
+        3.65
+      ]
+    },
+    {
+      "frame": 1222,
+      "chapter": "c01",
+      "shot": "c01-s06",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 30.933333333333334,
+      "cam": [
+        -6.206382871703658,
+        4.10106381195061,
+        7.305319059753049
+      ]
+    },
+    {
+      "frame": 1390,
+      "chapter": "c01",
+      "shot": "c01-s07",
+      "shotKind": "live",
+      "angleKind": "old-cup-table",
+      "location": "quan-cu-nha-linh",
+      "tLive": 36.53333333333333,
+      "cam": [
+        -4.1,
+        3.1500000000000004,
+        7.199999999999999
+      ]
+    },
+    {
+      "frame": 1553,
+      "chapter": "c01",
+      "shot": "c01-s08",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 41.96666666666667,
+      "cam": [
+        -6.199999999999999,
+        4.1,
+        7.3
+      ]
+    },
+    {
+      "frame": 1685,
+      "chapter": "c01",
+      "shot": "c01-s09",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 46.36666666666667,
+      "cam": [
+        -0.10338339488837422,
+        3.1505638991480627,
+        3.6539472940364366
+      ]
+    },
+    {
+      "frame": 1816,
+      "chapter": "c01",
+      "shot": "c01-s10",
+      "shotKind": "live",
+      "angleKind": "old-bw-bar",
+      "location": "quan-cu-nha-linh",
+      "tLive": 50.733333333333334,
+      "cam": [
+        -0.15000000000000002,
+        3.1500000000000004,
+        3.65
+      ]
+    },
+    {
+      "frame": 1976,
+      "chapter": "c01",
+      "shot": "c01-s11",
+      "shotKind": "live",
+      "angleKind": "old-bw-orders",
+      "location": "quan-cu-nha-linh",
+      "tLive": 56.06666666666667,
+      "cam": [
+        3.9023315853525715,
+        3.550388597558762,
+        2.203108780470095
+      ]
+    },
+    {
+      "frame": 2160,
+      "chapter": "c01",
+      "shot": "c01-s12",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 62.2,
+      "cam": [
+        -0.09999999999999998,
+        3.1500000000000004,
+        3.65
+      ]
+    },
+    {
+      "frame": 2320,
+      "chapter": "c01",
+      "shot": "c01-s13",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 67.53333333333333,
+      "cam": [
+        -6.2061223545367055,
+        4.101020392422784,
+        7.3051019621139215
+      ]
+    },
+    {
+      "frame": 2467,
+      "chapter": "c01",
+      "shot": "c01-s14",
+      "shotKind": "live",
+      "angleKind": "old-cup-table",
+      "location": "quan-cu-nha-linh",
+      "tLive": 72.43333333333334,
+      "cam": [
+        -4.103061177268353,
+        3.150510196211392,
+        7.204081569691136
+      ]
+    },
+    {
+      "frame": 2598,
+      "chapter": "c01",
+      "shot": "c01-s15",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 76.8,
+      "cam": [
+        -0.09999999999999998,
+        3.1500000000000004,
+        3.65
+      ]
+    },
+    {
+      "frame": 2722,
+      "chapter": "c01",
+      "shot": "c01-s16",
+      "shotKind": "live",
+      "angleKind": "slow-wide",
+      "location": "ban-thu-ca-phe-chieu",
+      "tLive": 80.93333333333334,
+      "cam": [
+        -4.705555453945029,
+        3.901111090789006,
+        5.905555453945029
+      ]
+    },
+    {
+      "frame": 2886,
+      "chapter": "c01",
+      "shot": "c01-s17",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 86.4,
+      "cam": [
+        -6.199999999999999,
+        4.1,
+        7.3
+      ]
+    },
+    {
+      "frame": 3041,
+      "chapter": "c01",
+      "shot": "c01-s18",
+      "shotKind": "live",
+      "angleKind": "old-bw-orders",
+      "location": "quan-cu-nha-linh",
+      "tLive": 91.56666666666666,
+      "cam": [
+        3.9000000000000004,
+        3.55,
+        2.2
+      ]
+    },
+    {
+      "frame": 3159,
+      "chapter": "c01",
+      "shot": "c01-s19",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 95.5,
+      "cam": [
+        -0.10378142359266984,
+        3.150630237265445,
+        3.6544116608581145
+      ]
+    },
+    {
+      "frame": 3312,
+      "chapter": "c01",
+      "shot": "c01-s20",
+      "shotKind": "live",
+      "angleKind": "st-wide",
+      "location": "pho-quan-ca-phe",
+      "tLive": 100.6,
+      "cam": [
+        1,
+        4.9,
+        20.6
+      ]
+    },
+    {
+      "frame": 3471,
+      "chapter": "c01",
+      "shot": "c01-s21",
+      "shotKind": "live",
+      "angleKind": "st-front-cafe",
+      "location": "pho-quan-ca-phe",
+      "tLive": 105.9,
+      "cam": [
+        -2.2,
+        3.45,
+        10.4
+      ]
+    },
+    {
+      "frame": 3603,
+      "chapter": "c01",
+      "shot": "c01-s22",
+      "shotKind": "live",
+      "angleKind": "bar-wide",
+      "location": "quay-bar-quan",
+      "tLive": 110.3,
+      "cam": [
+        -6.199999999999999,
+        4.5,
+        8.3
+      ]
+    },
+    {
+      "frame": 3771,
+      "chapter": "c01",
+      "shot": "c01-s23",
+      "shotKind": "live",
+      "angleKind": "roast-wide",
+      "location": "xuong-rang-anh-thanh",
+      "tLive": 115.9,
+      "cam": [
+        -1.7036585075666344,
+        4.500731701513327,
+        8.303658507566634
+      ]
+    },
+    {
+      "frame": 3980,
+      "chapter": "c01",
+      "shot": "c01-s24",
+      "shotKind": "live",
+      "angleKind": "roast-cupping",
+      "location": "xuong-rang-anh-thanh",
+      "tLive": 122.86666666666666,
+      "cam": [
+        0.8,
+        3.3,
+        4.199999999999999
+      ]
+    },
+    {
+      "frame": 4172,
+      "chapter": "c01",
+      "shot": "c01-s25",
+      "shotKind": "live",
+      "angleKind": "roast-drum",
+      "location": "xuong-rang-anh-thanh",
+      "tLive": 129.26666666666668,
+      "cam": [
+        0.10260112709906705,
+        3.3504335211831777,
+        2.203468169465423
+      ]
+    },
+    {
+      "frame": 4349,
+      "chapter": "c01",
+      "shot": "c01-s26",
+      "shotKind": "live",
+      "angleKind": "roast-wide",
+      "location": "xuong-rang-anh-thanh",
+      "tLive": 135.16666666666666,
+      "cam": [
+        -1.7000000000000002,
+        4.5,
+        8.3
+      ]
+    },
+    {
+      "frame": 4542,
+      "chapter": "c01",
+      "shot": "c01-s27",
+      "shotKind": "live",
+      "angleKind": "roast-cupping",
+      "location": "xuong-rang-anh-thanh",
+      "tLive": 141.6,
+      "cam": [
+        0.8,
+        3.300724632044018,
+        4.202898528176069
+      ]
+    },
+    {
+      "frame": 4728,
+      "chapter": "c01",
+      "shot": "c01-s28",
+      "shotKind": "live",
+      "angleKind": "bar-menu-board",
+      "location": "quay-bar-quan",
+      "tLive": 147.8,
+      "cam": [
+        1.348636380332248,
+        4.9,
+        0.9045453988925063
+      ]
+    },
+    {
+      "frame": 4924,
+      "chapter": "c01",
+      "shot": "c01-s29",
+      "shotKind": "live",
+      "angleKind": "bar-ledger-top",
+      "location": "quay-bar-quan",
+      "tLive": 154.33333333333334,
+      "cam": [
+        4.275,
+        3.575,
+        0
+      ]
+    },
+    {
+      "frame": 5111,
+      "chapter": "c01",
+      "shot": "c01-s30",
+      "shotKind": "live",
+      "angleKind": "bar-closeup",
+      "location": "quay-bar-quan",
+      "tLive": 160.56666666666666,
+      "cam": [
+        0.8,
+        3.075,
+        3.85
+      ]
+    },
+    {
+      "frame": 5263,
+      "chapter": "c01",
+      "shot": "c01-s31",
+      "shotKind": "live",
+      "angleKind": "st-slope-right",
+      "location": "pho-quan-ca-phe",
+      "tLive": 165.63333333333333,
+      "cam": [
+        14.00764320873988,
+        4.100955401092485,
+        10.80573240655491
+      ]
+    },
+    {
+      "frame": 5412,
+      "chapter": "c01",
+      "shot": "c01-s32",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 170.6,
+      "cam": [
+        -0.10319143585182905,
+        3.150531905975305,
+        3.653723341827134
+      ]
+    },
+    {
+      "frame": 5582,
+      "chapter": "c01",
+      "shot": "c01-s33",
+      "shotKind": "live",
+      "angleKind": "old-wide",
+      "location": "quan-cu-nha-linh",
+      "tLive": 176.26666666666668,
+      "cam": [
+        -6.199999999999999,
+        4.1,
+        7.3
+      ]
+    },
+    {
+      "frame": 5754,
+      "chapter": "c01",
+      "shot": "c01-s34",
+      "shotKind": "live",
+      "angleKind": "old-bar-close",
+      "location": "quan-cu-nha-linh",
+      "tLive": 182,
+      "cam": [
+        -0.09999999999999998,
+        3.1500000000000004,
+        3.65
+      ]
+    },
+    {
+      "frame": 5925,
+      "chapter": "c01",
+      "shot": "c01-s35",
+      "shotKind": "live",
+      "angleKind": "slow-wide",
+      "location": "ban-thu-ca-phe-chieu",
+      "tLive": 187.7,
+      "cam": [
+        -4.703807073899468,
+        3.9007614147798937,
+        5.903807073899468
+      ]
+    },
+    {
+      "frame": 6092,
+      "chapter": "c01",
+      "shot": "c01-s36",
+      "shotKind": "live",
+      "angleKind": "slow-pour",
+      "location": "ban-thu-ca-phe-chieu",
+      "tLive": 193.26666666666668,
+      "cam": [
+        2.503284613197799,
+        3.1505474355329666,
+        2.4538320487307654
+      ]
+    },
+    {
+      "frame": 6199,
+      "chapter": "c01",
+      "shot": "c01-s37",
+      "shotKind": "live",
+      "angleKind": "slow-window",
+      "location": "ban-thu-ca-phe-chieu",
+      "tLive": 196.83333333333334,
+      "cam": [
+        4.407791769707775,
+        3.550973971213472,
+        4.807791769707776
+      ]
+    },
+    {
+      "frame": 6274,
+      "chapter": "c01",
+      "shot": "c01-outro",
+      "shotKind": "outro",
+      "angleKind": "outro",
+      "location": "pho-quan-ca-phe",
+      "tLive": 199.33333333333334,
+      "cam": [
+        -2.35,
+        5,
+        17.5
+      ]
+    },
+    {
+      "frame": 6309,
+      "chapter": "c01",
+      "shot": "c01-outro",
+      "shotKind": "outro",
+      "angleKind": "outro",
+      "location": "pho-quan-ca-phe",
+      "tLive": 200.5,
+      "cam": [
+        -3.1990253129286694,
+        5.5993119855967075,
+        20.49655992798354
+      ]
+    }
+  ],
+  "pixel_seek_repeat": "PASS",
+  "pixel_sha256": "43f8b30b453fac760d6ec330dc6945a0ae895a874eac321ddda7c94192961557",
+  "errors": [],
+  "browser": "158.0.8127.108",
+  "contact": {
+    "status": "PASS",
+    "samples": 42
+  }
+}

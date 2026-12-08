@@ -1,0 +1,912 @@
+[
+  {
+    "shot": "c06-reveal",
+    "start_frame": 0,
+    "end_frame": 120,
+    "frames": 120,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "934799f2e1d8c209492f30592353b32cfc7136931415baeb36c3613583426208",
+    "bytes": 7942988,
+    "elapsed_seconds": 10.889974625000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 120,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 7.532142249999996,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s01",
+    "start_frame": 120,
+    "end_frame": 294,
+    "frames": 174,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "10e8624b93c9a0b33f8bdaf3f0ac573206d13c99c306410690f7f20238152316",
+    "bytes": 7984433,
+    "elapsed_seconds": 7.3714292499999985,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 174,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.7415628749999996,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s02",
+    "start_frame": 294,
+    "end_frame": 475,
+    "frames": 181,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "304538c9b851dc504957cbe19dfe6ad353b1f92a9f9313cbc911d676177752bc",
+    "bytes": 4918513,
+    "elapsed_seconds": 5.724969166999998,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 181,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.9408867920000006,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s03",
+    "start_frame": 475,
+    "end_frame": 625,
+    "frames": 150,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "a0ae581506c29d8046bf0f6463040a319b2754c5d0383fc884530c7968d030ff",
+    "bytes": 2037092,
+    "elapsed_seconds": 3.8121932920000035,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 150,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 1.8019347910000008,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s04",
+    "start_frame": 625,
+    "end_frame": 749,
+    "frames": 124,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "51d8216a885c3afd767515795170f20e00aa82118b87de013bc445d6fd7b73d8",
+    "bytes": 3645903,
+    "elapsed_seconds": 4.724858707999999,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 124,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.234429167000002,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s05",
+    "start_frame": 749,
+    "end_frame": 856,
+    "frames": 107,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "ba475c945f69f3f3c01c94a56e5666a5b4d00a7a8e1f8c586942e9ff18afe913",
+    "bytes": 4796075,
+    "elapsed_seconds": 5.255398791000005,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 107,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.4611402089999928,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s06",
+    "start_frame": 856,
+    "end_frame": 1067,
+    "frames": 211,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "a660597df9d28daeceb8088f21557105895b944b6962f6cae47af88773adfcfe",
+    "bytes": 9442661,
+    "elapsed_seconds": 7.994377291000006,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 211,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.9568013749999977,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s07",
+    "start_frame": 1067,
+    "end_frame": 1235,
+    "frames": 168,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "75187f32b51001ca18d2361693170486066405223b75eb27e03e60e12e4edf97",
+    "bytes": 10646960,
+    "elapsed_seconds": 8.878174666999996,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 168,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.508485374999992,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s08",
+    "start_frame": 1235,
+    "end_frame": 1351,
+    "frames": 116,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "67bcb568125366fd6aa0576ab49d1cf66f062245af2318a00c50c950d83e44f8",
+    "bytes": 3237128,
+    "elapsed_seconds": 4.553114000000008,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 116,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.218105417000004,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s09",
+    "start_frame": 1351,
+    "end_frame": 1467,
+    "frames": 116,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "341fd4c5b9ebee638078b8c51fcb7dddd328ae8085f2f7fc38652b735514a357",
+    "bytes": 1625268,
+    "elapsed_seconds": 3.3968434169999995,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 116,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 1.6042520840000094,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s10",
+    "start_frame": 1467,
+    "end_frame": 1629,
+    "frames": 162,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "25de8d1ff07b3b32516485843723b8573021f7658102ebcade60c3dd10f64654",
+    "bytes": 7404754,
+    "elapsed_seconds": 6.736935834000008,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 162,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.3790185409999935,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s11",
+    "start_frame": 1629,
+    "end_frame": 1773,
+    "frames": 144,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "a9b7d72e9699618421add64a831b3a1fb879941f591e230c31defd1f6f6dc9c6",
+    "bytes": 6880084,
+    "elapsed_seconds": 7.425254416000001,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 144,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.907352207999992,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s12",
+    "start_frame": 1773,
+    "end_frame": 1949,
+    "frames": 176,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "6f5a413e8b6d3c4bf34a3fa5486cca8182b2c22f93470023af4012336028f5bc",
+    "bytes": 10965097,
+    "elapsed_seconds": 9.689006707999994,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 176,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.164214291999997,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s13",
+    "start_frame": 1949,
+    "end_frame": 2147,
+    "frames": 198,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "9421d810e5ae6af3095563e4d35afd745d63068ddcd1f71cc83699c62f5e0f4a",
+    "bytes": 15410840,
+    "elapsed_seconds": 14.186322000000018,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 198,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 8.681287042000008,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s14",
+    "start_frame": 2147,
+    "end_frame": 2299,
+    "frames": 152,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "87ca6f9769d1537ff84d2c6aab980647bd298064711ac076d4fe51b1a7852b2f",
+    "bytes": 9451221,
+    "elapsed_seconds": 9.663170666999974,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 152,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.626642207999993,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s15",
+    "start_frame": 2299,
+    "end_frame": 2438,
+    "frames": 139,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "aafb0b3a65e1dba42eb3a58fc393e95d56928f2b9c2f526516f487e046aca6fa",
+    "bytes": 6467444,
+    "elapsed_seconds": 6.808853457999987,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 139,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.338234624999984,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s16",
+    "start_frame": 2438,
+    "end_frame": 2602,
+    "frames": 164,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "255753d10e7877c528e92c1279abf70ff66d47414503d8d3583f6dd1634c8e01",
+    "bytes": 10407277,
+    "elapsed_seconds": 9.232079916999993,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 164,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.009671666999992,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s17",
+    "start_frame": 2602,
+    "end_frame": 2787,
+    "frames": 185,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "e8ed3049f30a052f4c2c0871eeb9d519e095b10e8344ab3b2a02f905538d3510",
+    "bytes": 9626822,
+    "elapsed_seconds": 8.479777291000005,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 185,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.1160213750000025,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s18",
+    "start_frame": 2787,
+    "end_frame": 3001,
+    "frames": 214,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "98e3968c93e9c1911a08451fb0e33c5d6ed733038db20f8f894fade2a4a19241",
+    "bytes": 2834259,
+    "elapsed_seconds": 5.981124624999978,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 214,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.734911457999999,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s19",
+    "start_frame": 3001,
+    "end_frame": 3115,
+    "frames": 114,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "e9d064f215e416b6c34a8b570d7da6ff9613c602da2026015bca17dbc04d564e",
+    "bytes": 7561639,
+    "elapsed_seconds": 6.293169958999982,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 114,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.03752054200001,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s20",
+    "start_frame": 3115,
+    "end_frame": 3301,
+    "frames": 186,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "66ce586f1cd9ed01b316fedbc5175024ab8e0f4d55216f16b5b93f0fb1d942f5",
+    "bytes": 10964214,
+    "elapsed_seconds": 11.602363458000013,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 186,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.292315207999991,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s21",
+    "start_frame": 3301,
+    "end_frame": 3469,
+    "frames": 168,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "ea95fb5e6f8fd3a0568612c2d12731c7a11f62545598c80740e1ad8eb9a98fce",
+    "bytes": 7746640,
+    "elapsed_seconds": 7.048401584000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 168,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.615604958000006,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s22",
+    "start_frame": 3469,
+    "end_frame": 3670,
+    "frames": 201,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "28a8d9e2433dd5e163ed9ce0eac8c1944b49f6a18ed9e68b8a46e87cf3a86b67",
+    "bytes": 11567559,
+    "elapsed_seconds": 12.340723250000025,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 201,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 6.963923499999993,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s23",
+    "start_frame": 3670,
+    "end_frame": 3838,
+    "frames": 168,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "0e134ca11ce519c631253ee29e3f9fea38a8db130fa9a60ab6ddc64440ad08b5",
+    "bytes": 4612285,
+    "elapsed_seconds": 6.853151084000018,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 168,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.010819916999992,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s24",
+    "start_frame": 3838,
+    "end_frame": 4007,
+    "frames": 169,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "28434bf9b77e3d51c64a6cf2dc3304ef4cf6c394c320120091ac685d0b010bd0",
+    "bytes": 10053243,
+    "elapsed_seconds": 8.647555625000024,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 169,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.493044083000001,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s25",
+    "start_frame": 4007,
+    "end_frame": 4149,
+    "frames": 142,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "ea059e752a9b3a42824b113fe3c5336b19b07d2aeadf34fa8fec29b429d5e803",
+    "bytes": 8144819,
+    "elapsed_seconds": 7.8829844579999815,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 142,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.427377209000014,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s26",
+    "start_frame": 4149,
+    "end_frame": 4279,
+    "frames": 130,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "1370f5466fbbb880fdbaadd3c80a98497b6b298728f6fe97e07cbc36e1d79a29",
+    "bytes": 1800689,
+    "elapsed_seconds": 3.5975352500000213,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 130,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 1.8370371670000054,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s27",
+    "start_frame": 4279,
+    "end_frame": 4445,
+    "frames": 166,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "5a010a9fa8a0f037450e40458c28d50b8fca87b19e2fb50e71a8a1fce1583eae",
+    "bytes": 10296721,
+    "elapsed_seconds": 11.298565707999984,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 166,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 7.247335542000002,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s28",
+    "start_frame": 4445,
+    "end_frame": 4632,
+    "frames": 187,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "089bb7faebad4a10e78cb2655ccdb80698eda437e1548748538f287e2f3b1ef7",
+    "bytes": 5036795,
+    "elapsed_seconds": 6.8077878750000025,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 187,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.9171628750000025,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s29",
+    "start_frame": 4632,
+    "end_frame": 4812,
+    "frames": 180,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "c916cad6cc0e30208b11bcf8202735ebf0b900a5d55e8132adb5119e40fccbc1",
+    "bytes": 8102750,
+    "elapsed_seconds": 6.9694486250000125,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 180,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.558688124999975,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s30",
+    "start_frame": 4812,
+    "end_frame": 4946,
+    "frames": 134,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "5aea762b5591ce092498526554e5ceecc9acb2d966815405f35c7ee5e224ef1d",
+    "bytes": 6675798,
+    "elapsed_seconds": 7.301339082999959,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 134,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.8130304160000037,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s31",
+    "start_frame": 4946,
+    "end_frame": 5080,
+    "frames": 134,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "a6d65e74fc0177f078438b1216f7225b66f8c611529229b3fe0dff3d1169a3ae",
+    "bytes": 6191317,
+    "elapsed_seconds": 6.188357499999995,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 134,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.0738722920000328,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s32",
+    "start_frame": 5080,
+    "end_frame": 5263,
+    "frames": 183,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "c533c1f730c6e3ab57a5cae9097e13d73c0e2a8bc7ce3186dc2fd924a7d6e35e",
+    "bytes": 11420942,
+    "elapsed_seconds": 10.010320250000007,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 183,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.77257054100005,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-s33",
+    "start_frame": 5263,
+    "end_frame": 5484,
+    "frames": 221,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "5b4da60029e07d3f128171a8ec74090cd3b03e13887ef6ed0ca3778f0106fd4c",
+    "bytes": 16681320,
+    "elapsed_seconds": 15.90041124999999,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 221,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 10.279429542000003,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c06-outro",
+    "start_frame": 5484,
+    "end_frame": 5556,
+    "frames": 72,
+    "binding": {
+      "film_id": "bon-phong-mot-can-nha",
+      "revision": "full-v7-c06",
+      "scope": "sequence:seq-c06",
+      "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+    },
+    "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+    "sha256": "db58069eb1614d6aae8247775f04fcd21502a99caf6f9ab70706ad033ea5568a",
+    "bytes": 4421891,
+    "elapsed_seconds": 5.869407875000036,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 72,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.1161730409999677,
+      "mode": "quantizer"
+    }
+  }
+]

@@ -1,0 +1,268 @@
+{
+  "schema_version": 2,
+  "film_id": "ai-giu-lich-hen",
+  "revision": 3,
+  "mode": "pre-production",
+  "stage": "A",
+  "production_scope": "full-film",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "source_approval": "PENDING",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "effective-profile",
+      "path": "effective-profile.json",
+      "kind": "profile",
+      "owner": "director",
+      "version": 1,
+      "sha256": "224c729aa14b3bca1d2e2ad2f04c2dd8cda8bd8b818b311818717f7b41c33d54",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "cinematic",
+      "path": "cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator",
+      "version": 2,
+      "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    },
+    {
+      "id": "source-classification",
+      "path": "source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator",
+      "version": 2,
+      "sha256": "a6cf28b25ea42567e305677a51daa6170359e8f2aec3b8c20131cdd00cbc52c3",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    },
+    {
+      "id": "visual-bible",
+      "path": "visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator",
+      "version": 2,
+      "sha256": "0a5b3b3278c18c2db898acd6fbed4bd78d9a815cd1b516ece780865ed8c5c4b5",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "path": "narration-direction.md",
+      "kind": "narration",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "0e115d04dcd812edbc6d697d5d2c7cbe45b77edbe17f33ec7a549ef789791189",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "path": "editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e7d700a3c80880ea4de9331428bd482072ac8b06b67bbdf5e0eb79c3ba15d23e",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "path": "technical-production-plan.md",
+      "kind": "technical",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "64ba59214ae51a10c0d10f17ba63a0f7223396a5c7beac5752abaf81d2d2b80a",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      ]
+    }
+  ],
+  "tasks": [],
+  "evidence": [
+    {
+      "id": "ev-g1-full-self-review",
+      "path": "g1-design-review-full.json",
+      "sha256": "a19c90d1af780d4fd580e292fa0ba3515991d260d4aa14e6fb3f2c8da4eb23c2",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "stage-a-full-film-g1-self-review",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        },
+        "effective-profile": {
+          "version": 1,
+          "sha256": "224c729aa14b3bca1d2e2ad2f04c2dd8cda8bd8b818b311818717f7b41c33d54"
+        },
+        "cinematic": {
+          "version": 2,
+          "sha256": "cfccaf5a135b6d7586e4b0d7a34f1e9faaf3c1476b0844bb190eb8f7158c189c"
+        },
+        "source-classification": {
+          "version": 2,
+          "sha256": "a6cf28b25ea42567e305677a51daa6170359e8f2aec3b8c20131cdd00cbc52c3"
+        },
+        "visual-bible": {
+          "version": 2,
+          "sha256": "0a5b3b3278c18c2db898acd6fbed4bd78d9a815cd1b516ece780865ed8c5c4b5"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "0e115d04dcd812edbc6d697d5d2c7cbe45b77edbe17f33ec7a549ef789791189"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "e7d700a3c80880ea4de9331428bd482072ac8b06b67bbdf5e0eb79c3ba15d23e"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "64ba59214ae51a10c0d10f17ba63a0f7223396a5c7beac5752abaf81d2d2b80a"
+        }
+      },
+      "binding": {
+        "film_id": "ai-giu-lich-hen",
+        "revision": 3,
+        "production_scope": "full-film",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+        }
+      },
+      "result": "PASS_WITH_NOTES",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Coordinator self-review; chưa có independent review hoặc G4 human acceptance.",
+        "Nguồn upstream PILOT-PL-003 đang G5 PENDING.",
+        "Thời lượng 60 shots hiện là estimate (~30 phút); frame timeline sẽ khóa lại từ 485 câu LucyLab measured PCM khi người dùng cung cấp token mới và dung lượng đĩa."
+      ]
+    }
+  ],
+  "findings": [],
+  "checkpoints": [
+    {
+      "id": "cp-stage-a-g1-pilot",
+      "revision": 2,
+      "stage": "A",
+      "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+      "next_action": "Hoàn tất pilot demo r3 cho sequence:seq-c01-open (2003 frames, 66.77s, technical QA PASS)."
+    },
+    {
+      "id": "cp-stage-a-g1-full",
+      "revision": 3,
+      "stage": "A",
+      "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+      "next_action": "Đã hoàn thiện Stage A full-film (60 shots / 12 chương) và Scene 3D full (3 bối cảnh, 8 nhân vật). Sẵn sàng chạy voice 485 câu và render theo từng chương khi người dùng cấp LUCYLAB_TOKEN mới và dung lượng đĩa."
+    }
+  ],
+  "outstanding_decisions": [],
+  "gates": {
+    "G1": {
+      "status": "PASS_WITH_NOTES",
+      "scope": "full-film",
+      "evidence_ids": [
+        "ev-g1-full-self-review"
+      ]
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  }
+}

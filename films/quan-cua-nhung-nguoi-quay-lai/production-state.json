@@ -1,0 +1,259 @@
+{
+  "schema_version": 2,
+  "film_id": "quan-cua-nhung-nguoi-quay-lai",
+  "revision": 1,
+  "mode": "pre-production",
+  "stage": "A",
+  "production_scope": "full-film",
+  "source_id": "source",
+  "designated_human": "user",
+  "execution_mode": "coordinator-direct",
+  "source_approval": "PENDING",
+  "artifacts": [
+    {
+      "id": "source",
+      "path": "source.txt",
+      "kind": "source",
+      "owner": "intake",
+      "version": 1,
+      "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "effective-profile",
+      "path": "effective-profile.json",
+      "kind": "profile",
+      "owner": "director",
+      "version": 1,
+      "sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c",
+      "status": "FROZEN",
+      "dependencies": []
+    },
+    {
+      "id": "cinematic",
+      "path": "cinematic.json",
+      "kind": "cinematic",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    },
+    {
+      "id": "source-classification",
+      "path": "source-classification.json",
+      "kind": "source_classification",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "4c543803f398c34482acb66e2ba6ea7268560ec4aca09698ddfeba856bea8a98",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    },
+    {
+      "id": "visual-bible",
+      "path": "visual-bible.md",
+      "kind": "visual_bible",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "121ca2b16acd490ffaabfe641dd0cff030384437939867f4c3b9a54b38fe830f",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    },
+    {
+      "id": "narration",
+      "path": "narration-direction.md",
+      "kind": "narration",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "e076ad00d444d9125151c0262a64377679b161b28a072f380b81feb5335b0950",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    },
+    {
+      "id": "editing",
+      "path": "editing-plan.md",
+      "kind": "editing",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "0818e52a2e5d305f59c54d49dab4e6e273eb162e9bc3f8f8d77a98c65e550d79",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "path": "technical-production-plan.md",
+      "kind": "technical",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "5e39397313dd96f3a88027d3ebd6e535bbd48c8bf5f5cd85f53149bbd7368e68",
+      "status": "READY",
+      "dependencies": [
+        {
+          "id": "cinematic",
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        {
+          "id": "source",
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      ]
+    }
+  ],
+  "tasks": [],
+  "evidence": [
+    {
+      "id": "ev-g1-self-review",
+      "path": "g1-design-review.json",
+      "sha256": "b8b656def69736b20d5e9d49934d10bd76eb8b167786d9f621e95a57cc6d15f8",
+      "kind": "assessment",
+      "actor": "coordinator",
+      "context": "stage-a-full-film-g1-self-review",
+      "targets": {
+        "source": {
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        },
+        "effective-profile": {
+          "version": 1,
+          "sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+        },
+        "cinematic": {
+          "version": 1,
+          "sha256": "3a2ba82a340834215386e0fb695a40622f6b19525a83b8705afa63fabe24bd08"
+        },
+        "source-classification": {
+          "version": 1,
+          "sha256": "4c543803f398c34482acb66e2ba6ea7268560ec4aca09698ddfeba856bea8a98"
+        },
+        "visual-bible": {
+          "version": 1,
+          "sha256": "121ca2b16acd490ffaabfe641dd0cff030384437939867f4c3b9a54b38fe830f"
+        },
+        "narration": {
+          "version": 1,
+          "sha256": "e076ad00d444d9125151c0262a64377679b161b28a072f380b81feb5335b0950"
+        },
+        "editing": {
+          "version": 1,
+          "sha256": "0818e52a2e5d305f59c54d49dab4e6e273eb162e9bc3f8f8d77a98c65e550d79"
+        },
+        "technical": {
+          "version": 1,
+          "sha256": "5e39397313dd96f3a88027d3ebd6e535bbd48c8bf5f5cd85f53149bbd7368e68"
+        }
+      },
+      "binding": {
+        "film_id": "quan-cua-nhung-nguoi-quay-lai",
+        "revision": 1,
+        "production_scope": "full-film",
+        "scope": "full-film",
+        "source": {
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        }
+      },
+      "result": "PASS_WITH_NOTES",
+      "checks": [
+        "source_fidelity",
+        "coverage",
+        "visual_treatment",
+        "visual_bible",
+        "storyboard",
+        "continuity",
+        "constraints",
+        "design_review"
+      ],
+      "limitations": [
+        "Coordinator self-review; upstream FLAGSHIP-016 G5 PENDING; chưa có measured voice."
+      ]
+    }
+  ],
+  "findings": [],
+  "checkpoints": [
+    {
+      "id": "cp-stage-a-lookdev",
+      "revision": 1,
+      "stage": "A",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "next_action": "Trình báo cáo plan và ảnh preview nhân vật + 5 bối cảnh 3D để duyệt trước Chương 1."
+    }
+  ],
+  "outstanding_decisions": [],
+  "gates": {
+    "G1": {
+      "status": "PASS_WITH_NOTES",
+      "scope": "full-film",
+      "evidence_ids": [
+        "ev-g1-self-review"
+      ]
+    },
+    "G2": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G3": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    },
+    "G4": {
+      "status": "NOT_RUN",
+      "scope": "full-film",
+      "evidence_ids": []
+    }
+  }
+}

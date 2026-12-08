@@ -17,7 +17,7 @@ Tiêu chí: không có vùng trống lớn ngoài chủ đích hoặc mép set l
 
 ## Performance
 
-Với mỗi beat chọn intent và visible decision. Chia preparation → action → contact → reaction → settle; key poses diễn giải được khi tắt camera move. Sự do dự: tay gần vật rồi dừng, gaze chuyển trước thân; không dùng rung toàn người. Action-run clock xuyên cut, transfer event duy nhất. Kế hoạch không chứng minh reach/penetration đã đúng; phải kiểm pose/clip ở production.
+Với mỗi beat chọn intent và visible decision. Chia preparation → action → contact → reaction → settle; key poses diễn giải được khi tắt camera move. Sự do dự: tay gần vật rồi dừng, gaze chuyển trước thân; không dùng rung toàn người. Action-run clock xuyên cut, transfer event duy nhất. Khuôn mặt nhân vật ở cảnh cận cần đủ chiều sâu biểu cảm (mũi 3D, đốm sáng mắt, ánh nhìn 2 trục theo vật thể, chớp mắt tự nhiên, mí nheo suy tư, lông mày bất đối xứng và 5 khẩu hình giấy thay thế gồm `neutral`/`smile`/`talk` hé ngang gọn/`concern`/`pursed`); đạo cụ kể chuyện có chữ thật và bám sát bàn tay khi sử dụng. Kế hoạch không chứng minh reach/penetration đã đúng; phải kiểm pose/clip ở production.
 
 ## Narration và sound
 
@@ -25,7 +25,7 @@ Với mỗi beat chọn intent và visible decision. Chia preparation → action
 
 ## Editing
 
-Mỗi cut giải quyết information hoặc emotional change. J/L cuts dùng để kéo continuity qua không gian, không che jump nguồn. Long-form cần mật độ thông tin thay đổi theo câu chuyện: thao tác nghề, reaction và khoảng tĩnh xen kiến thức; không đổi góc theo bộ đếm. Chuyển chương bằng âm/action còn tiếp nối nếu nguồn cho phép, giữ pause theo nghĩa. Review các sequence liên tục ở real speed và chỗ đã sửa, không chỉ contact sheet.
+Mỗi cut giải quyết information hoặc emotional change. J/L cuts dùng để kéo continuity qua không gian, không che jump nguồn. Long-form cần mật độ thông tin thay đổi theo câu chuyện: thao tác nghề, reaction và khoảng tĩnh xen kiến thức; không đổi góc theo bộ đếm và tránh nhiều shot liên tiếp từ cùng một phía gây cảm giác dính thành một shot dài. Mở đầu và chuyển chương ưu tiên typography mờ từ từ trực tiếp trên nền 3D đang chuyển động chậm (dolly cận chi tiết nghề / crane reveal / nền 3D dịu tối, vẽ bằng WebGL `CanvasTexture` gắn camera để tương thích WebCodecs), tránh slide 2D phẳng tĩnh hoặc chớp lộ cảnh 3D giữa các thẻ. Review các sequence liên tục ở real speed và chỗ đã sửa, không chỉ contact sheet.
 
 ## Render
 

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+  "source_units_sha256": "b9947f602a95fa3d8ef0dcac8969256fdd057c27f1683430e5395c0f61760347",
+  "actor": "coordinator",
+  "context": "stage-a-full-film-f14-review",
+  "provenance": "Coordinator đối chiếu nguyên văn tiêu đề phim, framing hư cấu và 12 tiêu đề chương C01–C12 cho bản full-film. Self-review metadata; không thay human/source approval.",
+  "decisions": [
+    {
+      "source_unit_id": "u001",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề phim và dòng ghi chú hư cấu mở đầu; giữ nguyên trong nguồn, không đọc như lời kể chính."
+    },
+    {
+      "source_unit_id": "u002",
+      "kind": "framing",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề phim và dòng ghi chú hư cấu mở đầu; giữ nguyên trong nguồn, không đọc như lời kể chính."
+    },
+    {
+      "source_unit_id": "u003",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u021",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u036",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u056",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u073",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u092",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u110",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u127",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u141",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u157",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u168",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    },
+    {
+      "source_unit_id": "u181",
+      "kind": "heading",
+      "disposition": "not-spoken",
+      "reason": "Tiêu đề chương (C01–C12); giữ nguyên trong nguồn làm cấu trúc phân chương, không đọc chen vào lời kể."
+    }
+  ]
+}

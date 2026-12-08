@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "film_id": "ai-giu-lich-hen",
+  "title": "Ai giữ lịch hẹn",
+  "upstream_system": "narrative-lab",
+  "upstream_project_id": "PILOT-PL-003",
+  "upstream_path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/final-script.md",
+  "upstream_artifact_version": 1,
+  "upstream_revision": 38,
+  "upstream_approval": "PENDING",
+  "upstream_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "local_source_path": "source.txt",
+  "source_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+  "byte_length": 35918,
+  "line_count": 385,
+  "chapter_count": 12,
+  "estimated_narration_units": 5851,
+  "estimated_duration_minutes": {
+    "basis": "195 whitespace units/min excluding title/framing/headings (upstream estimator, not measured audio)",
+    "point": 30.01,
+    "sensitivity_low": 27.86,
+    "sensitivity_high": 32.51,
+    "measured": false
+  },
+  "read_only_boundary": "Upstream project is read-only; source.txt is an exact byte copy; G5 PENDING permits pre-production validation and pilot-only demo per user request, not full-film production approval."
+}

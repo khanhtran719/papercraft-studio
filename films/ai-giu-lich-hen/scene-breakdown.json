@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "sequences": [
+    {
+      "id": "seq-c01",
+      "chapter_id": "c01",
+      "purpose": "An tự điền tên Duy vào ô thứ năm trước khi hỏi; Thu giữ tờ lịch in chưa đưa lên bàn; An gửi ảnh lịch và nhận tin Duy hỏi ngược giờ về và phạm vi.",
+      "detail": "shot",
+      "initial_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": false,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      }
+    },
+    {
+      "id": "seq-c02",
+      "chapter_id": "c02",
+      "purpose": "Duy phóng to ảnh lịch thấy chữ 'kỹ thuật' dưới tên công ty An–Thu; tới trường gặp chị Mai và cô Hòa nghe thử cây đàn đầu tiên.",
+      "detail": "shot",
+      "initial_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      }
+    },
+    {
+      "id": "seq-c03",
+      "chapter_id": "c03",
+      "purpose": "Khảo sát 4 cây đàn; cô Hòa cần đều tay không cần giống tiếng; tranh luận ngắn giữa An và Duy ở hành lang; An về sớm, Duy ở lại ghi chú.",
+      "detail": "shot",
+      "initial_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      }
+    },
+    {
+      "id": "seq-c04",
+      "chapter_id": "c04",
+      "purpose": "Duy ngồi nghe học sinh Hà chơi đàn, ghi nguyên lời người chơi, giữ ranh giới khi cô Hòa hỏi giao riêng và nhắn hỏi Thu về tiền công.",
+      "detail": "shot",
+      "initial_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      }
+    },
+    {
+      "id": "seq-c05",
+      "chapter_id": "c05",
+      "purpose": "Thu đặt báo giá 32 triệu cạnh ghi chú của Duy; An và Thu thẳng thắn về quyền quyết chuyên môn và ranh giới vốn góp 120/120 triệu.",
+      "detail": "shot",
+      "initial_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      }
+    },
+    {
+      "id": "seq-c06",
+      "chapter_id": "c06",
+      "purpose": "Duy mất khách quen vì người khác gần hơn; tối nhận dự thảo thỏa thuận 8 triệu trả đúng 18/6 từ Thu và chốt với An ghi rõ tên cả hai người.",
+      "detail": "shot",
+      "initial_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      }
+    },
+    {
+      "id": "seq-c07",
+      "chapter_id": "c07",
+      "purpose": "Buổi chiều yên ở xưởng khi Thu chơi thử đàn An chỉnh; bữa trưa An–Duy kể chuyện cũ và lần đầu An để hai ô trống cho Duy tự chọn lịch.",
+      "detail": "shot",
+      "initial_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      }
+    },
+    {
+      "id": "seq-c08",
+      "chapter_id": "c08",
+      "purpose": "Duy chỉnh đàn ở phòng mới tầng 1, giữ phạm vi khi cô Hòa và Hà khác ý; kiểm thử cây đàn An sửa; nghiệm thu 17/6, nhận 8 triệu 18/6 và nhắn khen An.",
+      "detail": "shot",
+      "initial_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      }
+    },
+    {
+      "id": "seq-c09",
+      "chapter_id": "c09",
+      "purpose": "An xem cây đàn mẫu 24 triệu nhưng lịch tiền mặt tháng 6 chỉ còn 6 triệu; An chọn giữ lời hứa chi trả thay vì mua nóng và ghi lại ý tưởng cây đàn mẫu.",
+      "detail": "shot",
+      "initial_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      }
+    },
+    {
+      "id": "seq-c10",
+      "chapter_id": "c10",
+      "purpose": "Duy tới nhà chị Vân làm việc riêng, mua quyển sổ mới, tự viết báo giá hai phương án từ kinh nghiệm của Thu và mở lại quyển tập đàn cũ.",
+      "detail": "shot",
+      "initial_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      }
+    },
+    {
+      "id": "seq-c11",
+      "chapter_id": "c11",
+      "purpose": "Trường chuyển 20 triệu còn lại, tài khoản cuối 50 triệu (không chia lãi); cây đàn mẫu đã bán; cô Hòa gọi xưởng và An không tự điền tên Duy nữa.",
+      "detail": "shot",
+      "initial_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      }
+    },
+    {
+      "id": "seq-c12",
+      "chapter_id": "c12",
+      "purpose": "An nhắn hỏi trước Duy về buổi bàn cây đàn mẫu; cuộc gọi đồng nghiệp ngang hàng; Duy tự ghi tên mình vào lịch chị Vân và để trống giờ hẹn cùng người chơi.",
+      "detail": "shot",
+      "initial_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "sc-c01",
+      "sequence_id": "seq-c01",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "Sáng cuối tháng 2/2024"
+    },
+    {
+      "id": "sc-c02",
+      "sequence_id": "seq-c02",
+      "location_id": "truong-nhac",
+      "story_time": "Sáng thứ năm, cuối tháng 2/2024"
+    },
+    {
+      "id": "sc-c03",
+      "sequence_id": "seq-c03",
+      "location_id": "truong-nhac",
+      "story_time": "Sáng thứ năm, cuối tháng 2/2024"
+    },
+    {
+      "id": "sc-c04",
+      "sequence_id": "seq-c04",
+      "location_id": "truong-nhac",
+      "story_time": "Trưa và chiều thứ năm, cuối tháng 2/2024"
+    },
+    {
+      "id": "sc-c05",
+      "sequence_id": "seq-c05",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "Đầu tháng 3/2024"
+    },
+    {
+      "id": "sc-c06",
+      "sequence_id": "seq-c06",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "Tháng 4/2024"
+    },
+    {
+      "id": "sc-c07",
+      "sequence_id": "seq-c07",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "Tháng 5/2024"
+    },
+    {
+      "id": "sc-c08",
+      "sequence_id": "seq-c08",
+      "location_id": "truong-nhac",
+      "story_time": "Tháng 6/2024"
+    },
+    {
+      "id": "sc-c09",
+      "sequence_id": "seq-c09",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "19/6/2024"
+    },
+    {
+      "id": "sc-c10",
+      "sequence_id": "seq-c10",
+      "location_id": "nha-chi-van",
+      "story_time": "Tuần cuối tháng 6/2024"
+    },
+    {
+      "id": "sc-c11",
+      "sequence_id": "seq-c11",
+      "location_id": "xuong-dan-an-thu",
+      "story_time": "28/6/2024"
+    },
+    {
+      "id": "sc-c12",
+      "sequence_id": "seq-c12",
+      "location_id": "nha-chi-van",
+      "story_time": "Tối cuối tháng 6/2024"
+    }
+  ]
+}

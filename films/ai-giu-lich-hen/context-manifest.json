@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "film_id": "ai-giu-lich-hen",
+  "upstream_project_id": "PILOT-PL-003",
+  "upstream_root": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003",
+  "items": [
+    {
+      "id": "upstream-final-script",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/final-script.md",
+      "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+      "status": "READ_AND_COPIED",
+      "role": "Canonical source text (12 chapters, 385 lines)"
+    },
+    {
+      "id": "upstream-readme",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/README.md",
+      "sha256": null,
+      "status": "READ_SUMMARY",
+      "role": "Delivery summary, review history, and limitations (G5 PENDING, PL-F35 OPEN)"
+    },
+    {
+      "id": "upstream-brief-v2",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/brief-v2.json",
+      "sha256": "a10fd02d2ab4c9fb8791cb2dafc73f8c06b733df5cfdf646fd55a34470a2aa5f",
+      "status": "READ",
+      "role": "Topic, geography (Hà Nội), period (Feb-Jun 2024), perspective, constraints, assumptions"
+    },
+    {
+      "id": "upstream-verification",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/verification.json",
+      "sha256": null,
+      "status": "READ_PARTIAL_L1_120",
+      "role": "Upstream gate statuses, narration estimates, snapshot hashes"
+    },
+    {
+      "id": "upstream-financial-ledger",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/financial-ledger.json",
+      "sha256": "8703678a763268c6866c8de9186c53b82599be409fc358586c5c77a946d8c5fa",
+      "status": "READ",
+      "role": "SIMULATION cash calendar for June 2024 (company & Duy); fictional allocations, not tax/accounting statements"
+    },
+    {
+      "id": "upstream-continuity-map",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/continuity-map.md",
+      "sha256": null,
+      "status": "UNAVAILABLE_PERMISSION_DENIED",
+      "role": "Optional upstream chronology map; not read due to user permission denial. Continuity ledger derived directly from full final-script.md."
+    },
+    {
+      "id": "upstream-architecture",
+      "path": "/Users/trankhanh/MyFolder/narrative-lab/projects/PILOT-PL-003/architecture.md",
+      "sha256": "ec1ab6848a79aaa7bb9dffb574b884872eab9354e3fe56f96f4a45272ac17ed3",
+      "status": "NOT_READ_OPTIONAL",
+      "role": "Optional upstream architecture notes; full canonical text read directly."
+    }
+  ],
+  "limitations": [
+    "Upstream G5 is PENDING; no human acceptance of final script recorded at Narrative Lab.",
+    "continuity-map.md was not read (permission denied); all chronology/continuity facts are traced directly to source.txt.",
+    "financial-ledger.json is labeled SIMULATION and must never be presented as real industry benchmarks or profit."
+  ]
+}

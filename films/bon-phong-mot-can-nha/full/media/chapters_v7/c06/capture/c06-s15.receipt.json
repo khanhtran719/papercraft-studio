@@ -1,0 +1,26 @@
+{
+  "shot": "c06-s15",
+  "start_frame": 2299,
+  "end_frame": 2438,
+  "frames": 139,
+  "binding": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": "full-v7-c06",
+    "scope": "sequence:seq-c06",
+    "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+  },
+  "input_manifest_sha256": "960f22a9135d59e3402f8d12100e5c75716c6ffcf39ad1ed59ad0d8da051ab23",
+  "sha256": "aafb0b3a65e1dba42eb3a58fc393e95d56928f2b9c2f526516f487e046aca6fa",
+  "bytes": 6467444,
+  "elapsed_seconds": 6.808853457999987,
+  "status": "PASS",
+  "capture": {
+    "ok": true,
+    "frames": 139,
+    "wi": 0,
+    "heroPos": null,
+    "elapsed": 3.338234624999984,
+    "mode": "quantizer"
+  }
+}

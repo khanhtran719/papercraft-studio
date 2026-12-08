@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "sha256": "68f9d23925290feb41a66ef4ffbf33e3825e14829fe46f5f68621d5c2b3f0fce",
+  "frames": 6522,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "pts_max_error": 3.333333467026023e-07,
+  "full_decode": "PASS",
+  "audio_content": {
+    "status": "PASS",
+    "channels": [
+      {
+        "channel": 0,
+        "correlation": 0.9997501728926714,
+        "rmse": 0.00202869729275587
+      },
+      {
+        "channel": 1,
+        "correlation": 0.9997645842134962,
+        "rmse": 0.0019699521830776573
+      }
+    ],
+    "minimum_correlation": 0.97
+  },
+  "master_sha256": "4966def8acd2cfe3588aeb361121e4ea2811fb2e123d9ddd1965aaa343d0e821",
+  "master_samples": 10435200,
+  "decoded_samples": 10435200,
+  "aac_tail_samples": 0,
+  "subtitle_policy": "required",
+  "subtitle_cues": 54,
+  "limitations": [
+    "No full-speed viewing/listening",
+    "PCM endpoint check does not establish voice quality",
+    "No human acceptance"
+  ],
+  "binding": {
+    "film_id": "bon-phong-mot-can-nha",
+    "revision": "full-v7-c04",
+    "scope": "sequence:seq-c04",
+    "source_sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+    "profile_sha256": "8527cddc5bf18482e3286114187a512afdd42cf6d66338e30131f9780e3614e4"
+  },
+  "input_manifest_sha256": "45b95dbcf026050f7f46bb9611b921eb3f415b3cda84ad3c4ad9f1d6b54b2f12",
+  "post_input_manifest_sha256": "4ece0d6cdb40b60f9df56bd7b578ee0c398f9b1f94b920f4bb91f3163030fb7f",
+  "media": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/capture/pilot.mp4",
+  "mix_gain_db": 0.5199999999999996,
+  "mix_measurement": {
+    "input_i": "-18.52",
+    "input_tp": "-3.00",
+    "input_lra": "3.50",
+    "input_thresh": "-29.03",
+    "output_i": "-17.76",
+    "output_tp": "-1.50",
+    "output_lra": "3.10",
+    "output_thresh": "-28.21",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.24"
+  },
+  "elapsed_seconds": 128.41565687500406
+}

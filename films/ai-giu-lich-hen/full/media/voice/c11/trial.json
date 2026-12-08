@@ -1,0 +1,1173 @@
+{
+  "plan": {
+    "schema": "lucylab-trial-v1",
+    "endpoint": "https://api.lucylab.io/json-rpc",
+    "model": "lucyV1",
+    "block_version": 0,
+    "voice_id": "vobfq29MDccJJPpsVLHZxV",
+    "speed": 1,
+    "source_sha256": "d49c3153de8bdb74d7645bdab755d09ccdd4bec52a9b7e2610627eae8162d11d",
+    "total_sentences": 33,
+    "cues": [
+      {
+        "id": "c0001",
+        "start": 0,
+        "end": 67,
+        "text": "Ngày hai mươi tám tháng sáu, Thu báo tiền còn lại của trường đã về.",
+        "key": "103210ff1f29e5c807ccb4fe0a2281e5323dda5a1136a455ba1180c9f6c3ef55"
+      },
+      {
+        "id": "c0002",
+        "start": 68,
+        "end": 122,
+        "text": "An đang lau dụng cụ, hỏi cô Hòa có nhắn thêm gì không.",
+        "key": "7b4a7da42fa54d19fab2740a03d9fad6114f3be89277004688e87660027d101f"
+      },
+      {
+        "id": "c0003",
+        "start": 124,
+        "end": 140,
+        "text": "“Chị Mai chuyển.",
+        "key": "edf1936d544e99a8ac4bb068e584cb1f4a9d18542732de8dcd3840350a4bce09"
+      },
+      {
+        "id": "c0004",
+        "start": 141,
+        "end": 159,
+        "text": "Cô Hòa chưa nhắn.”",
+        "key": "5973714158e3481d071d088e631f9090ae346100d4583b954e6b379eb392a740"
+      },
+      {
+        "id": "c0005",
+        "start": 161,
+        "end": 172,
+        "text": "An gật đầu.",
+        "key": "021a6e43828948b6a7b8e365a0c854f99acdde36a7cc0ec5ca50c4e9e087f812"
+      },
+      {
+        "id": "c0006",
+        "start": 173,
+        "end": 275,
+        "text": "Việc đã được trường nhận đủ từ ngày hai mươi; khoản tiền hôm nay khép một phần khác của cùng hợp đồng.",
+        "key": "bbb95d5d32b2c317d5f4b9bcdb2972428fb8c26d7af2165bff7774d15263bbb4"
+      },
+      {
+        "id": "c0007",
+        "start": 276,
+        "end": 380,
+        "text": "Anh vẫn chờ một câu về cách chơi, như thể biên bản và chuyển khoản chưa nói đến phần anh muốn nghe nhất.",
+        "key": "4adcde7bafb42ea3a1380363dac2b32f755a2892c01e3daf4abadeec4007439a"
+      },
+      {
+        "id": "c0008",
+        "start": 382,
+        "end": 499,
+        "text": "Tài khoản xưởng cuối đợt ấy có năm mươi triệu, sau khi cả tiền các việc khác về và những khoản chi trong lịch đã trả.",
+        "key": "428476a52394b6239aca29e3224f39458614e6eb34c94158cef84a99435f1b31"
+      },
+      {
+        "id": "c0009",
+        "start": 500,
+        "end": 570,
+        "text": "Thu ghi số ấy vào bảng, để nguyên bên cạnh danh sách nghĩa vụ sắp tới.",
+        "key": "c016b2eecaefb5a1321d220b7d27e02cd6ba6fd7fc7a32a6606657f8a7a44b63"
+      },
+      {
+        "id": "c0010",
+        "start": 571,
+        "end": 613,
+        "text": "Hai người không lấy nó làm số lãi để chia.",
+        "key": "4a9a695f4108be79675f5ac54fc37ad14e127ebc9f88858c41a3518974c47cbd"
+      },
+      {
+        "id": "c0011",
+        "start": 615,
+        "end": 662,
+        "text": "Người bán cây đàn cũ báo đã có người khác nhận.",
+        "key": "167e1279f0f23ba22a6e10400d161daf08f0b9f42bed2447fb0bc72fe5f030b6"
+      },
+      {
+        "id": "c0012",
+        "start": 663,
+        "end": 696,
+        "text": "An đọc tin, đặt điện thoại xuống.",
+        "key": "30af8c3835ea5052b783fe4326b1517990a0cd9e9000b2a4d670e6e8e186da88"
+      },
+      {
+        "id": "c0013",
+        "start": 697,
+        "end": 724,
+        "text": "Anh tiếc nhiều hơn dự tính.",
+        "key": "960ba5901e8c33c42774e6816887d4afeead5254a3aea20b72c71aebf19307de"
+      },
+      {
+        "id": "c0014",
+        "start": 725,
+        "end": 770,
+        "text": "Suốt mấy hôm, trong đầu anh đã có chỗ đặt nó.",
+        "key": "6af3e3b097f7466fd372d4998e13075776a3f4d11ad80f9eba3ef8cd45f96a46"
+      },
+      {
+        "id": "c0015",
+        "start": 772,
+        "end": 815,
+        "text": "Thu hỏi có muốn bỏ trang ghi ý tưởng không.",
+        "key": "784c16214bf5210e19eaefa768e554f1ed6d8d465e2a881891efd4a1866cde35"
+      },
+      {
+        "id": "c0016",
+        "start": 817,
+        "end": 824,
+        "text": "“Không.",
+        "key": "a0e6061a7efefdcc6ac2bc6901b2eefa9d1653328854565a6dacdd0ed65b3155"
+      },
+      {
+        "id": "c0017",
+        "start": 825,
+        "end": 839,
+        "text": "Mất cây thôi.”",
+        "key": "729747b9fc782dfcdaf67fc7e5da533d5c7bb363d355de31e07076f86cf8e670"
+      },
+      {
+        "id": "c0018",
+        "start": 841,
+        "end": 889,
+        "text": "Anh nói rồi tự cười vì nghe giống chị hôm trước.",
+        "key": "69dc0f00aefe1869235fbf61b431b2644d0ad3f47e22c95747fb2e1e8176b4b6"
+      },
+      {
+        "id": "c0019",
+        "start": 890,
+        "end": 944,
+        "text": "Nhưng anh không xóa giá hai mươi bốn triệu khỏi trang.",
+        "key": "d083feb8cea8d9399010313e295f80240a8e261ef23a6c0214aa215c33926c79"
+      },
+      {
+        "id": "c0020",
+        "start": 945,
+        "end": 1030,
+        "text": "Một cây khác có thể đắt hơn; kế hoạch không được hưởng mãi mức giá của món đồ đã bán.",
+        "key": "c4a9a56889511342eb9037db1a8883e9350f54726fc81d23f94eba8c764c3c70"
+      },
+      {
+        "id": "c0021",
+        "start": 1032,
+        "end": 1111,
+        "text": "Hai người bàn thử những buổi cho khách tới nghe và thử trước khi chọn cách sửa.",
+        "key": "2aeaeaf308dde1bc772a2da40f3960f51054438bedc01810450ee9299ecb65ad"
+      },
+      {
+        "id": "c0022",
+        "start": 1112,
+        "end": 1220,
+        "text": "Thu muốn biết ai sẽ thật sự đến, buổi ấy tính phí thế nào, việc thường ngày phải nhường bao nhiêu thời gian.",
+        "key": "1a38b0aa1e63687b530ad3f64da6e2b51434b9b5661edac99ff4e531d1a1c9ed"
+      },
+      {
+        "id": "c0023",
+        "start": 1221,
+        "end": 1320,
+        "text": "An muốn tự làm một cây mẫu để giải thích những khác biệt khách thường chỉ gọi chung là “không hay”.",
+        "key": "ac574e9e9029cc9fc50e65b0b7e9126c9483b22249b24a39461bf0a02edf8ad3"
+      },
+      {
+        "id": "c0024",
+        "start": 1321,
+        "end": 1363,
+        "text": "Họ chưa tìm được đáp án, cũng chưa mua gì.",
+        "key": "c4f84a44fb00fdaa8781ee4b1cd0b8dc09a1d60ed15c1775cc9cfc00b3c8499e"
+      },
+      {
+        "id": "c0025",
+        "start": 1365,
+        "end": 1396,
+        "text": "Chiều, cô Hòa gọi vào số xưởng.",
+        "key": "41b3f492a046358d5a2d2b62fb2eabe2ab2e8ab52e44849b8297c9e671e81758"
+      },
+      {
+        "id": "c0026",
+        "start": 1397,
+        "end": 1474,
+        "text": "Cô muốn hẹn kiểm tra lại sau một thời gian sử dụng, hỏi hôm đó ai có thể tới.",
+        "key": "aadd27ff3779cb7ebf34c888ed6407875cee62659180f8e81310c14f5f1b2b7b"
+      },
+      {
+        "id": "c0027",
+        "start": 1475,
+        "end": 1529,
+        "text": "Thu nhìn lịch, chuyển máy cho An để bàn phạm vi trước.",
+        "key": "223fdb53bb19cb42d18ed05667317caf4519a4dc36d9d643bd0cc5b8af038f2b"
+      },
+      {
+        "id": "c0028",
+        "start": 1531,
+        "end": 1550,
+        "text": "An nhận điện thoại.",
+        "key": "b24df9fdeb8c60063fa7a76acf777dc78b95fcc1e75bd913d373eae98bff0e48"
+      },
+      {
+        "id": "c0029",
+        "start": 1551,
+        "end": 1641,
+        "text": "Anh muốn nghe cô nói tên mình, nhưng cô đang hỏi một nơi có thể tiếp tục chịu trách nhiệm.",
+        "key": "c97a568cb74a74d6b33b0be21846b184e4775d80daa9da0c9a60dbe9fce56dea"
+      },
+      {
+        "id": "c0030",
+        "start": 1642,
+        "end": 1693,
+        "text": "Đó cũng là điều anh đã bán cho trường từ tháng hai.",
+        "key": "92936dd252ed37480c745c8d369e9373698af8b16431048c68b151757a55a622"
+      },
+      {
+        "id": "c0031",
+        "start": 1695,
+        "end": 1800,
+        "text": "Anh hỏi cô những thay đổi đã nhận thấy, ghi lại, rồi hẹn sẽ xác nhận người và giờ sau khi đối chiếu lịch.",
+        "key": "3e73ed1bdb4b32492049745650e1b14181e6ff37e59f4616b392a6df929ae32e"
+      },
+      {
+        "id": "c0032",
+        "start": 1801,
+        "end": 1846,
+        "text": "Gác máy, anh kể cho Thu đúng phần cô vừa nói.",
+        "key": "fb04203dd67d86a9493b6aef60437cce0b27c37411cb5574529d69721c99c9bf"
+      },
+      {
+        "id": "c0033",
+        "start": 1847,
+        "end": 1882,
+        "text": "Lần này anh không thêm vào tên Duy.",
+        "key": "dd744eefd06f61dbc638170a15d41f5cc97ca575f144aaa1f680c1139ffac9ae"
+      }
+    ],
+    "identity": "4a8a571934e9319bbabe1ef7a627c587f2274c177698e646384ee5e59300aa41"
+  },
+  "started_at": "2026-12-07T05:57:15.283615+00:00",
+  "cues": [
+    {
+      "id": "c0001",
+      "start": 0,
+      "end": 67,
+      "text": "Ngày hai mươi tám tháng sáu, Thu báo tiền còn lại của trường đã về.",
+      "key": "103210ff1f29e5c807ccb4fe0a2281e5323dda5a1136a455ba1180c9f6c3ef55",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:15.284761+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c9ab6bbee19adf884ae5f1a3b712da4a0f7631fe1d4f640cedea794a7b89bdd2.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 172575,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "2e90351419caa6724daf1a3b44ce77ac36c0d30f7bbaa556c6395da6156d6e2f"
+      },
+      "file": "c0001.wav",
+      "duration_seconds": 3.5953125
+    },
+    {
+      "id": "c0002",
+      "start": 68,
+      "end": 122,
+      "text": "An đang lau dụng cụ, hỏi cô Hòa có nhắn thêm gì không.",
+      "key": "7b4a7da42fa54d19fab2740a03d9fad6114f3be89277004688e87660027d101f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:16.812143+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/79b87e67a5bcfa5a0bfb7d2342e475c10d1074a03710372c0d6fd14ecdcc6cc2.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 150464,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "120def08a07128712108ed9d3c345bce6cbced8f177ec6f2cea61e0123df59fa"
+      },
+      "file": "c0002.wav",
+      "duration_seconds": 3.1346666666666665
+    },
+    {
+      "id": "c0003",
+      "start": 124,
+      "end": 140,
+      "text": "“Chị Mai chuyển.",
+      "key": "edf1936d544e99a8ac4bb068e584cb1f4a9d18542732de8dcd3840350a4bce09",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:18.005470+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/01ac08995608e6a383ddc82eefdd09e9d909b04416ae85afa82ef6eb89b0f933.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 63740,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "f33f1e145aee73d998a4e348b1b4d46a0bff18d3fe551ccd5a7d542fae81d990"
+      },
+      "file": "c0003.wav",
+      "duration_seconds": 1.3279166666666666
+    },
+    {
+      "id": "c0004",
+      "start": 141,
+      "end": 159,
+      "text": "Cô Hòa chưa nhắn.”",
+      "key": "5973714158e3481d071d088e631f9090ae346100d4583b954e6b379eb392a740",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:19.219074+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/2addc8f85058b04cd8ade576f3ce49c959d04e7281ba8bc9b0fda0fe4ee1906b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 53509,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "338262d816af98e4d855e53f23d07efbe7e09ae80d4e6837533382ecab15fc3d"
+      },
+      "file": "c0004.wav",
+      "duration_seconds": 1.1147708333333333
+    },
+    {
+      "id": "c0005",
+      "start": 161,
+      "end": 172,
+      "text": "An gật đầu.",
+      "key": "021a6e43828948b6a7b8e365a0c854f99acdde36a7cc0ec5ca50c4e9e087f812",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:20.250390+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9c1a2b0efc7b1e0ea209ba00989fa2229541e0cbd4611a664c954b0d9147434f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 56400,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "827d0ed0a1ed60b664b96bdcbf412a2315a16862d36f81bc20be4ea207dc9888"
+      },
+      "file": "c0005.wav",
+      "duration_seconds": 1.175
+    },
+    {
+      "id": "c0006",
+      "start": 173,
+      "end": 275,
+      "text": "Việc đã được trường nhận đủ từ ngày hai mươi; khoản tiền hôm nay khép một phần khác của cùng hợp đồng.",
+      "key": "bbb95d5d32b2c317d5f4b9bcdb2972428fb8c26d7af2165bff7774d15263bbb4",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:21.236410+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/64b5212d10a791fcb7501a4578aa23191a39d03476e4ce609aaab8b17222e537.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 245979,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "46a31901f622ec3aee9e2f9d12851e389ad05febc88292ceb2be0b29544e6db4"
+      },
+      "file": "c0006.wav",
+      "duration_seconds": 5.1245625
+    },
+    {
+      "id": "c0007",
+      "start": 276,
+      "end": 380,
+      "text": "Anh vẫn chờ một câu về cách chơi, như thể biên bản và chuyển khoản chưa nói đến phần anh muốn nghe nhất.",
+      "key": "4adcde7bafb42ea3a1380363dac2b32f755a2892c01e3daf4abadeec4007439a",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:22.754951+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7273e2f5642063283c90ddc6d8e75462435d8a9118456a9c8e803880dc8416ac.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 237406,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e4a462769fb07fa863a160b0aa85e3b816dd1eebf21f1ad67925f84ef5180523"
+      },
+      "file": "c0007.wav",
+      "duration_seconds": 4.9459583333333335
+    },
+    {
+      "id": "c0008",
+      "start": 382,
+      "end": 499,
+      "text": "Tài khoản xưởng cuối đợt ấy có năm mươi triệu, sau khi cả tiền các việc khác về và những khoản chi trong lịch đã trả.",
+      "key": "428476a52394b6239aca29e3224f39458614e6eb34c94158cef84a99435f1b31",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:24.307985+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b29371f988bc1da9907349e71a24b0ade6c5577d8bdd64d05405d36fed5af673.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 322783,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e2cfe702749cd0a50a9b5b6cad5592f4d0468844342ba616cadbe71acb8ec37f"
+      },
+      "file": "c0008.wav",
+      "duration_seconds": 6.724645833333334
+    },
+    {
+      "id": "c0009",
+      "start": 500,
+      "end": 570,
+      "text": "Thu ghi số ấy vào bảng, để nguyên bên cạnh danh sách nghĩa vụ sắp tới.",
+      "key": "c016b2eecaefb5a1321d220b7d27e02cd6ba6fd7fc7a32a6606657f8a7a44b63",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:26.639382+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/51e22cb31c9309a6e68ab4bd895b8d4f8a67298418a04944726ca60b68e65067.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 188974,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e3e6df40b2e639446d0c830ce25248e6946795a446679a481b9bc1f8b2d4b0f5"
+      },
+      "file": "c0009.wav",
+      "duration_seconds": 3.936958333333333
+    },
+    {
+      "id": "c0010",
+      "start": 571,
+      "end": 613,
+      "text": "Hai người không lấy nó làm số lãi để chia.",
+      "key": "4a9a695f4108be79675f5ac54fc37ad14e127ebc9f88858c41a3518974c47cbd",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:27.983262+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c0ab900e0982769bb74bb8dd501904bc5996a0f6a3660736eab49702e7652afd.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 98804,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "d6c59b406a8e97b5654eac66a1871f90e44fdd3710d17ab17f181ec044c9e6df"
+      },
+      "file": "c0010.wav",
+      "duration_seconds": 2.0584166666666666
+    },
+    {
+      "id": "c0011",
+      "start": 615,
+      "end": 662,
+      "text": "Người bán cây đàn cũ báo đã có người khác nhận.",
+      "key": "167e1279f0f23ba22a6e10400d161daf08f0b9f42bed2447fb0bc72fe5f030b6",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:29.279157+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/78475584375b8db739b2922e2728cd6eab2de78df3cdbe8b3a6e70e57598dc8c.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 111823,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "d6028215693c9030112515117e386c75cbb9cd173593cda838efb54ef28a4b6e"
+      },
+      "file": "c0011.wav",
+      "duration_seconds": 2.329645833333333
+    },
+    {
+      "id": "c0012",
+      "start": 663,
+      "end": 696,
+      "text": "An đọc tin, đặt điện thoại xuống.",
+      "key": "30af8c3835ea5052b783fe4326b1517990a0cd9e9000b2a4d670e6e8e186da88",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:30.729926+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/86ea7daac56c41a0521ef6715f9dfa739bf2a1799b30d038493faab739cd6820.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 101682,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9e65074b26c2e4969eec0af6a6b8bb3b771b51ad5ed854bbf479ebad2d510bde"
+      },
+      "file": "c0012.wav",
+      "duration_seconds": 2.118375
+    },
+    {
+      "id": "c0013",
+      "start": 697,
+      "end": 724,
+      "text": "Anh tiếc nhiều hơn dự tính.",
+      "key": "960ba5901e8c33c42774e6816887d4afeead5254a3aea20b72c71aebf19307de",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:32.343783+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/444ef40378596668f3ddbd0327c45f1fafb72a8c21ef5dced5594d0284e0f059.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 69651,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "b38b59771c63b90e46d44cfdb081c96ee1fcd6f457c1c688b154356109182091"
+      },
+      "file": "c0013.wav",
+      "duration_seconds": 1.4510625
+    },
+    {
+      "id": "c0014",
+      "start": 725,
+      "end": 770,
+      "text": "Suốt mấy hôm, trong đầu anh đã có chỗ đặt nó.",
+      "key": "6af3e3b097f7466fd372d4998e13075776a3f4d11ad80f9eba3ef8cd45f96a46",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:33.466778+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/161973deaf6840c349579cb8f0eb6ae908df4b7b16187a5ff67a1c1fa3d49b0b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 140561,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9fac016c9bf2e915771cc845bad24b464d763742a256ed1693ee014b08898962"
+      },
+      "file": "c0014.wav",
+      "duration_seconds": 2.928354166666667
+    },
+    {
+      "id": "c0015",
+      "start": 772,
+      "end": 815,
+      "text": "Thu hỏi có muốn bỏ trang ghi ý tưởng không.",
+      "key": "784c16214bf5210e19eaefa768e554f1ed6d8d465e2a881891efd4a1866cde35",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:35.004539+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c4a354f3c93afe0657d90efbbd7476064576ec9c072328898352ee5b9b07bc55.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 125505,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "92b8d208c7ca4bd053abd43dae3950db246be7fea771c9e67af0f3cc5d79b95a"
+      },
+      "file": "c0015.wav",
+      "duration_seconds": 2.6146875
+    },
+    {
+      "id": "c0016",
+      "start": 817,
+      "end": 824,
+      "text": "“Không.",
+      "key": "a0e6061a7efefdcc6ac2bc6901b2eefa9d1653328854565a6dacdd0ed65b3155",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:36.527019+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/d93a30cd0cd74322fb513771009ae879747099c1701c296cd6014bf5c9109a1f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 15572,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "044f8c24c0fd9492c5849e499eb0becddd1750079cb5c9acf61ba0386799b89f"
+      },
+      "file": "c0016.wav",
+      "duration_seconds": 0.3244166666666667
+    },
+    {
+      "id": "c0017",
+      "start": 825,
+      "end": 839,
+      "text": "Mất cây thôi.”",
+      "key": "729747b9fc782dfcdaf67fc7e5da533d5c7bb363d355de31e07076f86cf8e670",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:37.140029+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/92300b27d120cae9739dc218d2e29ce46632376a48db8efb90562f1c1f161da9.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 36970,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1c04e8419aa24ea83735ecc6b955f0b7710c86d1b6d653b43051c25f55b299bd"
+      },
+      "file": "c0017.wav",
+      "duration_seconds": 0.7702083333333334
+    },
+    {
+      "id": "c0018",
+      "start": 841,
+      "end": 889,
+      "text": "Anh nói rồi tự cười vì nghe giống chị hôm trước.",
+      "key": "69dc0f00aefe1869235fbf61b431b2644d0ad3f47e22c95747fb2e1e8176b4b6",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:38.263591+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/6b7093df65638b31e0232fc9b155ac63723ed684925c474b28af4766d2175466.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 160349,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9985d4115b5bac6aef4fbddc45a0bcafd44861aac04a7614199900d169fe86e8"
+      },
+      "file": "c0018.wav",
+      "duration_seconds": 3.3406041666666666
+    },
+    {
+      "id": "c0019",
+      "start": 890,
+      "end": 944,
+      "text": "Nhưng anh không xóa giá hai mươi bốn triệu khỏi trang.",
+      "key": "d083feb8cea8d9399010313e295f80240a8e261ef23a6c0214aa215c33926c79",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:39.807119+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/eb0eb1d9fb7471a1e80c4064e7025874b517626e3e397c5ba21a640b606a1941.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 136659,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "ea182f2ca248a650c0278d1789b0a5121042d90b0dced4488ef9d933a61910d9"
+      },
+      "file": "c0019.wav",
+      "duration_seconds": 2.8470625
+    },
+    {
+      "id": "c0020",
+      "start": 945,
+      "end": 1030,
+      "text": "Một cây khác có thể đắt hơn; kế hoạch không được hưởng mãi mức giá của món đồ đã bán.",
+      "key": "c4a9a56889511342eb9037db1a8883e9350f54726fc81d23f94eba8c764c3c70",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:42.245369+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/67826499a263a18bfebd1b197341aec488ab794047b3f2cb9c78f16fbdb13fd4.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 228502,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "fd0db874439a0387a63beb7d5cf14bc67dd402b447e0b36dfb9672fd2d1ff5ee"
+      },
+      "file": "c0020.wav",
+      "duration_seconds": 4.760458333333333
+    },
+    {
+      "id": "c0021",
+      "start": 1032,
+      "end": 1111,
+      "text": "Hai người bàn thử những buổi cho khách tới nghe và thử trước khi chọn cách sửa.",
+      "key": "2aeaeaf308dde1bc772a2da40f3960f51054438bedc01810450ee9299ecb65ad",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:43.701167+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7fe06fd5fc4eecca020ac5ff78052acd06e92100578291e695eace534b8d7c47.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 215633,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "8c18a419f0d44d23a757e99e80fac047ec949cc4fa5193e20d7782af26f8630a"
+      },
+      "file": "c0021.wav",
+      "duration_seconds": 4.492354166666667
+    },
+    {
+      "id": "c0022",
+      "start": 1112,
+      "end": 1220,
+      "text": "Thu muốn biết ai sẽ thật sự đến, buổi ấy tính phí thế nào, việc thường ngày phải nhường bao nhiêu thời gian.",
+      "key": "1a38b0aa1e63687b530ad3f64da6e2b51434b9b5661edac99ff4e531d1a1c9ed",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:45.103010+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e0ff8b980486d59c84341705c04bd52b938b7b20e8f6084e82db557e8e51ef6f.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 307908,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a84628b636bf7537d640cdbcc94c3dfcbbb1d4dca852439aada0d0405c0e9f85"
+      },
+      "file": "c0022.wav",
+      "duration_seconds": 6.41475
+    },
+    {
+      "id": "c0023",
+      "start": 1221,
+      "end": 1320,
+      "text": "An muốn tự làm một cây mẫu để giải thích những khác biệt khách thường chỉ gọi chung là “không hay”.",
+      "key": "ac574e9e9029cc9fc50e65b0b7e9126c9483b22249b24a39461bf0a02edf8ad3",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:46.779003+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/fcde6ad34f194190702bc2ab3a632281a18dc99a58d4d2870133b5fb89a3a30e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 238214,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "831d4420220e53f38152d5b14f91ca65bcfd6b815fea4031c92718d4ff7141fb"
+      },
+      "file": "c0023.wav",
+      "duration_seconds": 4.962791666666667
+    },
+    {
+      "id": "c0024",
+      "start": 1321,
+      "end": 1363,
+      "text": "Họ chưa tìm được đáp án, cũng chưa mua gì.",
+      "key": "c4f84a44fb00fdaa8781ee4b1cd0b8dc09a1d60ed15c1775cc9cfc00b3c8499e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:48.422792+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/5b3e34eeff3151f5a8869643381bf4d7787b47212f49cccf714246de148f8172.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 137595,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "cb85892600a40fd9bf97f826c700b3231f842b19bbc40c74be02800443be3138"
+      },
+      "file": "c0024.wav",
+      "duration_seconds": 2.8665625
+    },
+    {
+      "id": "c0025",
+      "start": 1365,
+      "end": 1396,
+      "text": "Chiều, cô Hòa gọi vào số xưởng.",
+      "key": "41b3f492a046358d5a2d2b62fb2eabe2ab2e8ab52e44849b8297c9e671e81758",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:49.678838+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/4bfab7979b9a74f13d618427e9d9a861cf61fe30498c4be46a0f5ae70f50eba6.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 100077,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6ca643e82dc538fa1939fdcb7ab7498a49ad9377cb6f55d5de8cc74a386c5395"
+      },
+      "file": "c0025.wav",
+      "duration_seconds": 2.0849375
+    },
+    {
+      "id": "c0026",
+      "start": 1397,
+      "end": 1474,
+      "text": "Cô muốn hẹn kiểm tra lại sau một thời gian sử dụng, hỏi hôm đó ai có thể tới.",
+      "key": "aadd27ff3779cb7ebf34c888ed6407875cee62659180f8e81310c14f5f1b2b7b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:50.743555+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/3726c3102f567db64bd38ded8adcc32e5b7173debf760d1c0907f2d22d0836c0.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 202687,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "3c3c8997af77a110bd4268eeaeb5b6570da5a75bbd7c230999394504c4f6266e"
+      },
+      "file": "c0026.wav",
+      "duration_seconds": 4.222645833333333
+    },
+    {
+      "id": "c0027",
+      "start": 1475,
+      "end": 1529,
+      "text": "Thu nhìn lịch, chuyển máy cho An để bàn phạm vi trước.",
+      "key": "223fdb53bb19cb42d18ed05667317caf4519a4dc36d9d643bd0cc5b8af038f2b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:53.286878+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9eeec416bb50e8c6ff61cafccecccbf0aad46ed6f9759892a75c1daeba880190.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 146056,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "43938ff1fa2481a05b5da6495b1de98afcb5c85603f4a5279d0b33d7ae493720"
+      },
+      "file": "c0027.wav",
+      "duration_seconds": 3.0428333333333333
+    },
+    {
+      "id": "c0028",
+      "start": 1531,
+      "end": 1550,
+      "text": "An nhận điện thoại.",
+      "key": "b24df9fdeb8c60063fa7a76acf777dc78b95fcc1e75bd913d373eae98bff0e48",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:55.712656+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ec6d792a84077d4fa850fc58bdeb6f5b2a3229bc9316b5c240baf6b05a488f23.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 48313,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "c605200abe0f6dd61d95e776b471c79923ec055cc88f8818e88a3733716d86f4"
+      },
+      "file": "c0028.wav",
+      "duration_seconds": 1.0065208333333333
+    },
+    {
+      "id": "c0029",
+      "start": 1551,
+      "end": 1641,
+      "text": "Anh muốn nghe cô nói tên mình, nhưng cô đang hỏi một nơi có thể tiếp tục chịu trách nhiệm.",
+      "key": "c97a568cb74a74d6b33b0be21846b184e4775d80daa9da0c9a60dbe9fce56dea",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:56.679861+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/0ddac0f364a36eefe56da2589c30cb320b96532f9ca912b9e0f1b1db5e890b97.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 219610,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "82a2beb9430424d06b3da818dc39155bf2a2ca71037ec9f141cfbdeec24a496d"
+      },
+      "file": "c0029.wav",
+      "duration_seconds": 4.575208333333333
+    },
+    {
+      "id": "c0030",
+      "start": 1642,
+      "end": 1693,
+      "text": "Đó cũng là điều anh đã bán cho trường từ tháng hai.",
+      "key": "92936dd252ed37480c745c8d369e9373698af8b16431048c68b151757a55a622",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:58.154362+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/3fde845313e339fa1067820216f3647f8b868661acf6fb5ff5ec102280571801.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 133557,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "29a01dfa59197ac184775e4cae5b3e3993bd816723ad8f7ffe4d910cdb775426"
+      },
+      "file": "c0030.wav",
+      "duration_seconds": 2.7824375
+    },
+    {
+      "id": "c0031",
+      "start": 1695,
+      "end": 1800,
+      "text": "Anh hỏi cô những thay đổi đã nhận thấy, ghi lại, rồi hẹn sẽ xác nhận người và giờ sau khi đối chiếu lịch.",
+      "key": "3e73ed1bdb4b32492049745650e1b14181e6ff37e59f4616b392a6df929ae32e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:57:59.489666+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/75bfe8229db860317cb0ef4fc808dfed998aed082f41a91c7b304a14b1d82401.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 275193,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "216f21e4afca76a84f8199c5435fc583fa8dedd46d3620214def02475c0ca02a"
+      },
+      "file": "c0031.wav",
+      "duration_seconds": 5.7331875
+    },
+    {
+      "id": "c0032",
+      "start": 1801,
+      "end": 1846,
+      "text": "Gác máy, anh kể cho Thu đúng phần cô vừa nói.",
+      "key": "fb04203dd67d86a9493b6aef60437cce0b27c37411cb5574529d69721c99c9bf",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:58:01.040517+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/147238bceb54ac8747e0a941368a0bef7f3916d1b37541425f0ba25e48974a68.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 145591,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "73901a192cba8b961e0335bac9a758807a8bb8344189acc21fe5e363f6c0aa98"
+      },
+      "file": "c0032.wav",
+      "duration_seconds": 3.033145833333333
+    },
+    {
+      "id": "c0033",
+      "start": 1847,
+      "end": 1882,
+      "text": "Lần này anh không thêm vào tên Duy.",
+      "key": "dd744eefd06f61dbc638170a15d41f5cc97ca575f144aaa1f680c1139ffac9ae",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-07T05:58:02.469610+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/f208dbe4fd4bdae0c9281e02507e9b3ed6b2f56c9d64649d79611b9d01c0af6e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 98732,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1e918ccb19f24e111080494ef88d2ed99d26435a064a23da4be23e8e26eb96d9"
+      },
+      "file": "c0033.wav",
+      "duration_seconds": 2.0569166666666665
+    }
+  ]
+}

@@ -76,3 +76,12 @@ Sau mỗi phase commit source/manifests nhỏ khi có Git. Không commit audio/v
 ## Adapter chung hiện hành
 
 Xem [runtime capture](../../../../runtime/README.md). `scripts/render_runtime_pilot.py` là migration adapter cho đúng hai pilot tham chiếu; `scripts/verify_runtime_pilots.py` kiểm source/timeline/PCM và decode mọi frame đối chiếu. Với phim mới, truyền contact validator và dependency inputs đúng scope. Không dùng receipt của migration làm nghiệm thu mới.
+
+## Vận hành capture nhiều chương (WebCodecs / macOS)
+
+Kinh nghiệm đã kiểm chứng qua 19 chương phim đầy đủ (`Ai giữ lịch hẹn` 12 chương + `Bốn phòng, một căn nhà` 7 chương):
+
+1. **Điều kiện `--resume` đúng khi phiên bị ngắt giữa chừng:** Trong adapter nhiều chương, kiểm `(cap_dir / "input-manifest.json").exists() or (cap_dir / "manifest.json").exists()` (không chỉ kiểm `manifest.json` cuối cùng, vì file này chỉ ghi sau khi đủ 100% shot). Khi một shot treo/lỗi nửa chừng, xóa duy nhất file `.h264`/`.partial.mp4` rỗng của shot hỏng rồi chạy `--resume` để giữ toàn bộ tiền tố shot đã có receipt hợp lệ.
+2. **Giữ phiên Chrome gọn theo từng chương:** Trên macOS VideoToolbox, chạy quá nhiều shot nối tiếp trong một tab có thể gặp `OperationError: Encoder initialization error` hoặc treo encoder. Chạy mỗi chương (~30–45 shot) trong một phiên browser mới; không chạy `capture` và `finish` đồng thời nếu dùng chung `active-timeline.json`.
+3. **Đồng bộ `active-timeline.json` & dọn file tạm theo chương:** Luôn ghi lại `active-timeline.json` từ `timeline.json` của đúng chương trước khi gọi `finish(...)` để tránh lỗi stale input. Sau khi chương đạt `verify_media: PASS`, chạy `--cleanup` dọn `.h264`, `voice-48k/`, `stems/` và segment lẻ để giữ dung lượng đĩa gọn, đồng thời **luôn giữ cache WAV gốc (`media/voice/`)** đã tổng hợp để tái dựng mà không gọi lại TTS.
+4. **Soát contact sheet từng chương trước `concat-full`:** Trước khi nối bản phim đầy đủ, trích contact sheet các khung trọng điểm mỗi chương (tiêu đề mở chương, nhãn tên nhân vật, đạo cụ chữ/sổ/lịch, đoạn hồi ức đen trắng, cảnh đi bộ/chuyển động) để phát hiện và sửa sớm lỗi che khuất hoặc lệch bố cục; sau khi bản `final/*.mp4` hoàn tất và kiểm định xong mới dọn các `pilot.mp4` từng chương trùng lặp.

@@ -1,0 +1,26 @@
+{
+  "shot": "c01-s17",
+  "start_frame": 2790,
+  "end_frame": 2982,
+  "frames": 192,
+  "binding": {
+    "film_id": "quan-cua-nhung-nguoi-quay-lai",
+    "revision": "full-v7-c01",
+    "scope": "sequence:seq-c01",
+    "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+    "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+  },
+  "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+  "sha256": "4be55353d3da781ce9dee01be6428de17367371e33dc55bc1dcc5ee710046d3c",
+  "bytes": 9633636,
+  "elapsed_seconds": 8.361079458000006,
+  "status": "PASS",
+  "capture": {
+    "ok": true,
+    "frames": 192,
+    "wi": 0,
+    "heroPos": null,
+    "elapsed": 4.592281291999996,
+    "mode": "quantizer"
+  }
+}

@@ -1,0 +1,3702 @@
+{
+  "schema_version": 1,
+  "scope": "full-film",
+  "shots": [
+    {
+      "id": "c01-s01",
+      "scene_id": "sc-c01",
+      "beat_ids": [
+        "b-c01-s01"
+      ],
+      "purpose": "Viết tên Duy và kéo nét ngang — An viết tên Duy vào ô thứ năm rồi kéo nét ngang qua hai dòng trên tờ lịch xưởng.",
+      "subject_ids": [
+        "an",
+        "to-lich-xuong",
+        "but-bi"
+      ],
+      "visible_action": "An viết tên Duy vào ô thứ năm rồi kéo nét ngang qua hai dòng trên tờ lịch xưởng.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, to-lich-xuong, but-bi.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Viết tên Duy và kéo nét ngang",
+        "movement": "Slow push-in về mặt bàn và tờ lịch",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 18.7,
+        "basis": "Ước tính từ 56 từ (u004..u005) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue001",
+        "cue002"
+      ],
+      "action_run_ids": [
+        "act-c01-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": false,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "to-lich-xuong.crossed_line",
+          "from": false,
+          "to": true,
+          "reason": "An kéo nét ngang nối tên mình và Duy",
+          "source_unit_ids": [
+            "u004"
+          ]
+        }
+      ],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "to-lich-xuong",
+        "but-bi"
+      ]
+    },
+    {
+      "id": "c01-s02",
+      "scene_id": "sc-c01",
+      "beat_ids": [
+        "b-c01-s02"
+      ],
+      "purpose": "Thu đứng chờ bên máy in — Thu chờ xác nhận giờ gửi chị Mai; An gật ra hiệu gửi trước, Thu bấm máy in.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "may-in"
+      ],
+      "visible_action": "Thu chờ xác nhận giờ gửi chị Mai; An gật ra hiệu gửi trước, Thu bấm máy in.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể an, thu, may-in.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu đứng chờ bên máy in",
+        "movement": "Pan nhẹ sang phải lộ Thu bên máy in",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 20.6,
+        "basis": "Ước tính từ 62 từ (u006..u006) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue003"
+      ],
+      "action_run_ids": [
+        "act-c01-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "desk"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "an.gaze",
+          "from": "desk",
+          "to": "thu",
+          "reason": "An quay sang ra hiệu cho Thu gửi trước",
+          "source_unit_ids": [
+            "u006"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "may-in"
+      ]
+    },
+    {
+      "id": "c01-s03",
+      "scene_id": "sc-c01",
+      "beat_ids": [
+        "b-c01-s03"
+      ],
+      "purpose": "Tờ lịch dừng trên tay Thu — Thu hỏi 'Anh ấy nhận rồi à?', An đáp 'Để tôi gọi.'; tờ lịch in ra, Thu cầm giữ chưa đặt lên bàn.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "to-lich-in",
+        "may-in"
+      ],
+      "visible_action": "Thu hỏi 'Anh ấy nhận rồi à?', An đáp 'Để tôi gọi.'; tờ lịch in ra, Thu cầm giữ chưa đặt lên bàn.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể thu, an, to-lich-in, may-in.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tờ lịch dừng trên tay Thu",
+        "movement": "Static hold nhấn mạnh cử chỉ dừng tay của Thu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 8.6,
+        "basis": "Ước tính từ 23 từ (u007..u010) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue004",
+        "cue005",
+        "cue006",
+        "cue007"
+      ],
+      "action_run_ids": [
+        "act-c01-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "may-in",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "to-lich-in.owner",
+          "from": "may-in",
+          "to": "thu",
+          "reason": "Thu cầm tờ lịch vừa in nhưng chưa đưa lên bàn",
+          "source_unit_ids": [
+            "u007"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "to-lich-in",
+        "may-in"
+      ]
+    },
+    {
+      "id": "c01-s04",
+      "scene_id": "sc-c01",
+      "beat_ids": [
+        "b-c01-s04"
+      ],
+      "purpose": "Bác xe ôm ngoài cửa và ảnh lịch gửi Duy — An nhìn ra bác xe ôm ngồi chờ khách ngoài cửa kính, quay lại chụp tờ lịch gửi riêng cho Duy.",
+      "subject_ids": [
+        "an",
+        "xe-om",
+        "dien-thoai-an",
+        "to-lich-xuong"
+      ],
+      "visible_action": "An nhìn ra bác xe ôm ngồi chờ khách ngoài cửa kính, quay lại chụp tờ lịch gửi riêng cho Duy.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "over-the-shoulder tại xuong-dan-an-thu, cân bằng chủ thể an, xe-om, dien-thoai-an, to-lich-xuong.",
+      "shot_type": "over-the-shoulder",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bác xe ôm ngoài cửa và ảnh lịch gửi Duy",
+        "movement": "OTS qua vai An ra cửa kính rồi thu về bàn",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 25.2,
+        "basis": "Ước tính từ 77 từ (u011..u012) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue008",
+        "cue009"
+      ],
+      "action_run_ids": [
+        "act-c01-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dien-thoai-an.owner",
+          "from": "ban-lam-viec",
+          "to": "an",
+          "reason": "An nhấc điện thoại chụp tờ lịch gửi Duy",
+          "source_unit_ids": [
+            "u011"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "xe-om",
+        "dien-thoai-an",
+        "to-lich-xuong"
+      ]
+    },
+    {
+      "id": "c01-s05",
+      "scene_id": "sc-c01",
+      "beat_ids": [
+        "b-c01-s05"
+      ],
+      "purpose": "Xưởng năm đầu và tin nhắn hỏi ngược của Duy — Không gian xưởng An–Thu có bộ máy đàn trên giá; điện thoại sáng lên tin Duy hỏi giờ về và danh sách việc cần làm.",
+      "subject_ids": [
+        "an",
+        "bo-may-dan",
+        "dien-thoai-an"
+      ],
+      "visible_action": "Không gian xưởng An–Thu có bộ máy đàn trên giá; điện thoại sáng lên tin Duy hỏi giờ về và danh sách việc cần làm.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, bo-may-dan, dien-thoai-an.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Xưởng năm đầu và tin nhắn hỏi ngược của Duy",
+        "movement": "Slow pull-back lộ toàn xưởng và bộ máy đàn trên giá",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 80.9,
+        "basis": "Ước tính từ 258 từ (u013..u020) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue010",
+        "cue011",
+        "cue012",
+        "cue013",
+        "cue014",
+        "cue015",
+        "cue016",
+        "cue017"
+      ],
+      "action_run_ids": [
+        "act-c01-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "thu"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "to-lich-xuong.crossed_line": true,
+        "to-lich-in.owner": "thu",
+        "dien-thoai-an.owner": "an",
+        "an.gaze": "desk"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "an.gaze",
+          "from": "thu",
+          "to": "desk",
+          "reason": "An nhìn màn hình tin nhắn của Duy và khựng lại",
+          "source_unit_ids": [
+            "u013"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "bo-may-dan",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c02-s01",
+      "scene_id": "sc-c02",
+      "beat_ids": [
+        "b-c02-s01"
+      ],
+      "purpose": "Duy phóng to ảnh lịch có chữ kỹ thuật — Duy nhìn màn hình điện thoại phóng to tấm ảnh tờ lịch xưởng, dừng ngón tay rồi xóa câu định nhắn.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Duy nhìn màn hình điện thoại phóng to tấm ảnh tờ lịch xưởng, dừng ngón tay rồi xóa câu định nhắn.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, dien-thoai-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy phóng to ảnh lịch có chữ kỹ thuật",
+        "movement": "Subtle push-in vào ánh nhìn Duy trên điện thoại",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 30.4,
+        "basis": "Ước tính từ 94 từ (u022..u023) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue018",
+        "cue019"
+      ],
+      "action_run_ids": [
+        "act-c02-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c02-s02",
+      "scene_id": "sc-c02",
+      "beat_ids": [
+        "b-c02-s02"
+      ],
+      "purpose": "Sáng thứ năm trước cổng trường nhạc — Duy đến sớm 10 phút; chị Mai hỏi ai là người của xưởng, An giơ tay chào, Duy tự giới thiệu đi cùng An.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "chi-mai",
+        "thung-do-duy"
+      ],
+      "visible_action": "Duy đến sớm 10 phút; chị Mai hỏi ai là người của xưởng, An giơ tay chào, Duy tự giới thiệu đi cùng An.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể duy, an, chi-mai, thung-do-duy.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Sáng thứ năm trước cổng trường nhạc",
+        "movement": "Locked medium giữ rõ ranh giới hai người thợ",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 32.3,
+        "basis": "Ước tính từ 100 từ (u024..u026) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue020",
+        "cue021",
+        "cue022"
+      ],
+      "action_run_ids": [
+        "act-c02-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "an",
+        "chi-mai",
+        "thung-do-duy"
+      ]
+    },
+    {
+      "id": "c02-s03",
+      "scene_id": "sc-c02",
+      "beat_ids": [
+        "b-c02-s03"
+      ],
+      "purpose": "Hành lang tầng hai và tiếng đàn vọng ra — Hành lang có hàng giày trẻ con và ghế thấp; An hỏi đường chuyển đàn, Duy dừng nghe tiếng đàn từ phòng cuối.",
+      "subject_ids": [
+        "chi-mai",
+        "an",
+        "duy"
+      ],
+      "visible_action": "Hành lang có hàng giày trẻ con và ghế thấp; An hỏi đường chuyển đàn, Duy dừng nghe tiếng đàn từ phòng cuối.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể chi-mai, an, duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hành lang tầng hai và tiếng đàn vọng ra",
+        "movement": "Slow lateral track theo bước đi hành lang",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 35.0,
+        "basis": "Ước tính từ 109 từ (u027..u029) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue023",
+        "cue024",
+        "cue025"
+      ],
+      "action_run_ids": [
+        "act-c02-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "chi-mai",
+        "an",
+        "duy"
+      ]
+    },
+    {
+      "id": "c02-s04",
+      "scene_id": "sc-c02",
+      "beat_ids": [
+        "b-c02-s04"
+      ],
+      "purpose": "Cô Hòa chơi thử cây đàn đầu tiên — Cô Hòa mở nắp đàn chơi một đoạn ngắn, dừng lại thử nhẹ một phím ở tay trái.",
+      "subject_ids": [
+        "co-hoa",
+        "duy",
+        "an",
+        "dan-truong-1"
+      ],
+      "visible_action": "Cô Hòa mở nắp đàn chơi một đoạn ngắn, dừng lại thử nhẹ một phím ở tay trái.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể co-hoa, duy, an, dan-truong-1.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa chơi thử cây đàn đầu tiên",
+        "movement": "Slow pan từ tay cô Hòa sang ánh mắt quan sát của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 28.6,
+        "basis": "Ước tính từ 88 từ (u030..u032) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue026",
+        "cue027",
+        "cue028"
+      ],
+      "action_run_ids": [
+        "act-c02-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "closed"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dan-truong-1.state",
+          "from": "closed",
+          "to": "playing",
+          "reason": "Cô Hòa chơi thử đoạn tay trái cho An và Duy nghe",
+          "source_unit_ids": [
+            "u030"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "co-hoa",
+        "duy",
+        "an",
+        "dan-truong-1"
+      ]
+    },
+    {
+      "id": "c02-s05",
+      "scene_id": "sc-c02",
+      "beat_ids": [
+        "b-c02-s05"
+      ],
+      "purpose": "Duy đặt thùng đồ xuống, An hỏi về sự đồng đều — Duy đặt thùng đồ xuống sàn muốn ngồi vào ghế đàn; An hỏi trường có muốn cả bốn cây đều nhau không.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "co-hoa",
+        "thung-do-duy"
+      ],
+      "visible_action": "Duy đặt thùng đồ xuống sàn muốn ngồi vào ghế đàn; An hỏi trường có muốn cả bốn cây đều nhau không.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, an, co-hoa, thung-do-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy đặt thùng đồ xuống, An hỏi về sự đồng đều",
+        "movement": "Hold cân bằng hai góc nhìn khác nhau của An và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 22.1,
+        "basis": "Ước tính từ 67 từ (u033..u035) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue029",
+        "cue030",
+        "cue031"
+      ],
+      "action_run_ids": [
+        "act-c02-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "duy",
+        "dan-truong-1.state": "playing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "thung-do-duy.owner": "truong-nhac",
+        "dan-truong-1.state": "playing"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "thung-do-duy.owner",
+          "from": "duy",
+          "to": "truong-nhac",
+          "reason": "Duy đặt thùng đồ nghề xuống sàn phòng học",
+          "source_unit_ids": [
+            "u033"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "an",
+        "co-hoa",
+        "thung-do-duy"
+      ]
+    },
+    {
+      "id": "c03-s01",
+      "scene_id": "sc-c03",
+      "beat_ids": [
+        "b-c03-s01"
+      ],
+      "purpose": "Cô Hòa: không cần giống tiếng nhau — An đề nghị làm 4 cây đồng đều; cô Hòa quay lại đáp đều tay thì tốt nhưng không cần giống tiếng nhau.",
+      "subject_ids": [
+        "an",
+        "co-hoa",
+        "dan-truong-1"
+      ],
+      "visible_action": "An đề nghị làm 4 cây đồng đều; cô Hòa quay lại đáp đều tay thì tốt nhưng không cần giống tiếng nhau.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể an, co-hoa, dan-truong-1.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa: không cần giống tiếng nhau",
+        "movement": "Static two-shot giữ nguyên phản ứng của cô Hòa và An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 19.3,
+        "basis": "Ước tính từ 58 từ (u037..u039) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue032",
+        "cue033",
+        "cue034"
+      ],
+      "action_run_ids": [
+        "act-c03-main"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "an",
+        "co-hoa",
+        "dan-truong-1"
+      ]
+    },
+    {
+      "id": "c03-s02",
+      "scene_id": "sc-c03",
+      "beat_ids": [
+        "b-c03-s02"
+      ],
+      "purpose": "Cây đàn thứ hai có phím không đáp lại — An ấn thử phím nặng và các phím cạnh; chị Mai đứng ở cửa hỏi chỉ lên dây trước có dùng được không.",
+      "subject_ids": [
+        "an",
+        "co-hoa",
+        "chi-mai",
+        "dan-truong-2"
+      ],
+      "visible_action": "An ấn thử phím nặng và các phím cạnh; chị Mai đứng ở cửa hỏi chỉ lên dây trước có dùng được không.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể an, co-hoa, chi-mai, dan-truong-2.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây đàn thứ hai có phím không đáp lại",
+        "movement": "Push nhẹ vào thao tác kiểm tra phím của An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 45.5,
+        "basis": "Ước tính từ 143 từ (u040..u043) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue035",
+        "cue036",
+        "cue037",
+        "cue038"
+      ],
+      "action_run_ids": [
+        "act-c03-main"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "untested",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dan-truong-2.state",
+          "from": "untested",
+          "to": "diagnosed_action_needed",
+          "reason": "An tách riêng phần kiểm tra bộ máy cho cây đàn thứ hai",
+          "source_unit_ids": [
+            "u040"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "an",
+        "co-hoa",
+        "chi-mai",
+        "dan-truong-2"
+      ]
+    },
+    {
+      "id": "c03-s03",
+      "scene_id": "sc-c03",
+      "beat_ids": [
+        "b-c03-s03"
+      ],
+      "purpose": "Cây thứ ba và trao đổi nghề ở hành lang — Ra hành lang, An hỏi Duy về làm thêm âm sắc; Duy đáp hãy hỏi người chơi trước.",
+      "subject_ids": [
+        "an",
+        "duy",
+        "co-hoa"
+      ],
+      "visible_action": "Ra hành lang, An hỏi Duy về làm thêm âm sắc; Duy đáp hãy hỏi người chơi trước.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể an, duy, co-hoa.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây thứ ba và trao đổi nghề ở hành lang",
+        "movement": "Locked two-shot hành lang tạo đối đầu nhẹ",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 47.7,
+        "basis": "Ước tính từ 150 từ (u044..u047) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue039",
+        "cue040",
+        "cue041",
+        "cue042"
+      ],
+      "action_run_ids": [
+        "act-c03-main"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "an",
+        "duy",
+        "co-hoa"
+      ]
+    },
+    {
+      "id": "c03-s04",
+      "scene_id": "sc-c03",
+      "beat_ids": [
+        "b-c03-s04"
+      ],
+      "purpose": "Mười một giờ An phải về xưởng — An xem đồng hồ chuẩn bị xuống cầu thang về nhận bộ máy; nhờ Duy ở lại ghi hộ chỗ cần lưu ý.",
+      "subject_ids": [
+        "an",
+        "duy"
+      ],
+      "visible_action": "An xem đồng hồ chuẩn bị xuống cầu thang về nhận bộ máy; nhờ Duy ở lại ghi hộ chỗ cần lưu ý.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể an, duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mười một giờ An phải về xưởng",
+        "movement": "Slow pan nhẹ khi An bước về phía cầu thang",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 25.2,
+        "basis": "Ước tính từ 77 từ (u048..u051) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue043",
+        "cue044",
+        "cue045",
+        "cue046"
+      ],
+      "action_run_ids": [
+        "act-c03-main"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "at_school"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "an.location_state",
+          "from": "at_school",
+          "to": "leaving_for_workshop",
+          "reason": "An rời trường lúc 11 giờ về nhận bộ máy ở xưởng",
+          "source_unit_ids": [
+            "u048"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "an",
+        "duy"
+      ]
+    },
+    {
+      "id": "c03-s05",
+      "scene_id": "sc-c03",
+      "beat_ids": [
+        "b-c03-s05"
+      ],
+      "purpose": "Ghi cho ai đọc? — Duy hỏi 'Ghi cho ai đọc?', An dừng lại đáp chậm hơn: cho cả tao, Thu và cô Hòa xem có đúng ý cô không.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "so-duy"
+      ],
+      "visible_action": "Duy hỏi 'Ghi cho ai đọc?', An dừng lại đáp chậm hơn: cho cả tao, Thu và cô Hòa xem có đúng ý cô không.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, an, so-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ghi cho ai đọc?",
+        "movement": "Static close trên khuôn mặt An và Duy trước khi tách nhau",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 22.4,
+        "basis": "Ước tính từ 68 từ (u052..u055) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue047",
+        "cue048",
+        "cue049",
+        "cue050"
+      ],
+      "action_run_ids": [
+        "act-c03-main"
+      ],
+      "entry_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "exit_state": {
+        "dan-truong-2.state": "diagnosed_action_needed",
+        "so-duy.owner": "duy",
+        "an.location_state": "leaving_for_workshop"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "an",
+        "so-duy"
+      ]
+    },
+    {
+      "id": "c04-s01",
+      "scene_id": "sc-c04",
+      "beat_ids": [
+        "b-c04-s01"
+      ],
+      "purpose": "Học sinh Hà tập và bật cười khi đánh vấp — Hà ngồi đàn đánh vấp đúng chỗ cũ rồi cười bảo cây nào em cũng sai; Duy bật cười theo.",
+      "subject_ids": [
+        "ha",
+        "duy",
+        "co-hoa",
+        "dan-truong-1"
+      ],
+      "visible_action": "Hà ngồi đàn đánh vấp đúng chỗ cũ rồi cười bảo cây nào em cũng sai; Duy bật cười theo.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể ha, duy, co-hoa, dan-truong-1.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Học sinh Hà tập và bật cười khi đánh vấp",
+        "movement": "Gentle push-in vào nụ cười tự nhiên của Hà và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 20.6,
+        "basis": "Ước tính từ 62 từ (u057..u059) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue051",
+        "cue052",
+        "cue053"
+      ],
+      "action_run_ids": [
+        "act-c04-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "ha",
+        "duy",
+        "co-hoa",
+        "dan-truong-1"
+      ]
+    },
+    {
+      "id": "c04-s02",
+      "scene_id": "sc-c04",
+      "beat_ids": [
+        "b-c04-s02"
+      ],
+      "purpose": "Đừng làm nó kêu to như cây phòng bên — Hà nhờ đừng làm cây đàn kêu to quá; Duy ghi nguyên ý của em vào mặt sau tờ lịch.",
+      "subject_ids": [
+        "ha",
+        "duy",
+        "to-lich-xuong"
+      ],
+      "visible_action": "Hà nhờ đừng làm cây đàn kêu to quá; Duy ghi nguyên ý của em vào mặt sau tờ lịch.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể ha, duy, to-lich-xuong.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Đừng làm nó kêu to như cây phòng bên",
+        "movement": "Close vào động tác ghi chép cẩn trọng của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 22.1,
+        "basis": "Ước tính từ 67 từ (u060..u062) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue054",
+        "cue055",
+        "cue056"
+      ],
+      "action_run_ids": [
+        "act-c04-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "ha",
+        "duy",
+        "to-lich-xuong"
+      ]
+    },
+    {
+      "id": "c04-s03",
+      "scene_id": "sc-c04",
+      "beat_ids": [
+        "b-c04-s03"
+      ],
+      "purpose": "Cô Hòa hỏi giao riêng cây đàn cho Duy — Cô Hòa hỏi nếu giao riêng cây này thì Duy làm ra sao; Duy dừng lại cân nhắc ranh giới với xưởng An.",
+      "subject_ids": [
+        "co-hoa",
+        "duy"
+      ],
+      "visible_action": "Cô Hòa hỏi nếu giao riêng cây này thì Duy làm ra sao; Duy dừng lại cân nhắc ranh giới với xưởng An.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể co-hoa, duy.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa hỏi giao riêng cây đàn cho Duy",
+        "movement": "Static hold giữ khoảnh khắc ngập ngừng của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 22.1,
+        "basis": "Ước tính từ 67 từ (u063..u065) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue057",
+        "cue058",
+        "cue059"
+      ],
+      "action_run_ids": [
+        "act-c04-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "listening"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "duy.boundary_state",
+          "from": "listening",
+          "to": "holding_boundary",
+          "reason": "Duy chọn gửi ghi chú chung về xưởng thay vì nhận riêng ngay",
+          "source_unit_ids": [
+            "u063"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "co-hoa",
+        "duy"
+      ]
+    },
+    {
+      "id": "c04-s04",
+      "scene_id": "sc-c04",
+      "beat_ids": [
+        "b-c04-s04"
+      ],
+      "purpose": "Chụp hai mặt tờ giấy gửi An — Lúc ra về Duy chụp hai mặt tờ lịch ghi chú, nhắn An muốn làm hai cây tại trường nhưng cần rõ phạm vi.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy",
+        "to-lich-xuong"
+      ],
+      "visible_action": "Lúc ra về Duy chụp hai mặt tờ lịch ghi chú, nhắn An muốn làm hai cây tại trường nhưng cần rõ phạm vi.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, dien-thoai-duy, to-lich-xuong.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chụp hai mặt tờ giấy gửi An",
+        "movement": "Over-desk close trên hai mặt tờ giấy và điện thoại Duy",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 42.1,
+        "basis": "Ước tính từ 132 từ (u066..u068) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue060",
+        "cue061",
+        "cue062"
+      ],
+      "action_run_ids": [
+        "act-c04-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "dien-thoai-duy",
+        "to-lich-xuong"
+      ]
+    },
+    {
+      "id": "c04-s05",
+      "scene_id": "sc-c04",
+      "beat_ids": [
+        "b-c04-s05"
+      ],
+      "purpose": "Ngồi chờ phòng học trống và nhắn cho Thu — Chiều ở nhà khách khác, Duy ngồi chờ phòng trống, lướt ảnh xưởng của An rồi soạn tin hỏi Thu về tiền công và ngày nghiệm thu.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Chiều ở nhà khách khác, Duy ngồi chờ phòng trống, lướt ảnh xưởng của An rồi soạn tin hỏi Thu về tiền công và ngày nghiệm thu.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể duy, dien-thoai-duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ngồi chờ phòng học trống và nhắn cho Thu",
+        "movement": "Slow pull-back nhấn mạnh tư thế chờ việc của thợ độc lập",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 50.1,
+        "basis": "Ước tính từ 158 từ (u069..u072) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue063",
+        "cue064",
+        "cue065",
+        "cue066"
+      ],
+      "action_run_ids": [
+        "act-c04-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "duy",
+        "dien-thoai-duy.owner": "duy",
+        "duy.boundary_state": "holding_boundary"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c05-s01",
+      "scene_id": "sc-c05",
+      "beat_ids": [
+        "b-c05-s01"
+      ],
+      "purpose": "Báo giá 32 triệu cạnh ghi chú của Duy — Thu đặt bản báo giá 32 triệu cạnh ghi chú của Duy trên bàn xưởng, tách rõ phần xưởng và phần tại trường.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "bao-gia"
+      ],
+      "visible_action": "Thu đặt bản báo giá 32 triệu cạnh ghi chú của Duy trên bàn xưởng, tách rõ phần xưởng và phần tại trường.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể thu, an, bao-gia.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Báo giá 32 triệu cạnh ghi chú của Duy",
+        "movement": "Slow push-in xuống hai tờ giấy đặt song song trên bàn",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 31.3,
+        "basis": "Ước tính từ 97 từ (u074..u076) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue067",
+        "cue068",
+        "cue069"
+      ],
+      "action_run_ids": [
+        "act-c05-main"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c05-s02",
+      "scene_id": "sc-c05",
+      "beat_ids": [
+        "b-c05-s02"
+      ],
+      "purpose": "Thu khoanh phần sửa bộ máy hai cây — An phản đối viết mở phần âm sắc; Thu dùng bút khoanh hai cây sửa bộ máy và hỏi phần làm thêm là của ai.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "but-bi",
+        "bao-gia"
+      ],
+      "visible_action": "An phản đối viết mở phần âm sắc; Thu dùng bút khoanh hai cây sửa bộ máy và hỏi phần làm thêm là của ai.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể thu, an, but-bi, bao-gia.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu khoanh phần sửa bộ máy hai cây",
+        "movement": "Static two-shot đối diện qua bàn làm việc",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 35.0,
+        "basis": "Ước tính từ 109 từ (u077..u080) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue070",
+        "cue071",
+        "cue072",
+        "cue073"
+      ],
+      "action_run_ids": [
+        "act-c05-main"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "but-bi",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c05-s03",
+      "scene_id": "sc-c05",
+      "beat_ids": [
+        "b-c05-s03"
+      ],
+      "purpose": "Bảng phân công và hai chữ ký 120 triệu — Thu mở ngăn kéo lấy bảng phân công năm trước; An nhìn lại chữ ký của mình và nhớ ranh giới vốn góp 120/120 triệu.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "bao-gia"
+      ],
+      "visible_action": "Thu mở ngăn kéo lấy bảng phân công năm trước; An nhìn lại chữ ký của mình và nhớ ranh giới vốn góp 120/120 triệu.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể thu, an, bao-gia.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bảng phân công và hai chữ ký 120 triệu",
+        "movement": "Subtle hold trên ánh nhìn An dừng ở tờ bảng phân công",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 22.4,
+        "basis": "Ước tính từ 68 từ (u081..u083) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue074",
+        "cue075",
+        "cue076"
+      ],
+      "action_run_ids": [
+        "act-c05-main"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c05-s04",
+      "scene_id": "sc-c05",
+      "beat_ids": [
+        "b-c05-s04"
+      ],
+      "purpose": "An trả lại bút cho Thu — An trả lại cây bút cho Thu, đồng ý giữ phần sửa hai cây và gửi đúng ghi chú của Duy cho hai cây kia.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "but-bi"
+      ],
+      "visible_action": "An trả lại cây bút cho Thu, đồng ý giữ phần sửa hai cây và gửi đúng ghi chú của Duy cho hai cây kia.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, thu, but-bi.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong An trả lại bút cho Thu",
+        "movement": "Match-on-action tay An đặt bút lại cho Thu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 37.8,
+        "basis": "Ước tính từ 118 từ (u084..u087) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue077",
+        "cue078",
+        "cue079",
+        "cue080"
+      ],
+      "action_run_ids": [
+        "act-c05-main"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "thu",
+        "an.decision_state": "pushing_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "but-bi.owner",
+          "from": "thu",
+          "to": "an",
+          "reason": "An cầm bút cân nhắc rồi đặt trả Thu",
+          "source_unit_ids": [
+            "u084"
+          ]
+        },
+        {
+          "key": "an.decision_state",
+          "from": "pushing_scope",
+          "to": "aligned_scope",
+          "reason": "An chấp nhận chốt phạm vi theo ghi chú",
+          "source_unit_ids": [
+            "u084"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "but-bi"
+      ]
+    },
+    {
+      "id": "c05-s05",
+      "scene_id": "sc-c05",
+      "beat_ids": [
+        "b-c05-s05"
+      ],
+      "purpose": "Thêm buổi nghe thử trước bàn giao — An kéo tờ báo giá lại thêm một buổi nghe thử trước bàn giao ngay từ đầu; ngoài cửa bác xe ôm đổi chỗ có nắng.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "bao-gia"
+      ],
+      "visible_action": "An kéo tờ báo giá lại thêm một buổi nghe thử trước bàn giao ngay từ đầu; ngoài cửa bác xe ôm đổi chỗ có nắng.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, thu, bao-gia.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thêm buổi nghe thử trước bàn giao",
+        "movement": "Slow pull-back cân bằng cả hai người ở bàn xưởng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 49.2,
+        "basis": "Ước tính từ 155 từ (u088..u091) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue081",
+        "cue082",
+        "cue083",
+        "cue084"
+      ],
+      "action_run_ids": [
+        "act-c05-main"
+      ],
+      "entry_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "an",
+        "an.decision_state": "aligned_scope"
+      },
+      "exit_state": {
+        "bao-gia.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.decision_state": "aligned_scope"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "but-bi.owner",
+          "from": "an",
+          "to": "ban-lam-viec",
+          "reason": "Bút đặt xuống cạnh báo giá đã thêm buổi nghe thử",
+          "source_unit_ids": [
+            "u088"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c06-s01",
+      "scene_id": "sc-c06",
+      "beat_ids": [
+        "b-c06-s01"
+      ],
+      "purpose": "Cuộc gọi khách quen đã gọi thợ khác — Duy cầm điện thoại nghe khách quen báo đã nhờ thợ khác gần nhà; màn hình tối đi mà anh vẫn cầm máy trên tay.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Duy cầm điện thoại nghe khách quen báo đã nhờ thợ khác gần nhà; màn hình tối đi mà anh vẫn cầm máy trên tay.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể duy, dien-thoai-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cuộc gọi khách quen đã gọi thợ khác",
+        "movement": "Static hold chậm kéo dài cảm giác hụt hẫng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 17.8,
+        "basis": "Ước tính từ 53 từ (u093..u095) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue085",
+        "cue086",
+        "cue087"
+      ],
+      "action_run_ids": [
+        "act-c06-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c06-s02",
+      "scene_id": "sc-c06",
+      "beat_ids": [
+        "b-c06-s02"
+      ],
+      "purpose": "Đặt điện thoại xuống tiếp tục đi làm — Duy nhớ lại câu cô Hòa từng hỏi riêng mình, đặt điện thoại xuống rồi xách thùng đồ đi tiếp hai nơi còn lại.",
+      "subject_ids": [
+        "duy",
+        "thung-do-duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Duy nhớ lại câu cô Hòa từng hỏi riêng mình, đặt điện thoại xuống rồi xách thùng đồ đi tiếp hai nơi còn lại.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể duy, thung-do-duy, dien-thoai-duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Đặt điện thoại xuống tiếp tục đi làm",
+        "movement": "Slow pan theo bước đứng dậy điềm tĩnh của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 46.1,
+        "basis": "Ước tính từ 145 từ (u096..u098) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue088",
+        "cue089",
+        "cue090"
+      ],
+      "action_run_ids": [
+        "act-c06-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "duy",
+        "thung-do-duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c06-s03",
+      "scene_id": "sc-c06",
+      "beat_ids": [
+        "b-c06-s03"
+      ],
+      "purpose": "Dự thảo thỏa thuận 8 triệu từ Thu — Tối, Thu gửi dự thảo 8 triệu trả đúng 18/6 độc lập với tiến độ trường trả tiền; Duy đọc kỹ con số 8 triệu bên tổng gói 32 triệu.",
+      "subject_ids": [
+        "thu",
+        "duy",
+        "bao-gia"
+      ],
+      "visible_action": "Tối, Thu gửi dự thảo 8 triệu trả đúng 18/6 độc lập với tiến độ trường trả tiền; Duy đọc kỹ con số 8 triệu bên tổng gói 32 triệu.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể thu, duy, bao-gia.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Dự thảo thỏa thuận 8 triệu từ Thu",
+        "movement": "Calm medium shot tách rõ không gian làm việc của Thu và Duy",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 50.7,
+        "basis": "Ước tính từ 160 từ (u099..u102) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue091",
+        "cue092",
+        "cue093",
+        "cue094"
+      ],
+      "action_run_ids": [
+        "act-c06-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "duy",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c06-s04",
+      "scene_id": "sc-c06",
+      "beat_ids": [
+        "b-c06-s04"
+      ],
+      "purpose": "Tên tao trên giấy bàn giao — An gọi hỏi còn gì chưa rõ; Duy yêu cầu ghi đúng tên mình cho phần việc tại trường, không ghi chung tổ kỹ thuật.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "dien-thoai-duy",
+        "dien-thoai-an"
+      ],
+      "visible_action": "An gọi hỏi còn gì chưa rõ; Duy yêu cầu ghi đúng tên mình cho phần việc tại trường, không ghi chung tổ kỹ thuật.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể duy, an, dien-thoai-duy, dien-thoai-an.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tên tao trên giấy bàn giao",
+        "movement": "Alternating axis-safe close giữa Duy và An qua cuộc gọi",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 26.7,
+        "basis": "Ước tính từ 82 từ (u103..u105) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue095",
+        "cue096",
+        "cue097"
+      ],
+      "action_run_ids": [
+        "act-c06-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "duy",
+        "an",
+        "dien-thoai-duy",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c06-s05",
+      "scene_id": "sc-c06",
+      "beat_ids": [
+        "b-c06-s05"
+      ],
+      "purpose": "Thế ghi cả hai — An hỏi có ghi tên người sửa bộ máy không, Duy đáp có chứ; cả hai cùng bật cười nhẹ khi điều khó nói đã nằm trên giấy.",
+      "subject_ids": [
+        "an",
+        "duy"
+      ],
+      "visible_action": "An hỏi có ghi tên người sửa bộ máy không, Duy đáp có chứ; cả hai cùng bật cười nhẹ khi điều khó nói đã nằm trên giấy.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thế ghi cả hai",
+        "movement": "Gentle pull-back khép lại thỏa thuận rõ ràng đầu tiên",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 19.3,
+        "basis": "Ước tính từ 58 từ (u106..u109) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue098",
+        "cue099",
+        "cue100",
+        "cue101"
+      ],
+      "action_run_ids": [
+        "act-c06-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "reviewing"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "bao-gia.owner": "thu",
+        "duy.agreement_state": "named_on_paper"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "duy.agreement_state",
+          "from": "reviewing",
+          "to": "named_on_paper",
+          "reason": "Cả hai thống nhất ghi rõ tên từng người trên biên bản bàn giao",
+          "source_unit_ids": [
+            "u106"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "duy"
+      ]
+    },
+    {
+      "id": "c07-s01",
+      "scene_id": "sc-c07",
+      "beat_ids": [
+        "b-c07-s01"
+      ],
+      "purpose": "Buổi chiều yên trong xưởng — An chỉnh bộ máy đàn trên giá, Thu kiểm giấy linh kiện ở bàn bên trong buổi chiều yên tĩnh.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "bo-may-dan"
+      ],
+      "visible_action": "An chỉnh bộ máy đàn trên giá, Thu kiểm giấy linh kiện ở bàn bên trong buổi chiều yên tĩnh.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, thu, bo-may-dan.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Buổi chiều yên trong xưởng",
+        "movement": "Slow drift ấm áp qua không gian xưởng đang vận hành nhịp nhàng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 32.6,
+        "basis": "Ước tính từ 101 từ (u111..u113) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue102",
+        "cue103",
+        "cue104"
+      ],
+      "action_run_ids": [
+        "act-c07-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "bo-may-dan"
+      ]
+    },
+    {
+      "id": "c07-s02",
+      "scene_id": "sc-c07",
+      "beat_ids": [
+        "b-c07-s02"
+      ],
+      "purpose": "Thu ngồi thử phím đàn và cười khi đánh sai — Thu ngồi thử đoạn phím vừa chỉnh, khen nhẹ hơn thật rồi đánh sai đúng chỗ cũ và bật cười.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "bo-may-dan"
+      ],
+      "visible_action": "Thu ngồi thử đoạn phím vừa chỉnh, khen nhẹ hơn thật rồi đánh sai đúng chỗ cũ và bật cười.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể thu, an, bo-may-dan.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu ngồi thử phím đàn và cười khi đánh sai",
+        "movement": "Warm medium two-shot tôn trọng khoảnh khắc nghề nghiệp bình dị",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 31.7,
+        "basis": "Ước tính từ 98 từ (u114..u116) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue105",
+        "cue106",
+        "cue107"
+      ],
+      "action_run_ids": [
+        "act-c07-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "bo-may-dan"
+      ]
+    },
+    {
+      "id": "c07-s03",
+      "scene_id": "sc-c07",
+      "beat_ids": [
+        "b-c07-s03"
+      ],
+      "purpose": "Bữa trưa ở bàn gấp sau xưởng — Cuối tuần Duy ghé lấy bản xác nhận cuối; hai người ăn trưa tại bàn gấp, nhắc lại chuyện sửa đàn tối muộn năm xưa.",
+      "subject_ids": [
+        "an",
+        "duy"
+      ],
+      "visible_action": "Cuối tuần Duy ghé lấy bản xác nhận cuối; hai người ăn trưa tại bàn gấp, nhắc lại chuyện sửa đàn tối muộn năm xưa.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể an, duy.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bữa trưa ở bàn gấp sau xưởng",
+        "movement": "Locked two-shot gần gũi giữa hai người bạn thợ",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 32.9,
+        "basis": "Ước tính từ 102 từ (u117..u119) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue108",
+        "cue109",
+        "cue110"
+      ],
+      "action_run_ids": [
+        "act-c07-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "duy"
+      ]
+    },
+    {
+      "id": "c07-s04",
+      "scene_id": "sc-c07",
+      "beat_ids": [
+        "b-c07-s04"
+      ],
+      "purpose": "Hôm sau tao còn quay lại tới trưa — An kể chuyện hôm sau quay lại giải thích cho khách tới trưa; Duy ngừng đũa hỏi sao hồi đó không bảo mình.",
+      "subject_ids": [
+        "an",
+        "duy"
+      ],
+      "visible_action": "An kể chuyện hôm sau quay lại giải thích cho khách tới trưa; Duy ngừng đũa hỏi sao hồi đó không bảo mình.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hôm sau tao còn quay lại tới trưa",
+        "movement": "Static close nhấn mạnh sự thấu hiểu mới giữa hai người",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 23.7,
+        "basis": "Ước tính từ 72 từ (u120..u122) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue111",
+        "cue112",
+        "cue113"
+      ],
+      "action_run_ids": [
+        "act-c07-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "duy"
+      ]
+    },
+    {
+      "id": "c07-s05",
+      "scene_id": "sc-c07",
+      "beat_ids": [
+        "b-c07-s05"
+      ],
+      "purpose": "Để hai ô trống cho Duy tự chọn — An mở lịch tháng sáu để hai ô trống cho Duy chọn buổi nghe thử cùng cô Hòa rồi mới cầm bút điền tên.",
+      "subject_ids": [
+        "an",
+        "duy",
+        "to-lich-xuong",
+        "but-bi"
+      ],
+      "visible_action": "An mở lịch tháng sáu để hai ô trống cho Duy chọn buổi nghe thử cùng cô Hòa rồi mới cầm bút điền tên.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, duy, to-lich-xuong, but-bi.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Để hai ô trống cho Duy tự chọn",
+        "movement": "Push nhẹ xuống tờ lịch đối chiếu motif C01",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 33.8,
+        "basis": "Ước tính từ 105 từ (u123..u126) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue114",
+        "cue115",
+        "cue116",
+        "cue117"
+      ],
+      "action_run_ids": [
+        "act-c07-main"
+      ],
+      "entry_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "fill_first"
+      },
+      "exit_state": {
+        "to-lich-xuong.owner": "ban-lam-viec",
+        "but-bi.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "an.schedule_habit",
+          "from": "fill_first",
+          "to": "ask_then_write",
+          "reason": "An để hai ô trống cho Duy chọn trước khi ghi tên",
+          "source_unit_ids": [
+            "u123"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "duy",
+        "to-lich-xuong",
+        "but-bi"
+      ]
+    },
+    {
+      "id": "c08-s01",
+      "scene_id": "sc-c08",
+      "beat_ids": [
+        "b-c08-s01"
+      ],
+      "purpose": "Nghe lại đàn trong phòng mới tầng một — Duy đứng cùng cô Hòa trong phòng học mới tầng một, nghe lại tiếng đàn trước khi mở thùng đồ nghề.",
+      "subject_ids": [
+        "duy",
+        "co-hoa",
+        "dan-truong-1"
+      ],
+      "visible_action": "Duy đứng cùng cô Hòa trong phòng học mới tầng một, nghe lại tiếng đàn trước khi mở thùng đồ nghề.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại truong-nhac, cân bằng chủ thể duy, co-hoa, dan-truong-1.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Nghe lại đàn trong phòng mới tầng một",
+        "movement": "Establishing phòng mới có ánh sáng khác tầng hai",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 36.6,
+        "basis": "Ước tính từ 114 từ (u128..u129) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue118",
+        "cue119"
+      ],
+      "action_run_ids": [
+        "act-c08-main"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "co-hoa",
+        "dan-truong-1"
+      ]
+    },
+    {
+      "id": "c08-s02",
+      "scene_id": "sc-c08",
+      "beat_ids": [
+        "b-c08-s02"
+      ],
+      "purpose": "Hà thử đàn và khác biệt ý muốn với cô Hòa — Hà đánh qua đoạn từng vấp rồi lần hai vẫn vấp; cô Hòa muốn sáng tiếng hơn chút, Duy gọi An sang thống nhất phạm vi.",
+      "subject_ids": [
+        "ha",
+        "co-hoa",
+        "duy",
+        "dan-truong-1"
+      ],
+      "visible_action": "Hà đánh qua đoạn từng vấp rồi lần hai vẫn vấp; cô Hòa muốn sáng tiếng hơn chút, Duy gọi An sang thống nhất phạm vi.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể ha, co-hoa, duy, dan-truong-1.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Hà thử đàn và khác biệt ý muốn với cô Hòa",
+        "movement": "Observational medium giữ đủ ba nhân vật quanh cây đàn",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 20.3,
+        "basis": "Ước tính từ 61 từ (u130..u132) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue120",
+        "cue121",
+        "cue122"
+      ],
+      "action_run_ids": [
+        "act-c08-main"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "ha",
+        "co-hoa",
+        "duy",
+        "dan-truong-1"
+      ]
+    },
+    {
+      "id": "c08-s03",
+      "scene_id": "sc-c08",
+      "beat_ids": [
+        "b-c08-s03"
+      ],
+      "purpose": "Duy thử lại cây đàn An vừa sửa xong — Cô Hòa chạm nhẹ phím từng nặng ở tháng hai và thấy đáp lại ngay; Duy ngồi thử lại, nghe khoảng giữa liền hơn.",
+      "subject_ids": [
+        "duy",
+        "co-hoa",
+        "an",
+        "dan-truong-2"
+      ],
+      "visible_action": "Cô Hòa chạm nhẹ phím từng nặng ở tháng hai và thấy đáp lại ngay; Duy ngồi thử lại, nghe khoảng giữa liền hơn.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, co-hoa, an, dan-truong-2.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Duy thử lại cây đàn An vừa sửa xong",
+        "movement": "Slow push-in vào bàn tay Duy thử phím đàn của An",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 35.3,
+        "basis": "Ước tính từ 110 từ (u133..u134) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue123",
+        "cue124"
+      ],
+      "action_run_ids": [
+        "act-c08-main"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "moved_to_floor1",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dan-truong-1.state",
+          "from": "moved_to_floor1",
+          "to": "accepted_scope",
+          "reason": "Cô Hòa giữ âm sắc hiện tại và nghiệm thu đúng phạm vi đã thống nhất",
+          "source_unit_ids": [
+            "u133"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "co-hoa",
+        "an",
+        "dan-truong-2"
+      ]
+    },
+    {
+      "id": "c08-s04",
+      "scene_id": "sc-c08",
+      "beat_ids": [
+        "b-c08-s04"
+      ],
+      "purpose": "Biên bản nghiệm thu ngày 17 tháng 6 — Ngày 17/6, An và cô Hòa kiểm xong phần Duy làm; Duy đọc tên mình rồi đọc xuống tên An trên biên bản.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "co-hoa",
+        "bao-gia"
+      ],
+      "visible_action": "Ngày 17/6, An và cô Hòa kiểm xong phần Duy làm; Duy đọc tên mình rồi đọc xuống tên An trên biên bản.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại truong-nhac, cân bằng chủ thể duy, an, co-hoa, bao-gia.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Biên bản nghiệm thu ngày 17 tháng 6",
+        "movement": "Locked two-shot bình thản và tôn trọng lẫn nhau",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 64.0,
+        "basis": "Ước tính từ 203 từ (u135..u137) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue125",
+        "cue126",
+        "cue127"
+      ],
+      "action_run_ids": [
+        "act-c08-main"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "an",
+        "co-hoa",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c08-s05",
+      "scene_id": "sc-c08",
+      "beat_ids": [
+        "b-c08-s05"
+      ],
+      "purpose": "Tám triệu ngày 18/6 và tin nhắn sửa thành 'cô Hòa' — Ngày 18/6 nhận đủ 8 triệu, Duy rút điện thoại viết tin khen cây bên trái An làm tốt, sửa 'Hòa' thành 'cô Hòa' rồi gửi.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Ngày 18/6 nhận đủ 8 triệu, Duy rút điện thoại viết tin khen cây bên trái An làm tốt, sửa 'Hòa' thành 'cô Hòa' rồi gửi.",
+      "visual_information": "Bối cảnh truong-nhac đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại truong-nhac, cân bằng chủ thể duy, dien-thoai-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tám triệu ngày 18/6 và tin nhắn sửa thành 'cô Hòa'",
+        "movement": "Close trên nụ cười nhẹ của Duy khi gửi tin nhắn",
+        "axis": "Giữ trục 180 độ ổn định trong truong-nhac",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 30.1,
+        "basis": "Ước tính từ 93 từ (u138..u140) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue128",
+        "cue129",
+        "cue130"
+      ],
+      "action_run_ids": [
+        "act-c08-main"
+      ],
+      "entry_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "pending"
+      },
+      "exit_state": {
+        "dan-truong-1.state": "accepted_scope",
+        "bao-gia.owner": "truong-nhac",
+        "duy.payment_state": "paid_8m_jun18"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "duy.payment_state",
+          "from": "pending",
+          "to": "paid_8m_jun18",
+          "reason": "Xưởng thanh toán đủ 8 triệu cho Duy đúng ngày 18/6",
+          "source_unit_ids": [
+            "u138"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "truong-nhac",
+        "duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c09-s01",
+      "scene_id": "sc-c09",
+      "beat_ids": [
+        "b-c09-s01"
+      ],
+      "purpose": "Cây đàn cũ 24 triệu đáng xem kỹ — An đọc tin của Duy khi đứng trước cây đàn cũ 24 triệu, vuốt vỏ đàn rồi chụp ảnh gửi Thu.",
+      "subject_ids": [
+        "an",
+        "dan-mau-24tr",
+        "dien-thoai-an"
+      ],
+      "visible_action": "An đọc tin của Duy khi đứng trước cây đàn cũ 24 triệu, vuốt vỏ đàn rồi chụp ảnh gửi Thu.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, dan-mau-24tr, dien-thoai-an.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cây đàn cũ 24 triệu đáng xem kỹ",
+        "movement": "Slow push-in vào cây đàn mẫu và ánh mắt thích thú của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 27.3,
+        "basis": "Ước tính từ 84 từ (u142..u144) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue131",
+        "cue132",
+        "cue133"
+      ],
+      "action_run_ids": [
+        "act-c09-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "dan-mau-24tr",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c09-s02",
+      "scene_id": "sc-c09",
+      "beat_ids": [
+        "b-c09-s02"
+      ],
+      "purpose": "Thu hỏi đã hẹn xem hay nhận mua — Thu gọi lại hỏi ngay, đề nghị hỏi người bán chờ cuối tháng vì cần đối chiếu lịch tiền đã chốt.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "dien-thoai-an"
+      ],
+      "visible_action": "Thu gọi lại hỏi ngay, đề nghị hỏi người bán chờ cuối tháng vì cần đối chiếu lịch tiền đã chốt.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, thu, dien-thoai-an.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Thu hỏi đã hẹn xem hay nhận mua",
+        "movement": "Static medium-close giữ nhịp căng thẳng thực tế",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 34.1,
+        "basis": "Ước tính từ 106 từ (u145..u147) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue134",
+        "cue135",
+        "cue136"
+      ],
+      "action_run_ids": [
+        "act-c09-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c09-s03",
+      "scene_id": "sc-c09",
+      "beat_ids": [
+        "b-c09-s03"
+      ],
+      "purpose": "Lịch tiền mặt tháng sáu: còn đúng sáu triệu — Trên bàn xưởng, Thu chỉ rõ từng dòng: đầu tháng 34, ứng 12, vật tư -6, thuê -8, công -18, trả Duy -8 → còn đúng 6 triệu, ngày 22 còn chi 4 triệu.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "bao-gia"
+      ],
+      "visible_action": "Trên bàn xưởng, Thu chỉ rõ từng dòng: đầu tháng 34, ứng 12, vật tư -6, thuê -8, công -18, trả Duy -8 → còn đúng 6 triệu, ngày 22 còn chi 4 triệu.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể thu, an, bao-gia.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Lịch tiền mặt tháng sáu: còn đúng sáu triệu",
+        "movement": "Measured over-desk framing cho thấy lịch dòng tiền gắn với hai người",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 38.7,
+        "basis": "Ước tính từ 121 từ (u148..u150) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue137",
+        "cue138",
+        "cue139"
+      ],
+      "action_run_ids": [
+        "act-c09-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c09-s04",
+      "scene_id": "sc-c09",
+      "beat_ids": [
+        "b-c09-s04"
+      ],
+      "purpose": "Nếu bán mất? Thì mình mất cây này. — An nhìn cây đàn, cân nhắc cái giá của việc giữ lời hứa chi trả đúng hạn rồi nhắn người bán chưa nhận mua.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "dan-mau-24tr"
+      ],
+      "visible_action": "An nhìn cây đàn, cân nhắc cái giá của việc giữ lời hứa chi trả đúng hạn rồi nhắn người bán chưa nhận mua.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể an, thu, dan-mau-24tr.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Nếu bán mất? Thì mình mất cây này.",
+        "movement": "Hold tĩnh lặng tôn trọng quyết định khó khăn của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 32.9,
+        "basis": "Ước tính từ 102 từ (u151..u153) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue140",
+        "cue141",
+        "cue142"
+      ],
+      "action_run_ids": [
+        "act-c09-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "considering"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "an.purchase_decision",
+          "from": "considering",
+          "to": "declined_june_purchase",
+          "reason": "An không mua nóng cây đàn 24 triệu để bảo toàn lịch chi trả tháng 6",
+          "source_unit_ids": [
+            "u151"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "dan-mau-24tr"
+      ]
+    },
+    {
+      "id": "c09-s05",
+      "scene_id": "sc-c09",
+      "beat_ids": [
+        "b-c09-s05"
+      ],
+      "purpose": "Mở trang mới ghi ý tưởng cây đàn mẫu — Về xưởng, An mở trang giấy mới ghi những việc một cây đàn mẫu có thể làm được rồi gọi Thu sang nghe ý thứ nhất.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "ban-lam-viec"
+      ],
+      "visible_action": "Về xưởng, An mở trang giấy mới ghi những việc một cây đàn mẫu có thể làm được rồi gọi Thu sang nghe ý thứ nhất.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, thu, ban-lam-viec.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mở trang mới ghi ý tưởng cây đàn mẫu",
+        "movement": "Warm pull-back khép lại bài học tài chính không kịch tính hóa",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 25.8,
+        "basis": "Ước tính từ 79 từ (u154..u156) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue143",
+        "cue144",
+        "cue145"
+      ],
+      "action_run_ids": [
+        "act-c09-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "an",
+        "an.purchase_decision": "declined_june_purchase"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "ban-lam-viec"
+      ]
+    },
+    {
+      "id": "c10-s01",
+      "scene_id": "sc-c10",
+      "beat_ids": [
+        "b-c10-s01"
+      ],
+      "purpose": "Khảo sát cây đàn nhà chị Vân — Duy xem cây đàn đặt trong phòng dùng chung bàn làm việc của chồng chị Vân; chị muốn chơi lại sau nhiều năm.",
+      "subject_ids": [
+        "duy",
+        "chi-van",
+        "dan-chi-van"
+      ],
+      "visible_action": "Duy xem cây đàn đặt trong phòng dùng chung bàn làm việc của chồng chị Vân; chị muốn chơi lại sau nhiều năm.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại nha-chi-van, cân bằng chủ thể duy, chi-van, dan-chi-van.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Khảo sát cây đàn nhà chị Vân",
+        "movement": "Establishing phòng khách gia đình ấm áp và hẹp hơn dự tính",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 28.9,
+        "basis": "Ước tính từ 89 từ (u158..u159) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue146",
+        "cue147"
+      ],
+      "action_run_ids": [
+        "act-c10-main"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "chi-van",
+        "dan-chi-van"
+      ]
+    },
+    {
+      "id": "c10-s02",
+      "scene_id": "sc-c10",
+      "beat_ids": [
+        "b-c10-s02"
+      ],
+      "purpose": "Chị Vân đề nghị hai phương án — Chị Vân hỏi hai phương án làm trước và mở rộng; Duy đồng ý vì đúng kiểu trao đổi anh mong muốn.",
+      "subject_ids": [
+        "chi-van",
+        "duy",
+        "dan-chi-van"
+      ],
+      "visible_action": "Chị Vân hỏi hai phương án làm trước và mở rộng; Duy đồng ý vì đúng kiểu trao đổi anh mong muốn.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại nha-chi-van, cân bằng chủ thể chi-van, duy, dan-chi-van.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chị Vân đề nghị hai phương án",
+        "movement": "Calm two-shot bên cây đàn gia đình",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 28.3,
+        "basis": "Ước tính từ 87 từ (u160..u161) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue148",
+        "cue149"
+      ],
+      "action_run_ids": [
+        "act-c10-main"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "chi-van",
+        "duy",
+        "dan-chi-van"
+      ]
+    },
+    {
+      "id": "c10-s03",
+      "scene_id": "sc-c10",
+      "beat_ids": [
+        "b-c10-s03"
+      ],
+      "purpose": "Mua sổ mới và tối viết báo giá theo mẫu của Thu — Tối, Duy ngồi viết vào quyển sổ mới, mở tin cũ của Thu xem cách chia mục và nhận câu nhắn: nhớ để chị ấy biết cái gì chưa nằm trong giá.",
+      "subject_ids": [
+        "duy",
+        "so-duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Tối, Duy ngồi viết vào quyển sổ mới, mở tin cũ của Thu xem cách chia mục và nhận câu nhắn: nhớ để chị ấy biết cái gì chưa nằm trong giá.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại nha-chi-van, cân bằng chủ thể duy, so-duy, dien-thoai-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Mua sổ mới và tối viết báo giá theo mẫu của Thu",
+        "movement": "Close trên bàn viết đèn vàng ấm của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 34.7,
+        "basis": "Ước tính từ 108 từ (u162..u163) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue150",
+        "cue151"
+      ],
+      "action_run_ids": [
+        "act-c10-main"
+      ],
+      "entry_state": {
+        "so-duy.owner": "nha-chi-van",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "so-duy.owner",
+          "from": "nha-chi-van",
+          "to": "duy",
+          "reason": "Duy tự viết báo giá mang tên mình vào quyển sổ mới",
+          "source_unit_ids": [
+            "u162"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "so-duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c10-s04",
+      "scene_id": "sc-c10",
+      "beat_ids": [
+        "b-c10-s04"
+      ],
+      "purpose": "Chốt phương án nhỏ không bỏ bước kiểm tra — Chị Vân hỏi bớt một lần đến; Duy gọi giải thích rõ không bỏ bước mà giữ lời hứa cũ, rồi ghi tên khách vào sổ.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy",
+        "so-duy"
+      ],
+      "visible_action": "Chị Vân hỏi bớt một lần đến; Duy gọi giải thích rõ không bỏ bước mà giữ lời hứa cũ, rồi ghi tên khách vào sổ.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại nha-chi-van, cân bằng chủ thể duy, dien-thoai-duy, so-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Chốt phương án nhỏ không bỏ bước kiểm tra",
+        "movement": "Steady medium-close cho thấy sự trưởng thành nghề độc lập",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 37.8,
+        "basis": "Ước tính từ 118 từ (u164..u165) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue152",
+        "cue153"
+      ],
+      "action_run_ids": [
+        "act-c10-main"
+      ],
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "inspecting"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "duy.quote_state",
+          "from": "inspecting",
+          "to": "agreed_small_option",
+          "reason": "Chị Vân và Duy chốt phương án nhỏ và lịch hẹn",
+          "source_unit_ids": [
+            "u164"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "dien-thoai-duy",
+        "so-duy"
+      ]
+    },
+    {
+      "id": "c10-s05",
+      "scene_id": "sc-c10",
+      "beat_ids": [
+        "b-c10-s05"
+      ],
+      "purpose": "Quyển tập đàn cũ đặt cạnh thùng đồ — Trước khi ngủ, Duy lấy quyển tập đàn có dấu chì chỗ hai tay đi khác nhau, đặt cạnh thùng đồ để sáng mai mang đi tập.",
+      "subject_ids": [
+        "duy",
+        "sach-tap-dan",
+        "thung-do-duy"
+      ],
+      "visible_action": "Trước khi ngủ, Duy lấy quyển tập đàn có dấu chì chỗ hai tay đi khác nhau, đặt cạnh thùng đồ để sáng mai mang đi tập.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại nha-chi-van, cân bằng chủ thể duy, sach-tap-dan, thung-do-duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Quyển tập đàn cũ đặt cạnh thùng đồ",
+        "movement": "Gentle pull-back ấm áp khép chương 10",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 29.2,
+        "basis": "Ước tính từ 90 từ (u166..u167) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue154",
+        "cue155"
+      ],
+      "action_run_ids": [
+        "act-c10-main"
+      ],
+      "entry_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "nha-chi-van",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "exit_state": {
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.quote_state": "agreed_small_option"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "sach-tap-dan.owner",
+          "from": "nha-chi-van",
+          "to": "duy",
+          "reason": "Duy đặt quyển tập đàn cũ cạnh thùng đồ nghề",
+          "source_unit_ids": [
+            "u166"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "sach-tap-dan",
+        "thung-do-duy"
+      ]
+    },
+    {
+      "id": "c11-s01",
+      "scene_id": "sc-c11",
+      "beat_ids": [
+        "b-c11-s01"
+      ],
+      "purpose": "Tiền trường về đủ và tài khoản 50 triệu — Ngày 28/6, Thu báo tiền còn lại của trường đã về và ghi số dư 50 triệu cạnh danh sách nghĩa vụ sắp tới, không lấy làm lãi chia.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "bao-gia"
+      ],
+      "visible_action": "Ngày 28/6, Thu báo tiền còn lại của trường đã về và ghi số dư 50 triệu cạnh danh sách nghĩa vụ sắp tới, không lấy làm lãi chia.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể thu, an, bao-gia.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tiền trường về đủ và tài khoản 50 triệu",
+        "movement": "Clean two-shot tại bàn làm việc xưởng",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 12.3,
+        "basis": "Ước tính từ 35 từ (u169..u170) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue156",
+        "cue157"
+      ],
+      "action_run_ids": [
+        "act-c11-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "bao-gia"
+      ]
+    },
+    {
+      "id": "c11-s02",
+      "scene_id": "sc-c11",
+      "beat_ids": [
+        "b-c11-s02"
+      ],
+      "purpose": "Tin báo cây đàn mẫu đã bán — Người bán nhắn cây đàn cũ đã có người nhận; An đặt điện thoại xuống, giữ lại trang ý tưởng cùng giá 24 triệu làm mốc tham chiếu.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "dien-thoai-an"
+      ],
+      "visible_action": "Người bán nhắn cây đàn cũ đã có người nhận; An đặt điện thoại xuống, giữ lại trang ý tưởng cùng giá 24 triệu làm mốc tham chiếu.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, thu, dien-thoai-an.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tin báo cây đàn mẫu đã bán",
+        "movement": "Static hold trên khuôn mặt tiếc nhẹ nhưng tỉnh táo của An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 32.3,
+        "basis": "Ước tính từ 100 từ (u171..u172) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue158",
+        "cue159"
+      ],
+      "action_run_ids": [
+        "act-c11-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "for_sale",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dan-mau-24tr.state",
+          "from": "for_sale",
+          "to": "sold_to_other",
+          "reason": "Cây đàn cũ 24 triệu đã được người khác mua",
+          "source_unit_ids": [
+            "u171"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c11-s03",
+      "scene_id": "sc-c11",
+      "beat_ids": [
+        "b-c11-s03"
+      ],
+      "purpose": "Bàn về buổi nghe thử cho khách tại xưởng — Hai người bàn ý tưởng mở buổi nghe thử trước khi chọn cách sửa; chưa mua gì và chưa vội kết luận.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "bo-may-dan"
+      ],
+      "visible_action": "Hai người bàn ý tưởng mở buổi nghe thử trước khi chọn cách sửa; chưa mua gì và chưa vội kết luận.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại xuong-dan-an-thu, cân bằng chủ thể an, thu, bo-may-dan.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Bàn về buổi nghe thử cho khách tại xưởng",
+        "movement": "Observational wide trong xưởng đàn đầy chiều sâu",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 16.6,
+        "basis": "Ước tính từ 49 từ (u173..u175) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue160",
+        "cue161",
+        "cue162"
+      ],
+      "action_run_ids": [
+        "act-c11-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "bo-may-dan"
+      ]
+    },
+    {
+      "id": "c11-s04",
+      "scene_id": "sc-c11",
+      "beat_ids": [
+        "b-c11-s04"
+      ],
+      "purpose": "Cô Hòa gọi vào số xưởng — Chiều, cô Hòa gọi vào số xưởng hẹn kiểm tra lại sau thời gian sử dụng; Thu chuyển máy cho An bàn phạm vi trước.",
+      "subject_ids": [
+        "thu",
+        "an",
+        "dien-thoai-an"
+      ],
+      "visible_action": "Chiều, cô Hòa gọi vào số xưởng hẹn kiểm tra lại sau thời gian sử dụng; Thu chuyển máy cho An bàn phạm vi trước.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại xuong-dan-an-thu, cân bằng chủ thể thu, an, dien-thoai-an.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cô Hòa gọi vào số xưởng",
+        "movement": "Pan nhẹ từ Thu chuyển điện thoại sang An",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 36.3,
+        "basis": "Ước tính từ 113 từ (u176..u177) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue163",
+        "cue164"
+      ],
+      "action_run_ids": [
+        "act-c11-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "ban-lam-viec",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "dien-thoai-an.owner",
+          "from": "ban-lam-viec",
+          "to": "an",
+          "reason": "An nhận cuộc gọi từ cô Hòa do Thu chuyển máy",
+          "source_unit_ids": [
+            "u176"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "thu",
+        "an",
+        "dien-thoai-an"
+      ]
+    },
+    {
+      "id": "c11-s05",
+      "scene_id": "sc-c11",
+      "beat_ids": [
+        "b-c11-s05"
+      ],
+      "purpose": "Không tự thêm tên Duy vào lịch nữa — Gác máy, An ghi lại phần cô Hòa nói và hẹn xác nhận người và giờ sau khi đối chiếu lịch; lần này anh không tự điền tên Duy.",
+      "subject_ids": [
+        "an",
+        "thu",
+        "to-lich-xuong"
+      ],
+      "visible_action": "Gác máy, An ghi lại phần cô Hòa nói và hẹn xác nhận người và giờ sau khi đối chiếu lịch; lần này anh không tự điền tên Duy.",
+      "visual_information": "Bối cảnh xuong-dan-an-thu đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại xuong-dan-an-thu, cân bằng chủ thể an, thu, to-lich-xuong.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Không tự thêm tên Duy vào lịch nữa",
+        "movement": "Close trên tờ lịch mở sạch — đối xứng trọn vẹn với C01",
+        "axis": "Giữ trục 180 độ ổn định trong xuong-dan-an-thu",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 37.5,
+        "basis": "Ước tính từ 117 từ (u178..u180) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue165",
+        "cue166",
+        "cue167"
+      ],
+      "action_run_ids": [
+        "act-c11-main"
+      ],
+      "entry_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "exit_state": {
+        "dan-mau-24tr.state": "sold_to_other",
+        "dien-thoai-an.owner": "an",
+        "an.schedule_habit": "ask_then_write"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "xuong-dan-an-thu",
+        "an",
+        "thu",
+        "to-lich-xuong"
+      ]
+    },
+    {
+      "id": "c12-s01",
+      "scene_id": "sc-c12",
+      "beat_ids": [
+        "b-c12-s01"
+      ],
+      "purpose": "Tin nhắn hỏi trước của An tối cuối tháng — Tối cuối tháng, Duy đọc tin An hỏi muốn tham gia bàn về cây đàn mẫu tháng sau không; Duy mở lịch thấy những khoảng trống thực tế của nghề độc lập.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy",
+        "so-duy"
+      ],
+      "visible_action": "Tối cuối tháng, Duy đọc tin An hỏi muốn tham gia bàn về cây đàn mẫu tháng sau không; Duy mở lịch thấy những khoảng trống thực tế của nghề độc lập.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại nha-chi-van, cân bằng chủ thể duy, dien-thoai-duy, so-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tin nhắn hỏi trước của An tối cuối tháng",
+        "movement": "Soft evening push-in vào bàn làm việc của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 38.4,
+        "basis": "Ước tính từ 120 từ (u182..u183) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue168",
+        "cue169"
+      ],
+      "action_run_ids": [
+        "act-c12-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "fade-in",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "dien-thoai-duy",
+        "so-duy"
+      ]
+    },
+    {
+      "id": "c12-s02",
+      "scene_id": "sc-c12",
+      "beat_ids": [
+        "b-c12-s02"
+      ],
+      "purpose": "Ừ. Tao đang hỏi trước đây. — Duy nhắn hỏi buổi bàn bao lâu và công riêng; An đáp 'Ừ. Tao đang hỏi trước đây.' Duy bật cười, không gửi lại ảnh lịch tháng hai.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Duy nhắn hỏi buổi bàn bao lâu và công riêng; An đáp 'Ừ. Tao đang hỏi trước đây.' Duy bật cười, không gửi lại ảnh lịch tháng hai.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại nha-chi-van, cân bằng chủ thể duy, dien-thoai-duy.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Ừ. Tao đang hỏi trước đây.",
+        "movement": "Hold ấm áp trên nụ cười nhẹ của Duy",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 13.5,
+        "basis": "Ước tính từ 39 từ (u184..u185) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue170",
+        "cue171"
+      ],
+      "action_run_ids": [
+        "act-c12-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c12-s03",
+      "scene_id": "sc-c12",
+      "beat_ids": [
+        "b-c12-s03"
+      ],
+      "purpose": "Cuộc gọi giữa hai người thợ ngang hàng — Duy gọi An nói về cây đàn mẫu đã bán và cách làm thứ nghe ra là việc của xưởng; dặn tìm được cây khác thì gửi ảnh xem.",
+      "subject_ids": [
+        "duy",
+        "an",
+        "dien-thoai-duy"
+      ],
+      "visible_action": "Duy gọi An nói về cây đàn mẫu đã bán và cách làm thứ nghe ra là việc của xưởng; dặn tìm được cây khác thì gửi ảnh xem.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "two-shot-medium tại nha-chi-van, cân bằng chủ thể duy, an, dien-thoai-duy.",
+      "shot_type": "two-shot-medium",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Cuộc gọi giữa hai người thợ ngang hàng",
+        "movement": "Balanced framing thể hiện hai ngã rẽ song hành không hơn thua",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 31.7,
+        "basis": "Ước tính từ 98 từ (u186..u188) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue172",
+        "cue173",
+        "cue174"
+      ],
+      "action_run_ids": [
+        "act-c12-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "an",
+        "dien-thoai-duy"
+      ]
+    },
+    {
+      "id": "c12-s04",
+      "scene_id": "sc-c12",
+      "beat_ids": [
+        "b-c12-s04"
+      ],
+      "purpose": "Tự ghi tên mình vào dòng hẹn đầu tiên cho chị Vân — Sau cuộc gọi, Duy sửa báo giá chị Vân, ghi tên mình ở dòng hẹn đầu tiên và để trống giờ cho lần nghe lại.",
+      "subject_ids": [
+        "duy",
+        "so-duy",
+        "but-bi"
+      ],
+      "visible_action": "Sau cuộc gọi, Duy sửa báo giá chị Vân, ghi tên mình ở dòng hẹn đầu tiên và để trống giờ cho lần nghe lại.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-close tại nha-chi-van, cân bằng chủ thể duy, so-duy, but-bi.",
+      "shot_type": "medium-close",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Tự ghi tên mình vào dòng hẹn đầu tiên cho chị Vân",
+        "movement": "Insert bàn tay Duy viết rõ tên mình trên sổ, để trống ô giờ",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 20.6,
+        "basis": "Ước tính từ 62 từ (u189..u190) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue175",
+        "cue176"
+      ],
+      "action_run_ids": [
+        "act-c12-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "reading_invite"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "transition_events": [],
+      "events": [
+        {
+          "key": "duy.ending_state",
+          "from": "reading_invite",
+          "to": "schedule_written_open_hour",
+          "reason": "Duy ghi tên mình ở dòng đầu và để trống giờ chờ lịch nhà chị Vân",
+          "source_unit_ids": [
+            "u189"
+          ]
+        }
+      ],
+      "transition_in": "cut-on-action",
+      "transition_out": "cut-on-action",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "so-duy",
+        "but-bi"
+      ]
+    },
+    {
+      "id": "c12-s05",
+      "scene_id": "sc-c12",
+      "beat_ids": [
+        "b-c12-s05"
+      ],
+      "purpose": "Điện thoại cạnh quyển tập đàn — lời hẹn còn mở — Đã muộn, Duy đặt điện thoại xuống cạnh quyển tập đàn; ngày mai sẽ tập chỗ hai tay đi khác nhau rồi mới gọi chị Vân.",
+      "subject_ids": [
+        "duy",
+        "dien-thoai-duy",
+        "sach-tap-dan",
+        "so-duy"
+      ],
+      "visible_action": "Đã muộn, Duy đặt điện thoại xuống cạnh quyển tập đàn; ngày mai sẽ tập chỗ hai tay đi khác nhau rồi mới gọi chị Vân.",
+      "visual_information": "Bối cảnh nha-chi-van đủ 3 vách và đạo cụ đặc trưng nghề đàn, không lộ vùng trống.",
+      "emotional_purpose": "Giữ nhịp kể điện ảnh, tôn trọng khoảng lặng và phản ứng nhân vật.",
+      "composition": "medium-wide tại nha-chi-van, cân bằng chủ thể duy, dien-thoai-duy, sach-tap-dan, so-duy.",
+      "shot_type": "medium-wide",
+      "camera": {
+        "motivation": "Làm nổi bật thông tin và phản ứng trong Điện thoại cạnh quyển tập đàn — lời hẹn còn mở",
+        "movement": "Slow calm pull-back khép trọn bộ phim bằng khoảng lặng mở",
+        "axis": "Giữ trục 180 độ ổn định trong nha-chi-van",
+        "eyeline": "Ánh nhìn nhân vật khớp vị trí đối thoại và đạo cụ"
+      },
+      "timing": {
+        "kind": "estimate",
+        "seconds": 36.6,
+        "basis": "Ước tính từ 114 từ (u191..u193) theo tốc độ 195 từ/phút + khoảng thở; chưa measured audio"
+      },
+      "narration_cue_ids": [
+        "cue177",
+        "cue178",
+        "cue179"
+      ],
+      "action_run_ids": [
+        "act-c12-main"
+      ],
+      "entry_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "exit_state": {
+        "dien-thoai-duy.owner": "duy",
+        "so-duy.owner": "duy",
+        "sach-tap-dan.owner": "duy",
+        "duy.ending_state": "schedule_written_open_hour"
+      },
+      "transition_events": [],
+      "events": [],
+      "transition_in": "cut-on-action",
+      "transition_out": "chapter-bridge",
+      "asset_ids": [
+        "nha-chi-van",
+        "duy",
+        "dien-thoai-duy",
+        "sach-tap-dan",
+        "so-duy"
+      ]
+    }
+  ]
+}

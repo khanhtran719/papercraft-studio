@@ -1,0 +1,199 @@
+{
+  "layers": [
+    {
+      "id": "studio",
+      "kind": "studio",
+      "provenance": {
+        "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59",
+        "source": "docs/phase-02/brief.md"
+      },
+      "sha256": "454bdc51c0cc528ebc231ee5c0818d3621bbe3c24dc96b5c98d6a4ee2c6fa860",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    },
+    {
+      "id": "narrative",
+      "kind": "channel",
+      "provenance": {
+        "sha256": "af41dc75a9a2fec22ab8ce3842ddf4606f7c1cddf6094316f194d11ce66e462f",
+        "source": "profiles/channels/narrative/voice-selection.md"
+      },
+      "sha256": "ee011289cdcf53c34480fe80c0f5ba08b66be37fd3b8ad76ebfa9b34ee66bec3",
+      "status": "CANDIDATE",
+      "version": "1.1.0"
+    },
+    {
+      "id": "cinematic-story",
+      "kind": "format",
+      "provenance": {
+        "sha256": "76a55babae0d565f94ea389cb99b6c130f45210527f2ebe5f7d85239f2adad59",
+        "source": "docs/phase-02/brief.md"
+      },
+      "sha256": "d54ad619a8d9369e0aa81ac49fdeedb738634f9db0d6b636e188f48749c62efa",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    },
+    {
+      "id": "ai-giu-lich-hen",
+      "kind": "film",
+      "provenance": {
+        "sha256": "e6c8d6737975e67f2ab2ab5f9298b02f5a2b9942fd27c6c6aaed6460f9c393de",
+        "source": "films/ai-giu-lich-hen/brief.md"
+      },
+      "sha256": "845c1dccab39313d20f6d1ff51de5525113499343cfeaa6ce0371a7e66f50742",
+      "status": "CANDIDATE",
+      "version": "1.0.0"
+    }
+  ],
+  "locks": {
+    "identity.channel_id": "channel:narrative@1.1.0",
+    "identity.format_id": "format:cinematic-story@1.0.0",
+    "language": "channel:narrative@1.1.0",
+    "technical.deterministic": "studio:studio@1.0.0",
+    "technical.source_fidelity": "studio:studio@1.0.0",
+    "visual.style": "channel:narrative@1.1.0"
+  },
+  "origins": {
+    "animation.intensity": "channel:narrative@1.1.0",
+    "animation.style": "channel:narrative@1.1.0",
+    "audience.age_band": "channel:narrative@1.1.0",
+    "audience.max_age": "channel:narrative@1.1.0",
+    "audience.min_age": "channel:narrative@1.1.0",
+    "camera.max_speed": "channel:narrative@1.1.0",
+    "camera.style": "channel:narrative@1.1.0",
+    "character.design": "channel:narrative@1.1.0",
+    "color.palette": "film:ai-giu-lich-hen@1.0.0",
+    "creative.mood": "film:ai-giu-lich-hen@1.0.0",
+    "creative.theme": "film:ai-giu-lich-hen@1.0.0",
+    "editing.principles": "channel:narrative@1.1.0",
+    "environment.design": "channel:narrative@1.1.0",
+    "identity.channel_id": "channel:narrative@1.1.0",
+    "identity.film_id": "film:ai-giu-lich-hen@1.0.0",
+    "identity.format_id": "format:cinematic-story@1.0.0",
+    "language": "channel:narrative@1.1.0",
+    "lighting.style": "channel:narrative@1.1.0",
+    "materials.style": "channel:narrative@1.1.0",
+    "narration.mode": "channel:narrative@1.1.0",
+    "narration.voice_id": "channel:narrative@1.1.0",
+    "quality.checks": "channel:narrative@1.1.0",
+    "references": "channel:narrative@1.1.0",
+    "safety.constraints": "channel:narrative@1.1.0",
+    "sound.identity": "channel:narrative@1.1.0",
+    "storytelling": "channel:narrative@1.1.0",
+    "technical.deterministic": "studio:studio@1.0.0",
+    "technical.fps": "studio:studio@1.0.0",
+    "technical.height": "studio:studio@1.0.0",
+    "technical.sample_rate": "studio:studio@1.0.0",
+    "technical.source_fidelity": "studio:studio@1.0.0",
+    "technical.width": "studio:studio@1.0.0",
+    "typography.family": "channel:narrative@1.1.0",
+    "variations": "channel:narrative@1.1.0",
+    "visual.style": "channel:narrative@1.1.0"
+  },
+  "resolver_version": "1.1.0",
+  "schema_sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+  "schema_version": 1,
+  "sha256": "c07912400360420afd0be3eb9bba3565365f3a675c5f01df7f49b0322842b2db",
+  "status": "CANDIDATE",
+  "values": {
+    "animation": {
+      "intensity": 1,
+      "style": "Purposeful gestures, eye contact, restrained reaction and deliberate pauses."
+    },
+    "audience": {
+      "age_band": "adult",
+      "max_age": 120,
+      "min_age": 18
+    },
+    "camera": {
+      "max_speed": 2,
+      "style": "Observational, motivated inserts/reactions, stable axis; no cycling."
+    },
+    "character": {
+      "design": "Grounded silhouettes; occupation-specific costume and naturalistic proportions."
+    },
+    "color": {
+      "palette": [
+        "#E5D8C1",
+        "#2F353B",
+        "#8E5B3E",
+        "#4E6E6B",
+        "#C8B89E"
+      ]
+    },
+    "creative": {
+      "mood": "quiet-precision-to-measured-tension",
+      "theme": "shared-craft-and-boundaries"
+    },
+    "editing": {
+      "principles": [
+        "Cause before effect",
+        "Cut for information or reaction",
+        "Keep continuous absolute action time"
+      ]
+    },
+    "environment": {
+      "design": "Three-dimensional paper spaces with environmental storytelling; film owns location."
+    },
+    "identity": {
+      "channel_id": "narrative",
+      "film_id": "ai-giu-lich-hen",
+      "format_id": "cinematic-story"
+    },
+    "language": "vi",
+    "lighting": {
+      "style": "Motivated key and fill; film-specific time of day and practical lights."
+    },
+    "materials": {
+      "style": "Layered matte paper, quiet fibres, visible cut edges and separate rear prints."
+    },
+    "narration": {
+      "mode": "narration-led",
+      "voice_id": "vobfq29MDccJJPpsVLHZxV"
+    },
+    "quality": {
+      "checks": [
+        "Source fidelity",
+        "Visual causality",
+        "Character motivation",
+        "Emotional progression",
+        "Meaningful ending"
+      ]
+    },
+    "references": [
+      "films/nguoi-viet-phan-tiep-theo/pilot/README.md",
+      "films/validation-retail/pilot/README.md"
+    ],
+    "safety": {
+      "constraints": [
+        "Preserve source facts",
+        "No unsupported professional or financial claims"
+      ]
+    },
+    "sound": {
+      "identity": "Natural Vietnamese LucyLab narration using the user-selected Narrative voice; restrained score and location ambience."
+    },
+    "storytelling": "Character-led stories of work, business, decisions and tradeoffs; preserve source facts.",
+    "technical": {
+      "deterministic": true,
+      "fps": 30,
+      "height": 1080,
+      "sample_rate": 48000,
+      "source_fidelity": true,
+      "width": 1920
+    },
+    "typography": {
+      "family": "sans-serif"
+    },
+    "variations": [
+      "Film palette",
+      "Location",
+      "Costume",
+      "Voice with provenance",
+      "Authored camera blocking"
+    ],
+    "visual": {
+      "style": "Cinematic Paper Documentary"
+    }
+  }
+}

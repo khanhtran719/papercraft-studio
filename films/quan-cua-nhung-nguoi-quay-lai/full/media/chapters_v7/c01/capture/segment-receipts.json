@@ -1,0 +1,1042 @@
+[
+  {
+    "shot": "opening",
+    "start_frame": 0,
+    "end_frame": 180,
+    "frames": 180,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "a2d1e57820d91d08c4c2fad9c688f1fc1c795d4aa3982d87107623a82b95d617",
+    "bytes": 9839178,
+    "elapsed_seconds": 16.078402084000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 180,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 11.404255917,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-reveal",
+    "start_frame": 180,
+    "end_frame": 294,
+    "frames": 114,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "48be5cdb84539a2e80d0b3cd357369ce2a05c7fcbabc2367d8542cb8e4c4fbd3",
+    "bytes": 6093773,
+    "elapsed_seconds": 6.719923709,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 114,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.017417917000003,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s01",
+    "start_frame": 294,
+    "end_frame": 459,
+    "frames": 165,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "bd2cead48f99bfc09fb7806c17853663a445df3de205f5b2d7822b76ecd31337",
+    "bytes": 7624676,
+    "elapsed_seconds": 8.116766958000007,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 165,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.335233957999996,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s02",
+    "start_frame": 459,
+    "end_frame": 644,
+    "frames": 185,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "ab0a740f2c7bbb0c9509b4fcb2ca7d247dc1169a8685932438fd57bcb3d47ae6",
+    "bytes": 7050969,
+    "elapsed_seconds": 7.671121291999995,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 185,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.807607333,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s03",
+    "start_frame": 644,
+    "end_frame": 791,
+    "frames": 147,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "af4dc6591b7737dc130891709692fa537eaf35826706a9f6ba84a6eeb72d6265",
+    "bytes": 6883914,
+    "elapsed_seconds": 7.219176625000003,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 147,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.581048833000004,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s04",
+    "start_frame": 791,
+    "end_frame": 980,
+    "frames": 189,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "8de6b22fd184cb1d9ac4f590e66571f789c8b894ad030dfc34f7f74f06019d2a",
+    "bytes": 9674292,
+    "elapsed_seconds": 10.468680625000005,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 189,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.503104625000006,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s05",
+    "start_frame": 980,
+    "end_frame": 1152,
+    "frames": 172,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "0b87d58c13d6b49855ea22f0458c418c969a54c92fe2542024f7e9f19758f1c2",
+    "bytes": 6569145,
+    "elapsed_seconds": 6.939038249999996,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 172,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.3121611669999993,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s06",
+    "start_frame": 1152,
+    "end_frame": 1293,
+    "frames": 141,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "a6942af9e4f2207a882201080b37b4c2f58831000a6f78741fa81e8e60d1a2c1",
+    "bytes": 7176261,
+    "elapsed_seconds": 6.935185000000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 141,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.650935374999989,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s07",
+    "start_frame": 1293,
+    "end_frame": 1487,
+    "frames": 194,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "53704faaf7583c8124b43310c63411cb5157bcd7f3c6525c4d10865a8aa54192",
+    "bytes": 8532900,
+    "elapsed_seconds": 7.745083167000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 194,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.894843541,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s08",
+    "start_frame": 1487,
+    "end_frame": 1619,
+    "frames": 132,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "381ed966a780a380373ac6a5c31c0cbbd603965d05f25f3203732415a33b4758",
+    "bytes": 6243092,
+    "elapsed_seconds": 5.900530625000002,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 132,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.034000750000004,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s09",
+    "start_frame": 1619,
+    "end_frame": 1752,
+    "frames": 133,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "50a2d56aceb19dd2e3bd9ef3537e5d27cf7ded1d95eb4af5b7ca670c33fb86df",
+    "bytes": 5196450,
+    "elapsed_seconds": 5.371608542000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 133,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.518605374999993,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s10",
+    "start_frame": 1752,
+    "end_frame": 1880,
+    "frames": 128,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "add5ef8aa1ad7e91f6058a8045a193b89fc647e0ce8a8b33a2b5158e312f8285",
+    "bytes": 5844879,
+    "elapsed_seconds": 6.185432874999989,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 128,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.230447916000003,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s11",
+    "start_frame": 1880,
+    "end_frame": 2073,
+    "frames": 193,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "6c189783bef6c8565d97c2804dca24aedf7b8d91f6e0c016a3ca100cdb97d70c",
+    "bytes": 9392415,
+    "elapsed_seconds": 8.314190499999995,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 193,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.304989708999997,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s12",
+    "start_frame": 2073,
+    "end_frame": 2247,
+    "frames": 174,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "8099de5c8207a642aab6fed372daa220188b98da4e4df930d6f666a171667c4c",
+    "bytes": 6598965,
+    "elapsed_seconds": 6.323824416000008,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 174,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.0224798330000056,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s13",
+    "start_frame": 2247,
+    "end_frame": 2394,
+    "frames": 147,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "65d17f84c925d80b31c44da4261c87bea91c7473bba4923b8ba69691d64bd1ad",
+    "bytes": 6679488,
+    "elapsed_seconds": 6.170551332999992,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 147,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.040555332999986,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s14",
+    "start_frame": 2394,
+    "end_frame": 2541,
+    "frames": 147,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "a4b61fb16c578e4c1485e266ded22e76648871bce39ce88bb5c26c75be7d92a6",
+    "bytes": 6491345,
+    "elapsed_seconds": 6.08934158400001,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 147,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.0522658339999964,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s15",
+    "start_frame": 2541,
+    "end_frame": 2655,
+    "frames": 114,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "1a5e56fe5acd1e99df3167aafb68dc40413013841545f2ef01cd2dd96ef1d294",
+    "bytes": 4843697,
+    "elapsed_seconds": 4.985177082999996,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 114,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.383682958999998,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s16",
+    "start_frame": 2655,
+    "end_frame": 2790,
+    "frames": 135,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "50f629cf4265afee795dbd7c08d4456ea52a990e007e7e72442d055a55786fbc",
+    "bytes": 8247782,
+    "elapsed_seconds": 7.101650332999981,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 135,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.7104152080000006,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s17",
+    "start_frame": 2790,
+    "end_frame": 2982,
+    "frames": 192,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "4be55353d3da781ce9dee01be6428de17367371e33dc55bc1dcc5ee710046d3c",
+    "bytes": 9633636,
+    "elapsed_seconds": 8.361079458000006,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 192,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.592281291999996,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s18",
+    "start_frame": 2982,
+    "end_frame": 3100,
+    "frames": 118,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "d11f5c5059844f013877c2a0ea582dc6767e509f806228a64128aec9d020068f",
+    "bytes": 5552838,
+    "elapsed_seconds": 5.491562249999987,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 118,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.44106820799999,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s19",
+    "start_frame": 3100,
+    "end_frame": 3219,
+    "frames": 119,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "58901bcdf2779b5dff526795476b3b733170f1291975305084a7ff553f01e326",
+    "bytes": 4548925,
+    "elapsed_seconds": 4.998586541999998,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 119,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.431508459000014,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s20",
+    "start_frame": 3219,
+    "end_frame": 3405,
+    "frames": 186,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "103d6dcabcb0c7c317d759e1ef4a2c9787d6ebf0740c887fcc75e58d352c5830",
+    "bytes": 8203976,
+    "elapsed_seconds": 7.254718125000011,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 186,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.981009125000014,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s21",
+    "start_frame": 3405,
+    "end_frame": 3537,
+    "frames": 132,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "0300ddf63cad886b077a6fbd65c34bd8a7f08041e35a49552623e33b99b668ff",
+    "bytes": 6687156,
+    "elapsed_seconds": 5.818087458999997,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 132,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.842262416000011,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s22",
+    "start_frame": 3537,
+    "end_frame": 3669,
+    "frames": 132,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "50991f58490d99876b912f567350a5f5082a9a2340482410e397374ccfc66ef0",
+    "bytes": 6925673,
+    "elapsed_seconds": 6.3126595829999985,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 132,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.2814685410000095,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s23",
+    "start_frame": 3669,
+    "end_frame": 3874,
+    "frames": 205,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "736530f9233caa5f4ed7f8a55155484c517d9c99081181365725444dd63c7d91",
+    "bytes": 10086138,
+    "elapsed_seconds": 8.12408020800001,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 205,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.359823707999993,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s24",
+    "start_frame": 3874,
+    "end_frame": 4086,
+    "frames": 212,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "e6c8014f108031c7d90b43908e9e9006dc38a4f0d417b768b49b0210ff1eacd6",
+    "bytes": 9054580,
+    "elapsed_seconds": 8.104249374999995,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 212,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.165285833000013,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s25",
+    "start_frame": 4086,
+    "end_frame": 4259,
+    "frames": 173,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "d56a4baa8e8027eed78bedd4d7d5e81767096bca740aed0a77d2ad38795096cd",
+    "bytes": 6511911,
+    "elapsed_seconds": 6.127876249999986,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 173,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.882860041000015,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s26",
+    "start_frame": 4259,
+    "end_frame": 4439,
+    "frames": 180,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "90fe967ba3f92005d33419df9948c458f2394141c6cc3bb9a2029201ab2b3690",
+    "bytes": 8704596,
+    "elapsed_seconds": 7.018423791000004,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 180,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.581743791000008,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s27",
+    "start_frame": 4439,
+    "end_frame": 4646,
+    "frames": 207,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "ac966470ee3487a014f2e012fcb379a6cba45260db132bb8bcd98d61c380d37f",
+    "bytes": 8618512,
+    "elapsed_seconds": 8.205068333000014,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 207,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 4.057144375000007,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s28",
+    "start_frame": 4646,
+    "end_frame": 4811,
+    "frames": 165,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "d0d3f498eb2d4ce68576341809e3d27e0ad0cb6c1fe05321b1d9d1a58d080902",
+    "bytes": 3743339,
+    "elapsed_seconds": 5.2056482920000064,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 165,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.6800447910000003,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s29",
+    "start_frame": 4811,
+    "end_frame": 5037,
+    "frames": 226,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "1c097ee79b8fffed31783497f3a3940650220ecbe8debf56a1b3f0df764ee863",
+    "bytes": 5603172,
+    "elapsed_seconds": 6.646876707999979,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 226,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.4730544170000144,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s30",
+    "start_frame": 5037,
+    "end_frame": 5185,
+    "frames": 148,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "e801931768c36ba273671f79ee6ae19e6a4e689bcb0d3b0a9263bde170c60902",
+    "bytes": 6455513,
+    "elapsed_seconds": 6.376988458,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 148,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.2338699169999927,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s31",
+    "start_frame": 5185,
+    "end_frame": 5342,
+    "frames": 157,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "bc133822f19ba4f99c0269ee333668a7b0a773ac822cfb85a0a6d4addf0fb91e",
+    "bytes": 8784221,
+    "elapsed_seconds": 7.239445458000006,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 157,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.800920665999996,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s32",
+    "start_frame": 5342,
+    "end_frame": 5483,
+    "frames": 141,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "99645839db908960c396d35239c53ab1f1fd1605f2eceeddade43afcdb87d0e6",
+    "bytes": 6011809,
+    "elapsed_seconds": 5.625347750000003,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 141,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.628693458999976,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s33",
+    "start_frame": 5483,
+    "end_frame": 5681,
+    "frames": 198,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "b17b917c27f64f3c1adaee74cd3d258118a893c18041a55fa37736a71e545420",
+    "bytes": 9300128,
+    "elapsed_seconds": 7.58780045900005,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 198,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 3.927258041000016,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s34",
+    "start_frame": 5681,
+    "end_frame": 5827,
+    "frames": 146,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "aa1f9a4e93b48c20ee6df87ec5c49bb21ebb4084ada69d7bdf994589334ad468",
+    "bytes": 6135510,
+    "elapsed_seconds": 5.782544833000031,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 146,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.778332750000004,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s35",
+    "start_frame": 5827,
+    "end_frame": 6024,
+    "frames": 197,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "be79eba3d49169ac7f00958a9b9af1b9dd57efb7bc832806fedff5cd9e582414",
+    "bytes": 12254274,
+    "elapsed_seconds": 9.361556833000009,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 197,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 5.121193625000046,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s36",
+    "start_frame": 6024,
+    "end_frame": 6161,
+    "frames": 137,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "5b5da7d430e48402820f40b5e76de1348886cfa1ccd5f2a9895295e0221860fa",
+    "bytes": 4071461,
+    "elapsed_seconds": 5.1838939999999525,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 137,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.4566711669999677,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-s37",
+    "start_frame": 6161,
+    "end_frame": 6238,
+    "frames": 77,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "9d3905f2cd82e6f73f4c299ac1c5489fed59914c22f3581c7fcff08c101697ef",
+    "bytes": 4810715,
+    "elapsed_seconds": 4.577450624999983,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 77,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.061946292000016,
+      "mode": "quantizer"
+    }
+  },
+  {
+    "shot": "c01-outro",
+    "start_frame": 6238,
+    "end_frame": 6310,
+    "frames": 72,
+    "binding": {
+      "film_id": "quan-cua-nhung-nguoi-quay-lai",
+      "revision": "full-v7-c01",
+      "scope": "sequence:seq-c01",
+      "source_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "profile_sha256": "bf5873eecfa4f514fac2332b996e9d88db3fa0363079ef5c9bdccff1d9dd7c1c"
+    },
+    "input_manifest_sha256": "b45ffaacef44dd24a5ef553c773165821c48f6d7e7943091eb4d43981cd72400",
+    "sha256": "dbd0d3140730e294f7694147acc94ce75597cb954616413a706e11bf94662391",
+    "bytes": 3830751,
+    "elapsed_seconds": 4.6431543339999735,
+    "status": "PASS",
+    "capture": {
+      "ok": true,
+      "frames": 72,
+      "wi": 0,
+      "heroPos": null,
+      "elapsed": 2.1389255830000025,
+      "mode": "quantizer"
+    }
+  }
+]

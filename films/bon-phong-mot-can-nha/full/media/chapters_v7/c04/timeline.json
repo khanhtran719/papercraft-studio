@@ -1,0 +1,1181 @@
+{
+  "schema_version": 1,
+  "timing": "audio",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 6522,
+  "total_samples": 10435200,
+  "cues": [
+    {
+      "id": "c04-c0001",
+      "source_unit_ids": [
+        "u056"
+      ],
+      "text": "Quỳnh đặt năm đêm trong tháng tư.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0001.wav",
+      "samples": 67893,
+      "audio_sha256": "822c1f62578ea36f0056507e1ebf7119f5d23c5c309cda0b5708658a086f533e",
+      "pause_after_frames": 10,
+      "start_frame": 120,
+      "end_frame": 163,
+      "start_sample": 192000
+    },
+    {
+      "id": "c04-c0002",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "text": "Buổi đầu, chị kê máy tính lên bàn rồi chuyển ghế hai lần.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0002.wav",
+      "samples": 149092,
+      "audio_sha256": "b78d8fbe132ff813f68548a54985955b5cff6eedbce432d12ed94f12d10ab12f",
+      "pause_after_frames": 10,
+      "start_frame": 173,
+      "end_frame": 267,
+      "start_sample": 276800
+    },
+    {
+      "id": "c04-c0003",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "text": "Cái ghế mây của bạn nhìn hợp với phòng nhưng tựa lưng không hợp với một buổi làm việc dài.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0003.wav",
+      "samples": 249664,
+      "audio_sha256": "9923401ebfa080f77a89e56cd53471efe79fe88fdef4f4f09ab2c4f82dab6bc9",
+      "pause_after_frames": 10,
+      "start_frame": 277,
+      "end_frame": 434,
+      "start_sample": 443200
+    },
+    {
+      "id": "c04-c0004",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "text": "Bạn đổi chiếc ghế chắc hơn từ dưới nhà.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0004.wav",
+      "samples": 98819,
+      "audio_sha256": "1c914a64433b22034635ec431cd8e7c759e4049cedbc6dfa29d5023d8c20e36b",
+      "pause_after_frames": 10,
+      "start_frame": 444,
+      "end_frame": 506,
+      "start_sample": 710400
+    },
+    {
+      "id": "c04-c0005",
+      "source_unit_ids": [
+        "u057"
+      ],
+      "text": "Chị ngồi thử, cảm ơn, đóng cửa lại.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0005.wav",
+      "samples": 126177,
+      "audio_sha256": "837add403b71f0e1826fcac674f0f4b4febea4eabe857220fd55f1ec91ac2a7a",
+      "pause_after_frames": 10,
+      "start_frame": 516,
+      "end_frame": 595,
+      "start_sample": 825600
+    },
+    {
+      "id": "c04-c0006",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "text": "Đến chiều, mẹ có hai người bạn tới chơi.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0006.wav",
+      "samples": 116548,
+      "audio_sha256": "521f43186df1eeda9347927fc19a513bb7b8d92434075d5d7b87ac3a850a53fd",
+      "pause_after_frames": 10,
+      "start_frame": 605,
+      "end_frame": 678,
+      "start_sample": 968000
+    },
+    {
+      "id": "c04-c0007",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "text": "Họ nói chuyện dưới bếp.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0007.wav",
+      "samples": 44337,
+      "audio_sha256": "c0021f1af9db69d90eb3804673bed76f59229d246295aa9ff806f3b5a7d94481",
+      "pause_after_frames": 10,
+      "start_frame": 688,
+      "end_frame": 716,
+      "start_sample": 1100800
+    },
+    {
+      "id": "c04-c0008",
+      "source_unit_ids": [
+        "u058"
+      ],
+      "text": "Bạn đang làm phòng bên cạnh thì nhận tin của Quỳnh: tiếng nói vọng lên trong cuộc họp.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0008.wav",
+      "samples": 197948,
+      "audio_sha256": "baea528d3082f89ec244281451a4d0b0a6d32d65599c301fa4a256fbe79ba584",
+      "pause_after_frames": 10,
+      "start_frame": 726,
+      "end_frame": 850,
+      "start_sample": 1161600
+    },
+    {
+      "id": "c04-c0009",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "text": "Bạn xuống cầu thang, định nhờ mọi người nói nhỏ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0009.wav",
+      "samples": 120483,
+      "audio_sha256": "c962e2c6a9b1ae2d87f1618ad934f2ac903e2949f90f64a59debeadec2b2397b",
+      "pause_after_frames": 10,
+      "start_frame": 860,
+      "end_frame": 936,
+      "start_sample": 1376000
+    },
+    {
+      "id": "c04-c0010",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "text": "Mẹ đứng dậy lấy thêm chén, nhường lối cho bạn, rồi quay lại câu chuyện đang dở.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0010.wav",
+      "samples": 218534,
+      "audio_sha256": "607eb2dd111ea163c68de8914f81634dcf25410950a05b5ef16a706f30da5fcb",
+      "pause_after_frames": 10,
+      "start_frame": 946,
+      "end_frame": 1083,
+      "start_sample": 1513600
+    },
+    {
+      "id": "c04-c0011",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "text": "Bạn dừng ở cửa bếp.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0011.wav",
+      "samples": 53219,
+      "audio_sha256": "0cea58987f7ac61b2d22ba74b0c6a2a1c22c9aa4ddff97e106027bf0f2f64b36",
+      "pause_after_frames": 10,
+      "start_frame": 1093,
+      "end_frame": 1127,
+      "start_sample": 1748800
+    },
+    {
+      "id": "c04-c0012",
+      "source_unit_ids": [
+        "u059"
+      ],
+      "text": "Đây không phải ba vị khách đang làm ồn ở sảnh khách sạn.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0012.wav",
+      "samples": 135134,
+      "audio_sha256": "0fa326bfc4d0cd24d8dc6a455912d2c5a42d1da302f6e9d0a60689fb17e5afcd",
+      "pause_after_frames": 10,
+      "start_frame": 1137,
+      "end_frame": 1222,
+      "start_sample": 1819200
+    },
+    {
+      "id": "c04-c0013",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "text": "Tối ấy, bạn giải thích với Quỳnh rằng nhà có sinh hoạt chung, không yên tuyệt đối cả ngày.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0013.wav",
+      "samples": 274516,
+      "audio_sha256": "007166fc662ea4d84cbf3b300c05fd491e7cedea7412dc108aa83d589e4d5b61",
+      "pause_after_frames": 10,
+      "start_frame": 1232,
+      "end_frame": 1404,
+      "start_sample": 1971200
+    },
+    {
+      "id": "c04-c0014",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "text": "Chị nói chỉ cần biết trước khoảng nào có tiếng động để thu xếp buổi gọi quan trọng.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0014.wav",
+      "samples": 189980,
+      "audio_sha256": "ed36bbf90212a1ed69755b1b95b2157d3d2a0904ae5e4e97ea43657253569856",
+      "pause_after_frames": 10,
+      "start_frame": 1414,
+      "end_frame": 1533,
+      "start_sample": 2262400
+    },
+    {
+      "id": "c04-c0015",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "text": "Bạn thử đóng cửa phòng cùng chị, nghe lại từ hành lang, đổi chỗ bàn sang phía trong.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0015.wav",
+      "samples": 233539,
+      "audio_sha256": "e4301b9ecbaf56529d89982bf85b2266b2cbf7e3450543125c2cb89d37119355",
+      "pause_after_frames": 10,
+      "start_frame": 1543,
+      "end_frame": 1689,
+      "start_sample": 2468800
+    },
+    {
+      "id": "c04-c0016",
+      "source_unit_ids": [
+        "u060"
+      ],
+      "text": "Phần nào không sửa được, bạn nói rõ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0016.wav",
+      "samples": 110769,
+      "audio_sha256": "98b1d42ce2256fcd012ae5704f2e5fc05d4211497167cb324b2b7861d58cf0cd",
+      "pause_after_frames": 10,
+      "start_frame": 1699,
+      "end_frame": 1769,
+      "start_sample": 2718400
+    },
+    {
+      "id": "c04-c0017",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Quỳnh ở đủ năm đêm.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0017.wav",
+      "samples": 54096,
+      "audio_sha256": "c4d0958b46bd41427c63bace82490964cb66cd132088a7c21b53beb6026317e4",
+      "pause_after_frames": 10,
+      "start_frame": 1779,
+      "end_frame": 1813,
+      "start_sample": 2846400
+    },
+    {
+      "id": "c04-c0018",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Sáng chị rời đi, bạn làm lại toàn bộ phòng rồi nhìn năm ô liền nhau trên lịch.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0018.wav",
+      "samples": 214369,
+      "audio_sha256": "4d6a2415ac9a6c1aad64e1ec3e33434a461fe90bf7b4c83404d4851de0db384a",
+      "pause_after_frames": 10,
+      "start_frame": 1823,
+      "end_frame": 1957,
+      "start_sample": 2916800
+    },
+    {
+      "id": "c04-c0019",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Suốt lượt ở, bạn vẫn dọn theo giờ đã hẹn, bổ sung đồ dùng, xử lý chuyện tiếng ồn.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0019.wav",
+      "samples": 234120,
+      "audio_sha256": "a39116ed21360c8e67b4738f930cfda2956e453daf6e50842314eba0fd785a7d",
+      "pause_after_frames": 10,
+      "start_frame": 1967,
+      "end_frame": 2114,
+      "start_sample": 3147200
+    },
+    {
+      "id": "c04-c0020",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Nhưng chỉ một lần đón khách, một lần làm lại phòng sau khi khách trả.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0020.wav",
+      "samples": 203458,
+      "audio_sha256": "b0d86d6d61fa08643df05b5fce7ba9d17108b7b143afb9612132c70e84601dbd",
+      "pause_after_frames": 10,
+      "start_frame": 2124,
+      "end_frame": 2252,
+      "start_sample": 3398400
+    },
+    {
+      "id": "c04-c0021",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Hai buổi sáng không có lượt thay khách, bạn sửa được tay nắm phòng bên và đi lấy đồ giặt trước giờ đông.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0021.wav",
+      "samples": 249720,
+      "audio_sha256": "638a690f8ec59333ee7bf4eef455a5f7178f32c55f68bf524740cd98111e30f5",
+      "pause_after_frames": 10,
+      "start_frame": 2262,
+      "end_frame": 2419,
+      "start_sample": 3619200
+    },
+    {
+      "id": "c04-c0022",
+      "source_unit_ids": [
+        "u061"
+      ],
+      "text": "Bạn chưa bớt được việc chờ tin nhắn; ít nhất không phải ngày nào cũng bắt đầu bằng việc tháo ga.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0022.wav",
+      "samples": 240037,
+      "audio_sha256": "fec5663d139b10245cbb59bde571d8bdd922324882eb80740bd684992fa1f040",
+      "pause_after_frames": 10,
+      "start_frame": 2429,
+      "end_frame": 2580,
+      "start_sample": 3886400
+    },
+    {
+      "id": "c04-c0023",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "text": "Quỳnh gửi đường dẫn cho một người bạn, kèm lời nhắn riêng về con dốc và giờ sinh hoạt.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0023.wav",
+      "samples": 216629,
+      "audio_sha256": "db8e74d044bd97ff195a6e47ce4df8cbcb667048578da3537a422cf4c7101efe",
+      "pause_after_frames": 10,
+      "start_frame": 2590,
+      "end_frame": 2726,
+      "start_sample": 4144000
+    },
+    {
+      "id": "c04-c0024",
+      "source_unit_ids": [
+        "u062"
+      ],
+      "text": "Chị không giới thiệu nhà bạn như một văn phòng hoàn hảo giữa đồi thông.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0024.wav",
+      "samples": 174259,
+      "audio_sha256": "14ae540edc81c106c6c0ff7103e05ba47da6384a6d1e774dfd3165a2cb758026",
+      "pause_after_frames": 10,
+      "start_frame": 2736,
+      "end_frame": 2845,
+      "start_sample": 4377600
+    },
+    {
+      "id": "c04-c0025",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "text": "Người ấy không đặt.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0025.wav",
+      "samples": 38139,
+      "audio_sha256": "b4083e1d08ec98b09f1fa8109a2e4e050482bb9bc2575bc88d613ec2c8a560f1",
+      "pause_after_frames": 10,
+      "start_frame": 2855,
+      "end_frame": 2879,
+      "start_sample": 4568000
+    },
+    {
+      "id": "c04-c0026",
+      "source_unit_ids": [
+        "u063"
+      ],
+      "text": "Một người khác đặt ba đêm.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0026.wav",
+      "samples": 78041,
+      "audio_sha256": "8d27a086d77a275584315e1f599a2940b8544794cca77bfe6b0280da36ad9d46",
+      "pause_after_frames": 10,
+      "start_frame": 2889,
+      "end_frame": 2938,
+      "start_sample": 4622400
+    },
+    {
+      "id": "c04-c0027",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Bạn sửa phần giới thiệu lần nữa.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0027.wav",
+      "samples": 86842,
+      "audio_sha256": "5e175194b0c2779813c392f026b7b92d4928e48bd17bcd12bc37f67a8adc5077",
+      "pause_after_frames": 10,
+      "start_frame": 2948,
+      "end_frame": 3003,
+      "start_sample": 4716800
+    },
+    {
+      "id": "c04-c0028",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Không dùng “yên tĩnh tuyệt đối”, không hứa nhìn thấy sương từ mọi phòng.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0028.wav",
+      "samples": 201332,
+      "audio_sha256": "12335862f04641d3d2cd586c06d29ce6bd19d7ca399ec7511288f0194c93a0cc",
+      "pause_after_frames": 10,
+      "start_frame": 3013,
+      "end_frame": 3139,
+      "start_sample": 4820800
+    },
+    {
+      "id": "c04-c0029",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Bạn ghi phòng nào sáng hơn, phòng nào gần lối sinh hoạt, nhà phù hợp với người không cần xuống chợ bằng cách đi bộ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0029.wav",
+      "samples": 344390,
+      "audio_sha256": "5c6bac754084a8a71eb03d91a588589ff47a9f35f3cc698e8804365867e5efc3",
+      "pause_after_frames": 10,
+      "start_frame": 3149,
+      "end_frame": 3365,
+      "start_sample": 5038400
+    },
+    {
+      "id": "c04-c0030",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Có người đọc xong sẽ bỏ qua.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0030.wav",
+      "samples": 85519,
+      "audio_sha256": "9247fea2169e0e766260ad06df8f3b1ea2458ed387721217fe2e2bbefc8a94b2",
+      "pause_after_frames": 10,
+      "start_frame": 3375,
+      "end_frame": 3429,
+      "start_sample": 5400000
+    },
+    {
+      "id": "c04-c0031",
+      "source_unit_ids": [
+        "u064"
+      ],
+      "text": "Bạn bắt đầu chấp nhận việc ấy trước khi họ chuyển tiền.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0031.wav",
+      "samples": 146885,
+      "audio_sha256": "13640447600f75b7be6eba9ee24bf9d7c86b7575c954cf0074070df734b428fa",
+      "pause_after_frames": 10,
+      "start_frame": 3439,
+      "end_frame": 3531,
+      "start_sample": 5502400
+    },
+    {
+      "id": "c04-c0032",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Trong tháng năm và tháng sáu, nhà có thêm những lượt ở ba, bốn đêm.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0032.wav",
+      "samples": 205019,
+      "audio_sha256": "437ccff4b1a0b215474c2ee1d1e808a6b671faa3833c3bc71693c621856855e0",
+      "pause_after_frames": 10,
+      "start_frame": 3541,
+      "end_frame": 3670,
+      "start_sample": 5665600
+    },
+    {
+      "id": "c04-c0033",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Không phải ai cũng tới để làm việc.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0033.wav",
+      "samples": 102888,
+      "audio_sha256": "ed49efc8beca4b34f23d69e9cb02a683609a7323b1735dd20cdc70fb716c261b",
+      "pause_after_frames": 10,
+      "start_frame": 3680,
+      "end_frame": 3745,
+      "start_sample": 5888000
+    },
+    {
+      "id": "c04-c0034",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Có một đôi vợ chồng đi bộ từ sáng sớm, về trước khi mưa.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0034.wav",
+      "samples": 175412,
+      "audio_sha256": "1963339adbe8b25d8e1ee731a493af1daf8eb8c115cdca712d3edb88bb501f41",
+      "pause_after_frames": 10,
+      "start_frame": 3755,
+      "end_frame": 3865,
+      "start_sample": 6008000
+    },
+    {
+      "id": "c04-c0035",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Có hai người bạn chỉ muốn đọc sách rồi đi ăn gần đó.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0035.wav",
+      "samples": 141671,
+      "audio_sha256": "11b983b05ef76d86e981afedc9f173b8404119a89e7ad63cf4997d833f78a3e5",
+      "pause_after_frames": 10,
+      "start_frame": 3875,
+      "end_frame": 3964,
+      "start_sample": 6200000
+    },
+    {
+      "id": "c04-c0036",
+      "source_unit_ids": [
+        "u065"
+      ],
+      "text": "Một gia đình hỏi thuê vào cuối tuần và chọn chỗ khác vì bạn không có sân cho cả nhóm nướng thịt.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0036.wav",
+      "samples": 251695,
+      "audio_sha256": "606eef3ef3f90da247db661fbec10568e79f3df43fc6bd1e10726e3f33f11155",
+      "pause_after_frames": 10,
+      "start_frame": 3974,
+      "end_frame": 4132,
+      "start_sample": 6358400
+    },
+    {
+      "id": "c04-c0037",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Bạn vẫn bán những đêm cuối tuần như trước.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0037.wav",
+      "samples": 105507,
+      "audio_sha256": "2f8d27788a5ad6baf4ef2ab142bfafd9b67d02d6394b7ccf493decdc35abc0ef",
+      "pause_after_frames": 10,
+      "start_frame": 4142,
+      "end_frame": 4208,
+      "start_sample": 6627200
+    },
+    {
+      "id": "c04-c0038",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Chỉ dành một số phòng ngày thường cho gói ở lâu hơn, với giá và điều kiện nói rõ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0038.wav",
+      "samples": 225179,
+      "audio_sha256": "59e4744e8f3af8e27b3cb7bf1593122cd34e5881a1776aa623e8d9fcb25a9ddf",
+      "pause_after_frames": 10,
+      "start_frame": 4218,
+      "end_frame": 4359,
+      "start_sample": 6748800
+    },
+    {
+      "id": "c04-c0039",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Không mở giá thấp ấy cho cả dịp lễ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0039.wav",
+      "samples": 113552,
+      "audio_sha256": "5e3ab33d72bccc958259135dc37cb00765e0fc104daa84ffd577ab9cc529f278",
+      "pause_after_frames": 10,
+      "start_frame": 4369,
+      "end_frame": 4440,
+      "start_sample": 6990400
+    },
+    {
+      "id": "c04-c0040",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Một lần khách muốn kéo gói qua cuối tuần, bạn giải thích phần chênh lệch trước khi xác nhận.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0040.wav",
+      "samples": 242390,
+      "audio_sha256": "436bcb4aa9a501b1058647b5776bef36832eda144133fb87d16981c63c9e247d",
+      "pause_after_frames": 10,
+      "start_frame": 4450,
+      "end_frame": 4602,
+      "start_sample": 7120000
+    },
+    {
+      "id": "c04-c0041",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Họ rút ngắn chuyến đi.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0041.wav",
+      "samples": 55408,
+      "audio_sha256": "f5c0cbab88504a180d4e0c3bc1f32571f25a6f0e5cb8fd1b90cad5991f3c9385",
+      "pause_after_frames": 10,
+      "start_frame": 4612,
+      "end_frame": 4647,
+      "start_sample": 7379200
+    },
+    {
+      "id": "c04-c0042",
+      "source_unit_ids": [
+        "u066"
+      ],
+      "text": "Bạn để họ rút, không tự tính thêm hai đêm chưa ai mua.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0042.wav",
+      "samples": 167645,
+      "audio_sha256": "38b08eb202ed34c43468e3c3c0459e251f57483f14008c6941ac68e27dd6b1d4",
+      "pause_after_frames": 10,
+      "start_frame": 4657,
+      "end_frame": 4762,
+      "start_sample": 7451200
+    },
+    {
+      "id": "c04-c0043",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "text": "Có khách ở lâu hơn, bạn vẫn phải mua đủ đồ dùng, giặt khăn, chăm khu chung.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0043.wav",
+      "samples": 217673,
+      "audio_sha256": "2a574c66e59d373334e65496b3cbed30815215c84a94d7f045d5cf600f3d7b7b",
+      "pause_after_frames": 10,
+      "start_frame": 4772,
+      "end_frame": 4909,
+      "start_sample": 7635200
+    },
+    {
+      "id": "c04-c0044",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "text": "Những khoảng rảnh hơn không làm hóa đơn cuối tháng tự giảm theo.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0044.wav",
+      "samples": 145012,
+      "audio_sha256": "cbb5f9096d9d591448fcc49b2127d5d229704bdd5c4cb3f466351c45c3ae1806",
+      "pause_after_frames": 10,
+      "start_frame": 4919,
+      "end_frame": 5010,
+      "start_sample": 7870400
+    },
+    {
+      "id": "c04-c0045",
+      "source_unit_ids": [
+        "u067"
+      ],
+      "text": "Bạn theo dõi thêm vài lượt, chưa mở gói này cho toàn bộ bốn phòng.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0045.wav",
+      "samples": 188845,
+      "audio_sha256": "3c28dc41c9c6079ad8eb51eeea1d18edd98d12596e588e34fd0c5084f3b21fdb",
+      "pause_after_frames": 10,
+      "start_frame": 5020,
+      "end_frame": 5139,
+      "start_sample": 8032000
+    },
+    {
+      "id": "c04-c0046",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "text": "Chị Dung thống nhất với bạn lịch nhận đồ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0046.wav",
+      "samples": 105157,
+      "audio_sha256": "9d67f9ebf0d0fadd32aff78ebd9befc318cf856e5ebf2b1613e6da697eea4321",
+      "pause_after_frames": 10,
+      "start_frame": 5149,
+      "end_frame": 5215,
+      "start_sample": 8238400
+    },
+    {
+      "id": "c04-c0047",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "text": "Bạn phân biệt buổi làm khu chung đã hẹn với lượt dọn phòng phát sinh, để đến cuối tháng không bất ngờ vì mình đã gọi thêm bao nhiêu lần.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0047.wav",
+      "samples": 396513,
+      "audio_sha256": "7de41ab974b5c35cd51a9636e4ddb5692598e0337a718a9206238cc14fb4fe1a",
+      "pause_after_frames": 10,
+      "start_frame": 5225,
+      "end_frame": 5473,
+      "start_sample": 8360000
+    },
+    {
+      "id": "c04-c0048",
+      "source_unit_ids": [
+        "u068"
+      ],
+      "text": "Khi có khoảng trống, bạn làm những việc trước đây chỉ phát hiện lúc khách phàn nàn: thử tay nắm, kiểm vòi sen, kéo chiếc rèm tới hết đường ray.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0048.wav",
+      "samples": 415711,
+      "audio_sha256": "ba851ddb5f3e6167d774819d88142b6e7adc32815ba08fa044ccb0b06b8d9efd",
+      "pause_after_frames": 10,
+      "start_frame": 5483,
+      "end_frame": 5743,
+      "start_sample": 8772800
+    },
+    {
+      "id": "c04-c0049",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "text": "Có một chiều tháng sáu, bạn ngồi ngoài hiên cùng bố mẹ.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0049.wav",
+      "samples": 149311,
+      "audio_sha256": "1fcb6bab6b85a2819812220d8055746d33150b42eac3bffc5fab60e07c46b9d5",
+      "pause_after_frames": 10,
+      "start_frame": 5753,
+      "end_frame": 5847,
+      "start_sample": 9204800
+    },
+    {
+      "id": "c04-c0050",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "text": "Khách đã ra ngoài, phòng hôm sau đã chuẩn bị xong.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0050.wav",
+      "samples": 142071,
+      "audio_sha256": "591c6740a707a3fa335d88eada4181a676160a34f6d8620db7a0b4dd4dfbf546",
+      "pause_after_frames": 10,
+      "start_frame": 5857,
+      "end_frame": 5946,
+      "start_sample": 9371200
+    },
+    {
+      "id": "c04-c0051",
+      "source_unit_ids": [
+        "u069"
+      ],
+      "text": "Bạn không phải trở lại Nha Trang vào cuối kỳ nghỉ; đây là nơi mình đang làm việc và sống.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0051.wav",
+      "samples": 267244,
+      "audio_sha256": "964048feaceab318935c1ac2393207a71214f56e8b4ff216119596fe6610828d",
+      "pause_after_frames": 10,
+      "start_frame": 5956,
+      "end_frame": 6124,
+      "start_sample": 9529600
+    },
+    {
+      "id": "c04-c0052",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "text": "Mẹ nhờ bạn chuyển một chậu cây vào chỗ râm.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0052.wav",
+      "samples": 104175,
+      "audio_sha256": "b6d2e3f0b9c24824defbb79b3d84245d47b3f3f22d9b205719bb9d8573d35d3f",
+      "pause_after_frames": 10,
+      "start_frame": 6134,
+      "end_frame": 6200,
+      "start_sample": 9814400
+    },
+    {
+      "id": "c04-c0053",
+      "source_unit_ids": [
+        "u070"
+      ],
+      "text": "Lúc cúi xuống, bạn thấy mặt tường phía sau sát đất đã sẫm hơn những chỗ khác.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0053.wav",
+      "samples": 202220,
+      "audio_sha256": "4e086c47816a7cf49628e7ad626fac74e36eb65a2e364efcf66b9fe94d522d33",
+      "pause_after_frames": 10,
+      "start_frame": 6210,
+      "end_frame": 6337,
+      "start_sample": 9936000
+    },
+    {
+      "id": "c04-c0054",
+      "source_unit_ids": [
+        "u071"
+      ],
+      "text": "Vệt ấy không nằm trong bất kỳ bức ảnh phòng nào bạn đăng.",
+      "audio": "films/bon-phong-mot-can-nha/full/media/chapters_v7/c04/voice-48k/c0054.wav",
+      "samples": 147203,
+      "audio_sha256": "b77305b9f6deabf02b8d954b02d34d9a5ce866107b6372621aea63a7bebc2118",
+      "pause_after_frames": 10,
+      "start_frame": 6347,
+      "end_frame": 6440,
+      "start_sample": 10155200
+    }
+  ],
+  "shots": [
+    {
+      "id": "c04-reveal",
+      "chapter": "c04",
+      "kind": "reveal",
+      "location": "phong-ngu-homestay",
+      "start_frame": 0,
+      "end_frame": 120
+    },
+    {
+      "id": "c04-s01",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 120,
+      "end_frame": 277
+    },
+    {
+      "id": "c04-s02",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 277,
+      "end_frame": 444
+    },
+    {
+      "id": "c04-s03",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 444,
+      "end_frame": 605
+    },
+    {
+      "id": "c04-s04",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 605,
+      "end_frame": 726
+    },
+    {
+      "id": "c04-s05",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 726,
+      "end_frame": 860
+    },
+    {
+      "id": "c04-s06",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 860,
+      "end_frame": 976
+    },
+    {
+      "id": "c04-s07",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 976,
+      "end_frame": 1093
+    },
+    {
+      "id": "c04-s08",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1093,
+      "end_frame": 1232
+    },
+    {
+      "id": "c04-s09",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1232,
+      "end_frame": 1414
+    },
+    {
+      "id": "c04-s10",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1414,
+      "end_frame": 1543
+    },
+    {
+      "id": "c04-s11",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1543,
+      "end_frame": 1699
+    },
+    {
+      "id": "c04-s12",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1699,
+      "end_frame": 1823
+    },
+    {
+      "id": "c04-s13",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1823,
+      "end_frame": 1967
+    },
+    {
+      "id": "c04-s14",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 1967,
+      "end_frame": 2124
+    },
+    {
+      "id": "c04-s15",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2124,
+      "end_frame": 2262
+    },
+    {
+      "id": "c04-s16",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2262,
+      "end_frame": 2429
+    },
+    {
+      "id": "c04-s17",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2429,
+      "end_frame": 2590
+    },
+    {
+      "id": "c04-s18",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2590,
+      "end_frame": 2736
+    },
+    {
+      "id": "c04-s19",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2736,
+      "end_frame": 2889
+    },
+    {
+      "id": "c04-s20",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 2889,
+      "end_frame": 3013
+    },
+    {
+      "id": "c04-s21",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3013,
+      "end_frame": 3149
+    },
+    {
+      "id": "c04-s22",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3149,
+      "end_frame": 3375
+    },
+    {
+      "id": "c04-s23",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3375,
+      "end_frame": 3541
+    },
+    {
+      "id": "c04-s24",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3541,
+      "end_frame": 3680
+    },
+    {
+      "id": "c04-s25",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3680,
+      "end_frame": 3875
+    },
+    {
+      "id": "c04-s26",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 3875,
+      "end_frame": 4008
+    },
+    {
+      "id": "c04-s27",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4008,
+      "end_frame": 4142
+    },
+    {
+      "id": "c04-s28",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4142,
+      "end_frame": 4369
+    },
+    {
+      "id": "c04-s29",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4369,
+      "end_frame": 4490
+    },
+    {
+      "id": "c04-s30",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4490,
+      "end_frame": 4612
+    },
+    {
+      "id": "c04-s31",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4612,
+      "end_frame": 4772
+    },
+    {
+      "id": "c04-s32",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4772,
+      "end_frame": 4919
+    },
+    {
+      "id": "c04-s33",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 4919,
+      "end_frame": 5034
+    },
+    {
+      "id": "c04-s34",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5034,
+      "end_frame": 5149
+    },
+    {
+      "id": "c04-s35",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5149,
+      "end_frame": 5316
+    },
+    {
+      "id": "c04-s36",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5316,
+      "end_frame": 5483
+    },
+    {
+      "id": "c04-s37",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5483,
+      "end_frame": 5618
+    },
+    {
+      "id": "c04-s38",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5618,
+      "end_frame": 5753
+    },
+    {
+      "id": "c04-s39",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5753,
+      "end_frame": 5956
+    },
+    {
+      "id": "c04-s40",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 5956,
+      "end_frame": 6134
+    },
+    {
+      "id": "c04-s41",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 6134,
+      "end_frame": 6347
+    },
+    {
+      "id": "c04-s42",
+      "chapter": "c04",
+      "kind": "live",
+      "location": "phong-ngu-homestay",
+      "start_frame": 6347,
+      "end_frame": 6450
+    },
+    {
+      "id": "c04-outro",
+      "chapter": "c04",
+      "kind": "outro",
+      "location": "phong-ngu-homestay",
+      "start_frame": 6450,
+      "end_frame": 6522
+    }
+  ],
+  "actions": [
+    {
+      "id": "act-c04-main",
+      "start_frame": 0,
+      "end_frame": 6450,
+      "clock": "sequence-absolute"
+    }
+  ],
+  "rounding": "ceil rational sample/frame boundaries; no audio stretching",
+  "width": 1920,
+  "height": 1080,
+  "chapter": "c04",
+  "location": "phong-ngu-homestay",
+  "review_frames": [
+    0,
+    60,
+    198,
+    360,
+    524,
+    665,
+    793,
+    918,
+    1034,
+    1162,
+    1323,
+    1478,
+    1621,
+    1761,
+    1895,
+    2045,
+    2193,
+    2345,
+    2509,
+    2663,
+    2812,
+    2951,
+    3081,
+    3262,
+    3458,
+    3610,
+    3777,
+    3941,
+    4075,
+    4255,
+    4429,
+    4551,
+    4692,
+    4845,
+    4976,
+    5091,
+    5232,
+    5399,
+    5550,
+    5685,
+    5854,
+    6045,
+    6240,
+    6398,
+    6486,
+    6521
+  ]
+}

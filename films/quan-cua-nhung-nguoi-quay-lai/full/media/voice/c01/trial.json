@@ -1,0 +1,1943 @@
+{
+  "plan": {
+    "schema": "lucylab-trial-v1",
+    "endpoint": "https://api.lucylab.io/json-rpc",
+    "model": "lucyV1",
+    "block_version": 0,
+    "voice_id": "vobfq29MDccJJPpsVLHZxV",
+    "speed": 1,
+    "source_sha256": "43d6edf88c96f5cbab5f35869efb4d565c74e0568e3357deeeb6e5bca2b79b85",
+    "total_sentences": 55,
+    "cues": [
+      {
+        "id": "c0001",
+        "start": 0,
+        "end": 46,
+        "text": "Chiếc ly còn quá nửa khi người khách đứng dậy.",
+        "key": "a8ca1ca02a51669dad87ccca289b68424bfc3321b09e75e5ad7b07256f652e8b"
+      },
+      {
+        "id": "c0002",
+        "start": 48,
+        "end": 93,
+        "text": "Bạn đợi ông bước ra khỏi quán mới cầm nó lên.",
+        "key": "6d81ed93d407234ed73565259a87fbe12fdabc3bb495f34baec25dbc82035db7"
+      },
+      {
+        "id": "c0003",
+        "start": 94,
+        "end": 122,
+        "text": "Không có gì lạ ở màu cà phê.",
+        "key": "82031613f00389d7d380719119b46376b1d3e2b76e0d3f459d84a738abf93582"
+      },
+      {
+        "id": "c0004",
+        "start": 123,
+        "end": 174,
+        "text": "Bạn nhớ mình đã cân hạt, chỉnh máy, nếm thử đầu ca.",
+        "key": "fae5c354a366fbd0cf20eb489bbed9eaaeb0fd3939f2c6f4f7ac2f63a95898ae"
+      },
+      {
+        "id": "c0005",
+        "start": 175,
+        "end": 253,
+        "text": "Một mẻ rang mới, có vị chua nhẹ mà cả nhóm pha chế vừa thích thú nói với nhau.",
+        "key": "d11a82af1540a3e126f20ae621eac641b6767ea4602747eb55db1c7344d1cef3"
+      },
+      {
+        "id": "c0006",
+        "start": 255,
+        "end": 296,
+        "text": "Ông khách quay lại lấy chiếc nón bỏ quên.",
+        "key": "a14b7024ef2a4f944312a5df97f75ec71f76d59bd850b71493ee9751f35ea1d9"
+      },
+      {
+        "id": "c0007",
+        "start": 297,
+        "end": 337,
+        "text": "Bạn hỏi ly vừa rồi có chỗ nào chưa được.",
+        "key": "1d436356d9c86b6f63899cde349d148bbea521852a30cf60c4e5d00090087f5c"
+      },
+      {
+        "id": "c0008",
+        "start": 339,
+        "end": 358,
+        "text": "“Chú muốn đắng hơn.",
+        "key": "ea2bbc2da17995d34398ec8ddc4233898bf61786dbc7c5a827c6c0019bc13fbc"
+      },
+      {
+        "id": "c0009",
+        "start": 359,
+        "end": 383,
+        "text": "Với lại cho chú ít sữa.”",
+        "key": "921adff2ef24bf438480e06fbf8bdedbe0f56a568e6a6545dc937a507de71d28"
+      },
+      {
+        "id": "c0010",
+        "start": 385,
+        "end": 454,
+        "text": "Bạn đã định giải thích rằng loại hạt này uống như vậy mới thấy rõ vị.",
+        "key": "972f124ac4ff73ce8a468fd4c7eb42f8d2077ff194b4db23f9c1939d692e1cb1"
+      },
+      {
+        "id": "c0011",
+        "start": 455,
+        "end": 499,
+        "text": "Chị quản lý đi ngang, lấy một chiếc ly khác.",
+        "key": "08372876f2e17eb6696e897791277cb93cbcd5c503b2129055b97d46694c4186"
+      },
+      {
+        "id": "c0012",
+        "start": 501,
+        "end": 535,
+        "text": "“Để em làm lại kiểu chú hay uống.”",
+        "key": "c4079b7b46c52264fdb99766f786cb18d0f5fede9da284cd1350ddf122f4c943"
+      },
+      {
+        "id": "c0013",
+        "start": 537,
+        "end": 590,
+        "text": "Bạn mang ly cũ vào trong, hơi tiếc phần cà phê bị bỏ.",
+        "key": "0cb071373b93d7e694c9906b7e9cea8300cdbdf0a4097f599743ed75db37abdb"
+      },
+      {
+        "id": "c0014",
+        "start": 591,
+        "end": 637,
+        "text": "Chị quản lý không hỏi hạt ấy được trồng ở đâu.",
+        "key": "292312e078af24e8d50437c156e6a75a8d67d66e1d959aa3339fb742aba8549e"
+      },
+      {
+        "id": "c0015",
+        "start": 638,
+        "end": 673,
+        "text": "Chị hỏi ông có kịp chuyến xe không.",
+        "key": "b80c274c695469d478daba99c308e01f9f8d3eb3c6cd5a43a45ccada318af2e9"
+      },
+      {
+        "id": "c0016",
+        "start": 675,
+        "end": 767,
+        "text": "Mùa hè năm 2023, bạn tên Linh, hai mươi chín tuổi, đang dẫn ca ở một quán cà phê tại Đà Lạt.",
+        "key": "f2b447d4fd80a33e08c590f6ad59b1fd64355297e57b34f5919484535fa423de"
+      },
+      {
+        "id": "c0017",
+        "start": 768,
+        "end": 831,
+        "text": "Bốn năm trước, công việc đầu tiên của bạn là rửa ly và ghi món.",
+        "key": "abacaa43399745660ec1ae8b89b9ebaa5e6aab2543fbd6b383cc8397f2affec8"
+      },
+      {
+        "id": "c0018",
+        "start": 832,
+        "end": 939,
+        "text": "Bạn từng làm sữa trào ra mặt bàn, nhầm hai đơn mang đi, lau vòi hơi chậm tới mức người đứng cạnh phải nhắc.",
+        "key": "7d6464e6a88ff137df6c3085fe7eafa71bb14f31038a322a4bfc1fdfe9b2ff2b"
+      },
+      {
+        "id": "c0019",
+        "start": 940,
+        "end": 1039,
+        "text": "Bây giờ bạn có thể nghe tiếng máy xay khác đi, nhìn dòng cà phê chảy rồi biết cần kiểm lại chỗ nào.",
+        "key": "a3e4f9103ed93208f70313974ba99d8109f6230e5dcc8ac097336f807590e21f"
+      },
+      {
+        "id": "c0020",
+        "start": 1041,
+        "end": 1089,
+        "text": "Bạn thích lúc một thứ vừa lệch được đưa về đúng.",
+        "key": "98371e003e74f044faf5540c60cde2019b42c0403497bf761bec626a9bf387a0"
+      },
+      {
+        "id": "c0021",
+        "start": 1090,
+        "end": 1176,
+        "text": "Cùng túi hạt ấy, cùng chiếc máy ấy, chỉ cần làm cẩn thận hơn, ly sau đã khác ly trước.",
+        "key": "d97a11ed8bf07149b57c1eeea3ea50ac56e3d8cf19fd53bf122c06f7eb438fbe"
+      },
+      {
+        "id": "c0022",
+        "start": 1178,
+        "end": 1244,
+        "text": "Tiền lương chín triệu mỗi tháng không khiến bạn muốn bỏ việc ngay.",
+        "key": "1a1e7dec186b77a62405e9c77d87ba1de51b494c8d6ae82390b0acdea9ad8f32"
+      },
+      {
+        "id": "c0023",
+        "start": 1245,
+        "end": 1316,
+        "text": "Bạn có ca làm, có đồng nghiệp thay mình, có buổi tối đi ăn cùng bạn bè.",
+        "key": "6bfa4aff144d6a6847c97e1ccd7703222e5eb32cc102bc559c9d9bd392083f57"
+      },
+      {
+        "id": "c0024",
+        "start": 1317,
+        "end": 1395,
+        "text": "Nhưng ở quán, những món bạn muốn thử thường phải nhường chỗ cho món bán nhanh.",
+        "key": "c1250c86feb519bc7af80b7410f6aff8f792179fc29d9986c89304ece9b5924a"
+      },
+      {
+        "id": "c0025",
+        "start": 1396,
+        "end": 1421,
+        "text": "Khách cuối tuần đứng đợi.",
+        "key": "dd8ac7ec826b40f4060a56da64083f99bc069b411b1a62921f6761d62bed4d2d"
+      },
+      {
+        "id": "c0026",
+        "start": 1422,
+        "end": 1452,
+        "text": "Khách trong đoàn nhìn đồng hồ.",
+        "key": "c1825d43ce86c8cd68d24c0b94fc95dab1fc9196fc40e82d49b0e169a3b83351"
+      },
+      {
+        "id": "c0027",
+        "start": 1453,
+        "end": 1546,
+        "text": "Một ly cà phê lọc làm kỹ có thể chiếm tay bạn trong lúc bốn tờ ghi món khác đã nằm trước mặt.",
+        "key": "011430d076c4fcf1c0dba6607d3b34a8341143eb51b2a6008407ef9e4edffa66"
+      },
+      {
+        "id": "c0028",
+        "start": 1548,
+        "end": 1592,
+        "text": "Bạn bắt đầu nghĩ về một quán của riêng mình.",
+        "key": "c6f17389eba090d34d63876ccb8d4458cc7f806d7605abf47ae19fc1594c0e77"
+      },
+      {
+        "id": "c0029",
+        "start": 1593,
+        "end": 1660,
+        "text": "Không cần vườn rộng, không cần một góc chụp ảnh phải thay theo mùa.",
+        "key": "b25d3ae7d0659301877bc140a461f5e18f707258fd3979594689b55efa732b7b"
+      },
+      {
+        "id": "c0030",
+        "start": 1661,
+        "end": 1718,
+        "text": "Bạn muốn người sống quanh đó có một chỗ ghé thường xuyên.",
+        "key": "a08ebd44f19b2e65f8ddd607cbafa9fba066819eee003627c4201dfcceeb9778"
+      },
+      {
+        "id": "c0031",
+        "start": 1719,
+        "end": 1813,
+        "text": "Ai muốn tìm hiểu cà phê thì có người kể; ai chỉ cần một ly trước giờ làm cũng được uống tử tế.",
+        "key": "9dc54bb6827bf59858a2ca34c39ad61bf9b6acb2acf5e22140c97a26658af312"
+      },
+      {
+        "id": "c0032",
+        "start": 1815,
+        "end": 1861,
+        "text": "Trong đầu bạn, hai việc ấy ở cạnh nhau rất dễ.",
+        "key": "d45a6c0ded5389f1d137bb73be9c40f4a170246bd456bb4bce378258d050feaf"
+      },
+      {
+        "id": "c0033",
+        "start": 1863,
+        "end": 1930,
+        "text": "Bạn dành buổi nghỉ tới chỗ anh Thành, người rang hạt quen của quán.",
+        "key": "dd38f7bb1aa02e565c88968809bb23b10d7918ffd5b683bd67c183c01a4091ef"
+      },
+      {
+        "id": "c0034",
+        "start": 1931,
+        "end": 1955,
+        "text": "Anh đặt mấy mẫu lên bàn.",
+        "key": "876665cd6957a7b846a021f26c735a047517b65436b1b7cfae149b09589984e3"
+      },
+      {
+        "id": "c0035",
+        "start": 1956,
+        "end": 2030,
+        "text": "Có mẫu bạn thích khi uống đen, nhưng thêm sữa vào thì vị gần như biến mất.",
+        "key": "a402c1aaa7ed3be660151c36785189bdf3280c382d790d6d5a20217d01dc5974"
+      },
+      {
+        "id": "c0036",
+        "start": 2031,
+        "end": 2107,
+        "text": "Có mẫu uống riêng không làm bạn chú ý, tới khi pha cùng sữa lại rõ ràng hơn.",
+        "key": "fc843689caac5d480aea061ab4f65a61098332a56b088ee5c70872ed20d64739"
+      },
+      {
+        "id": "c0037",
+        "start": 2109,
+        "end": 2151,
+        "text": "Bạn hỏi anh loại nào ngon nhất để mở quán.",
+        "key": "84beacf36642d885c35bb2e00288fa9d7a6fc62badecfe8275fca81c8c8392bd"
+      },
+      {
+        "id": "c0038",
+        "start": 2153,
+        "end": 2186,
+        "text": "Anh kéo hai chiếc ly về phía bạn:",
+        "key": "b9e73556f50012a444b1d27edf3ac0c0d94e8de34a592f5d4d53f28135cd5775"
+      },
+      {
+        "id": "c0039",
+        "start": 2188,
+        "end": 2209,
+        "text": "“Em định bán ly nào?”",
+        "key": "37e6529a7f516f7f3ca68be5edfdf90c4a5104e5af37cfc131aab01acac550b8"
+      },
+      {
+        "id": "c0040",
+        "start": 2211,
+        "end": 2252,
+        "text": "Lần ấy, bạn uống lại cả hai khi đã nguội.",
+        "key": "b33b6a2d430f8efffe919a05c1f3c4d0af2d44fb1236ded53297dd38d49e160a"
+      },
+      {
+        "id": "c0041",
+        "start": 2253,
+        "end": 2310,
+        "text": "Bạn bắt đầu ghi nhớ người sẽ uống, chứ không chỉ tên hạt.",
+        "key": "5b1d818164cec31a786068ef24229eadad0e761b849e600ad9061024d82224fc"
+      },
+      {
+        "id": "c0042",
+        "start": 2311,
+        "end": 2406,
+        "text": "Nhưng lúc phác thực đơn cho mình, bạn vẫn dành nhiều chỗ nhất cho những món bản thân thích làm.",
+        "key": "f66f929ea69fc91b1cacdc1dbe75c73dca74cd249a657deef774381ee507f91e"
+      },
+      {
+        "id": "c0043",
+        "start": 2408,
+        "end": 2447,
+        "text": "Bạn có ba trăm sáu mươi triệu tích lũy.",
+        "key": "1ec49aa572ba0e5fe4446d686840b79d04e68bedc1202844c3eb17ca92965773"
+      },
+      {
+        "id": "c0044",
+        "start": 2448,
+        "end": 2513,
+        "text": "Số tiền ấy đến chậm, qua nhiều năm ở trọ, đi làm và nhận thêm ca.",
+        "key": "30ac240bd9e1e1980c18813c189b475219502e993fba28897b1207c85a976c4e"
+      },
+      {
+        "id": "c0045",
+        "start": 2514,
+        "end": 2601,
+        "text": "Bạn định dùng hai trăm chín mươi triệu cho quán, giữ bảy mươi triệu riêng cho đời sống.",
+        "key": "edc146df92467b586026341c9d99ac6e2c1e94ab1e3d3bba616c74e273a44b73"
+      },
+      {
+        "id": "c0046",
+        "start": 2602,
+        "end": 2675,
+        "text": "Nếu thử, bạn sẽ thuê một chỗ vừa phải, không vay thêm để có mặt tiền lớn.",
+        "key": "7f93890c04e2d90f46dbfb9b0be8ffafb3c1505f8efb701e398d748e6c499312"
+      },
+      {
+        "id": "c0047",
+        "start": 2677,
+        "end": 2768,
+        "text": "Chị quản lý biết chuyện khi bạn hỏi có thể bán thử một menu nhỏ vào những chiều vắng không.",
+        "key": "0544bf1e4be8691ad8cb730b5216cd60eb61d116ff5bb4556a64648404329188"
+      },
+      {
+        "id": "c0048",
+        "start": 2769,
+        "end": 2845,
+        "text": "Quán đứng ra bán, thu tiền và tính phần nguyên liệu theo thỏa thuận với bạn.",
+        "key": "3b38c911708b1596f5aa61aae13bc414a497992bbde950bf44f107232d152c71"
+      },
+      {
+        "id": "c0049",
+        "start": 2846,
+        "end": 2870,
+        "text": "Chị đồng ý thử vài buổi.",
+        "key": "133834cb4cce21dacb52d9bd23631d1a856f25abd7e87eaf0de4c37503ba3e89"
+      },
+      {
+        "id": "c0050",
+        "start": 2872,
+        "end": 2903,
+        "text": "“Đừng chỉ mời bạn bè tới khen.”",
+        "key": "297af6aac14d11f004fd6a671d935b46d5d42c74e38b34fd7bedc80e891c7e7f"
+      },
+      {
+        "id": "c0051",
+        "start": 2905,
+        "end": 2958,
+        "text": "Bạn gửi lời mời cho cả những khách thường hỏi về hạt.",
+        "key": "61310e80b2b3d19daaebff65c2bdc3f83d02507186174bfe8d5fc505f6764488"
+      },
+      {
+        "id": "c0052",
+        "start": 2959,
+        "end": 3005,
+        "text": "Buổi đầu, họ ngồi lâu, hỏi nhiều, uống hết ly.",
+        "key": "17d154cd102a6c782cd1c218bb3c47158b3c992aa33b0f86e797d9256a0e1a4f"
+      },
+      {
+        "id": "c0053",
+        "start": 3006,
+        "end": 3041,
+        "text": "Có người mua thêm một món để so vị.",
+        "key": "c77dcc8d62c0aad157a81d0ac334ea8f0195e9e22125031471ee3f63c7f88ce7"
+      },
+      {
+        "id": "c0054",
+        "start": 3042,
+        "end": 3112,
+        "text": "Khi rửa những chiếc ly trống, bạn nhớ chiếc ly còn quá nửa hồi đầu hè.",
+        "key": "8b814a6c453d469be580be04182c328bd521df9ef6f1d22234f8eed7aa56cab3"
+      },
+      {
+        "id": "c0055",
+        "start": 3114,
+        "end": 3160,
+        "text": "Bạn nghĩ mình đã tìm được người uống của mình.",
+        "key": "45a1ba678b5bd186bfca9e3b20a7d001e47dddb4b50b13b0469306df6531e835"
+      }
+    ],
+    "identity": "7437c2c327eedd12ce0dbd64eebe0b8d199d8a2eccfce1f8a688248514dfdc8e"
+  },
+  "started_at": "2026-12-08T06:35:24.668927+00:00",
+  "cues": [
+    {
+      "id": "c0001",
+      "start": 0,
+      "end": 46,
+      "text": "Chiếc ly còn quá nửa khi người khách đứng dậy.",
+      "key": "a8ca1ca02a51669dad87ccca289b68424bfc3321b09e75e5ad7b07256f652e8b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:24.670723+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/a7388c63d923cbd8453f4cd338210160504fe7e609f16f8ae815913c8cb8ce1d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 111173,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a8da847703c85683bb83973a54f9f20bd3aca734ffece08ca05a9a1f7e081712"
+      },
+      "file": "c0001.wav",
+      "duration_seconds": 2.316104166666667
+    },
+    {
+      "id": "c0002",
+      "start": 48,
+      "end": 93,
+      "text": "Bạn đợi ông bước ra khỏi quán mới cầm nó lên.",
+      "key": "6d81ed93d407234ed73565259a87fbe12fdabc3bb495f34baec25dbc82035db7",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:26.017474+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/f950e0e584c5c5ccbc0a538a6a7047d2a0b165726421debe3aa42b634151ca44.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 119517,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "eba66d06b21ab099f0328ad37224ce156ac9c57442543374f93af8937a46bace"
+      },
+      "file": "c0002.wav",
+      "duration_seconds": 2.4899375
+    },
+    {
+      "id": "c0003",
+      "start": 94,
+      "end": 122,
+      "text": "Không có gì lạ ở màu cà phê.",
+      "key": "82031613f00389d7d380719119b46376b1d3e2b76e0d3f459d84a738abf93582",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:27.101899+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/d2148816169cbe0b6879e5dbd0977d5278f283fda2e41d2116564089ba95e02e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 88689,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "83e548708a92267e3e3ad2ff13596877e074387495afb37f1b5472e35adf99c5"
+      },
+      "file": "c0003.wav",
+      "duration_seconds": 1.8476875
+    },
+    {
+      "id": "c0004",
+      "start": 123,
+      "end": 174,
+      "text": "Bạn nhớ mình đã cân hạt, chỉnh máy, nếm thử đầu ca.",
+      "key": "fae5c354a366fbd0cf20eb489bbed9eaaeb0fd3939f2c6f4f7ac2f63a95898ae",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:28.438801+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/406a9466aa746757f536a7d089d8c3f6b0d9845c16f0a0bda0486f7220d5109e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 173303,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "aa59c54cfa48d3a51d711312edacb321c797ca431cfd9205da82e34bbe6bd179"
+      },
+      "file": "c0004.wav",
+      "duration_seconds": 3.6104791666666665
+    },
+    {
+      "id": "c0005",
+      "start": 175,
+      "end": 253,
+      "text": "Một mẻ rang mới, có vị chua nhẹ mà cả nhóm pha chế vừa thích thú nói với nhau.",
+      "key": "d11a82af1540a3e126f20ae621eac641b6767ea4602747eb55db1c7344d1cef3",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:29.625525+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/a23723537594b53ea4a0495e9e995eee2ee0c8e78a32fa0db307f722c696323d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 217739,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "76c283356e5a7f3ff583a6a77319a9695a4082089a77ce1dd84dfa60a258004d"
+      },
+      "file": "c0005.wav",
+      "duration_seconds": 4.536229166666667
+    },
+    {
+      "id": "c0006",
+      "start": 255,
+      "end": 296,
+      "text": "Ông khách quay lại lấy chiếc nón bỏ quên.",
+      "key": "a14b7024ef2a4f944312a5df97f75ec71f76d59bd850b71493ee9751f35ea1d9",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:30.978228+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/3f952c2916cf2824ac35dc89850cfc7ede2c20bafca3b3bbff7abac2ff01bd82.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 99797,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0a32cb21f1cde35086e35fc9f48715ba4842a341c7ba54513351e14d970176d4"
+      },
+      "file": "c0006.wav",
+      "duration_seconds": 2.0791041666666668
+    },
+    {
+      "id": "c0007",
+      "start": 297,
+      "end": 337,
+      "text": "Bạn hỏi ly vừa rồi có chỗ nào chưa được.",
+      "key": "1d436356d9c86b6f63899cde349d148bbea521852a30cf60c4e5d00090087f5c",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:31.983011+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/2173a07d0380cd956397e12a8199206a1fac4f873dd797de51e299807ef81813.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 105489,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "fb2e9bc0dd40d67b8a7a01648526b458984932b7485cfb35a2eb0959916a0202"
+      },
+      "file": "c0007.wav",
+      "duration_seconds": 2.1976875
+    },
+    {
+      "id": "c0008",
+      "start": 339,
+      "end": 358,
+      "text": "“Chú muốn đắng hơn.",
+      "key": "ea2bbc2da17995d34398ec8ddc4233898bf61786dbc7c5a827c6c0019bc13fbc",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:33.090374+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e0975a60b6751f87c4b62378a37317f43460ac6cc628a4607caad4f733f7e6e5.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 47021,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "c08dd173b48f0fb8673c6450785fc8cd030985a3b5376c3249c6f85cdabad46f"
+      },
+      "file": "c0008.wav",
+      "duration_seconds": 0.9796041666666667
+    },
+    {
+      "id": "c0009",
+      "start": 359,
+      "end": 383,
+      "text": "Với lại cho chú ít sữa.”",
+      "key": "921adff2ef24bf438480e06fbf8bdedbe0f56a568e6a6545dc937a507de71d28",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:34.007798+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ddced2bc1483b8f48cdc5ccecc903da4db5b853a3f6cbde48808b5ea770d34c9.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 71528,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1a3dce74d12b879220d6a47c59a0ceef352cfeacacb5f0aafa0f6704209d7f15"
+      },
+      "file": "c0009.wav",
+      "duration_seconds": 1.4901666666666666
+    },
+    {
+      "id": "c0010",
+      "start": 385,
+      "end": 454,
+      "text": "Bạn đã định giải thích rằng loại hạt này uống như vậy mới thấy rõ vị.",
+      "key": "972f124ac4ff73ce8a468fd4c7eb42f8d2077ff194b4db23f9c1939d692e1cb1",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:34.992306+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7638ea6a4730ec4d3bf5fc0f578d028cbd7e99ad30776fe29f65f4cebd2c2883.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 170461,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "78697351a37c1f8b2fc9667957f29d5a09562fc3bdf568cdae3efc59e43e4336"
+      },
+      "file": "c0010.wav",
+      "duration_seconds": 3.551270833333333
+    },
+    {
+      "id": "c0011",
+      "start": 455,
+      "end": 499,
+      "text": "Chị quản lý đi ngang, lấy một chiếc ly khác.",
+      "key": "08372876f2e17eb6696e897791277cb93cbcd5c503b2129055b97d46694c4186",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:36.327263+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/1a495bab9148a5881e2a4ad28b8aae3aeee886474299c3611e725f61737cd7d7.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 109440,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "ea5b32f6360954b840597ef84f6636d3434a7261d26294b4904a7c61bbfc2a9a"
+      },
+      "file": "c0011.wav",
+      "duration_seconds": 2.28
+    },
+    {
+      "id": "c0012",
+      "start": 501,
+      "end": 535,
+      "text": "“Để em làm lại kiểu chú hay uống.”",
+      "key": "c4079b7b46c52264fdb99766f786cb18d0f5fede9da284cd1350ddf122f4c943",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:37.403012+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/86c8db291b0f44c2a624e8de3534687b54cd8cd983d378568eef7e54abb6ccec.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 81848,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "ec7bfd863af82a50ec8087a0bb598157f2cb512c78e22dd6f59bbb3bebc287d0"
+      },
+      "file": "c0012.wav",
+      "duration_seconds": 1.7051666666666667
+    },
+    {
+      "id": "c0013",
+      "start": 537,
+      "end": 590,
+      "text": "Bạn mang ly cũ vào trong, hơi tiếc phần cà phê bị bỏ.",
+      "key": "0cb071373b93d7e694c9906b7e9cea8300cdbdf0a4097f599743ed75db37abdb",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:38.417036+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7cd5152247a96ffb6afc2938f4ccca329e256db20e86bc0dbb52f67b012312fc.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 166605,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a399cd46fbc183af24dfc0937acc7002258a2b0d1bde3ab7dcc93044683d1353"
+      },
+      "file": "c0013.wav",
+      "duration_seconds": 3.4709375
+    },
+    {
+      "id": "c0014",
+      "start": 591,
+      "end": 637,
+      "text": "Chị quản lý không hỏi hạt ấy được trồng ở đâu.",
+      "key": "292312e078af24e8d50437c156e6a75a8d67d66e1d959aa3339fb742aba8549e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:39.682948+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e186049b2830ae4e69e4faa36b66c688a1841d3c7f9c65e6974864aeb60babed.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 109394,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "17cb347e8bf589bb082b98ffeec5e5dbfecf6451a264d52da578483ec1d1419c"
+      },
+      "file": "c0014.wav",
+      "duration_seconds": 2.2790416666666666
+    },
+    {
+      "id": "c0015",
+      "start": 638,
+      "end": 673,
+      "text": "Chị hỏi ông có kịp chuyến xe không.",
+      "key": "b80c274c695469d478daba99c308e01f9f8d3eb3c6cd5a43a45ccada318af2e9",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:40.823992+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/29495b2801ab951f06112a05957caa39da6d3133d34f144160ebe987685539b1.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 85895,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "1dd6c8c8e0cced33cf2f618d15a2d9333f070e3a34d87da0546595dddadf1f7e"
+      },
+      "file": "c0015.wav",
+      "duration_seconds": 1.7894791666666667
+    },
+    {
+      "id": "c0016",
+      "start": 675,
+      "end": 767,
+      "text": "Mùa hè năm 2023, bạn tên Linh, hai mươi chín tuổi, đang dẫn ca ở một quán cà phê tại Đà Lạt.",
+      "key": "f2b447d4fd80a33e08c590f6ad59b1fd64355297e57b34f5919484535fa423de",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:41.835471+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/71591e74c00e1c441d679978bef24b52dde1417d768fb827a409bc7c25961953.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 304710,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6dc0e6f4e43d5bbc720c88b81c635f3ee83589a4c2d0e21b604910316799a9e7"
+      },
+      "file": "c0016.wav",
+      "duration_seconds": 6.348125
+    },
+    {
+      "id": "c0017",
+      "start": 768,
+      "end": 831,
+      "text": "Bốn năm trước, công việc đầu tiên của bạn là rửa ly và ghi món.",
+      "key": "abacaa43399745660ec1ae8b89b9ebaa5e6aab2543fbd6b383cc8397f2affec8",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:43.507863+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/130f7a6fa873a235f4e76629265be383957d8cfd9750890eaa743e1a8ce6d42d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 187364,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a69e890d2a86171969d9b9a3f99fe6f0fe168953074265e4557641ae1c526aee"
+      },
+      "file": "c0017.wav",
+      "duration_seconds": 3.9034166666666668
+    },
+    {
+      "id": "c0018",
+      "start": 832,
+      "end": 939,
+      "text": "Bạn từng làm sữa trào ra mặt bàn, nhầm hai đơn mang đi, lau vòi hơi chậm tới mức người đứng cạnh phải nhắc.",
+      "key": "7d6464e6a88ff137df6c3085fe7eafa71bb14f31038a322a4bfc1fdfe9b2ff2b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:44.872658+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/dba8b322ed7530f1f38caed7c25050499d89043411e391930e6827fa6102184d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 291365,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "92d4843e9febe5cafa3cb6d1ed31bc97a71f2c93f2821c14e83725bf57148d06"
+      },
+      "file": "c0018.wav",
+      "duration_seconds": 6.070104166666667
+    },
+    {
+      "id": "c0019",
+      "start": 940,
+      "end": 1039,
+      "text": "Bây giờ bạn có thể nghe tiếng máy xay khác đi, nhìn dòng cà phê chảy rồi biết cần kiểm lại chỗ nào.",
+      "key": "a3e4f9103ed93208f70313974ba99d8109f6230e5dcc8ac097336f807590e21f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:46.420136+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/0eae39780eb2d3c3b77d61d6404730e958685890479bc0c68dbe9e87f2e2a747.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 261089,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9f675d832f0b854e42e9853d831397fa6af8aed9c8268648983d7ac50d8c6689"
+      },
+      "file": "c0019.wav",
+      "duration_seconds": 5.439354166666667
+    },
+    {
+      "id": "c0020",
+      "start": 1041,
+      "end": 1089,
+      "text": "Bạn thích lúc một thứ vừa lệch được đưa về đúng.",
+      "key": "98371e003e74f044faf5540c60cde2019b42c0403497bf761bec626a9bf387a0",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:48.037837+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/32fe5734472ede1c3fd07c27d7eee183578830f5c6a60263b0ce29a84ef3be97.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 149781,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "f404730a09d005d140ea81d2db772f5939e88df6f46c20c74aa927e12414bdd0"
+      },
+      "file": "c0020.wav",
+      "duration_seconds": 3.1204375
+    },
+    {
+      "id": "c0021",
+      "start": 1090,
+      "end": 1176,
+      "text": "Cùng túi hạt ấy, cùng chiếc máy ấy, chỉ cần làm cẩn thận hơn, ly sau đã khác ly trước.",
+      "key": "d97a11ed8bf07149b57c1eeea3ea50ac56e3d8cf19fd53bf122c06f7eb438fbe",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:49.444252+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/1a33d45c74fcc3ccc9229808eced45a07cbc2b1a61b41cf0946ca7d7e360df93.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 287332,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "e2cb03c7cdfad023b5afcc459fdfaa8feef9a32ae04e44dbee646a6d2981418c"
+      },
+      "file": "c0021.wav",
+      "duration_seconds": 5.986083333333333
+    },
+    {
+      "id": "c0022",
+      "start": 1178,
+      "end": 1244,
+      "text": "Tiền lương chín triệu mỗi tháng không khiến bạn muốn bỏ việc ngay.",
+      "key": "1a1e7dec186b77a62405e9c77d87ba1de51b494c8d6ae82390b0acdea9ad8f32",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:51.211124+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c08833e54ac8992cf71460d7358a644193681c9539e6e40ed01851a89f30732e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 166390,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "44481734f8b424cb943ece4e5a61f776b92ddec839b07846e69273577ac499b2"
+      },
+      "file": "c0022.wav",
+      "duration_seconds": 3.466458333333333
+    },
+    {
+      "id": "c0023",
+      "start": 1245,
+      "end": 1316,
+      "text": "Bạn có ca làm, có đồng nghiệp thay mình, có buổi tối đi ăn cùng bạn bè.",
+      "key": "6bfa4aff144d6a6847c97e1ccd7703222e5eb32cc102bc559c9d9bd392083f57",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:52.540418+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9ced75b882295bc1643f7d7496666d25298fb72d1d208a1177a0e6e46c4f7997.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 198700,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "b675bb75f4d11a5fb3f33637c785807afb062f1d841bb9a4c39d10b5091c6001"
+      },
+      "file": "c0023.wav",
+      "duration_seconds": 4.139583333333333
+    },
+    {
+      "id": "c0024",
+      "start": 1317,
+      "end": 1395,
+      "text": "Nhưng ở quán, những món bạn muốn thử thường phải nhường chỗ cho món bán nhanh.",
+      "key": "c1250c86feb519bc7af80b7410f6aff8f792179fc29d9986c89304ece9b5924a",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:53.843541+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/4cfedf640518772528a0ff4f3f3a6d333662ada6146f7ffb35b0b8f23945058d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 209117,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "69dc6f9381b0353e1415eb3ca6d2622106cdbc2e4263bb490b3140d3dfbb6819"
+      },
+      "file": "c0024.wav",
+      "duration_seconds": 4.356604166666667
+    },
+    {
+      "id": "c0025",
+      "start": 1396,
+      "end": 1421,
+      "text": "Khách cuối tuần đứng đợi.",
+      "key": "dd8ac7ec826b40f4060a56da64083f99bc069b411b1a62921f6761d62bed4d2d",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:55.354094+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b7a71fe97e414efe806a30d241770172e6a4f42f587fd04e2deb6e22a5339391.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 64554,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "c04202e5cf4f2352d1ac2cac0fdede0f24a490ab5ed9fb90e8dccc89b3454da7"
+      },
+      "file": "c0025.wav",
+      "duration_seconds": 1.344875
+    },
+    {
+      "id": "c0026",
+      "start": 1422,
+      "end": 1452,
+      "text": "Khách trong đoàn nhìn đồng hồ.",
+      "key": "c1825d43ce86c8cd68d24c0b94fc95dab1fc9196fc40e82d49b0e169a3b83351",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:56.465620+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b4d870e603bfdac37dfe36d0adb2631ee27c3687a5ed96c0fb3b9a90581e7f9a.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 78025,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "375080394b4d2e8a7432ab15222b907835868613ef3a0ae96c4b5041aaafe96c"
+      },
+      "file": "c0026.wav",
+      "duration_seconds": 1.6255208333333333
+    },
+    {
+      "id": "c0027",
+      "start": 1453,
+      "end": 1546,
+      "text": "Một ly cà phê lọc làm kỹ có thể chiếm tay bạn trong lúc bốn tờ ghi món khác đã nằm trước mặt.",
+      "key": "011430d076c4fcf1c0dba6607d3b34a8341143eb51b2a6008407ef9e4edffa66",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:57.469886+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/d43d27191f25c39815b1fbfdcf6ea29bd1db317b64fe0c2931ec797e94bf7554.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 267565,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "0705f8cee4f6a5564c428f96cfc618785c4823d237167447d6cc206d501f3bf6"
+      },
+      "file": "c0027.wav",
+      "duration_seconds": 5.574270833333333
+    },
+    {
+      "id": "c0028",
+      "start": 1548,
+      "end": 1592,
+      "text": "Bạn bắt đầu nghĩ về một quán của riêng mình.",
+      "key": "c6f17389eba090d34d63876ccb8d4458cc7f806d7605abf47ae19fc1594c0e77",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:35:59.284371+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/92c38f55e833855b1e0220baa7bda8b3e836bfde809f6d22234e6a221997583d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 103438,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a0ff2b87d0bc587a2245caf41c7270c827a568483f4972ad67869256ae80b936"
+      },
+      "file": "c0028.wav",
+      "duration_seconds": 2.1549583333333335
+    },
+    {
+      "id": "c0029",
+      "start": 1593,
+      "end": 1660,
+      "text": "Không cần vườn rộng, không cần một góc chụp ảnh phải thay theo mùa.",
+      "key": "b25d3ae7d0659301877bc140a461f5e18f707258fd3979594689b55efa732b7b",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:00.550784+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b1d20cb076adf3321af7215ed2accc0d42ad5f284e151ca238960d2080b4acbf.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 161092,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "8bea6b162361151d7bc384415af713ba9d4befa47377cb6183ee14ef82a102e3"
+      },
+      "file": "c0029.wav",
+      "duration_seconds": 3.3560833333333333
+    },
+    {
+      "id": "c0030",
+      "start": 1661,
+      "end": 1718,
+      "text": "Bạn muốn người sống quanh đó có một chỗ ghé thường xuyên.",
+      "key": "a08ebd44f19b2e65f8ddd607cbafa9fba066819eee003627c4201dfcceeb9778",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:01.900428+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/49f877b19992a71654f9faa08bf37e51ce5daedb947301a8dcd795f2dd98f63e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 118908,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "abec34a7787913a898af05745da289d2f7917cd90978e6be42fcb672ebd35663"
+      },
+      "file": "c0030.wav",
+      "duration_seconds": 2.47725
+    },
+    {
+      "id": "c0031",
+      "start": 1719,
+      "end": 1813,
+      "text": "Ai muốn tìm hiểu cà phê thì có người kể; ai chỉ cần một ly trước giờ làm cũng được uống tử tế.",
+      "key": "9dc54bb6827bf59858a2ca34c39ad61bf9b6acb2acf5e22140c97a26658af312",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:03.110495+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ba63fdcb99aae8a31a49e8ca0fb9b7e957e3b9293851f8832ba7158f772db623.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 269131,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "5e1b20ba10ee1aa5fab4cccfc99539d42db3978cfc116f7a4f786fbb1bddbba5"
+      },
+      "file": "c0031.wav",
+      "duration_seconds": 5.606895833333334
+    },
+    {
+      "id": "c0032",
+      "start": 1815,
+      "end": 1861,
+      "text": "Trong đầu bạn, hai việc ấy ở cạnh nhau rất dễ.",
+      "key": "d45a6c0ded5389f1d137bb73be9c40f4a170246bd456bb4bce378258d050feaf",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:04.667306+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e90119eecf1091ca35f498dcf0576a300d542aec98343864bc2c45e7e255b5bd.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 134079,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4469ad909f0fd6c82f0ba4bf2bdc85c4beadaf376d67096f3440172656968250"
+      },
+      "file": "c0032.wav",
+      "duration_seconds": 2.7933125
+    },
+    {
+      "id": "c0033",
+      "start": 1863,
+      "end": 1930,
+      "text": "Bạn dành buổi nghỉ tới chỗ anh Thành, người rang hạt quen của quán.",
+      "key": "dd38f7bb1aa02e565c88968809bb23b10d7918ffd5b683bd67c183c01a4091ef",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:05.923845+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/f07f295164fc9a76c292e1b5ab0917b64f341e2d2555ba430975340f399ec1b0.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 160748,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4bfc3f2d336376c32d2625e430d8c5036d83ccc1ab26ed5e78d235aed911409e"
+      },
+      "file": "c0033.wav",
+      "duration_seconds": 3.3489166666666668
+    },
+    {
+      "id": "c0034",
+      "start": 1931,
+      "end": 1955,
+      "text": "Anh đặt mấy mẫu lên bàn.",
+      "key": "876665cd6957a7b846a021f26c735a047517b65436b1b7cfae149b09589984e3",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:07.268688+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/98f232fcb8821b961dc198b601adf33e18de4f6b7e95f1477a299be79c0f36ab.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 72881,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "881d692698e6509da8d39f8c26d9b88afcdae83b13e1220c428fdd1495047454"
+      },
+      "file": "c0034.wav",
+      "duration_seconds": 1.5183541666666667
+    },
+    {
+      "id": "c0035",
+      "start": 1956,
+      "end": 2030,
+      "text": "Có mẫu bạn thích khi uống đen, nhưng thêm sữa vào thì vị gần như biến mất.",
+      "key": "a402c1aaa7ed3be660151c36785189bdf3280c382d790d6d5a20217d01dc5974",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:08.306025+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/edb4eeb44d6d099a20da71cda06b5df341be1a5c4f00196a6b005cb952633ea8.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 232379,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4ccd22dfec31f12e4af0b25a485452f592414e2b90b1f87a729d07b279d1cb7e"
+      },
+      "file": "c0035.wav",
+      "duration_seconds": 4.8412291666666665
+    },
+    {
+      "id": "c0036",
+      "start": 2031,
+      "end": 2107,
+      "text": "Có mẫu uống riêng không làm bạn chú ý, tới khi pha cùng sữa lại rõ ràng hơn.",
+      "key": "fc843689caac5d480aea061ab4f65a61098332a56b088ee5c70872ed20d64739",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:09.839278+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ee27ec5b7bdc568d51225e6dca4830ac9007d8bfc604a5b1045369e6dd3bfd38.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 260561,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "68e36959c2de72d1ea3332cdf555e3bfb612cd0a5036b85b57be3cf633bfab3e"
+      },
+      "file": "c0036.wav",
+      "duration_seconds": 5.428354166666667
+    },
+    {
+      "id": "c0037",
+      "start": 2109,
+      "end": 2151,
+      "text": "Bạn hỏi anh loại nào ngon nhất để mở quán.",
+      "key": "84beacf36642d885c35bb2e00288fa9d7a6fc62badecfe8275fca81c8c8392bd",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:11.434981+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/53639e73119cbaa4620ff434367774da97aa78f4a3ea05de4d71cd9e46d323de.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 112371,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "f70856567db82f926b999f09afc005c23fbeeca5d5d51b98d4659f55c17ee077"
+      },
+      "file": "c0037.wav",
+      "duration_seconds": 2.3410625
+    },
+    {
+      "id": "c0038",
+      "start": 2153,
+      "end": 2186,
+      "text": "Anh kéo hai chiếc ly về phía bạn:",
+      "key": "b9e73556f50012a444b1d27edf3ac0c0d94e8de34a592f5d4d53f28135cd5775",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:12.610240+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/69b24b7fc651fa9322c00299aea0712ae352b1e61fa9f98fb812de804e5b922b.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 79397,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "b854aca1fd6b9283edcad522d9dc9e37a95121ba6e03aebd225fa7dae25a98c9"
+      },
+      "file": "c0038.wav",
+      "duration_seconds": 1.6541041666666667
+    },
+    {
+      "id": "c0039",
+      "start": 2188,
+      "end": 2209,
+      "text": "“Em định bán ly nào?”",
+      "key": "37e6529a7f516f7f3ca68be5edfdf90c4a5104e5af37cfc131aab01acac550b8",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:13.617189+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/26fd78415ef5e78bcef9e89cfcca3096bcb76f8a5df7f89803185f63389d6254.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 45975,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a914914cee0249aaeb0a71f7530afbc8fcddacb30703c7c65a4455abaa754790"
+      },
+      "file": "c0039.wav",
+      "duration_seconds": 0.9578125
+    },
+    {
+      "id": "c0040",
+      "start": 2211,
+      "end": 2252,
+      "text": "Lần ấy, bạn uống lại cả hai khi đã nguội.",
+      "key": "b33b6a2d430f8efffe919a05c1f3c4d0af2d44fb1236ded53297dd38d49e160a",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:14.522708+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/09c608e6b73caaa344eaca872fb29c422928d0884b56af95e5ac2796b20e5fc9.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 139326,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "a000e80717f176b8bde374872b938ef94fdc9ee78dd698dfd6ed8c344a8707ff"
+      },
+      "file": "c0040.wav",
+      "duration_seconds": 2.902625
+    },
+    {
+      "id": "c0041",
+      "start": 2253,
+      "end": 2310,
+      "text": "Bạn bắt đầu ghi nhớ người sẽ uống, chứ không chỉ tên hạt.",
+      "key": "5b1d818164cec31a786068ef24229eadad0e761b849e600ad9061024d82224fc",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:15.709377+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/b296a7fc45cc56b9a0db77e5f830e62544a015140abe800601f6afe77a6926c3.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 157991,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "5e39b73c6c87794e09986d53ee4bbab54980ed7ed91727a2b0a0a52b9f9e6e1f"
+      },
+      "file": "c0041.wav",
+      "duration_seconds": 3.2914791666666665
+    },
+    {
+      "id": "c0042",
+      "start": 2311,
+      "end": 2406,
+      "text": "Nhưng lúc phác thực đơn cho mình, bạn vẫn dành nhiều chỗ nhất cho những món bản thân thích làm.",
+      "key": "f66f929ea69fc91b1cacdc1dbe75c73dca74cd249a657deef774381ee507f91e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:17.047486+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/dad14be7cd8e7daa6fa2eb1df3228e07ccdc31824e172ca73e59d69e9ac5246e.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 247304,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "50a05f0c96d7b217b2daf79363bb3d87f36e43be2d082a2fd0d42cbce2bc22f0"
+      },
+      "file": "c0042.wav",
+      "duration_seconds": 5.152166666666667
+    },
+    {
+      "id": "c0043",
+      "start": 2408,
+      "end": 2447,
+      "text": "Bạn có ba trăm sáu mươi triệu tích lũy.",
+      "key": "1ec49aa572ba0e5fe4446d686840b79d04e68bedc1202844c3eb17ca92965773",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:18.680898+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/cf2a02656a3cb266375d7c54fc993ae936f87e77a80f829785ecd5dc503106de.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 101135,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "50cdcf26238a6494698a3b34232b570d3617381eb8916fc215e10db8522b3cce"
+      },
+      "file": "c0043.wav",
+      "duration_seconds": 2.1069791666666666
+    },
+    {
+      "id": "c0044",
+      "start": 2448,
+      "end": 2513,
+      "text": "Số tiền ấy đến chậm, qua nhiều năm ở trọ, đi làm và nhận thêm ca.",
+      "key": "30ac240bd9e1e1980c18813c189b475219502e993fba28897b1207c85a976c4e",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:19.896910+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/7390d9dafeaec08a09901dcaf9e5882bfc4bc54a82c09fecb3bc22e671124923.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 226980,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "34fb3cbb9d351c92fd86bb476b9b8a30d01c121e9f43cd7940e3cb7f174e9707"
+      },
+      "file": "c0044.wav",
+      "duration_seconds": 4.72875
+    },
+    {
+      "id": "c0045",
+      "start": 2514,
+      "end": 2601,
+      "text": "Bạn định dùng hai trăm chín mươi triệu cho quán, giữ bảy mươi triệu riêng cho đời sống.",
+      "key": "edc146df92467b586026341c9d99ac6e2c1e94ab1e3d3bba616c74e273a44b73",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:21.734728+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/f4eb0a103ec542f5fd219d33d7bfce0d895752b00b4946dee5d4addec82c1e37.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 220019,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4d5744bc6d4c3e3bbd666aa468bd6ea043fc51212bd66d6647d038aac523ec97"
+      },
+      "file": "c0045.wav",
+      "duration_seconds": 4.583729166666667
+    },
+    {
+      "id": "c0046",
+      "start": 2602,
+      "end": 2675,
+      "text": "Nếu thử, bạn sẽ thuê một chỗ vừa phải, không vay thêm để có mặt tiền lớn.",
+      "key": "7f93890c04e2d90f46dbfb9b0be8ffafb3c1505f8efb701e398d748e6c499312",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:23.395863+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/ffb8f88a418436d96d595b38fc0c928aed92174f72c3cb27b49c3cbadbf55277.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 235148,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4c26e16e049501bb3fa827f518604704fc4ac740c97383823d0ebad514967afa"
+      },
+      "file": "c0046.wav",
+      "duration_seconds": 4.898916666666667
+    },
+    {
+      "id": "c0047",
+      "start": 2677,
+      "end": 2768,
+      "text": "Chị quản lý biết chuyện khi bạn hỏi có thể bán thử một menu nhỏ vào những chiều vắng không.",
+      "key": "0544bf1e4be8691ad8cb730b5216cd60eb61d116ff5bb4556a64648404329188",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:24.878989+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c84a350e27c12efc628ee8ef41bfcc9937e77bde30c473e31be720e63216df6d.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 209316,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6325a0d33293bbd4f933621e4185b74a28106254b0bf976ed2f975455129edaa"
+      },
+      "file": "c0047.wav",
+      "duration_seconds": 4.36075
+    },
+    {
+      "id": "c0048",
+      "start": 2769,
+      "end": 2845,
+      "text": "Quán đứng ra bán, thu tiền và tính phần nguyên liệu theo thỏa thuận với bạn.",
+      "key": "3b38c911708b1596f5aa61aae13bc414a497992bbde950bf44f107232d152c71",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:27.652806+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/8d3d4ff1c3479662aa838863a76af035db48af5b50bf91fa5a61022e31947b57.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 204885,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "7fc6606e6bd0d381bfb007c5f0a9420d6ccba1bc9f2760dcb8e9483f318ea17f"
+      },
+      "file": "c0048.wav",
+      "duration_seconds": 4.2684375
+    },
+    {
+      "id": "c0049",
+      "start": 2846,
+      "end": 2870,
+      "text": "Chị đồng ý thử vài buổi.",
+      "key": "133834cb4cce21dacb52d9bd23631d1a856f25abd7e87eaf0de4c37503ba3e89",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:30.381398+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/504ad2dd0728a5f0339d407ef79c3dcf2ef3a7e324d52279624339495fa99143.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 77186,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9b4df9da352f2463ca811064337508083cda07677526cafd0d21b8ad9b3bd900"
+      },
+      "file": "c0049.wav",
+      "duration_seconds": 1.6080416666666666
+    },
+    {
+      "id": "c0050",
+      "start": 2872,
+      "end": 2903,
+      "text": "“Đừng chỉ mời bạn bè tới khen.”",
+      "key": "297af6aac14d11f004fd6a671d935b46d5d42c74e38b34fd7bedc80e891c7e7f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:31.420116+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/e07e0230c938e85b01e6d87a44a2fea88048fc6f0d218133db6880a2fe3c495c.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 72536,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "9a32fb644f8a744e056998751942f9884e28000a20342dca223ba692cb074fd1"
+      },
+      "file": "c0050.wav",
+      "duration_seconds": 1.5111666666666668
+    },
+    {
+      "id": "c0051",
+      "start": 2905,
+      "end": 2958,
+      "text": "Bạn gửi lời mời cho cả những khách thường hỏi về hạt.",
+      "key": "61310e80b2b3d19daaebff65c2bdc3f83d02507186174bfe8d5fc505f6764488",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:32.319081+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/0099ed392ec7ae160d216e748a9964849256c68c05e2780197a67ee359b77739.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 127649,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "25b9a02a2d56426cea97b69981d989968371ab75c3cc8433e4e28145995df2b0"
+      },
+      "file": "c0051.wav",
+      "duration_seconds": 2.6593541666666667
+    },
+    {
+      "id": "c0052",
+      "start": 2959,
+      "end": 3005,
+      "text": "Buổi đầu, họ ngồi lâu, hỏi nhiều, uống hết ly.",
+      "key": "17d154cd102a6c782cd1c218bb3c47158b3c992aa33b0f86e797d9256a0e1a4f",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:33.383245+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/9b29a8e15b2661cc60da3f3ebb8af766cc7ee388eae2084aad178d15d6c0bc33.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 176667,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "4bd9dda4440a764766cc9a071fd53b7614dfb5d4e2c1c63baa5aa14bc89f47e6"
+      },
+      "file": "c0052.wav",
+      "duration_seconds": 3.6805625
+    },
+    {
+      "id": "c0053",
+      "start": 3006,
+      "end": 3041,
+      "text": "Có người mua thêm một món để so vị.",
+      "key": "c77dcc8d62c0aad157a81d0ac334ea8f0195e9e22125031471ee3f63c7f88ce7",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:34.632072+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/daa220c1ba8c2fcf867083741852d55a2f7ab607613f5bb365bb780ba487deda.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 104450,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "6b9a9f9ff2dd767695ddb3df142431d78b22f0d75a518816de5d436c1574ac49"
+      },
+      "file": "c0053.wav",
+      "duration_seconds": 2.176041666666667
+    },
+    {
+      "id": "c0054",
+      "start": 3042,
+      "end": 3112,
+      "text": "Khi rửa những chiếc ly trống, bạn nhớ chiếc ly còn quá nửa hồi đầu hè.",
+      "key": "8b814a6c453d469be580be04182c328bd521df9ef6f1d22234f8eed7aa56cab3",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:35.753227+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/c3836988dbe39777d67e63b33771dcbfc018c7a53455f2685b6d3b91bfb9c7af.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 202626,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "ebef7cfb69d20fb5a0a101e0a2a88014335e63c9d4b452069b4b2819341b88fe"
+      },
+      "file": "c0054.wav",
+      "duration_seconds": 4.221375
+    },
+    {
+      "id": "c0055",
+      "start": 3114,
+      "end": 3160,
+      "text": "Bạn nghĩ mình đã tìm được người uống của mình.",
+      "key": "45a1ba678b5bd186bfca9e3b20a7d001e47dddb4b50b13b0469306df6531e835",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "started_at": "2026-12-08T06:36:37.201406+00:00",
+          "status": "AUDIO_READY"
+        }
+      ],
+      "provider_result": {
+        "url": "https://pub.ttsapi.app/files/00320d28a1d07da95524cd97d8b0f13efef10f50d32a562562ae3d8768577813.wav",
+        "creditsUsed": 0,
+        "creditsRemaining": 84
+      },
+      "audio": {
+        "samples": 106384,
+        "channels": 1,
+        "sample_rate": 48000,
+        "sample_width": 2,
+        "sha256": "326c27ee385ac22ec339b35eb2a11e9ad329fcbdfc5a40ec87979bb99138b600"
+      },
+      "file": "c0055.wav",
+      "duration_seconds": 2.2163333333333335
+    }
+  ]
+}

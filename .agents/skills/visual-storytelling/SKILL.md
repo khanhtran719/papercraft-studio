@@ -18,6 +18,8 @@ treatment, beats, character goals, source facts, art constraints. Thiếu input 
 3. Cho thấy nguyên nhân → lựa chọn → hệ quả. Cơ chế kinh tế đi qua thao tác nghề: chờ dỡ, hàng chậm bán, bảng ca; số liệu quan trọng hiện cùng lúc với chủ thể bị ảnh hưởng.
 4. Quyết định phần cần narration và phần cần hình; không dùng hình lặp nguyên câu nếu hình có thể cho tầng thông tin khác. Infographic chỉ khi quan hệ khó đọc bằng staging, rồi quay về nhân vật.
 5. Kiểm tra stillness/repetition: motif lặp cần thay nghĩa/tiến độ; tĩnh cần giữ tension hoặc khoảng suy nghĩ, không chạy zoom để che thiếu hành động.
+6. **Giới thiệu nhân vật ở lần xuất hiện đầu tiên:** Khi mỗi nhân vật chính/quan trọng xuất hiện lần đầu trên màn hình, dùng nhãn tên + vai trò nghiêng nhẹ (~5–7°) kèm đường dẫn mảnh bám tọa độ đầu 3D (chiếu sang màn hình, né biên và không đè mặt) để người xem nhận diện ngay nhân vật với lời kể.
+7. **Phân tách hồi ức / quá khứ bằng tông đen trắng:** Khi lời kể quay về lịch sử, nền tảng nghề nghiệp hoặc quá khứ của nhân vật chính, chuyển sang bối cảnh quá khứ riêng với màu đơn sắc thật (`saturation: 0.0`, tăng nhẹ contrast + grain phim và huy hiệu góc gọn né bảng chữ trong cảnh), rồi trả về tông màu hiện tại ngay khi câu chuyện trở lại mốc chính.
 
 ## Ví dụ áp dụng
 
